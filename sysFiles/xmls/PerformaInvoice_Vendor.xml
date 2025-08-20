@@ -1,0 +1,1097 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="POType" type="xs:int" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="PINo" type="xs:string" minOccurs="0" />
+                <xs:element name="PIDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPODt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="PaymentTerms" type="xs:string" minOccurs="0" />
+                <xs:element name="PriceTerm" type="xs:string" minOccurs="0" />
+                <xs:element name="Currency" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencySymol" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsignerName" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsignerAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsigneeName" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsigneeAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerName" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorName" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerName" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="BankName" type="xs:string" minOccurs="0" />
+                <xs:element name="BankAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderName" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankName" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankCity" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankZip" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankState" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankFax" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="AccountNumber" type="xs:string" minOccurs="0" />
+                <xs:element name="SwiftCode" type="xs:string" minOccurs="0" />
+                <xs:element name="ExporterRef" type="xs:string" minOccurs="0" />
+                <xs:element name="OtherRef" type="xs:string" minOccurs="0" />
+                <xs:element name="ShippedBy" type="xs:string" minOccurs="0" />
+                <xs:element name="PlaceofReceipt" type="xs:string" minOccurs="0" />
+                <xs:element name="Vessel" type="xs:string" minOccurs="0" />
+                <xs:element name="PortOfLoading" type="xs:string" minOccurs="0" />
+                <xs:element name="PortOfDischarge" type="xs:string" minOccurs="0" />
+                <xs:element name="FinalDestination" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryOfOrigin" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryOfFinalDestination" type="xs:string" minOccurs="0" />
+                <xs:element name="TermsOfDeliveryAndPayment" type="xs:string" minOccurs="0" />
+                <xs:element name="SwiftCode1" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrentAcNo" type="xs:string" minOccurs="0" />
+                <xs:element name="DelieveryDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Caption" type="xs:string" minOccurs="0" />
+                <xs:element name="ShowSetDetails" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="CertificateOrOriginReq" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="ShowShipTo" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="POTnc" type="xs:string" minOccurs="0" />
+                <xs:element name="PoRemarks" type="xs:string" minOccurs="0" />
+                <xs:element name="PoRemarks1" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="POID" type="xs:string" minOccurs="0" />
+                <xs:element name="Qty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Price" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ItemAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemSet" type="xs:string" minOccurs="0" />
+                <xs:element name="BarCodeCaption" type="xs:string" minOccurs="0" />
+                <xs:element name="UPCNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="StyleNo" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeDescr1" type="xs:string" minOccurs="0" />
+                <xs:element name="BrandDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="StyleDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ProductName" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="UnitDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="IsSet" type="xs:decimal" minOccurs="0" />
+                <xs:element name="SizeID" type="xs:string" minOccurs="0" />
+                <xs:element name="OrderQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Price1" type="xs:decimal" minOccurs="0" />
+                <xs:element name="SizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PurPrice" type="xs:decimal" minOccurs="0" />
+                <xs:element name="InnerPackQty" type="xs:int" minOccurs="0" />
+                <xs:element name="MAsterPackQty" type="xs:int" minOccurs="0" />
+                <xs:element name="ItemDimension" type="xs:string" minOccurs="0" />
+                <xs:element name="DeliveryDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ExFactory" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ConfirmDelDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ImageName" type="xs:string" minOccurs="0" />
+                <xs:element name="ProductImage" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ProductImage1" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="Quality" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDistribution" type="xs:int" minOccurs="0" />
+                <xs:element name="ItemDistributionValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TotalAmt9" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TotalAmt10" type="xs:decimal" minOccurs="0" />
+                <xs:element name="SumQty" type="xs:int" minOccurs="0" />
+                <xs:element name="SumAmount" type="xs:double" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="POItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="QtySet" type="xs:decimal" minOccurs="0" />
+                <xs:element name="OrderQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="TnAID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ProductID" type="xs:string" minOccurs="0" />
+                <xs:element name="IsColor" type="xs:decimal" minOccurs="0" />
+                <xs:element name="IsSize" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="DefaultSizeID" type="xs:string" minOccurs="0" />
+                <xs:element name="QCQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="StartDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="EndDt" type="xs:dateTime" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table3">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="POType" type="xs:int" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="IIPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="ReciptDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPODt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="CustomerCode" type="xs:string" minOccurs="0" />
+                <xs:element name="Status" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorName" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCity" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorZip" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorState" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorFax" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCity" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyZip" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyState" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyFax" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerID" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerName" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerCity" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerZip" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerState" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerFax" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="BillTo" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToName" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToCity" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToZip" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToState" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToFax" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipTo" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToName" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToCity" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToZip" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToState" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToFax" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankName" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankCity" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankZip" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankState" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankFax" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="AccountNumber" type="xs:string" minOccurs="0" />
+                <xs:element name="SwiftCode" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderID" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderName" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderCity" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderZip" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderState" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderFax" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderWebURL" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table4">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pGenRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="chrVal1" type="xs:string" minOccurs="0" />
+                <xs:element name="IMG" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="CompanyLogo" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table5">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeDescr1" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeDescr2" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeDescr3" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeDescr4" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeDescr5" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeDescr6" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeDescr7" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeDescr8" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeDescr9" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeDescr10" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeDescr11" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeDescr12" type="xs:string" minOccurs="0" />
+                <xs:element name="Qty1" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Qty2" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Qty3" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Qty4" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Qty5" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Qty6" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Qty7" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Qty8" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Qty9" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Qty10" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Qty11" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Qty12" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ItemDistribution1" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDistribution2" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDistribution3" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDistribution4" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDistribution5" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDistribution6" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDistribution7" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDistribution8" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDistribution9" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDistribution10" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDistribution11" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDistribution12" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDistributionVal1" type="xs:int" minOccurs="0" />
+                <xs:element name="ItemDistributionVal2" type="xs:int" minOccurs="0" />
+                <xs:element name="ItemDistributionVal3" type="xs:int" minOccurs="0" />
+                <xs:element name="ItemDistributionVal4" type="xs:int" minOccurs="0" />
+                <xs:element name="ItemDistributionVal5" type="xs:int" minOccurs="0" />
+                <xs:element name="ItemDistributionVal6" type="xs:int" minOccurs="0" />
+                <xs:element name="ItemDistributionVal7" type="xs:int" minOccurs="0" />
+                <xs:element name="ItemDistributionVal8" type="xs:int" minOccurs="0" />
+                <xs:element name="ItemDistributionVal9" type="xs:int" minOccurs="0" />
+                <xs:element name="ItemDistributionVal10" type="xs:int" minOccurs="0" />
+                <xs:element name="ItemDistributionVal11" type="xs:int" minOccurs="0" />
+                <xs:element name="ItemDistributionVal12" type="xs:int" minOccurs="0" />
+                <xs:element name="ItemDistributionTotal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="OrderQtyTotal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ItemDistributionFinalTotal" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table6">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="OrderQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ShippedQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="POItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="recDirty" type="xs:int" minOccurs="0" />
+                <xs:element name="ComponentType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <POType>1</POType>
+    <pRowID>HKG0000136</pRowID>
+    <PINo>HKG136</PINo>
+    <PIDt>2014-09-01T00:00:00+05:30</PIDt>
+    <BuyerPONo>fsltest 07 dec demo</BuyerPONo>
+    <PaymentTerms />
+    <PriceTerm />
+    <Currency>US Dollar</Currency>
+    <CurrencySymol>US $</CurrencySymol>
+    <ConsignerName>CORPORATE 2</ConsignerName>
+    <ConsignerAddress />
+    <ConsigneeName>ABCD1</ConsigneeName>
+    <ConsigneeAddress>India</ConsigneeAddress>
+    <CustomerName />
+    <CustomerAddress />
+    <VendorName />
+    <VendorAddress />
+    <CompanyName />
+    <Company_CIN />
+    <CompanyAddress />
+    <BuyerName>[Same as Consignee]</BuyerName>
+    <BuyerAddress />
+    <BankName />
+    <BankAddress />
+    <ForwarderName />
+    <ForwarderAddress />
+    <VendorBankID xml:space="preserve">          </VendorBankID>
+    <VendorBankName />
+    <VendorBankAddress />
+    <VendorBankCity />
+    <VendorBankZip />
+    <VendorBankState />
+    <VendorBankCountryID xml:space="preserve">          </VendorBankCountryID>
+    <VendorBankCountryDescr />
+    <VendorBankCountryCode />
+    <VendorBankCityCode />
+    <VendorBankPhoneNo1 />
+    <VendorBankPhoneNo2 />
+    <VendorBankPhoneNo3 />
+    <VendorBankFax />
+    <VendorBankEmail />
+    <VendorBankWebURL />
+    <AccountNumber />
+    <SwiftCode />
+    <ExporterRef />
+    <OtherRef />
+    <ShippedBy />
+    <PlaceofReceipt />
+    <Vessel />
+    <PortOfLoading />
+    <PortOfDischarge />
+    <FinalDestination />
+    <CountryOfOrigin />
+    <CountryOfFinalDestination>India</CountryOfFinalDestination>
+    <TermsOfDeliveryAndPayment>Ship by: 
+Payment Terms: 
+Price Term: 
+</TermsOfDeliveryAndPayment>
+    <SwiftCode1 />
+    <CurrentAcNo />
+    <DelieveryDate>2015-12-16T00:00:00+05:30</DelieveryDate>
+    <Caption />
+    <ShowSetDetails>1</ShowSetDetails>
+    <CertificateOrOriginReq>0</CertificateOrOriginReq>
+    <ShowShipTo>0</ShowShipTo>
+    <POTnc />
+    <PoRemarks />
+    <PoRemarks1 />
+  </Table0>
+  <Table1>
+    <pRowID>DEL0000001</pRowID>
+    <POID>HKG0000136</POID>
+    <Qty>450.0000</Qty>
+    <Price>0.0000</Price>
+    <ItemAmount>0.0000</ItemAmount>
+    <ItemID>HKG0000005</ItemID>
+    <ItemSet>1 MS3 (ANTIQUE)</ItemSet>
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <ItemNo>MS00000003</ItemNo>
+    <CustomerItemRef>HD4902</CustomerItemRef>
+    <VendorItemRef />
+    <StyleNo>HD4902</StyleNo>
+    <SizeDescr1 />
+    <BrandDescr />
+    <StyleDescr>MENS LONG SLEEVES SWEATER - </StyleDescr>
+    <ProductName>MENS LONG SLEEVES SWEATER</ProductName>
+    <ColorDescr />
+    <UnitDescr>pcs</UnitDescr>
+    <IsSet>1.0000</IsSet>
+    <SizeID xml:space="preserve">          </SizeID>
+    <OrderQty>0.0000</OrderQty>
+    <Price1>0.0000</Price1>
+    <SizeDescr />
+    <PurPrice>0.0000</PurPrice>
+    <InnerPackQty>0</InnerPackQty>
+    <MAsterPackQty>0</MAsterPackQty>
+    <ItemDimension />
+    <DeliveryDt>2015-12-16T00:00:00+05:30</DeliveryDt>
+    <ExFactory>2015-12-16T00:00:00+05:30</ExFactory>
+    <ConfirmDelDt>2015-12-16T00:00:00+05:30</ConfirmDelDt>
+    <ImageName />
+    <ProductImage>0.00</ProductImage>
+    <Quality>gfds</Quality>
+    <ItemDistribution>2</ItemDistribution>
+    <ItemDistributionValue>0.00</ItemDistributionValue>
+    <TotalAmt9>0.0000</TotalAmt9>
+    <TotalAmt10>0.0000</TotalAmt10>
+    <SumQty>0</SumQty>
+    <SumAmount>0</SumAmount>
+  </Table1>
+  <Table1>
+    <pRowID>HKG0000214</pRowID>
+    <POID>HKG0000136</POID>
+    <Qty>30.0000</Qty>
+    <Price>0.0000</Price>
+    <ItemAmount>0.0000</ItemAmount>
+    <ItemID>HKG0000001</ItemID>
+    <ItemSet>1 LS1</ItemSet>
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <ItemNo>LS00000001</ItemNo>
+    <CustomerItemRef>JULIO 01</CustomerItemRef>
+    <VendorItemRef />
+    <StyleNo>JULIO 01</StyleNo>
+    <SizeDescr1 />
+    <BrandDescr />
+    <StyleDescr>LADY LONG SLEVES - </StyleDescr>
+    <ProductName>LADY LONG SLEVES</ProductName>
+    <ColorDescr>283 VINO</ColorDescr>
+    <UnitDescr>pcs</UnitDescr>
+    <IsSet>1.0000</IsSet>
+    <SizeID>HKG0000001</SizeID>
+    <OrderQty>2.0000</OrderQty>
+    <Price1>0.0000</Price1>
+    <SizeDescr>S</SizeDescr>
+    <PurPrice>0.0000</PurPrice>
+    <InnerPackQty>0</InnerPackQty>
+    <MAsterPackQty>0</MAsterPackQty>
+    <ItemDimension />
+    <DeliveryDt>2015-12-16T00:00:00+05:30</DeliveryDt>
+    <ExFactory>2015-12-16T00:00:00+05:30</ExFactory>
+    <ConfirmDelDt>2015-12-16T00:00:00+05:30</ConfirmDelDt>
+    <ImageName>HKG0000001.jpg</ImageName>
+    <ProductImage>100.00</ProductImage>
+    <ProductImage1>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</ProductImage1>
+    <Quality>100</Quality>
+    <ItemDistribution>2</ItemDistribution>
+    <ItemDistributionValue>20.00</ItemDistributionValue>
+    <TotalAmt9>0.0000</TotalAmt9>
+    <TotalAmt10>0.0000</TotalAmt10>
+    <SumQty>40</SumQty>
+    <SumAmount>0</SumAmount>
+  </Table1>
+  <Table1>
+    <pRowID>HKG0000214</pRowID>
+    <POID>HKG0000136</POID>
+    <Qty>30.0000</Qty>
+    <Price>0.0000</Price>
+    <ItemAmount>0.0000</ItemAmount>
+    <ItemID>HKG0000001</ItemID>
+    <ItemSet>1 LS1</ItemSet>
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <ItemNo>LS00000001</ItemNo>
+    <CustomerItemRef>JULIO 01</CustomerItemRef>
+    <VendorItemRef />
+    <StyleNo>JULIO 01</StyleNo>
+    <SizeDescr1 />
+    <BrandDescr />
+    <StyleDescr>LADY LONG SLEVES - </StyleDescr>
+    <ProductName>LADY LONG SLEVES</ProductName>
+    <ColorDescr>283 VINO</ColorDescr>
+    <UnitDescr>pcs</UnitDescr>
+    <IsSet>1.0000</IsSet>
+    <SizeID>HKG0000002</SizeID>
+    <OrderQty>22.0000</OrderQty>
+    <Price1>0.0000</Price1>
+    <SizeDescr>M</SizeDescr>
+    <PurPrice>0.0000</PurPrice>
+    <InnerPackQty>0</InnerPackQty>
+    <MAsterPackQty>0</MAsterPackQty>
+    <ItemDimension />
+    <DeliveryDt>2015-12-16T00:00:00+05:30</DeliveryDt>
+    <ExFactory>2015-12-16T00:00:00+05:30</ExFactory>
+    <ConfirmDelDt>2015-12-16T00:00:00+05:30</ConfirmDelDt>
+    <ImageName>HKG0000001.jpg</ImageName>
+    <ProductImage>100.00</ProductImage>
+    <Quality>100</Quality>
+    <ItemDistribution>2</ItemDistribution>
+    <ItemDistributionValue>20.00</ItemDistributionValue>
+    <TotalAmt9>0.0000</TotalAmt9>
+    <TotalAmt10>0.0000</TotalAmt10>
+    <SumQty>40</SumQty>
+    <SumAmount>0</SumAmount>
+  </Table1>
+  <Table1>
+    <pRowID>HKG0000214</pRowID>
+    <POID>HKG0000136</POID>
+    <Qty>30.0000</Qty>
+    <Price>0.0000</Price>
+    <ItemAmount>0.0000</ItemAmount>
+    <ItemID>HKG0000001</ItemID>
+    <ItemSet>1 LS1</ItemSet>
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <ItemNo>LS00000001</ItemNo>
+    <CustomerItemRef>JULIO 01</CustomerItemRef>
+    <VendorItemRef />
+    <StyleNo>JULIO 01</StyleNo>
+    <SizeDescr1 />
+    <BrandDescr />
+    <StyleDescr>LADY LONG SLEVES - </StyleDescr>
+    <ProductName>LADY LONG SLEVES</ProductName>
+    <ColorDescr>283 VINO</ColorDescr>
+    <UnitDescr>pcs</UnitDescr>
+    <IsSet>1.0000</IsSet>
+    <SizeID>HKG0000003</SizeID>
+    <OrderQty>2.0000</OrderQty>
+    <Price1>0.0000</Price1>
+    <SizeDescr>L</SizeDescr>
+    <PurPrice>0.0000</PurPrice>
+    <InnerPackQty>0</InnerPackQty>
+    <MAsterPackQty>0</MAsterPackQty>
+    <ItemDimension />
+    <DeliveryDt>2015-12-16T00:00:00+05:30</DeliveryDt>
+    <ExFactory>2015-12-16T00:00:00+05:30</ExFactory>
+    <ConfirmDelDt>2015-12-16T00:00:00+05:30</ConfirmDelDt>
+    <ImageName>HKG0000001.jpg</ImageName>
+    <ProductImage>100.00</ProductImage>
+    <Quality>100</Quality>
+    <ItemDistribution>2</ItemDistribution>
+    <ItemDistributionValue>20.00</ItemDistributionValue>
+    <TotalAmt9>0.0000</TotalAmt9>
+    <TotalAmt10>0.0000</TotalAmt10>
+    <SumQty>40</SumQty>
+    <SumAmount>0</SumAmount>
+  </Table1>
+  <Table1>
+    <pRowID>HKG0000214</pRowID>
+    <POID>HKG0000136</POID>
+    <Qty>30.0000</Qty>
+    <Price>0.0000</Price>
+    <ItemAmount>0.0000</ItemAmount>
+    <ItemID>HKG0000001</ItemID>
+    <ItemSet>1 LS1</ItemSet>
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <ItemNo>LS00000001</ItemNo>
+    <CustomerItemRef>JULIO 01</CustomerItemRef>
+    <VendorItemRef />
+    <StyleNo>JULIO 01</StyleNo>
+    <SizeDescr1 />
+    <BrandDescr />
+    <StyleDescr>LADY LONG SLEVES - </StyleDescr>
+    <ProductName>LADY LONG SLEVES</ProductName>
+    <ColorDescr>283 VINO</ColorDescr>
+    <UnitDescr>pcs</UnitDescr>
+    <IsSet>1.0000</IsSet>
+    <SizeID>HKG0000004</SizeID>
+    <OrderQty>2.0000</OrderQty>
+    <Price1>0.0000</Price1>
+    <SizeDescr>XL</SizeDescr>
+    <PurPrice>0.0000</PurPrice>
+    <InnerPackQty>0</InnerPackQty>
+    <MAsterPackQty>0</MAsterPackQty>
+    <ItemDimension />
+    <DeliveryDt>2015-12-16T00:00:00+05:30</DeliveryDt>
+    <ExFactory>2015-12-16T00:00:00+05:30</ExFactory>
+    <ConfirmDelDt>2015-12-16T00:00:00+05:30</ConfirmDelDt>
+    <ImageName>HKG0000001.jpg</ImageName>
+    <ProductImage>100.00</ProductImage>
+    <Quality>100</Quality>
+    <ItemDistribution>2</ItemDistribution>
+    <ItemDistributionValue>20.00</ItemDistributionValue>
+    <TotalAmt9>0.0000</TotalAmt9>
+    <TotalAmt10>0.0000</TotalAmt10>
+    <SumQty>40</SumQty>
+    <SumAmount>0</SumAmount>
+  </Table1>
+  <Table1>
+    <pRowID>HKG0000214</pRowID>
+    <POID>HKG0000136</POID>
+    <Qty>30.0000</Qty>
+    <Price>0.0000</Price>
+    <ItemAmount>0.0000</ItemAmount>
+    <ItemID>HKG0000001</ItemID>
+    <ItemSet>1 LS1</ItemSet>
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <ItemNo>LS00000001</ItemNo>
+    <CustomerItemRef>JULIO 01</CustomerItemRef>
+    <VendorItemRef />
+    <StyleNo>JULIO 01</StyleNo>
+    <SizeDescr1 />
+    <BrandDescr />
+    <StyleDescr>LADY LONG SLEVES - </StyleDescr>
+    <ProductName>LADY LONG SLEVES</ProductName>
+    <ColorDescr>283 VINO</ColorDescr>
+    <UnitDescr>pcs</UnitDescr>
+    <IsSet>1.0000</IsSet>
+    <SizeID>HKG0000005</SizeID>
+    <OrderQty>2.0000</OrderQty>
+    <Price1>0.0000</Price1>
+    <SizeDescr>XXL</SizeDescr>
+    <PurPrice>0.0000</PurPrice>
+    <InnerPackQty>0</InnerPackQty>
+    <MAsterPackQty>0</MAsterPackQty>
+    <ItemDimension />
+    <DeliveryDt>2015-12-16T00:00:00+05:30</DeliveryDt>
+    <ExFactory>2015-12-16T00:00:00+05:30</ExFactory>
+    <ConfirmDelDt>2015-12-16T00:00:00+05:30</ConfirmDelDt>
+    <ImageName>HKG0000001.jpg</ImageName>
+    <ProductImage>100.00</ProductImage>
+    <Quality>100</Quality>
+    <ItemDistribution>2</ItemDistribution>
+    <ItemDistributionValue>20.00</ItemDistributionValue>
+    <TotalAmt9>0.0000</TotalAmt9>
+    <TotalAmt10>0.0000</TotalAmt10>
+    <SumQty>40</SumQty>
+    <SumAmount>0</SumAmount>
+  </Table1>
+  <Table1>
+    <pRowID>HKG0000214</pRowID>
+    <POID>HKG0000136</POID>
+    <Qty>10.0000</Qty>
+    <Price>0.0000</Price>
+    <ItemAmount>0.0000</ItemAmount>
+    <ItemID>HKG0000001</ItemID>
+    <ItemSet>1 LS1</ItemSet>
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <ItemNo>LS00000001</ItemNo>
+    <CustomerItemRef>JULIO 01</CustomerItemRef>
+    <VendorItemRef />
+    <StyleNo>JULIO 01</StyleNo>
+    <SizeDescr1 />
+    <BrandDescr />
+    <StyleDescr>LADY LONG SLEVES - </StyleDescr>
+    <ProductName>LADY LONG SLEVES</ProductName>
+    <ColorDescr>ANTIQUE</ColorDescr>
+    <UnitDescr>pcs</UnitDescr>
+    <IsSet>1.0000</IsSet>
+    <SizeID>HKG0000001</SizeID>
+    <OrderQty>2.0000</OrderQty>
+    <Price1>0.0000</Price1>
+    <SizeDescr>S</SizeDescr>
+    <PurPrice>0.0000</PurPrice>
+    <InnerPackQty>0</InnerPackQty>
+    <MAsterPackQty>0</MAsterPackQty>
+    <ItemDimension />
+    <DeliveryDt>2015-12-16T00:00:00+05:30</DeliveryDt>
+    <ExFactory>2015-12-16T00:00:00+05:30</ExFactory>
+    <ConfirmDelDt>2015-12-16T00:00:00+05:30</ConfirmDelDt>
+    <ImageName>HKG0000001.jpg</ImageName>
+    <ProductImage>100.00</ProductImage>
+    <Quality>100</Quality>
+    <ItemDistribution>2</ItemDistribution>
+    <ItemDistributionValue>20.00</ItemDistributionValue>
+    <TotalAmt9>0.0000</TotalAmt9>
+    <TotalAmt10>0.0000</TotalAmt10>
+    <SumQty>40</SumQty>
+    <SumAmount>0</SumAmount>
+  </Table1>
+  <Table1>
+    <pRowID>HKG0000214</pRowID>
+    <POID>HKG0000136</POID>
+    <Qty>10.0000</Qty>
+    <Price>0.0000</Price>
+    <ItemAmount>0.0000</ItemAmount>
+    <ItemID>HKG0000001</ItemID>
+    <ItemSet>1 LS1</ItemSet>
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <ItemNo>LS00000001</ItemNo>
+    <CustomerItemRef>JULIO 01</CustomerItemRef>
+    <VendorItemRef />
+    <StyleNo>JULIO 01</StyleNo>
+    <SizeDescr1 />
+    <BrandDescr />
+    <StyleDescr>LADY LONG SLEVES - </StyleDescr>
+    <ProductName>LADY LONG SLEVES</ProductName>
+    <ColorDescr>ANTIQUE</ColorDescr>
+    <UnitDescr>pcs</UnitDescr>
+    <IsSet>1.0000</IsSet>
+    <SizeID>HKG0000002</SizeID>
+    <OrderQty>2.0000</OrderQty>
+    <Price1>0.0000</Price1>
+    <SizeDescr>M</SizeDescr>
+    <PurPrice>0.0000</PurPrice>
+    <InnerPackQty>0</InnerPackQty>
+    <MAsterPackQty>0</MAsterPackQty>
+    <ItemDimension />
+    <DeliveryDt>2015-12-16T00:00:00+05:30</DeliveryDt>
+    <ExFactory>2015-12-16T00:00:00+05:30</ExFactory>
+    <ConfirmDelDt>2015-12-16T00:00:00+05:30</ConfirmDelDt>
+    <ImageName>HKG0000001.jpg</ImageName>
+    <ProductImage>100.00</ProductImage>
+    <Quality>100</Quality>
+    <ItemDistribution>2</ItemDistribution>
+    <ItemDistributionValue>20.00</ItemDistributionValue>
+    <TotalAmt9>0.0000</TotalAmt9>
+    <TotalAmt10>0.0000</TotalAmt10>
+    <SumQty>40</SumQty>
+    <SumAmount>0</SumAmount>
+  </Table1>
+  <Table1>
+    <pRowID>HKG0000214</pRowID>
+    <POID>HKG0000136</POID>
+    <Qty>10.0000</Qty>
+    <Price>0.0000</Price>
+    <ItemAmount>0.0000</ItemAmount>
+    <ItemID>HKG0000001</ItemID>
+    <ItemSet>1 LS1</ItemSet>
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <ItemNo>LS00000001</ItemNo>
+    <CustomerItemRef>JULIO 01</CustomerItemRef>
+    <VendorItemRef />
+    <StyleNo>JULIO 01</StyleNo>
+    <SizeDescr1 />
+    <BrandDescr />
+    <StyleDescr>LADY LONG SLEVES - </StyleDescr>
+    <ProductName>LADY LONG SLEVES</ProductName>
+    <ColorDescr>ANTIQUE</ColorDescr>
+    <UnitDescr>pcs</UnitDescr>
+    <IsSet>1.0000</IsSet>
+    <SizeID>HKG0000003</SizeID>
+    <OrderQty>2.0000</OrderQty>
+    <Price1>0.0000</Price1>
+    <SizeDescr>L</SizeDescr>
+    <PurPrice>0.0000</PurPrice>
+    <InnerPackQty>0</InnerPackQty>
+    <MAsterPackQty>0</MAsterPackQty>
+    <ItemDimension />
+    <DeliveryDt>2015-12-16T00:00:00+05:30</DeliveryDt>
+    <ExFactory>2015-12-16T00:00:00+05:30</ExFactory>
+    <ConfirmDelDt>2015-12-16T00:00:00+05:30</ConfirmDelDt>
+    <ImageName>HKG0000001.jpg</ImageName>
+    <ProductImage>100.00</ProductImage>
+    <Quality>100</Quality>
+    <ItemDistribution>2</ItemDistribution>
+    <ItemDistributionValue>20.00</ItemDistributionValue>
+    <TotalAmt9>0.0000</TotalAmt9>
+    <TotalAmt10>0.0000</TotalAmt10>
+    <SumQty>40</SumQty>
+    <SumAmount>0</SumAmount>
+  </Table1>
+  <Table1>
+    <pRowID>HKG0000214</pRowID>
+    <POID>HKG0000136</POID>
+    <Qty>10.0000</Qty>
+    <Price>0.0000</Price>
+    <ItemAmount>0.0000</ItemAmount>
+    <ItemID>HKG0000001</ItemID>
+    <ItemSet>1 LS1</ItemSet>
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <ItemNo>LS00000001</ItemNo>
+    <CustomerItemRef>JULIO 01</CustomerItemRef>
+    <VendorItemRef />
+    <StyleNo>JULIO 01</StyleNo>
+    <SizeDescr1 />
+    <BrandDescr />
+    <StyleDescr>LADY LONG SLEVES - </StyleDescr>
+    <ProductName>LADY LONG SLEVES</ProductName>
+    <ColorDescr>ANTIQUE</ColorDescr>
+    <UnitDescr>pcs</UnitDescr>
+    <IsSet>1.0000</IsSet>
+    <SizeID>HKG0000004</SizeID>
+    <OrderQty>2.0000</OrderQty>
+    <Price1>0.0000</Price1>
+    <SizeDescr>XL</SizeDescr>
+    <PurPrice>0.0000</PurPrice>
+    <InnerPackQty>0</InnerPackQty>
+    <MAsterPackQty>0</MAsterPackQty>
+    <ItemDimension />
+    <DeliveryDt>2015-12-16T00:00:00+05:30</DeliveryDt>
+    <ExFactory>2015-12-16T00:00:00+05:30</ExFactory>
+    <ConfirmDelDt>2015-12-16T00:00:00+05:30</ConfirmDelDt>
+    <ImageName>HKG0000001.jpg</ImageName>
+    <ProductImage>100.00</ProductImage>
+    <Quality>100</Quality>
+    <ItemDistribution>2</ItemDistribution>
+    <ItemDistributionValue>20.00</ItemDistributionValue>
+    <TotalAmt9>0.0000</TotalAmt9>
+    <TotalAmt10>0.0000</TotalAmt10>
+    <SumQty>40</SumQty>
+    <SumAmount>0</SumAmount>
+  </Table1>
+  <Table1>
+    <pRowID>HKG0000214</pRowID>
+    <POID>HKG0000136</POID>
+    <Qty>10.0000</Qty>
+    <Price>0.0000</Price>
+    <ItemAmount>0.0000</ItemAmount>
+    <ItemID>HKG0000001</ItemID>
+    <ItemSet>1 LS1</ItemSet>
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <ItemNo>LS00000001</ItemNo>
+    <CustomerItemRef>JULIO 01</CustomerItemRef>
+    <VendorItemRef />
+    <StyleNo>JULIO 01</StyleNo>
+    <SizeDescr1 />
+    <BrandDescr />
+    <StyleDescr>LADY LONG SLEVES - </StyleDescr>
+    <ProductName>LADY LONG SLEVES</ProductName>
+    <ColorDescr>ANTIQUE</ColorDescr>
+    <UnitDescr>pcs</UnitDescr>
+    <IsSet>1.0000</IsSet>
+    <SizeID>HKG0000005</SizeID>
+    <OrderQty>2.0000</OrderQty>
+    <Price1>0.0000</Price1>
+    <SizeDescr>XXL</SizeDescr>
+    <PurPrice>0.0000</PurPrice>
+    <InnerPackQty>0</InnerPackQty>
+    <MAsterPackQty>0</MAsterPackQty>
+    <ItemDimension />
+    <DeliveryDt>2015-12-16T00:00:00+05:30</DeliveryDt>
+    <ExFactory>2015-12-16T00:00:00+05:30</ExFactory>
+    <ConfirmDelDt>2015-12-16T00:00:00+05:30</ConfirmDelDt>
+    <ImageName>HKG0000001.jpg</ImageName>
+    <ProductImage>100.00</ProductImage>
+    <Quality>100</Quality>
+    <ItemDistribution>2</ItemDistribution>
+    <ItemDistributionValue>20.00</ItemDistributionValue>
+    <TotalAmt9>0.0000</TotalAmt9>
+    <TotalAmt10>0.0000</TotalAmt10>
+    <SumQty>40</SumQty>
+    <SumAmount>0</SumAmount>
+  </Table1>
+  <Table3>
+    <POType>1</POType>
+    <pRowID>HKG0000136</pRowID>
+    <IIPONo>HKG136                                            </IIPONo>
+    <ReciptDate>2014-09-01T00:00:00+05:30</ReciptDate>
+    <BuyerPONo>fsltest 07 dec demo</BuyerPONo>
+    <CustomerCode />
+    <Status>00</Status>
+    <VendorID>HKG0000005</VendorID>
+    <VendorName>CORPORATE 2</VendorName>
+    <VendorAddress />
+    <VendorCity />
+    <VendorZip />
+    <VendorState />
+    <VendorCountryID xml:space="preserve">          </VendorCountryID>
+    <VendorCountryDescr />
+    <VendorCountryCode />
+    <VendorCityCode />
+    <VendorPhoneNo1 />
+    <VendorPhoneNo2 />
+    <VendorPhoneNo3 />
+    <VendorFax />
+    <VendorEmail />
+    <VendorWebURL />
+    <CompanyID>HKG0000001</CompanyID>
+    <CompanyName>FSL SOFTWARE TECHNOLOGY</CompanyName>
+    <Company_CIN />
+    <CompanyAddress>UNIT A,13TH FLOOR, TRUST TOWER, 68 JOHNSTON ROAD, WANCHAI.</CompanyAddress>
+    <CompanyCity />
+    <CompanyZip />
+    <CompanyState />
+    <CompanyCountryID>DEL0001497</CompanyCountryID>
+    <CompanyCountryDescr>Hong Kong</CompanyCountryDescr>
+    <CompanyCountryCode>+852</CompanyCountryCode>
+    <CompanyCityCode />
+    <CompanyPhoneNo1>25284999</CompanyPhoneNo1>
+    <CompanyPhoneNo2 />
+    <CompanyPhoneNo3 />
+    <CompanyFax>2528 9994</CompanyFax>
+    <CompanyEmail>GARRY@GMAXINTL.COM</CompanyEmail>
+    <CompanyWebURL />
+    <CustomerID>HKG0000023</CustomerID>
+    <CustomerName>ABCD1</CustomerName>
+    <CustomerAddress />
+    <CustomerCity />
+    <CustomerZip />
+    <CustomerState />
+    <CustomerCountryID>DEL0001056</CustomerCountryID>
+    <CustomerCountryDescr>India</CustomerCountryDescr>
+    <CustomerCountryCode>+91</CustomerCountryCode>
+    <CustomerCityCode />
+    <CustomerPhoneNo1 />
+    <CustomerPhoneNo2 />
+    <CustomerPhoneNo3 />
+    <CustomerFax />
+    <CustomerEmail />
+    <CustomerWebURL />
+    <BillTo xml:space="preserve">          </BillTo>
+    <BillToName />
+    <BillToAddress />
+    <BillToCity />
+    <BillToZip />
+    <BillToState />
+    <BillToCountryID xml:space="preserve">          </BillToCountryID>
+    <BillToCountryDescr />
+    <BillToCountryCode />
+    <BillToCityCode />
+    <BillToPhoneNo1 />
+    <BillToPhoneNo2 />
+    <BillToPhoneNo3 />
+    <BillToFax />
+    <BillToEmail />
+    <BillToWebURL />
+    <ShipTo xml:space="preserve">          </ShipTo>
+    <ShipToName />
+    <ShipToAddress />
+    <ShipToCity />
+    <ShipToZip />
+    <ShipToState />
+    <ShipToCountryID xml:space="preserve">          </ShipToCountryID>
+    <ShipToCountryDescr />
+    <ShipToCountryCode />
+    <ShipToCityCode />
+    <ShipToPhoneNo1 />
+    <ShipToPhoneNo2 />
+    <ShipToPhoneNo3 />
+    <ShipToFax />
+    <ShipToEmail />
+    <ShipToWebURL />
+    <VendorBankID xml:space="preserve">          </VendorBankID>
+    <VendorBankName />
+    <VendorBankAddress />
+    <VendorBankCity />
+    <VendorBankZip />
+    <VendorBankState />
+    <VendorBankCountryID xml:space="preserve">          </VendorBankCountryID>
+    <VendorBankCountryDescr />
+    <VendorBankCountryCode />
+    <VendorBankCityCode />
+    <VendorBankPhoneNo1 />
+    <VendorBankPhoneNo2 />
+    <VendorBankPhoneNo3 />
+    <VendorBankFax />
+    <VendorBankEmail />
+    <VendorBankWebURL />
+    <AccountNumber />
+    <SwiftCode />
+    <ForwarderID xml:space="preserve">          </ForwarderID>
+    <ForwarderName />
+    <ForwarderAddress />
+    <ForwarderCity />
+    <ForwarderZip />
+    <ForwarderState />
+    <ForwarderCountryID xml:space="preserve">          </ForwarderCountryID>
+    <ForwarderCountryDescr />
+    <ForwarderCountryCode />
+    <ForwarderCityCode />
+    <ForwarderPhoneNo1 />
+    <ForwarderPhoneNo2 />
+    <ForwarderPhoneNo3 />
+    <ForwarderFax />
+    <ForwarderEmail />
+    <ForwarderWebURL />
+  </Table3>
+  <Table4>
+    <IMG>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</IMG>
+    <CompanyLogo>HKG0000001.jpg</CompanyLogo>
+  </Table4>
+  <Table5>
+    <ItemID>DEL0000001</ItemID>
+    <ColorDescr />
+    <SizeDescr1 />
+    <Qty1>0.0000</Qty1>
+    <ItemDistribution1>0</ItemDistribution1>
+    <ItemDistributionTotal>0.0000</ItemDistributionTotal>
+    <OrderQtyTotal>0</OrderQtyTotal>
+  </Table5>
+  <Table5>
+    <ItemID>HKG0000214</ItemID>
+    <ColorDescr>283 VINO</ColorDescr>
+    <SizeDescr1>S</SizeDescr1>
+    <SizeDescr2>M</SizeDescr2>
+    <SizeDescr3>L</SizeDescr3>
+    <SizeDescr4>XL</SizeDescr4>
+    <SizeDescr5>XXL</SizeDescr5>
+    <Qty1>2.0000</Qty1>
+    <Qty2>22.0000</Qty2>
+    <Qty3>2.0000</Qty3>
+    <Qty4>2.0000</Qty4>
+    <Qty5>2.0000</Qty5>
+    <ItemDistribution1>20</ItemDistribution1>
+    <ItemDistribution2>20</ItemDistribution2>
+    <ItemDistribution3>20</ItemDistribution3>
+    <ItemDistribution4>20</ItemDistribution4>
+    <ItemDistribution5>20</ItemDistribution5>
+    <ItemDistributionTotal>30.0000</ItemDistributionTotal>
+    <OrderQtyTotal>30</OrderQtyTotal>
+  </Table5>
+  <Table5>
+    <ItemID>HKG0000214</ItemID>
+    <ColorDescr>ANTIQUE</ColorDescr>
+    <SizeDescr1>S</SizeDescr1>
+    <SizeDescr2>M</SizeDescr2>
+    <SizeDescr3>L</SizeDescr3>
+    <SizeDescr4>XL</SizeDescr4>
+    <SizeDescr5>XXL</SizeDescr5>
+    <Qty1>2.0000</Qty1>
+    <Qty2>2.0000</Qty2>
+    <Qty3>2.0000</Qty3>
+    <Qty4>2.0000</Qty4>
+    <Qty5>2.0000</Qty5>
+    <ItemDistribution1>20</ItemDistribution1>
+    <ItemDistribution2>20</ItemDistribution2>
+    <ItemDistribution3>20</ItemDistribution3>
+    <ItemDistribution4>20</ItemDistribution4>
+    <ItemDistribution5>20</ItemDistribution5>
+    <ItemDistributionTotal>10.0000</ItemDistributionTotal>
+    <OrderQtyTotal>10</OrderQtyTotal>
+  </Table5>
+  <Table6>
+    <pRowID>HKG0000650</pRowID>
+    <OrderQty>30.0000</OrderQty>
+    <ShippedQty>0.0000</ShippedQty>
+    <POItemHdrID>HKG0000214</POItemHdrID>
+    <recDirty>0</recDirty>
+    <ComponentType>1</ComponentType>
+    <ColorID>HKG0000595</ColorID>
+    <ColorDescr>283 VINO</ColorDescr>
+  </Table6>
+  <Table6>
+    <pRowID>HKG0000651</pRowID>
+    <OrderQty>10.0000</OrderQty>
+    <ShippedQty>0.0000</ShippedQty>
+    <POItemHdrID>HKG0000214</POItemHdrID>
+    <recDirty>0</recDirty>
+    <ComponentType>1</ComponentType>
+    <ColorID>HKG0000704</ColorID>
+    <ColorDescr>ANTIQUE</ColorDescr>
+  </Table6>
+</NewDataSet>

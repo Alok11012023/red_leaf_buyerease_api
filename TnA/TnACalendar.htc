@@ -1,0 +1,1195 @@
+<PUBLIC:COMPONENT >
+
+<PUBLIC:PROPERTY NAME="headingColor" PUT="putHeadingColor" />
+<PUBLIC:PROPERTY NAME="headingForeColor" PUT="putHeadingForeColor" />
+<PUBLIC:PROPERTY NAME="selectedColor" PUT="putSelectedColor" />
+<PUBLIC:PROPERTY NAME="selectedForeColor" PUT="putSelectedForeColor" />
+<PUBLIC:PROPERTY NAME="unselectedColor" PUT="putUnselectedColor" />
+<PUBLIC:PROPERTY NAME="unselectedForeColor" PUT="putUnselectedForeColor" />
+<PUBLIC:PROPERTY NAME="gridColor" PUT="putGridColor" />
+<PUBLIC:PROPERTY NAME="cursor" PUT="putCursor" />
+<PUBLIC:PROPERTY NAME="font" PUT="putFont" />
+
+<PUBLIC:PROPERTY NAME="cols" GET="getCols" />
+<PUBLIC:PROPERTY NAME="records" GET="getRecords" />
+<PUBLIC:PROPERTY NAME="listIndex" GET="getListIndex" PUT="putListIndex" />
+<PUBLIC:PROPERTY NAME="itemData" GET="getItemData" PUT="putItemData" />
+<PUBLIC:PROPERTY NAME="ColFont" GET="getColFont" PUT="putColFont" />
+<PUBLIC:PROPERTY NAME="item" GET="getItem" />
+<PUBLIC:PROPERTY NAME="micols" GET="getcols" />
+
+<PUBLIC:PROPERTY NAME="heading" PUT="putHeading" />
+
+<PUBLIC:METHOD NAME="setVars" />
+<PUBLIC:METHOD NAME="clear" />
+<PUBLIC:METHOD NAME="addItem" />
+<PUBLIC:METHOD NAME="addBreakItem" />
+<PUBLIC:METHOD NAME="removeItem" />
+<PUBLIC:METHOD NAME="editItem" />
+
+
+<PUBLIC:ATTACH EVENT="onload" FOR="window" HANDLER="initialize" />
+<PUBLIC:ATTACH EVENT="onkeydown" FOR="element" HANDLER="handleKeyDown" />
+
+<PUBLIC:EVENT NAME="onLoad" ID=objLoad />
+<PUBLIC:EVENT NAME="onSelect" ID=objSelect />
+<PUBLIC:EVENT NAME="onRowChange" ID=objRowChange />
+
+<SCRIPT LANGUAGE="javascript">
+
+	//------ Constants ------//
+
+	//-- Defaults --//
+	var DEFAULT_SELECTED_COLOR = "LightYellow";
+	var DEFAULT_SELECTED_FORECOLOR = "#ef5518";
+	var DEFAULT_UNSELECTED_COLOR = "White";
+	var DEFAULT_UNSELECTED_FORECOLOR = "black";
+	var DEFAULT_GRID_COLOR = "White";
+	var DEFAULT_HEADING_COLOR = "#e2e2e2";
+	var DEFAULT_HEADING_FORECOLOR = "Black";
+	var DEFAULT_CURSOR = "pointer";
+	var DEFAULT_FONT = "Verdana,Arial";
+
+	//-- Keyboard Constants --//
+	var KEY_RETURN = 13;
+	var KEY_UP_ARROW = 38;
+	var KEY_DOWN_ARROW = 40;
+	var KEY_ESCAPE = 27;
+
+	//------ Member Variables ------//
+	
+	//-- Style Properties --//
+	var msHeadingColor;
+	var msHeadingForeColor;
+	var msSelectedColor;
+	var msSelectedForeColor;
+	var msUnselectedColor;
+	var msUnselectedForeColor;
+	var msGridColor;
+	var msCursor;
+	var msFont;	
+	
+	//-- Attributes --//
+	var miCols = 0;
+	var miRows = 0;
+	var miRecords = 0;
+	
+	var miListIndex = -1;
+	var maItemData = new Array();
+	var maColFont = new Array();
+	
+	//--------------- Properties --------------//
+	function putHeadingColor(s)
+	{
+		msHeadingColor = s;
+	}
+	
+	function putHeadingForeColor(s)
+	{
+		msHeadingForeColor = s;
+	}
+	
+	function putSelectedColor(s)
+	{
+		msSelectedColor = s;
+	}
+	
+	function putSelectedForeColor(s)
+	{
+		msSelectedForeColor = s;
+	}
+	
+	function putUnselectedColor(s)
+	{
+		msUnselectedColor = s;
+	}
+	
+	function putUnselectedForeColor(s)
+	{
+		msUnselectedForeColor = s;
+	}
+	
+	function putGridColor(s)
+	{
+		msGridColor = s;
+	}
+	
+	function putGridForeColor(s)
+	{
+		msGridForeColor = s;
+	}
+	
+	function putCursor(s)
+	{
+		msCursor = s;
+	}
+	
+	function putFont(s)
+	{
+		msFont = s;
+	}
+
+
+	function getCols()
+	{
+		return miCols;
+	}
+
+	function getRecords()
+	{
+		return miRecords;
+	}
+
+	var jMode = 0, jTnATypeID = 0, jContactType = 0, jTeamCombo = '', jTeamMemberCombo='', jAssoCombo = '';
+
+    function setVars(sMode, sTnATypeID, sContactType, sTeamCombo, sTeamMemberCombo, sAssoCombo)
+	    {
+	        jMode = sMode;
+	        jTnATypeID = sTnATypeID;
+	        jContactType = sContactType;
+	        jTeamCombo = sTeamCombo;
+	        jTeamMemberCombo = sTeamMemberCombo;
+	        jAssoCombo = sAssoCombo;
+	    }
+
+
+	function putHeading(sHeading)
+	{
+		var objRow;
+		var objCell;
+		var aCells;
+		var i;
+		
+		objRow = element.rows[0];
+		if (objRow==undefined)
+		{
+			objRow = element.insertRow();
+			
+		}
+
+		clearRowCells(objRow);
+		
+		aCells = sHeading.split("|");
+		
+		miCols = aCells.length;			//set number cols = to cols in heading
+		
+		for (i=0; i<aCells.length; i++)
+		{		
+			objCell = objRow.insertCell();
+			if(i==1) objCell.colSpan='2';
+			if(i==7) objCell.colSpan='2';
+			objCell.innerHTML = aCells[i];
+			objCell.style.backgroundColor = msHeadingColor;
+			objCell.style.fontWeight = "bold";	
+			objCell.style.fontSize = "xx-small";	
+			objCell.style.color = msHeadingForeColor;
+			objCell.align = "center";
+            if(i>0) objCell.style.borderLeft = "none";
+		    if( (i == 5 && jContactType > 0 && jTnATypeID < 1) 
+		            || (i == 6 && jContactType > 0) )
+		        objCell.style.display = "none";
+		}
+		
+		return objCell;
+	}
+	function getmicols()
+	{
+	return micols
+	}
+
+	function getListIndex()
+	{
+		return miListIndex;
+	}
+	
+	function putListIndex(iNewIndex)
+	{
+		var iCol;
+		var iRow;
+		var iNewRow;
+				
+		if (isNaN(iNewIndex) == false)
+		{
+			iNewRow = getRowIndexFromListIndex(iNewIndex);
+			
+			if (iNewRow >= 1 && iNewRow <= miRows)
+			{
+				if (miListIndex != -1)		//-- if item already selected clear highlight--//
+				{
+					iRow = getRowIndexFromListIndex(miListIndex);
+					if (iRow > -1)
+					{
+						for (iCol=0; iCol<miCols; iCol++)
+						{
+							element.rows(iRow).cells(iCol).style.backgroundColor = msUnselectedColor;
+							element.rows(iRow).cells(iCol).style.color = msUnselectedForeColor;
+						}
+					}
+				}
+				for (iCol=0; iCol<miCols; iCol++)
+					{
+						element.rows(iNewRow).cells(iCol).style.backgroundColor = msSelectedColor;	
+						element.rows(iNewRow).cells(iCol).style.color = msSelectedForeColor;
+					}						
+
+				miListIndex = iNewIndex;
+
+				//-- raise event --//
+				objEvent = createEventObject();
+				objEvent.result = miListIndex;
+				objEvent.itemData = maItemData[miListIndex];
+				
+				objRowChange.fire(objEvent);
+				
+				delete objEvent;
+				
+			}
+		}
+		// else alert("List index must be a number!");
+			
+	}
+	
+	function getItemData(iListIndex)
+	{
+		return maItemData[iListIndex];
+	}
+
+	function putItemData(iListIndex, s)
+	{
+		maItemData[iListIndex] = s;
+	}
+
+	function getColFont(iListIndex)
+	{
+		return maColFont[iListIndex];
+	}
+
+	function putColFont(iListIndex, s)
+	{
+	var iCol;
+	for (iCol=0; iCol<miCols; iCol++)
+	{
+	maColFont[iCol]=msFont;
+	}
+	
+		maColFont[iListIndex] = s;
+	}
+
+	function getItem(iListIndex)
+	{
+		var iRow;
+		var iCol;
+		var sReturn="";
+		
+		iRow = getRowIndexFromListIndex(iListIndex);
+
+		for (iCol=0; iCol<miCols; iCol++)
+		{	
+			sReturn	+= ( sReturn == "" ? "" : "|~!") + element.rows(iRow).cells(iCol).innerHTML;
+		}
+		return sReturn;
+	}
+
+	
+	function putItemData(iListIndex, s)
+	{
+		maItemData[iListIndex] = s;
+	}
+
+
+	//--------------- Event Functions ---------------//
+	function initialize()
+	{ 
+	    // initialize the properties
+
+	    if (msSelectedColor == null) 
+	         msSelectedColor = DEFAULT_SELECTED_COLOR;
+	    if (msSelectedForeColor == null) 
+	         msSelectedForeColor = DEFAULT_SELECTED_FORECOLOR;
+	    if (msUnselectedColor == null) 
+	         msUnselectedColor = DEFAULT_UNSELECTED_COLOR;
+	    if (msUnselectedForeColor == null) 
+	         msUnselectedForeColor = DEFAULT_UNSELECTED_FORECOLOR;
+	    if (msGridColor == null) 
+	         msGridColor = DEFAULT_GRID_COLOR;
+	    if (msHeadingColor == null) 
+	         msHeadingColor = DEFAULT_HEADING_COLOR;
+	    if (msHeadingForeColor == null) 
+	         msHeadingForeColor = DEFAULT_HEADING_FORECOLOR;
+
+	    if (msCursor == null) 
+	         msCursor = DEFAULT_CURSOR;
+	    if (msFont == null) 
+	         msFont = DEFAULT_FONT;
+		refresh();
+		
+		objEvent = createEventObject();				
+		objLoad.fire(objEvent);	
+		
+		//delete objEvent;	
+		
+	}
+
+	function handleKeyDown()
+	{
+		switch (event.keyCode)
+		{
+			case (KEY_UP_ARROW):
+			{
+				listIndex = (miListIndex-1);
+				break;
+			}
+			case (KEY_DOWN_ARROW):
+			{
+				listIndex = (miListIndex+1);
+				break;
+			}
+			case (KEY_RETURN):
+			{
+				rowSelect();
+				break;
+			}
+		}
+	}
+
+	function cellClick()
+	{
+	//	if()
+		if(event.srcElement.id!='')
+			listIndex =  event.srcElement.parentElement.parentElement.id          //Number(event.srcElement.parentElement.id);	//-- cell traps event but row has id --//
+		else
+			listIndex =  event.srcElement.parentElement.id          //Number(event.srcElement.parentElement.id);	//-- cell traps event but row has id --//
+		
+	}
+	
+	function rowSelect()
+	{
+		//-- raise event --//
+		objEvent = createEventObject();
+		objEvent.result = miListIndex;
+		objEvent.itemData = maItemData[miListIndex];
+		objEvent.listindex = miListIndex;
+
+		objSelect.fire(objEvent);
+	
+		delete objEvent;
+	}
+	function callme()
+	{
+		var objRow;
+		var objCell;
+		var aCells;
+		var i;
+		var iListIndex;
+		var sText;
+		stext = "ashish|jain"
+		
+		iListIndex=1;
+		objRow = element.rows[iListIndex];
+		
+		clearRowCells(objRow);
+		
+		aCells = sText.split("|");
+		
+		miCols = aCells.length;			//set number cols = to cols in heading
+		
+		for (i=0; i<aCells.length; i++)
+		{		
+			objCell = objRow.insertCell();
+			objCell.innerHTML = aCells[i];
+			objCell.style.cursor = msCursor;
+			objCell.style.fontWeight = "lighter";	
+			objCell.style.color = msUnselectedForeColor;
+			objCell.attachEvent("onclick", cellClick);		//-- attach event to cell --//
+			objCell.attachEvent("ondblclick", rowSelect);	//-- attach event to cell --//
+		}
+		
+	}	
+	
+	//------------------- Fill Combo ---------------//
+function BuildTeamCombo(sCboName, sText, jSelectedID, jWidth, jEditable, jShow)
+	{
+	    var i, jComboString='';
+	    var aItemList, aElement;
+	    aItemList = sText.split("|");
+	    jComboString = "<select name='"+sCboName+"' id='"+sCboName+"' class='InputNoBorder questext2' "
+	        +" style='width:"+((jWidth=='') ? "100%" : jWidth)+"; "+(jShow ? "" : "visibility:hidden;display:none;")+" background-Color: transparent;' "
+	        +(jEditable && aItemList.length > 1 ? "" : " disabled ") + ">"
+	    for(i=0;i<aItemList.length;i++)
+	        {
+	            aElement = aItemList[i].split("~");
+	            if(aElement.length>0)
+	                {
+        	            jComboString += "<option value='" + aElement[1] + "' " + ( (aElement[1] == jSelectedID) ? " selected " : "" ) + ">" + aElement[0] + "</option>";
+        	        }
+	        }
+	    jComboString += "</select>";
+	    return jComboString;
+	}	
+//    function BuildTeamCombo(sText, jSelectedID, jMode, jActualDate)
+//	{
+//	    var i, jComboString='';
+//	    var aItemList, aElement;
+//	    aItemList = sText.split("|");
+//	    jComboString = "<select name='cboResponsibility' id='cboResponsibility' class='InputText questext2' style='Width: 100%; background-color: transparent; ' " + ((jMode > 0 && IsBlank(jActualDate)) ? "" : " disabled " ) + ">"
+//	    for(i=0;i<aItemList.length;i++)
+//	        {
+//	            aElement = aItemList[i].split("~");
+//	            if(aElement.length>1)
+//	                {
+//        	            jComboString += "<option value='" + aElement[1] + "' " + ( (aElement[1] == jSelectedID) ? " selected " : "" ) + ">" + aElement[0] + "</option>";
+//        	        }
+//	        }
+//	    jComboString += "</select>";
+//	    return jComboString;
+//	}	
+    function IsBlank(str)
+	    {
+		    var str;
+		    var regexp=/ /g;
+		    str = str.replace( regexp,"");
+		    if(str!="") return false;
+		    else return true;
+	    }			
+     
+	//------------------- Methods ------------------//
+
+	    function addItem(sText, sItemData, jCanTarget, jCanActual, jCanViewLog, jCanWizard, jStartIsHoliday, jIsHoliday, jSubActivityActionString, jCanNextSubAct, jSubActLogString, jCanLastSubAct, jTargetRevisionLogString, jActivityStage, jRowType)
+	{
+		var butup, jstr, str, jShowActual = true, jFeedActual = jCanActual > 0, sFld='', bVal;
+		var objRow;
+		var objCell;
+		var aCells, arr, arrOpt, arrOptCol;
+		var i, j, iOpt, jSAEstDt, jSAActDt, jSomething;
+        var IsProdTnA = false;
+		aCells = sText.split("|");		//-- split multiple columns --// 
+		miCols = 11
+		miRows++;						//-- increment rows --//
+		miRecords++;					//-- increment records --//
+		
+		objRow = element.insertRow();
+		objRow.setAttribute("id", miRecords);		//-- assign listindex --//
+
+		maItemData[miRecords] = sItemData;			//-- store item data in array --//
+        jActivityType = getNumeric(aCells[10]);
+
+        if('5678'.indexOf(jActivityType) >= 0) {
+            jFeedActual = false;
+            jShowActual = !IsBlank(aCells[5]);
+            }
+        sFld = allTrim(aCells[2]) + allTrim(aCells[35]);
+        IsProdTnA = ('34'.indexOf(jActivityType) >= 0);
+       
+		for(i=0;i<miCols;i++)
+		    {
+    			objCell = objRow.insertCell();
+		        if (maColFont[1] == null)
+	                objCell.style.fontFamily = msFont;
+                else
+			        objCell.style.fontFamily = maColFont[1];
+
+		        switch (i) {
+		            case 1:         // Activity
+		                if (IsBlank(aCells[33])) {
+		                    str = aCells[1];
+		                    if (jActivityStage != 0) 
+                                str += "&nbsp;[" + GetActivityStageDescr(jActivityStage) + "]&nbsp;";
+		                }
+		                else {
+		                    str = aCells[33];
+		                    if (!IsBlank(aCells[32])) str += " [" + aCells[32] + "]";
+		                    str += "<br /><span class='ElevenPX'>&nbsp;&nbsp;&nbsp;" + aCells[1] + "</span>";
+		                }
+		                objCell.innerHTML = str;
+		                objCell.style.borderRight = 'none';
+		                break;
+		            case 2:         // Icons
+		                    str = "";
+		                    if(!IsBlank(sItemData)) {
+                                if(jRowType > 0)     // Open Sub TnA
+                                    str += ((str == '') ? '' : '&nbsp;') + "<img style='CURSOR: pointer'  alt='Open " + aCells[1] + " TnA' onclick=javascript:OpenSubTnA('" + jRowType + "') src='../sysImages/icon_project.gif' name='imgMatTnA' id='imgMatTnA' />";
+	                            if(aCells[2].substring(0,3) == 'SYS')     // Open Quality Report History
+	                                str += ((str == '') ? '' : '&nbsp;') + "<img style='CURSOR: pointer'  alt='Open Quality Report History' onclick=javascript:CallForm('QRHIS','" + aCells[2] + "') src='../sysImages/icon_wwwfolder.gif' name='imgWizard2' id='imgWizard2' />";
+	                            if('17'.indexOf(jActivityType) >= 0)     // Open Test Report History
+	                                str += ((str == '') ? '' : '&nbsp;') + "<img style='CURSOR: pointer'  alt='Open Test Report History' onclick='OpenTestReport(" + miRows + ")' src='../sysImages/icon_project.gif' name='imgWizard3' id='imgWizard3' />";
+	                            if(IsProdTnA && (getNumeric(aCells[17]) > 0 || IsBlank(aCells[5])) )     // Open Production Feedback
+	                                str += ((str == '') ? '' : '&nbsp;') + "<img style='CURSOR: pointer'  alt='Open Production Feedback' onclick=javascript:CallForm('PRODFEED','" + sItemData + "') src='../sysImages/icon_toolbox.gif' name='imgWizard3' id='imgWizard3' />";
+	                            if( getNumeric(aCells[20]) > 0 )     // Activity Check List
+	                                str += ((str == '') ? '' : '&nbsp;') + "<img style='CURSOR: pointer'  alt='Activity Check List' onclick=javascript:CallForm('TNACHKLIST','" + sItemData + "','" + aCells[2] + "') src='../sysImages/icon_TaskList.gif' name='imgWizard4' id='imgWizard4' />";
+		                        if(jCanWizard == 1 && jRowType == 0)    // Responsibility of LoggedIn User Team
+		                            str += ((str == '') ? '' : '&nbsp;') + "<img style='CURSOR: pointer'  alt='Open PO TnA Wizard' onclick='javascript:OpenWizard(" + miRows + ")' src='../sysImages/wizard.gif' name='imgWizard1' id='imgWizard1' />";
+		                    }
+
+				            objCell.innerHTML = ( (str == '') ? '&nbsp;' : str)
+				                + "<input type=hidden name=txtActivity id=txtActivity value='"+aCells[1]+"' />"
+    			                + "<input type=text name=txtRowID id=txtRowID style=Height:0px;Width:0px value='"+sItemData+"' />"
+				                + "<input type=hidden name=hdSeqNo id=hdSeqNo />"
+				                + "<input type=hidden name=hdActivityID id=hdActivityID value='"+aCells[2]+"' />"
+				                + "<input type=hidden name=hdActivityType id=hdActivityType value='"+jActivityType+"' />"
+				                + "<input type=hidden name=hdActivityDs1 id=hdActivityDs1 value='"+aCells[31]+"' />"
+				                + "<input type=hidden name=hdActivityID1 id=hdActivityID1 value='"+aCells[19]+"' />"
+				                + "<input type=hidden name=hdActivityStage id=hdActivityStage value='" + jActivityStage + "' />"
+				                + "<input type=hidden name=hdOriginalEstimatedDt id=hdOriginalEstimatedDt value='" + aCells[41] + "' />"
+				                + "<input type=hidden name=hdOriginalStartEstimatedDt id=hdOriginalStartEstimatedDt value='" + aCells[42] + "' />"
+				                + "<input type=hidden name=hdTarget id=hdTarget value='" + aCells[4] + "' />"
+				                + "<input type=hidden name=hdStartTarget id=hdStartTarget value='" + aCells[14] + "' />"
+				                + "<input type=hidden name=hdActCategoryDs id=hdActCategoryDs value='" + aCells[32] + "' />"
+				                + "<input type=hidden name=hdActCategoryID id=hdActCategoryID value='"+aCells[34]+"' />"
+				                + "<input type=hidden name=hdActMaterialDs id=hdActMaterialDs value='"+aCells[33]+"' />"
+				                + "<input type=hidden name=hdActMaterialID id=hdActMaterialID value='"+aCells[35]+"' />"
+				                + "<input type=hidden name=hdSubActivityID id=hdSubActivityID value='"+aCells[24]+"' />"
+				                + "<input type=hidden name=hdSubActivityNextAction id=hdSubActivityNextAction value='"+aCells[26]+"' />"
+				                + "<input type=hidden name=hdSubActivityNextActionDs id=hdSubActivityNextActionDs value='"+aCells[29]+"' />"
+				                + "<input type=hidden name=hdSubActivityDeleteLastAction id=hdSubActivityDeleteLastAction value='"+aCells[30]+"' />";
+                            break;
+		            case 3:         // System Target
+		                    str = "";
+            				if('23'.indexOf(jActivityType) >= 0 || jRowType > 0) {
+        				                str = "<span class='questext2'>"+ ( (jActivityType == 2) ? "Submission" : "Start") + ":&nbsp;"
+        				                    +"<input type=text name=txtStartSystemTarget id=txtStartSystemTarget readonly value='"+aCells[13]+"' class='InputNoBorder questext2' style='width:70px; background-color: transparent; '>"
+        				                    +"<span class='questext2'><br />"+ ( (jActivityType == 2) ? "Approval" : "End") + ":&nbsp;";
+            				        }
+            				    else {
+        				                str = "<input type=text name=txtStartSystemTarget id=txtStartSystemTarget readonly value='' style='visibility: hidden; width: 0px'>";
+            				        }
+				            str += "<input type=text name=txtSystemTarget id=txtSystemTarget readonly value='"+aCells[3]+"' class='InputNoBorder questext2' style='width:70px; background-color: transparent; '>";
+            				objCell.innerHTML = str;
+                            break;
+                        case 4:         // Target Date
+                            str = "<table width='100%' cellpadding='0' cellspacing='0' border='0'>";
+
+                            // ---- Start Target Date ----------------------------
+                            bVal = ('23'.indexOf(jActivityType) >= 0 || jRowType > 0);
+                            str += "<tr style='display:" + (bVal ? "" : "none") + "'>";
+                            str += "<td nowrap width='100%' colspan='3' class='questext2'>";
+                            str += "<input type=text name=txtStartTarget id=txtStartTarget " + ((jRowType < 1 && jCanTarget == 1 && IsBlank(aCells[15]) && IsBlank(aCells[5])) ? " onblur='CheckStartTargetDate(" + miRows + ",2)' " : " readOnly ") + " value='" + aCells[14] + "' class='InputNoBorder questext2' style='width:70px; background-color: transparent; ' />&nbsp;"
+                            if (jRowType < 1 && jCanTarget == 1 && IsBlank(aCells[15]) && IsBlank(aCells[5]))
+                                str += "<IMG style='CURSOR: pointer'  alt='' onclick=javascript:MyShowCalendar('txtStartTarget'," + miRows + ") src='../sysImages/DateTime.gif' name='imgDt' id='imgDt' />";
+                            str += "</td>";
+                            str += "</tr>";
+                            // ---------------------------------------------------
+
+                            // ---- Start Target Date - Holiday Descr ------------
+                            str += "<tr id='trStartTargetHoliday' name='trStartTargetHoliday' style='display:" + (bVal && !IsBlank(jStartIsHoliday) ? "" : "none") + "'>";
+                            str += "<td nowrap width='1%' colspan='1' class='questext2'>&nbsp;</td>";
+                            str += "<td nowrap colspan='2' class='ErrorMessage XXSmall' id='tdStartTargetHoliday' name='tdStartTargetHoliday'>";
+                            str += "" + jStartIsHoliday + "";
+                            str += "</td>";
+                            str += "</tr>";
+                            // ---------------------------------------------------
+
+                            // ---- Target Date ----------------------------------
+                            bVal = true;
+                            str += "<tr>";
+                            str += "<td nowrap width='100%' colspan='3' class='questext2'>";
+                            str += "<input type=text name=txtTarget id=txtTarget " + ((jRowType < 1 && jCanTarget == 1 && IsBlank(aCells[5])) ? " onblur='CheckTargetDate(" + miRows + ",2)' " : " readOnly ") + " value='" + aCells[4] + "' class='InputNoBorder questext2' style='width:70px; background-color: transparent; ' />&nbsp;"
+                            if (jRowType < 1 && jCanTarget == 1 && IsBlank(aCells[5]))
+                                str += "<IMG style='CURSOR: pointer'  alt='' onclick=javascript:MyShowCalendar('txtTarget'," + miRows + ") src='../sysImages/DateTime.gif' name='imgDt' id='imgDt' />";
+                            str += "</td>";
+                            str += "</tr>";
+                            // ---------------------------------------------------
+
+                            // ---- Target Date - Holiday Descr ------------------
+                            str += "<tr id='trTargetHoliday' name='trTargetHoliday' style='display:" + (!IsBlank(jIsHoliday) ? "" : "none") + "'>";
+                            str += "<td nowrap width='1%' colspan='1' class='questext2'>&nbsp;</td>";
+                            str += "<td nowrap colspan='2' class='ErrorMessage XXSmall' id='tdTargetHoliday' name='tdTargetHoliday'>";
+                            str += "" + jIsHoliday + "";
+                            str += "</td>";
+                            str += "</tr>";
+                            // ---------------------------------------------------
+
+                            // ---- Target Date - Revision Remarks ---------------
+                            bVal = (jRowType < 1 && jCanTarget == 1 && IsBlank(aCells[5]));
+                            if (bVal) bVal = !IsBlank(aCells[41]) && allTrim(aCells[4]) != allTrim(aCells[41]);
+                            if (!bVal && '23'.indexOf(jActivityType) >= 0) bVal = !IsBlank(aCells[42]) && allTrim(aCells[14]) != allTrim(aCells[42]);
+                            str += "<tr id='trEstimatedDtRevisionRemarks' name='trEstimatedDtRevisionRemarks' style='display:" + (bVal ? "" : "none") + "'>";
+                            str += "<td nowrap width='100%' colspan='3' align='right' class='ErrorMessage XXSmall'>";
+
+                            str += "<table width='100%' cellpadding='0' cellspacing='0' border='0'>";
+                            str += "<tr style='display:" + ((jActivityType == 2 || aCells[2].substring(0, 3) == 'SYS') ? "" : "none") + "' >";
+                            str += "<td nowrap width='1%' align='left' class=''>";
+                            str += "<input type=checkbox id=chkEstimatedDtRevisionReason name=chkEstimatedDtRevisionReason " + (getNumeric(aCells[46]) > 0 ? " checked " : "") + " value='" + sItemData + "'/>";
+                            str += "</td>"
+                            str += "<td nowrap width='99%' colspan='2' align='left' class=''>";
+                            str += "&nbsp;<a class='questext' href='javascript:SetCheckBox(document.Form1.chkEstimatedDtRevisionReason," + (miRows - 1) + ")'>Rejected</a>";
+                            str += "&nbsp;</td>"
+                            str += "</tr>";
+
+                            str += "<tr>";
+                            str += "<td nowrap width='1%' align='right' class='ErrorMessage XXSmall'>&nbsp;*&nbsp;</td>";
+                            str += "<td nowrap colspan='2' width='99%' class=''>";
+                            str += "<input type=text name=txtEstimatedDtRevisionRemarks id=txtEstimatedDtRevisionRemarks maxlength='500' value='" + aCells[47] + "' class='InputBorder questext2' style='width: 100%; background-color: transparent;' />";
+                            str += "</td>";
+                            str += "</tr></table>";
+
+                            str += "</td>";
+                            str += "</tr>";
+                            // ---------------------------------------------------
+
+                            // ---- Target Revision Log --------------------------
+                            jstr = DisplayTargetRevisionLog(sFld, jActivityType, jTargetRevisionLogString);
+                            if (!IsBlank(jstr)) str += "<tr><td nowrap colspan='3'>" + jstr + "</td></tr>";
+                            // ---------------------------------------------------
+                            str += "</table>";
+                            objCell.innerHTML = str;
+                            break;
+		            case 5:         // Actual Date
+            				jSomething = jShowActual;
+    	                    str = "";
+    	                    str += "<span style='"+(jShowActual ? "" : "display:none;" )+"'>";
+            				if('23'.indexOf(jActivityType) >= 0 || jRowType > 0) {      // 5678
+		                                str += "<input type=checkbox id=chkStartActual name=chkStartActual " + ( IsBlank(aCells[15]) ? "" : " checked ") + " value='" + sItemData +"' "+ ((jRowType < 1 && jFeedActual && IsBlank(aCells[5]) && !IsBlank(aCells[2])) ? "" : " disabled ") +" onclick='javascript:SetStartActualDate("+miRows+")' style='"+(jShowActual ? "" : "display:none;" )+"' />"
+		                                    +"<input type=text name=txtStartActual id=txtStartActual "+ ((jRowType < 1 && jFeedActual && IsBlank(aCells[5]) && !IsBlank(aCells[2])) ? " onblur='CheckStartActualDate(" + miRows + ",0)' " : " readonly ") +" value='"+aCells[15]+"' class='InputNoBorder questext2' style='width:70px; background-color: transparent;"+(jShowActual ? "" : "display:none;" )+"' />&nbsp;"
+		                                if(jRowType < 1 && jFeedActual && IsBlank(aCells[5]) && !IsBlank(aCells[2]))    // && Responsibility of LoggedIn User Team
+		                                    str += "<img style='cursor: pointer'  alt='' onclick=javascript:MyShowCalendar('txtStartActual'," + miRows + ") src='../sysImages/DateTime.gif' name='imgActDt' id='imgActDt' />";
+			                            str += "<br style='"+(jShowActual ? "" : "display:none;" )+"' />";
+        				            }
+            				    else {
+        				                str += "<input type=checkbox id=chkStartActual name=chkStartActual value='" + sItemData +"' style='visibility: hidden; width: 0px' />"
+        				                    +"<input type=text name=txtStartActual id=txtStartActual value='' style='visibility: hidden; width: 0px' />";
+            				        }
+
+		                    str += "<input type=checkbox id=chkActual name=chkActual " + ( IsBlank(aCells[5]) ? "" : " checked ") + " value='" + sItemData +"' "+ ((jRowType < 1 && jFeedActual && !IsBlank(aCells[2])) ? "" : " disabled ") +" onclick='javascript:SetActualDate("+miRows+")' style='"+(jShowActual ? "" : "display:none;" )+"' />"
+		                        +"<input type=text name=txtActual id=txtActual "+ ((jRowType < 1 && jFeedActual) ? " onblur='CheckActualDate(" + miRows + ",0)' " : " readonly ") +" value='"+aCells[5]+"' class='InputNoBorder questext2' style='width:70px; background-color: transparent;"+(jShowActual ? "" : "display:none;" )+"' >&nbsp;"
+		                    if(jRowType < 1 && jFeedActual && !IsBlank(aCells[2]))    // && Responsibility of LoggedIn User Team
+		                        str += "<img style='CURSOR: pointer'  alt='' onclick=javascript:MyShowCalendar('txtActual'," + miRows + ") src='../sysImages/DateTime.gif' name='imgActDt' id='imgActDt' />";
+            				str += "</span>";
+
+            				// ---- Next Sub Activity ----------------------------
+            				// aCells[22+]
+            				jSAEstDt = false;
+            				jSAActDt = false;
+            				str += "<table id='tblSubActNext' name='tblSubActNext' width='100%' cellpadding='0' cellspacing='0' border='0' style='"+(('5678'.indexOf(jActivityType) >= 0 && jCanNextSubAct==1) ? "" : "display:none;" )+"' >";
+            				if(jRowType < 1 && '5678'.indexOf(jActivityType) >= 0 && !IsBlank(sItemData) && !IsBlank(jSubActivityActionString) && jCanNextSubAct==1 && IsBlank(aCells[5]) ) {
+            				        jSomething = true;
+            				        str += "<tr><td nowrap colspan='2' class='silver questext2 Bold'>"
+				                    str += ""+aCells[23]+"</td>";
+            				        str += "<td nowrap align='right' valign='bottom' class='silver ErrorMessage Bold'>";
+                                    str += "<input type=text name=hdSubActivityEstimatedDt id=hdSubActivityEstimatedDt value='"+aCells[25]+"' " + ((jCanTarget == 1 && IsBlank(aCells[5])) ? " onblur='checkDateArray(document.Form1.hdSubActivityEstimatedDt,"+(miRows-1)+",1)' " : " readOnly " ) + " class='InputBorder questext2' style='width:70px; background-color: transparent;' />"
+                                    if(jCanTarget == 1 && IsBlank(aCells[5]))
+                                        str += "<img alt='' onclick=javascript:MyShowCalendar('hdSubActivityEstimatedDt'," + miRows + ") src='../sysImages/DateTime.gif' name='imgSAEstDt' id='imgSAEstDt' style='CURSOR: pointer;' />";
+            				        // str += "&nbsp;"+aCells[25];
+            				        jSAEstDt = true;
+            				        str += "</td>";
+            				        str += "</tr>";
+            				        
+            				        arrOpt = jSubActivityActionString.split("|");
+                            
+            				        for(iOpt=0;iOpt<arrOpt.length;iOpt++) {
+            				            if(IsBlank(arrOpt[iOpt])) continue;
+            				            arrOptCol = arrOpt[iOpt].split("~");
+            				            if(arrOptCol.length < 2) continue;
+                                        
+            				            str += "<tr><td nowrap width='1%' align='right' valign='top' class='questext2'>"
+				                        str += "<input type='hidden' name='hdSubActActionDs"+sFld+"' id='hdSubActActionDs"+sFld+"' value='"+arrOptCol[0]+"' />";
+            				            str += "<input type=radio id='rdSubActNext"+sFld+"' name='rdSubActNext"+sFld+"' value='"+arrOptCol[1]+"' "+( ( allTrim(arrOptCol[1]) == allTrim(aCells[26]) ) ? " checked " : "") +" onclick='SetSubActivityAction("+(miRows-1)+","+iOpt+")' /></td>";
+
+            				            str += "<td nowrap width='98%' align='left' valign='top' class='BorderBottom questext2'>";
+                                        str += "<a class='questext' href='javascript:SetSubActivityAction("+(miRows-1)+","+iOpt+")'>" + arrOptCol[0] +"</a>";
+                                        str += "</td>";
+                                        
+                                        if(iOpt==0) {
+            				                str += "<td noWrap width='1%' align='right' valign='top' rowspan='"+arrOpt.length+"' class='questext2'>";
+		                                    str += "<input type=text name=hdSubActivityActualDt id=hdSubActivityActualDt onblur='checkDateArray(document.Form1.hdSubActivityActualDt,"+(miRows-1)+",1)' value='"+aCells[27]+"' class='InputBorder questext2' style='width:70px; background-color: transparent;"+( getNumeric(aCells[26].substr(1)) > 0 ? "" : "display:none;" )+"' />";
+		                                    str += "<img alt='' onclick=javascript:MyShowCalendar('hdSubActivityActualDt'," + miRows + ") src='../sysImages/DateTime.gif' name='imgSAActDt' id='imgSAActDt' style='CURSOR: pointer;" + (getNumeric(aCells[26].substr(1)) > 0 ? "" : "display:none;") + "' />";
+                                            str += "</td>";
+                                            jSAActDt = true;
+            				            }
+            				            str += "</tr>";
+            				        }
+            				    }
+
+                            str += "<tr id='trSubActRemark"+sFld+"' name='trSubActRemark"+sFld+"' style='"+( getNumeric(aCells[26].substr(1)) > 0 ? "" : "display:none;" )+"'>";
+                            str += "<td nowrap width='1%' align='right' valign='top' class='questext2'>&nbsp;";
+		                    str += "<img alt='' src='../sysImages/clipempty.gif' /></td>";
+                            str += "<td nowrap colspan='2' width='99%' align='right' valign='top' class='questext2'>";
+                            str += "<input type=text name=hdSubActivityNextActionRemarks id=hdSubActivityNextActionRemarks maxlength='100' value='"+aCells[28]+"' class='InputBorder questext2' style='width: 100%; background-color: transparent;' />";
+                            str += "</td></tr>";
+            				str += "</table>";
+            				// ---------------------------------------------------
+            				if(!jSAEstDt)
+                				str += "<input type=text name=hdSubActivityEstimatedDt id=hdSubActivityEstimatedDt value='"+aCells[25]+"' style='display:none' />";
+            				
+            				if(!jSAActDt)
+                				str += "<input type=text name=hdSubActivityActualDt id=hdSubActivityActualDt value='"+aCells[27]+"' style='display:none' />"
+		                            + "<img alt='' src='../sysImages/blank.gif' name='imgSAActDt' id='imgSAActDt' style='display:none;' />";
+
+            				// ---- Sub Activity Log -----------------------------
+            				jstr = DisplaySubActLog(sFld, jSubActLogString, jCanLastSubAct, getNumeric(aCells[30]));
+            				str += jstr;
+            				if(!IsBlank(jstr)) jSomething = true;
+            				// ---------------------------------------------------
+
+            				if(!jSomething) str += "&nbsp;";
+            				objCell.innerHTML = str;
+		                    break;
+		            case 6:         // Responsibility
+		                    str = BuildTeamCombo('cboResponsibility', jTeamCombo, aCells[6], '120px', 
+		                        (jMode > 0 && IsBlank(aCells[5]) && jRowType < 1), 
+		                        (jRowType < 1 && jContactType < 1) );
+		                    
+		                    if(jContactType > 0) {
+		                        if(getNumeric(aCells[18]) == 2) str += "<span class='questext2'>Vendor</span>";
+	                            else if(getNumeric(aCells[18]) == 1) str += "<span class='questext2'>Customer</span>";
+	                            else str += "&nbsp;";
+		                    }
+		                    else if(jRowType > 0) str += "&nbsp;";
+	                        // if(jRowType > 0 || jContactType > 0) str = "<span style='visibility:hidden;display:none'>" + str + "</span>";
+						    objCell.innerHTML = str;
+						    if(jContactType > 0 && jTnATypeID < 1) objCell.style.display = "none";
+                            break;
+		            case 7:         // Joint Responsibility
+		                    str = "";
+		                   //  if(getInteger(jActivityType) > 5) str += "<span style='display:none'>";
+						    str += BuildTeamCombo('cboJointResponsibility', strTrans(jAssoCombo,'Employee','[None]'), aCells[18], '70px', 
+						        (jMode > 0 && IsBlank(aCells[5]) && getInteger(jActivityType) < 5), 
+						        (jRowType < 1 && jContactType < 1 && getInteger(jActivityType) < 5) );
+            				if(jRowType > 0 || jContactType > 0 || getInteger(jActivityType) >= 5) str += "&nbsp;";
+            				objCell.innerHTML = str;
+						    if(jContactType > 0) objCell.style.display = "none";
+                            break;
+                        case 8:         // Remarks
+                            // objCell.style.borderRight = "none";
+
+                            str = "<table width='100%' cellpadding='0' cellspacing='0' border='0'>";
+                            // ---- Plan Date ------------------------------------
+                            bCanCap = (jCanTarget == 1 && IsBlank(aCells[5]));
+                            bVal = (jRowType < 1 && (bCanCap || !IsBlank(aCells[44])));
+                            str += "<tr style='display:" + (bVal ? "" : "none") + "'>";
+                            str += "<td nowrap width='1%' class='questext2'>&nbsp;Plan Date:&nbsp;</td>";
+                            str += "<td nowrap width='1%' align='right' colspan='1' class='questext2'>";
+                            str += "<input type=text name=txtPlanDate id=txtPlanDate " + (bCanCap ? " onblur='CheckPlanDate(" + miRows + ",2)' " : " readOnly ") + " value='" + aCells[43] + "' class='InputBorder questext2' style='width:76px; background-color: transparent; ' />"
+                            str += "</td>";
+                            str += "<td nowrap width='98%' valign='top' colspan='1' class='questext2'>";
+                            if (bCanCap)
+                                str += "&nbsp;<IMG style='CURSOR: pointer'  alt='' onclick=javascript:MyShowCalendar('txtPlanDate'," + miRows + ") src='../sysImages/DateTime.gif' name='imgDt' id='imgDt' />";
+                            str += "&nbsp;&nbsp;<span class='ErrorMessage XXSmall' id='spnPlanDateHoliday' name='spnPlanDateHoliday'>";
+                            str += "" + aCells[44] + "</span>";
+                            str += "&nbsp;</td>";
+                            str += "</tr>";
+                            // ---------------------------------------------------
+
+                            // ---- Inspector ------------------------------------
+                            bCanCap = (jCanTarget == 1 && IsBlank(aCells[5]));
+                            bVal = (jRowType < 1 && aCells[2].substring(0, 3) == 'SYS' && (bCanCap || !IsBlank(aCells[45])));
+                            str += "<tr style='display:" + (bVal ? "" : "none") + "'>";
+                            str += "<td nowrap width='1%' class='questext2'>&nbsp;Inspector:&nbsp;</td>";
+                            str += "<td nowrap width='99%' colspan='2' class='questext2'>";
+                            str += BuildTeamCombo('cboSubTeamMember', jTeamMemberCombo, aCells[45], '160px', bCanCap, true);
+                            str += "&nbsp;</td>";
+                            str += "</tr>";
+                            // ---------------------------------------------------
+
+                            // ---- Test Report ----------------------------------
+                            bVal = (!IsBlank(sItemData) && '17'.indexOf(jActivityType) >= 0 && jRowType < 1);
+                            str += "<tr style='display:" + (bVal ? "" : "none") + "'>";
+                            str += "<td nowrap width='1%' class='questext2'>&nbsp;Test Report:&nbsp;</td>";
+                            str += "<td nowrap width='99%' colspan='2' class='questext2'>";
+                            str += "<a class='" + ((aCells[11] < 0 && aCells[9] != '') ? "ErrorMessage Bold" : "AncHomePage") + "' "
+                                + " href='javascript:OpenTestReport(" + miRows + ")'>" + ((aCells[9] == '') ? 'None' : 'Valid till:&nbsp;' + aCells[9]) + "</a>";
+                            str += "</td>";
+                            str += "</tr>";
+                            // ---------------------------------------------------
+
+                            // ---- Production History ---------------------------
+                            bVal = (!IsBlank(sItemData) && IsProdTnA && getNumeric(aCells[17]) > 0 && jRowType < 1);
+                            jstr = "href=javascript:CallForm('PRODFEED','" + sItemData + "')";
+                            str += "<tr style='display:" + (bVal ? "" : "none") + "'>";
+                            str += "<td nowrap width='1%' class='questext2'>";
+                            str += "&nbsp;<a class='questext' " + jstr + ">" + ((getNumeric(jActivityType) == 3) ? "Produced" : "Received") + "</a>:&nbsp;</td>";
+                            str += "<td nowrap width='1%' align='right' colspan='1' class='questext2'>";
+                            str += "<a class='AncHomePage' " + jstr + ">" + getNumeric(aCells[17]) + "</a>&nbsp;</td>";
+                            str += "<td nowrap width='98%' colspan='1' class='questext2'>";
+
+                            if (jActivityType == 3 && getNumeric(aCells[39]) > 0)
+                                str += "&nbsp;-&nbsp;Total&nbsp;<span class='ErrorMessage Bold'>" + getInteger(aCells[39]) + "&nbsp;days</span> required";
+                            else if (jActivityType == 4) {
+                                str += "&nbsp;" + ((aCells.length > 40 && !IsBlank(aCells[40])) ? aCells[40] : "");
+                                if (getNumeric(aCells[36]) > 0 && getNumeric(aCells[17]) < getNumeric(aCells[36]))
+                                    str += "&nbsp;-&nbsp;Balance&nbsp;<span class='ErrorMessage Bold'>" + (getNumeric(aCells[36]) - getNumeric(aCells[17])) + "</span>" + ((aCells.length > 40 && !IsBlank(aCells[40])) ? "&nbsp;" + aCells[40] : "");
+                            }
+                            str += "&nbsp;</td>";
+                            str += "</tr>";
+                            // ---------------------------------------------------
+
+                            // ---- Production Capacity --------------------------
+                            bVal = (!IsBlank(sItemData) && IsProdTnA && jActivityType == 3 && jRowType < 1);
+                            bCanCap = IsBlank(aCells[5]);
+                            if (jContactType < 1) bCanCap = bCanCap && jCanTarget == 1;
+                            else bCanCap = bCanCap && getNumeric(aCells[37]) == 0;
+                            str += "<tr style='display:" + (bVal ? "" : "none") + "'>";
+                            str += "<td nowrap width='1%' class='questext2'>&nbsp;Capacity:&nbsp;</td>";
+                            str += "<td nowrap width='1%' colspan='1' class='questext2'>";
+                            str += "<input type=text name=txtProdCapacity id=txtProdCapacity " + ((bCanCap) ? " onblur='checkNumeric(this,0)' " : " readOnly ") + " value='" + aCells[37] + "' class='InputBorder questext2' style='width:76px; Text-align: right; background-color: transparent; ' />";
+                            str += "</td>";
+                            str += "<td nowrap width='98%' colspan='1' class='questext2'>&nbsp;per day&nbsp;";
+                            str += "&nbsp;</td>";
+                            str += "</tr>";
+                            // ---------------------------------------------------
+
+                            // ---- Required Quantity ----------------------------
+                            bVal = (!IsBlank(sItemData) && IsProdTnA && jActivityType == 4 && jRowType < 1);
+                            bCanCap = IsBlank(aCells[5]);
+                            if (jContactType < 1) bCanCap = bCanCap && jCanTarget == 1;
+                            else bCanCap = bCanCap && getNumeric(aCells[36]) == 0;
+                            str += "<tr style='display:" + (bVal ? "" : "none") + "'>";
+                            str += "<td nowrap width='1%' class='questext2'>&nbsp;Required:&nbsp;</td>";
+                            str += "<td nowrap width='1%' colspan='1' class='questext2'>";
+                            str += "<input type=text name=txtReqdQty id=txtReqdQty " + ((bCanCap) ? " onblur='checkNumeric(this,0)' " : " readOnly ") + " value='" + aCells[36] + "' class='InputBorder questext2' style='width:76px; Text-align: right; background-color: transparent; ' />";
+                            str += "</td>";
+                            str += "<td nowrap width='98%' colspan='1' class='questext2'>&nbsp;" + ((aCells.length > 40 && !IsBlank(aCells[40])) ? aCells[40] : "") + "";
+                            str += "&nbsp;</td>";
+                            str += "</tr>";
+                            // ---------------------------------------------------
+
+                            // ---- TnA History ----------------------------------
+                            jstr = DisplayTnAHistory(aCells);
+                            bVal = (!IsBlank(sItemData) && !IsBlank(jstr) && jRowType < 1);
+                            str += "<tr style='display:" + (bVal ? "" : "none") + "'>";
+                            str += "<td nowrap width='1%' valign='top' class='questext2'>&nbsp;TnA History:&nbsp;</td>";
+                            str += "<td nowrap width='99%' colspan='2' class='questext2'>";
+                            str += jstr;
+                            str += "</td>";
+                            str += "</tr>";
+                            // ---------------------------------------------------
+
+                            // ---- Activity Remarks -----------------------------
+                            bVal = (jRowType < 1);
+                            str += "<tr style='display:" + (bVal ? "" : "none") + "'>";
+                            str += "<td nowrap width='100%' colspan='3' class='questext2'>";
+                            str += "<input type=text name=txtActivityRemarks id=txtActivityRemarks maxlength='2000' value='" + aCells[16] + "' " + ((jCanTarget == 1 || jCanActual == 1) ? "" : " readonly ") + " class='InputBorder questext2' style='width: 100%; background-color: transparent;' />";
+                            str += "</td>";
+                            str += "</tr>";
+                            // ---------------------------------------------------
+                            str += "</table>";
+                            objCell.innerHTML = str;
+                            break;
+		            case 9:         // Comment & Enclosures
+		                    str = "";
+		                    if(jCanViewLog == 1 && !IsBlank(sItemData)) 
+		                        {
+		                            // Comment
+		                            strIcon = "../sysImages/" + ( (aCells[12] < 1) ? "clipempty.gif" : ( (aCells[8] > 0) ? "clipred.gif" : "clip.gif" ) );
+		                            strAlt = ( (aCells[12] < 1) ? "" : ( (aCells[8] > 0) ? aCells[8] + " of " : "" ) + aCells[12] + " " ) + "Comments";
+		                            str += "<img style='CURSOR: pointer; " + ((jRowType > 0) ? "visibility:hidden;" : "") + "' "
+		                                + " alt='"+ strAlt +"' onclick=javascript:OpenComments('" +sItemData+ "'," + miRows + ")  src='"+strIcon+"' name='imgViewLog' id='imgViewLog' />";
+		                            
+		                            str += ( (str=='') ? '' : '&nbsp;' );
+		                            // Enclosures
+		                            strIcon = "../sysImages/" + ( (getNumeric(aCells[21]) < 1) ? "icon_saveallempty.gif" : "icon_saveall.gif" );
+		                            strAlt = aCells[21] + " Enclosures";
+		                            str += "<img style='CURSOR: pointer; " + ((jRowType > 0) ? "visibility:hidden;" : "") + "' "
+		                                + " alt='"+ strAlt +"' onclick=javascript:CallForm('ENCL','"+sItemData+"','')  src='"+strIcon+"' name='imgViewLog2' id='imgViewLog2' />";
+		                        }
+				            objCell.innerHTML = ( (str == '') ? '&nbsp;' : str);
+		                    break;
+		            case 10:         // Remove Flag
+            				objCell.innerHTML ="<input type=checkbox id=chkRemove name=chkRemove " + ( ( IsBlank(aCells[5]) && jMode > 0 && getNumeric(aCells[17]) <= 0) ? "" : " disabled ") + " " + ( (aCells[7]=="1") ? " checked " : "") + " style='" + ( (jRowType > 0) ? "visibility:hidden;" : "") + "' value='" + sItemData +"' />";
+		                    break;
+		            default:         // Sr No
+                			objCell.innerHTML = "&nbsp;" + miRows + ".&nbsp;";
+		                    break;
+		            }
+	            objCell.align = ( (i==0 || i==2 || i==9) ? "right" : ( (i==10) ? "center" : "left" ) );
+	            objCell.width = ((i == 4 || i == 5) ? "6%" : ((i == 1 || i == 8) ? "4%" : "1%"));
+	            objCell.vAlign = "top"
+	            if(i > 0) objCell.style.borderLeft = "none";	
+	            objCell.style.borderTop = "none";	
+	            objCell.style.fontWeight = ( (jRowType > 0 && i==1) ? "Bold" : "lighter");
+	            objCell.style.fontSize = "12px";	
+	            objCell.noWrap = "nowrap";
+	            objCell.style.color = msUnselectedForeColor;
+	            objCell.attachEvent("onclick", cellClick);		//-- attach event to cell --//
+	            objCell.attachEvent("ondblclick", rowSelect);	//-- attach event to cell --//
+		    }
+		// ----------------------------------------------
+	    }
+	    function DisplayTnAHistory(aCells) {
+            var arr, sStr = '', siStr='';
+	        if (aCells.length < 39 || IsBlank(aCells[38])) return '';
+
+            arr = aCells[38].split("");
+            if (arr.length < 5 || IsBlank(arr[0])) return '';
+
+            siStr = "href=javascript:OpenTnA('','" + allTrim(arr[0]) + "',0)";
+            if (getInteger(arr[2]) <= getInteger(arr[3])) 
+            {
+                sStr = "Done <a class='AncHomePage' " + siStr +">" + getInteger(arr[2]) + "<a/> times earlier";
+	        }
+	        else 
+            {
+                sStr = "Pending <a class='ErrorMessage Bold' style='text-decoration:none' " + siStr + ">" + (getInteger(arr[2]) + 1 - getInteger(arr[3])) + " of " + (getInteger(arr[2]) + 1) + "<a/> times";
+	        }
+
+	        if (getInteger(arr[2]) > 0 && !IsBlank(arr[1]) && !IsBlank(arr[4])) {
+	            sStr += (IsBlank(sStr) ? "" : "<br />")
+                    + "Last done: <a class='AncHomePage' href=javascript:OpenTnA('','" + allTrim(arr[4]) + "',0)>on " + arr[1] + "</a>"
+	        }
+
+	        if (arr.length > 5 && !IsBlank(arr[5])) {
+	            sStr += (IsBlank(sStr) ? "" : "&nbsp;")
+                    + "<img style='CURSOR: pointer;' src='../sysImages/icon_saveall.gif' "
+		                    + " onclick=javascript:OpenTnA('','" + allTrim(arr[5]) + "',0) name='imgViewEnclHistory' id='imgViewEnclHistory' />";
+                // +"<a class='AncHomePage' href=javascript:OpenTnA('','" + allTrim(arr[5]) + "',0)>Last Enclosure</a>"
+	        }
+
+	        return sStr;
+
+	    }
+	    function DisplayTargetRevisionLog(jActID, jActType, jSubActLogStr) {
+	        var iSAL, sSALStr = '', sSAL = '', sVal = '', aSALog, aSARow, sToolTip;
+	        if (IsBlank(jSubActLogStr)) return '';
+
+	        aSALog = jSubActLogStr.split("|");
+	        if (IsBlank(aSALog[0])) return '';
+
+	        for (iSAL = 0; iSAL < aSALog.length; iSAL++) {
+	            if (IsBlank(aSALog[iSAL])) continue;
+
+	            aSARow = aSALog[iSAL].split("~");
+
+	            sToolTip = "title='header=[Target Revision Log] body=[" + strTrans("By: " + aSARow[5] + "<br />On: " + aSARow[6], "'", "&#039;") + "]'";
+
+	            if (iSAL == 0)
+	                sSALStr += "<tr id='exTrTargetRevisionLog0" + jActID + "' name='exTrTargetRevisionLog0" + jActID + "' style='display:'>";
+	            else sSALStr += "<tr " + sToolTip + " id='exTrTargetRevisionLog" + jActID + "' name='exTrTargetRevisionLog" + jActID + "' style='display:none;'>";
+
+	            sSALStr += "<td nowrap width='1%' align='right' valign='top' class='questext2 " + ((iSAL == 0) ? "BorderTop" : "BorderTop") + "'>";
+	            if (iSAL == 0 && aSALog.length > 1) {
+	                sSALStr += "<img style='cursor: pointer' onclick=ShowTree('TrTargetRevisionLog" + jActID + "') "
+                    + " alt='' src='../sysImages/plus.gif' name='exImgTrTargetRevisionLog" + jActID + "' id='exImgTrTargetRevisionLog" + jActID + "' />";
+	            }
+	            sSALStr += "&nbsp;</td>";
+
+	            sSALStr += "<td " + sToolTip + " width='99%' colspan='3' align='left' valign='top' "
+                    + " class='questext2 " + ((iSAL == 0) ? "BorderTop" : "BorderTop") + "'>";
+	            if (iSAL == 0 && aSALog.length > 1)
+	                sSALStr += "<a class='questext' href=javascript:ShowTree('TrTargetRevisionLog" + jActID + "') >";
+
+	            sVal = "";
+	            if (!IsBlank(aSARow[2])) sVal += "Target of " + aSARow[2];
+
+	            if (IsBlank(sVal) && '23'.indexOf(jActType) >= 0 && !IsBlank(aSARow[1]))
+	                sVal += ((jActType == 3) ? "Start" : "Submission") + " on " + aSARow[1];
+	            sVal += " was reschduled";
+	            if (getNumeric(aSARow[3]) > 0) sVal += " as <span class='ErrorMessage Bold'>Rejected</span>";
+
+	            if (!IsBlank(aSARow[4])) sVal += "<br />" + aSARow[4];
+	            sSALStr += sVal;
+	            sSALStr += "</td>";
+
+	            sSALStr += "</tr>";
+	        }
+
+
+	        if (!IsBlank(sSALStr)) {
+	            sSAL += "<table id='tblTargetRevisionLog" + jActID + "' name='tblTargetRevisionLog" + jActID + "' width='100%' cellpadding='0' cellspacing='0' border='0'>";
+	            sSAL += sSALStr + "</table>";
+	        }
+	        return sSAL;
+	    }
+	function DisplaySubActLog(jActID, jSubActLogStr, jCanUnDoLastSubAct, jSADelLastAction)
+    {
+	    var iSAL, sSALStr = '', sSAL = '', aSALog, aSARow, sToolTip;
+        if(IsBlank(jSubActLogStr)) return '';
+        
+        aSALog = jSubActLogStr.split("|");
+        if(IsBlank(aSALog[0])) return '';
+        
+        for(iSAL=0;iSAL<aSALog.length;iSAL++) {
+            if(IsBlank(aSALog[iSAL])) continue;
+            
+            aSARow = aSALog[iSAL].split("~");
+
+            sToolTip = "title='header=[Updation Log] body=["+strTrans("By: "+aSARow[6]+"<br />On: "+aSARow[7],"'", "&#039;") + "]'";
+
+            if(iSAL==0)
+                     sSALStr += "<tr id='exTrSubActLastLog0"+jActID+"' name='exTrSubActLastLog0"+jActID+"' style='display:'>";
+                else sSALStr += "<tr "+sToolTip+" id='exTrSubActLastLog"+jActID+"' name='exTrSubActLastLog"+jActID+"' style='display:none;'>";
+            
+            sSALStr += "<td nowrap width='1%' align='right' valign='top' class='questext2 "+((iSAL==0) ? "BorderTopSilver" : "BorderTop")+"'>";
+            if(iSAL==0 && aSALog.length>1) {
+                sSALStr += "<img style='cursor: pointer' onclick=ShowTree('TrSubActLastLog" + jActID + "') " 
+                    + " alt='' src='../sysImages/plus.gif' name='exImgTrSubActLastLog"+jActID+"' id='exImgTrSubActLastLog"+jActID+"' />";
+            }
+            else sSALStr += "&nbsp;";
+            sSALStr += "</td>";
+            sSALStr += "<td nowrap "+sToolTip+" width='99%' colspan='3' align='left' valign='top' "
+                + " id='exTdSubActLastLog"+iSAL+jActID+"' name='exTdSubActLastLog"+iSAL+jActID+"' "
+                + " class='questext2 "+((iSAL==0) ? "BorderTopSilver" : "BorderTop")+"' "
+                + " style='"+((iSAL==0 && jSADelLastAction > 0) ? "text-Decoration:line-through;" : "")+"'>";
+            if(iSAL==0 && aSALog.length>1)
+                sSALStr += "<a class='questext' href=javascript:ShowTree('TrSubActLastLog"+jActID+"') >";
+            sSALStr += aSARow[1] + (IsBlank(aSARow[8]) ? "" : " ("+aSARow[8]+")") +"</a>";
+            if(!IsBlank(aSARow[4])) sSALStr += " on " + aSARow[4];
+            sSALStr += "</td>";
+            if(jCanUnDoLastSubAct) {
+                sSALStr += "<td nowrap width='1%' "+(!IsBlank(aSARow[5]) ? "rowspan='2'" : "" )+" align='right' valign='top' "
+                    + " title='header=[Undo] body=[This shall remove the last action, i.e., "+strTrans(aSARow[1], "&#039;") + "]' "
+                    + " class='"+((iSAL==0) ? "BorderTopSilver" : "BorderTop")+"'>";
+                if (iSAL == 0) sSALStr += "<img style='cursor:pointer' alt='' onclick='DeleteSubActivity(" + (miRows - 1) + ")' "
+                    + " src='../sysImages/"+(jSADelLastAction > 0 ? "redo.gif" : "undo.gif")+"' "
+                    + " name='exImgTrSubActLastLog0"+jActID+"' id='exImgTrSubActLastLog0"+jActID+"' />";
+                    else sSALStr += "&nbsp;"
+                sSALStr += "</td>";
+            }
+            sSALStr += "</tr>";
+            if(!IsBlank(aSARow[5])) {
+                if(iSAL==0)
+                         sSALStr += "<tr "+sToolTip+" id='exTrSubActLastLog0"+jActID+"' name='exTrSubActLastLog0"+jActID+"' style='display:;'>";
+                    else sSALStr += "<tr "+sToolTip+" id='exTrSubActLastLog"+jActID+"' name='exTrSubActLastLog"+jActID+"' style='display:none;'>";
+                sSALStr += "<td nowrap width='1%' align='right' valign='top' class='questext2'>&nbsp;";
+                sSALStr += "&nbsp;</td>";
+                sSALStr += "<td nowrap width='1%' align='right' valign='top' class='questext2'>&nbsp;";
+                sSALStr += "<img alt='' src='../sysImages/clipempty.gif' /></td>";
+                sSALStr += "<td width='98%' colspan='2' align='left' valign='top' class='questext2'>";
+                sSALStr += aSARow[5] + "</td>";
+                sSALStr += "</tr>";
+            }
+
+        }
+
+        if (IsBlank(sSALStr)) return '';
+		sSAL += "<table id='tblSubActLastLog"+jActID+"' name='tblSubActLastLog"+jActID+"' width='100%' cellpadding='0' cellspacing='0' border='0'>";
+		sSAL += sSALStr + "</table>";
+
+        return sSAL;
+    }		
+
+function getNumeric( textValue )
+	{
+		var numValue;
+		numValue = parseFloat(textValue);
+		if(isNaN(numValue)) numValue = 0;
+		return numValue;
+	}
+
+	function editItem(sText, sItemData, iListIndex)
+	{
+		var objRow;
+		var objCell;
+		var aCells;
+		var i;
+		
+		objRow = element.rows[iListIndex];
+		maItemData[iListIndex]=sItemData;
+		clearRowCells(objRow);
+
+		aCells = sText.split("|~!");
+		
+		miCols = aCells.length;			//set number cols = to cols in heading
+
+		for (i=0; i<aCells.length; i++)
+		{	
+			objCell = objRow.insertCell();
+		    objCell.innerHTML = ((i<1) ? "&nbsp;" + iListIndex + ".&nbsp;" : aCells[i]);
+		    objCell.align = ((i == 0 || i == 2 || i == 9) ? "right" : ((i == 10) ? "center" : "left"));
+		    objCell.width = ((i == 4 || i == 5) ? "6%" : ((i == 1 || i == 8) ? "6%" : "1%"));
+            objCell.vAlign = "top"
+            if(i>0) objCell.style.borderLeft = "none";	
+            objCell.style.borderTop = "none";	
+            objCell.style.fontWeight = "lighter";	
+            objCell.style.fontSize = "11.5px";	
+            objCell.noWrap = "nowrap";
+            objCell.style.color = msUnselectedForeColor;
+
+			objCell.attachEvent("onclick", cellClick);		//-- attach event to cell --//
+			objCell.attachEvent("ondblclick", rowSelect);	//-- attach event to cell --//
+		}
+		
+	}
+	
+	function removeItem(iListIndex)
+	{
+		var iRow;
+		var i;
+		
+		iRow = getRowIndexFromListIndex(iListIndex);
+		if (iRow > -1)
+		{
+			element.deleteRow(iRow);
+			for (i=iRow; i<miRows; i++)
+			{				
+				if (element.rows(i).id.length > 0)	//-- shift all listindex and itemdata up for all items below --//
+				{					
+					element.rows(i).id--;
+					maItemData[Number(element.rows(i).id)] = maItemData[Number(element.rows(i).id)+1];
+				}
+			}
+			
+			miRows--;			//-- adjust rowcount --//
+			miRecords--;		//-- adjust recordcount --//
+			miListIndex = -1;	//-- unset current listindex --//
+		}
+
+		return iRow;					
+	}
+	
+	function addBreakItem()
+	{
+		var objRow;
+		var objCell;
+		var aCells;
+		var aIDs;
+		var i;
+		 
+		miRows++;
+		objRow = element.insertRow();
+				
+		objCell = objRow.insertCell();
+		objCell.innerHTML = "<HR>";
+		objCell.colSpan = miCols;
+		
+	}
+
+
+	
+	function clear()
+	{
+		while (element.rows.length > 1)		//-- clear all but the heading --//
+		{
+			element.deleteRow(1);
+		}
+		miRows = 0;			//-- reset member variables --//
+		miRecords = 0;
+		miListIndex = -1;
+	}
+
+
+
+	//--------- Internal (private) Functions --------//
+	function getRowIndexFromListIndex(iListIndex)
+	{
+		var iRow = 0;
+
+		while (element.rows(iRow).id != iListIndex)
+		{					
+			iRow++;
+			if (iRow > miRows)
+			{
+				iRow = -1;
+				break;
+			}
+		}
+		return iRow;	
+	}
+
+	function clearRowCells(objRow)
+	{
+		var i;
+		while (objRow.cells.length > 0)		//clear all but the heading
+		{
+			objRow.deleteCell(0);
+		}		
+	}
+
+	function refresh()
+	{
+		element.insertRow();
+		element.style.backgroundColor = msGridColor;
+		element.style.fontFamily = msFont;
+	}
+	
+</SCRIPT>
+</PUBLIC:COMPONENT>
+	

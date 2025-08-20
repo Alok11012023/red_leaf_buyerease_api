@@ -1,0 +1,42 @@
+﻿<%@ Master Language="VB"  CodeFile="Project.master.vb" Inherits="BuyerEaseBH.Project" %>
+
+<%@ Register Assembly="C1.Web.UI.Controls.2" Namespace="C1.Web.UI.Controls.C1Window" TagPrefix="cw1" %>
+<%@ Register Assembly="C1.Web.UI.Controls.2" Namespace="C1.Web.UI.Controls.C1Calendar" TagPrefix="cal1" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head id="hdrMaster" runat="server">
+<link id="Link1" runat="server" rel="shortcut icon" href="~/favicon.ico" type="image/x-icon" />
+<link id="Link2" runat="server" rel="icon" href="~/favicon.ico" type="image/ico" />
+    <meta http-equiv="X-UA-Compatible" content="IE=9" />
+</head>
+<body onload = "jsMasterPageLoad()" style="margin: 0 0 0 0">
+    <form id="Form1" runat="server">
+        <asp:ScriptManager ID="scmMaster" runat="server" EnablePageMethods="true"></asp:ScriptManager> 
+        <asp:ContentPlaceHolder id="MainContent" runat="server">        
+        </asp:ContentPlaceHolder>
+
+    <cal1:C1Calendar ID="c1DatePickerControl" BorderColor="Black" runat="server" 
+            Height="170px" Width="200px" 
+        WeekDayFormat="FirstTwoLetters" ShowWeekNumbers="false" PopupMode="true"  ToolTipDateFormat="dd-MM-yyyy" 
+        VisualStyle="Office2007Blue" VisualStylePath="~/App_Themes/" 
+            UseEmbeddedVisualStyles="true"  CultureInfo="en-US" 
+            ClientOnAfterClose="HideC1Calendar">
+    </cal1:C1Calendar>
+
+    <cw1:C1Window ID="c1WinControl" runat="server" StartPosition="Manual" AllowMove="False" OnEscPressedClose="True">
+        <CaptionButtons>
+            <CollapseExpandButton Visible="False"></CollapseExpandButton>
+            <CloseButton Visible="True"></CloseButton>
+            <Icon Visible="False"></Icon>
+            <MaximizeButton Visible="False"></MaximizeButton>
+            <MinimizeButton Visible="False"></MinimizeButton>
+            <PinButton Visible="False"></PinButton>
+            <ReloadButton Visible="False"></ReloadButton>
+        </CaptionButtons>
+    </cw1:C1Window>
+
+    </form>
+</body>
+</html>

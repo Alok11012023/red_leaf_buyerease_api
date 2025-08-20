@@ -1,0 +1,414 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="CST" type="xs:string" minOccurs="0" />
+                <xs:element name="PAN" type="xs:string" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="CANO" type="xs:string" minOccurs="0" />
+                <xs:element name="CADt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="CADueDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="CommissionAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="CARemarks" type="xs:string" minOccurs="0" />
+                <xs:element name="AssociateTypeID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssociateTypeName" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoName" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyID" type="xs:string" minOccurs="0" />
+                <xs:element name="Address" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoPh1" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoPh2" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="City" type="xs:string" minOccurs="0" />
+                <xs:element name="Zip" type="xs:string" minOccurs="0" />
+                <xs:element name="State" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryName" type="xs:string" minOccurs="0" />
+                <xs:element name="ZoneID" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="ReceivedTD" type="xs:decimal" minOccurs="0" />
+                <xs:element name="recAddDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recUserName" type="xs:string" minOccurs="0" />
+                <xs:element name="Status" type="xs:short" minOccurs="0" />
+                <xs:element name="CurrencyDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCity" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyZip" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyState" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyFax" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="BankID" type="xs:string" minOccurs="0" />
+                <xs:element name="TaxAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="NetAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="BankName" type="xs:string" minOccurs="0" />
+                <xs:element name="BankAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCity" type="xs:string" minOccurs="0" />
+                <xs:element name="BankZip" type="xs:string" minOccurs="0" />
+                <xs:element name="BankState" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BankPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="BankPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="BankPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="BankFax" type="xs:string" minOccurs="0" />
+                <xs:element name="BankEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="BankWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="BankAccountNo" type="xs:string" minOccurs="0" />
+                <xs:element name="BankSwiftCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BankTelexNo" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoContactName" type="xs:string" minOccurs="0" />
+                <xs:element name="recAddDt1" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recDt1" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recUserName1" type="xs:string" minOccurs="0" />
+                <xs:element name="Status1" type="xs:short" minOccurs="0" />
+                <xs:element name="Commission_Page" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PaymentDetails" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="PartyName" type="xs:string" minOccurs="0" />
+                <xs:element name="IsSelected" type="xs:int" minOccurs="0" />
+                <xs:element name="ItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Price" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ShipDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ShippedQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="InvCommission" type="xs:decimal" minOccurs="0" />
+                <xs:element name="InvAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="CommissionAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="CurrConv" type="xs:decimal" minOccurs="0" />
+                <xs:element name="CalcCAAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="AssoID" type="xs:string" minOccurs="0" />
+                <xs:element name="recDirty" type="xs:int" minOccurs="0" />
+                <xs:element name="InvHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvNo" type="xs:string" minOccurs="0" />
+                <xs:element name="InvDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="LR" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyID" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PONO" type="xs:string" minOccurs="0" />
+                <xs:element name="PriceTerms" type="xs:string" minOccurs="0" />
+                <xs:element name="vDiscount" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Address" type="xs:string" minOccurs="0" />
+                <xs:element name="City" type="xs:string" minOccurs="0" />
+                <xs:element name="Zip" type="xs:string" minOccurs="0" />
+                <xs:element name="State" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table3">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="MainDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="LocID" type="xs:string" minOccurs="0" />
+                <xs:element name="CANoteHdr_ID" type="xs:string" minOccurs="0" />
+                <xs:element name="TaxHeadID" type="xs:string" minOccurs="0" />
+                <xs:element name="SeqNo" type="xs:int" minOccurs="0" />
+                <xs:element name="TaxFormulaType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="TaxFormulaValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TaxCalculateValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="recDirty" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="recEnable" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="recAddUser" type="xs:string" minOccurs="0" />
+                <xs:element name="recAddDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recUser" type="xs:string" minOccurs="0" />
+                <xs:element name="recDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ediDt" type="xs:dateTime" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table4">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="chrVal1" type="xs:string" minOccurs="0" />
+                <xs:element name="IMAGE_" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="imageName" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <CST />
+    <PAN />
+    <pRowID>NOI0000006</pRowID>
+    <CANO>FSLS-01</CANO>
+    <CADt>2015-07-09T00:00:00+05:30</CADt>
+    <CADueDt>2015-07-09T00:00:00+05:30</CADueDt>
+    <CommissionAmount>116863.6400</CommissionAmount>
+    <CARemarks />
+    <AssociateTypeID>21</AssociateTypeID>
+    <AssociateTypeName>Liasion Agencies</AssociateTypeName>
+    <AssoID>DEL0000770</AssoID>
+    <AssoName>Indian Inc</AssoName>
+    <CurrencyID>DEL0002572</CurrencyID>
+    <Address>A-119 New Ashok Nagar</Address>
+    <AssoPh1 />
+    <AssoPh2 />
+    <AssoEmail />
+    <City>New Delhi</City>
+    <Zip>110096</Zip>
+    <State>Delhi</State>
+    <CountryID>DEL0001056</CountryID>
+    <CountryName>India</CountryName>
+    <ZoneID>DEL0001842</ZoneID>
+    <CountryCode>+91</CountryCode>
+    <CityCode />
+    <ReceivedTD>127136.7000</ReceivedTD>
+    <recAddDt>2015-07-09T15:20:17.953+05:30</recAddDt>
+    <recDt>2015-07-10T16:00:59.077+05:30</recDt>
+    <recUserName>Administrator</recUserName>
+    <Status>65</Status>
+    <CurrencyDescr> a </CurrencyDescr>
+    <CompanyID>DEL0000761</CompanyID>
+    <CompanyName>FSL Technologies</CompanyName>
+    <Company_CIN>FSL001</Company_CIN>
+    <CompanyAddress>B-22,Sector IV,
+Near HDFC Bank,
+Near Rajni Gandha Chowk</CompanyAddress>
+    <CompanyCity>Noida</CompanyCity>
+    <CompanyZip>1100055</CompanyZip>
+    <CompanyState>Uttar Pradesh</CompanyState>
+    <CompanyCountryID>DEL0001056</CompanyCountryID>
+    <CompanyCountryDescr>India</CompanyCountryDescr>
+    <CompanyCountryCode>91</CompanyCountryCode>
+    <CompanyCityCode>120</CompanyCityCode>
+    <CompanyPhoneNo1>40789545</CompanyPhoneNo1>
+    <CompanyPhoneNo2>40789545</CompanyPhoneNo2>
+    <CompanyPhoneNo3>40789545</CompanyPhoneNo3>
+    <CompanyFax>40783549</CompanyFax>
+    <CompanyEmail>buyerease@fsltechnologies.com</CompanyEmail>
+    <CompanyWebURL>http://www.buyerease.com</CompanyWebURL>
+    <BankID xml:space="preserve">          </BankID>
+    <TaxAmount>6649.5400</TaxAmount>
+    <NetAmount>123513.18</NetAmount>
+    <BankName />
+    <BankAddress />
+    <BankCity />
+    <BankZip />
+    <BankState />
+    <BankCountryID xml:space="preserve">          </BankCountryID>
+    <BankCountryDescr />
+    <BankCountryCode />
+    <BankCityCode />
+    <BankPhoneNo1 />
+    <BankPhoneNo2 />
+    <BankPhoneNo3 />
+    <BankFax />
+    <BankEmail />
+    <BankWebURL />
+    <BankAccountNo />
+    <BankSwiftCode />
+    <BankTelexNo />
+    <AssoContactName>Indian Inc</AssoContactName>
+    <recAddDt1>2015-07-09T15:20:17.953+05:30</recAddDt1>
+    <recDt1>2015-07-10T16:00:59.077+05:30</recDt1>
+    <recUserName1>Administrator</recUserName1>
+    <Status1>65</Status1>
+    <Commission_Page>6649.5400</Commission_Page>
+    <PaymentDetails />
+  </Table0>
+  <Table1>
+    <pRowID>NOI0000007</pRowID>
+    <PartyName>Electronics Grouper</PartyName>
+    <IsSelected>1</IsSelected>
+    <ItemDescr>RG011</ItemDescr>
+    <Price>11.5500</Price>
+    <ShipDate>2006-09-23T00:00:00+05:30</ShipDate>
+    <ShippedQty>150.0000</ShippedQty>
+    <InvCommission>10.0000</InvCommission>
+    <InvAmount>1732.5000</InvAmount>
+    <CommissionAmount>173.2500</CommissionAmount>
+    <CurrConv>62.3600</CurrConv>
+    <CalcCAAmount>10803.8700</CalcCAAmount>
+    <AssoID>DEL0000770</AssoID>
+    <recDirty>0</recDirty>
+    <InvHdrID>DEL0000050</InvHdrID>
+    <InvNo>GEE/0607/134</InvNo>
+    <InvDt>2006-09-06T00:00:00+05:30</InvDt>
+    <ItemID>DEL0000400</ItemID>
+    <LR>Akansha Gupta</LR>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>US$</CurrencyDescr>
+    <PONO>200297016</PONO>
+    <PriceTerms>FOB Delhi</PriceTerms>
+    <vDiscount>0.0000</vDiscount>
+  </Table1>
+  <Table1>
+    <pRowID>NOI0000007</pRowID>
+    <PartyName>Electronics Grouper</PartyName>
+    <IsSelected>1</IsSelected>
+    <ItemDescr>RG012</ItemDescr>
+    <Price>11.5500</Price>
+    <ShipDate>2006-09-23T00:00:00+05:30</ShipDate>
+    <ShippedQty>150.0000</ShippedQty>
+    <InvCommission>15.0000</InvCommission>
+    <InvAmount>1732.5000</InvAmount>
+    <CommissionAmount>259.8750</CommissionAmount>
+    <CurrConv>62.3600</CurrConv>
+    <CalcCAAmount>16205.8050</CalcCAAmount>
+    <AssoID>DEL0000770</AssoID>
+    <recDirty>0</recDirty>
+    <InvHdrID>DEL0000050</InvHdrID>
+    <InvNo>GEE/0607/134</InvNo>
+    <InvDt>2006-09-06T00:00:00+05:30</InvDt>
+    <ItemID>DEL0000402</ItemID>
+    <LR>Akansha Gupta</LR>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>US$</CurrencyDescr>
+    <PONO>200297016</PONO>
+    <PriceTerms>FOB Delhi</PriceTerms>
+    <vDiscount>0</vDiscount>
+  </Table1>
+  <Table1>
+    <pRowID>NOI0000007</pRowID>
+    <PartyName>Electronics Grouper</PartyName>
+    <IsSelected>1</IsSelected>
+    <ItemDescr>RG013</ItemDescr>
+    <Price>11.5500</Price>
+    <ShipDate>2006-09-23T00:00:00+05:30</ShipDate>
+    <ShippedQty>102.0000</ShippedQty>
+    <InvCommission>11.0000</InvCommission>
+    <InvAmount>1178.1000</InvAmount>
+    <CommissionAmount>129.5910</CommissionAmount>
+    <CurrConv>62.3600</CurrConv>
+    <CalcCAAmount>8081.2948</CalcCAAmount>
+    <AssoID>DEL0000770</AssoID>
+    <recDirty>0</recDirty>
+    <InvHdrID>DEL0000050</InvHdrID>
+    <InvNo>GEE/0607/134</InvNo>
+    <InvDt>2006-09-06T00:00:00+05:30</InvDt>
+    <ItemID>DEL0000404</ItemID>
+    <LR>Akansha Gupta</LR>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>US$</CurrencyDescr>
+    <PONO>200297016</PONO>
+    <PriceTerms>FOB Delhi</PriceTerms>
+    <vDiscount>0</vDiscount>
+  </Table1>
+  <Table1>
+    <pRowID>NOI0000006</pRowID>
+    <PartyName>Electronics Grouper</PartyName>
+    <IsSelected>1</IsSelected>
+    <ItemDescr>CB031</ItemDescr>
+    <Price>93.0000</Price>
+    <ShipDate>2007-01-28T00:00:00+05:30</ShipDate>
+    <ShippedQty>141.0000</ShippedQty>
+    <InvCommission>10.0000</InvCommission>
+    <InvAmount>13113.0000</InvAmount>
+    <CommissionAmount>1311.3000</CommissionAmount>
+    <CurrConv>62.3600</CurrConv>
+    <CalcCAAmount>81772.6680</CalcCAAmount>
+    <AssoID>DEL0000770</AssoID>
+    <recDirty>0</recDirty>
+    <InvHdrID>DEL0000600</InvHdrID>
+    <InvNo>949-Shekhawati</InvNo>
+    <InvDt>2007-01-02T00:00:00+05:30</InvDt>
+    <ItemID>DEL0003574</ItemID>
+    <LR>Akansha Gupta</LR>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>US$</CurrencyDescr>
+    <PONO>400309443</PONO>
+    <PriceTerms>FOB Local</PriceTerms>
+    <vDiscount>0.0000</vDiscount>
+  </Table1>
+  <Table2>
+    <CompanyName>FSL Software Technologies Ltd.</CompanyName>
+    <Address>B-22,Sector IV,
+Near HDFC Bank,
+Near Rajni Gandha Chowk</Address>
+    <City>Noida</City>
+    <Zip>1100055</Zip>
+    <State>Uttar Pradesh</State>
+  </Table2>
+  <Table3>
+    <MainDescr>Service Tax</MainDescr>
+    <pRowID>NOI0000009</pRowID>
+    <LocID>NOI</LocID>
+    <CANoteHdr_ID>NOI0000006</CANoteHdr_ID>
+    <TaxHeadID>DEL0002711</TaxHeadID>
+    <SeqNo>1</SeqNo>
+    <TaxFormulaType>0</TaxFormulaType>
+    <TaxFormulaValue>5.0000</TaxFormulaValue>
+    <TaxCalculateValue>5843.1800</TaxCalculateValue>
+    <recDirty>1</recDirty>
+    <recEnable>1</recEnable>
+    <recAddUser>NOI0000001</recAddUser>
+    <recAddDt>2015-07-09T15:22:34.89+05:30</recAddDt>
+    <recUser>NOI0000001</recUser>
+    <recDt>2015-07-09T15:22:34.89+05:30</recDt>
+  </Table3>
+  <Table3>
+    <MainDescr>Other Taxes</MainDescr>
+    <pRowID>NOI0000010</pRowID>
+    <LocID>NOI</LocID>
+    <CANoteHdr_ID>NOI0000006</CANoteHdr_ID>
+    <TaxHeadID>DEL0002731</TaxHeadID>
+    <SeqNo>2</SeqNo>
+    <TaxFormulaType>0</TaxFormulaType>
+    <TaxFormulaValue>0.6900</TaxFormulaValue>
+    <TaxCalculateValue>806.3600</TaxCalculateValue>
+    <recDirty>1</recDirty>
+    <recEnable>1</recEnable>
+    <recAddUser>NOI0000001</recAddUser>
+    <recAddDt>2015-07-09T15:22:34.903+05:30</recAddDt>
+    <recUser>NOI0000001</recUser>
+    <recDt>2015-07-09T15:22:34.903+05:30</recDt>
+  </Table3>
+  <Table4>
+    <chrVal1>Terms &amp; Conditions:-
+:- Note : PLEASE MAKE CHEQUE/DD FAVOURING : "DIVINE SOURCING?" PAYABLE AT NEW DELHI.
+:- Commission as agreed by and between the parties and shall be payable at the time of final Inspection of goods.
+:- We can accept 07 days post dated cheque in INR.
+:- We do not accept outstation cheque.
+:- Exchange rate as applicable on the date of invoice as per website  www.xe.com.
+:- All disputes are subject to Delhi jurisdiction only.</chrVal1>
+    <IMAGE_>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</IMAGE_>
+    <imageName>DebitNote_DigitalSign.jpg</imageName>
+  </Table4>
+  <Table4>
+    <chrVal1>Terms &amp; Conditions:-
+:- Note : PLEASE MAKE CHEQUE/DD FAVOURING : "DIVINE SOURCING?" PAYABLE AT NEW DELHI.
+:- Commission as agreed by and between the parties and shall be payable at the time of final Inspection of goods.
+:- We can accept 07 days post dated cheque in INR.
+:- We do not accept outstation cheque.
+:- Exchange rate as applicable on the date of invoice as per website  www.xe.com.
+:- All disputes are subject to Delhi jurisdiction only.</chrVal1>
+    <IMAGE_>MA==</IMAGE_>
+    <imageName />
+  </Table4>
+</NewDataSet>

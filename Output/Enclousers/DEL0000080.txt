@@ -1,0 +1,17 @@
+
+            string sAttribute;
+            sAttribute = "";
+            td = CommonBL.MakeTD("", false, 0, 0, "1%", "left", "middle", sClass, sAttribute, "max-width:100px");
+            HtmlInputHidden hd;
+            hd = new HtmlInputHidden();
+            hd.ID = "DivisionCodeEditInputHidden" + Converts.ToString(dr["ID"]);
+            hd.Value = sVal;
+            sAttribute = "InlineTextbox_Modify(this, \"X_SP_PSA_Division_Code\", "
+              + " \"" + Converts.ToString(dr["ID"]) + "\", \"" + PrimaryID + "\", "
+              + " \"" + btnAddDivision.ClientID.Replace("_btnAddDivision", "_" + hd.ClientID) + "\", "
+              + " \"" + hdDivisionParameter.ClientID + "\", \"" + btnDeleteDivision.ClientID + "\", 0);";
+
+            td.Controls.Add(CommonBL.CreateInlineEditBox("DivisionCode" + Converts.ToString(dr["ID"]), sVal, "Division Code not specified",
+            "SelectionControls", "", "", sAttribute, TextBoxMode.SingleLine, 84, 16, 100, C1.Web.C1Classic.Library.InlineEditBox.InlineEditBoxTextMode.String, bCanUpdate));
+            td.Controls.Add(hd);
+            tr.Cells.Add(td);

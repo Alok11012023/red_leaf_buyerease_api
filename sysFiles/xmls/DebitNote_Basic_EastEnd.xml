@@ -1,0 +1,2605 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="HeaderID" type="xs:string" minOccurs="0" />
+                <xs:element name="DNNo" type="xs:string" minOccurs="0" />
+                <xs:element name="DNRefNo" type="xs:string" minOccurs="0" />
+                <xs:element name="DNDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="DNDueDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="DNAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="DNRemarks" type="xs:string" minOccurs="0" />
+                <xs:element name="AutoCompute" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="AssociateTypeID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssociateTypeName" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoID" type="xs:string" minOccurs="0" />
+                <xs:element name="CustCode" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoName" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoCity" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoZip" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoState" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoFax" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="ShiptoAssoName" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToAssoAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="ShiptoAssoCity" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToAssozip" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToAssoState" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToAssoCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToAssoCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToAssoCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyID" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_PAN" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_ST" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCity" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyZip" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyState" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyFax" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="OfficeAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="OfficeCity" type="xs:string" minOccurs="0" />
+                <xs:element name="OfficeZip" type="xs:string" minOccurs="0" />
+                <xs:element name="OfficeState" type="xs:string" minOccurs="0" />
+                <xs:element name="OfficeCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="OfficeCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="OfficeCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="OfficeCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="OfficePhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="OfficePhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="OfficePhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="OfficeFax" type="xs:string" minOccurs="0" />
+                <xs:element name="OfficeEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="OfficeWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="Office2Address" type="xs:string" minOccurs="0" />
+                <xs:element name="Office2City" type="xs:string" minOccurs="0" />
+                <xs:element name="Office2Zip" type="xs:string" minOccurs="0" />
+                <xs:element name="Office2State" type="xs:string" minOccurs="0" />
+                <xs:element name="Office2CountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="Office2CountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Office2CountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="Office2CityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BankID" type="xs:string" minOccurs="0" />
+                <xs:element name="BankAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="BankName" type="xs:string" minOccurs="0" />
+                <xs:element name="BankDisplayName" type="xs:string" minOccurs="0" />
+                <xs:element name="BankAddress2" type="xs:string" minOccurs="0" />
+                <xs:element name="BankAddress1" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCity" type="xs:string" minOccurs="0" />
+                <xs:element name="BankZip" type="xs:string" minOccurs="0" />
+                <xs:element name="BankState" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BankPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="BankPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="BankPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="BankFax" type="xs:string" minOccurs="0" />
+                <xs:element name="BankEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="BankWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="BankAccountNo" type="xs:string" minOccurs="0" />
+                <xs:element name="BankSwiftCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BankTelexNo" type="xs:string" minOccurs="0" />
+                <xs:element name="DepartmentID" type="xs:string" minOccurs="0" />
+                <xs:element name="DepartmentName" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoContactID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoContactName" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyID" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyName" type="xs:string" minOccurs="0" />
+                <xs:element name="SubCurrency" type="xs:string" minOccurs="0" />
+                <xs:element name="recAddDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recUserName" type="xs:string" minOccurs="0" />
+                <xs:element name="Status" type="xs:short" minOccurs="0" />
+                <xs:element name="Commission_Page" type="xs:string" minOccurs="0" />
+                <xs:element name="PaymentDetails" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerName" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="_h_InvHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="Invoice_Number" type="xs:string" minOccurs="0" />
+                <xs:element name="Invoice_Date" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="BL_Or_AWB_Number" type="xs:string" minOccurs="0" />
+                <xs:element name="BL_Or_AWB_Date" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Master_BL_Number" type="xs:string" minOccurs="0" />
+                <xs:element name="Container_Number" type="xs:string" minOccurs="0" />
+                <xs:element name="Vessel_Name" type="xs:string" minOccurs="0" />
+                <xs:element name="Vessel_ETD" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Total_Invoice_Net_Value" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Invoice_Value" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Commission_Value" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Party_Name" type="xs:string" minOccurs="0" />
+                <xs:element name="Currency_" type="xs:string" minOccurs="0" />
+                <xs:element name="Ship_To" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToName" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToState" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToCountry" type="xs:string" minOccurs="0" />
+                <xs:element name="Port_of_Discharge" type="xs:string" minOccurs="0" />
+                <xs:element name="Color_" type="xs:string" minOccurs="0" />
+                <xs:element name="Customer_PO_No" type="xs:string" minOccurs="0" />
+                <xs:element name="Customer_Department" type="xs:string" minOccurs="0" />
+                <xs:element name="Customer_Item_Ref" type="xs:string" minOccurs="0" />
+                <xs:element name="Shipped_Qty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Price_Per_Unit" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Commission_Page" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="_h_InvHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="Invoice_Number" type="xs:string" minOccurs="0" />
+                <xs:element name="DNAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Customer_PO_No" type="xs:string" minOccurs="0" />
+                <xs:element name="Customer_Department" type="xs:string" minOccurs="0" />
+                <xs:element name="Color_" type="xs:string" minOccurs="0" />
+                <xs:element name="Customer_Item_Ref" type="xs:string" minOccurs="0" />
+                <xs:element name="Customer_Item_Descr" type="xs:string" minOccurs="0" />
+                <xs:element name="Shipped_Qty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Price_Per_Unit" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Commission_Page" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Commission_Type" type="xs:short" minOccurs="0" />
+                <xs:element name="CurrConv" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Invoice_Value" type="xs:double" minOccurs="0" />
+                <xs:element name="Total_Invoice_Net_Value" type="xs:double" minOccurs="0" />
+                <xs:element name="Commission_Value" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table3">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Row_ID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvoiceHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="TaxHeadID" type="xs:string" minOccurs="0" />
+                <xs:element name="TaxHeadName" type="xs:string" minOccurs="0" />
+                <xs:element name="SeqNo" type="xs:int" minOccurs="0" />
+                <xs:element name="TaxFormulaType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="TaxFormulaValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TaxCalculateValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="recEnable" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="recDirty" type="xs:unsignedByte" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table4">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="chrVal1" type="xs:string" minOccurs="0" />
+                <xs:element name="IMAGE_" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="imageName" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyImage" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="CompanyimageName" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <HeaderID>DEL0000649</HeaderID>
+    <DNNo>MEMO/370/2018-2019</DNNo>
+    <DNRefNo />
+    <DNDt>2018-10-29T00:00:00+05:30</DNDt>
+    <DNAmount>4369613.7600</DNAmount>
+    <DNRemarks />
+    <AutoCompute>1</AutoCompute>
+    <AssociateTypeID>02</AssociateTypeID>
+    <AssociateTypeName>Vendor</AssociateTypeName>
+    <AssoID>DEL0000017</AssoID>
+    <CustCode>MEMO</CustCode>
+    <AssoName>Tanya Impex</AssoName>
+    <AssoAddress>4/190, Subhash Nagar</AssoAddress>
+    <AssoCity>New Delhi</AssoCity>
+    <AssoZip />
+    <AssoState />
+    <AssoCountryID>DEL0001056</AssoCountryID>
+    <AssoCountryDescr>India</AssoCountryDescr>
+    <AssoCountryCode>+91</AssoCountryCode>
+    <AssoCityCode />
+    <AssoPhoneNo1 />
+    <AssoPhoneNo2 />
+    <AssoPhoneNo3 />
+    <AssoFax />
+    <AssoEmail />
+    <AssoWebURL />
+    <ShiptoAssoName />
+    <ShipToAssoAddress />
+    <ShiptoAssoCity />
+    <ShipToAssozip />
+    <ShipToAssoState />
+    <ShipToAssoCountryID xml:space="preserve">          </ShipToAssoCountryID>
+    <ShipToAssoCountryDescr />
+    <ShipToAssoCountryCode />
+    <CompanyID>DEL0000001</CompanyID>
+    <Company_PAN />
+    <Company_ST />
+    <CompanyName>East End Apparels</CompanyName>
+    <Company_CIN />
+    <CompanyAddress>C-19, Sector-3, Noida, U.P.,India:E-mail: mails@eastendapparels.com
+
+IndiaPhone: 120-+91-120-4506800Email: mails@eastendapparels.com</CompanyAddress>
+    <CompanyCity />
+    <CompanyZip />
+    <CompanyState />
+    <CompanyCountryID>DEL0001056</CompanyCountryID>
+    <CompanyCountryDescr>India</CompanyCountryDescr>
+    <CompanyCountryCode />
+    <CompanyCityCode>120</CompanyCityCode>
+    <CompanyPhoneNo1>+91-120-4506800</CompanyPhoneNo1>
+    <CompanyPhoneNo2 />
+    <CompanyPhoneNo3 />
+    <CompanyFax />
+    <CompanyEmail>mails@eastendapparels.com</CompanyEmail>
+    <CompanyWebURL />
+    <OfficeAddress>C-19, Sector-3, Noida, U.P.,India:E-mail: mails@eastendapparels.com
+
+, IndiaPhone: 120-+91-120-4506800Email: mails@eastendapparels.com</OfficeAddress>
+    <OfficeCity />
+    <OfficeZip />
+    <OfficeState />
+    <OfficeCountryID>DEL0001056</OfficeCountryID>
+    <OfficeCountryDescr>India</OfficeCountryDescr>
+    <OfficeCountryCode />
+    <OfficeCityCode>120</OfficeCityCode>
+    <OfficePhoneNo1>+91-120-4506800</OfficePhoneNo1>
+    <OfficePhoneNo2 />
+    <OfficePhoneNo3 />
+    <OfficeFax />
+    <OfficeEmail>mails@eastendapparels.com</OfficeEmail>
+    <OfficeWebURL />
+    <Office2Address>B-120, Sarvodaya Enclave, New Delhi-110017, India</Office2Address>
+    <Office2City />
+    <Office2Zip />
+    <Office2State />
+    <Office2CountryID>DEL0001056</Office2CountryID>
+    <Office2CountryDescr>India</Office2CountryDescr>
+    <Office2CountryCode>+91</Office2CountryCode>
+    <Office2CityCode />
+    <BankID>DEL0000089</BankID>
+    <BankAddress>New Delhi - 110048, India</BankAddress>
+    <BankName>Corporation Bank</BankName>
+    <BankDisplayName>Corporation Bank</BankDisplayName>
+    <BankAddress2>M-4, Greater Kailash Part-II
+
+</BankAddress2>
+    <BankAddress1>M-4, Greater Kailash Part-II
+
+</BankAddress1>
+    <BankCity>New Delhi</BankCity>
+    <BankZip>110048</BankZip>
+    <BankState />
+    <BankCountryID>DEL0001056</BankCountryID>
+    <BankCountryDescr>India</BankCountryDescr>
+    <BankCountryCode>+91</BankCountryCode>
+    <BankCityCode />
+    <BankPhoneNo1 />
+    <BankPhoneNo2 />
+    <BankPhoneNo3 />
+    <BankFax />
+    <BankEmail />
+    <BankWebURL />
+    <BankAccountNo>510101006114899</BankAccountNo>
+    <BankSwiftCode>CORPINBB286</BankSwiftCode>
+    <BankTelexNo />
+    <DepartmentID xml:space="preserve">          </DepartmentID>
+    <DepartmentName />
+    <AssoContactID xml:space="preserve">          </AssoContactID>
+    <AssoContactName />
+    <CurrencyID>DEL0000497</CurrencyID>
+    <CurrencyName>Rs.</CurrencyName>
+    <SubCurrency>Points</SubCurrency>
+    <recAddDt>2018-10-29T13:03:46.07+05:30</recAddDt>
+    <recDt>2018-10-29T18:09:15.11+05:30</recDt>
+    <recUserName>Shyam</recUserName>
+    <Status>0</Status>
+    <Commission_Page>@ 10%</Commission_Page>
+    <PaymentDetails />
+    <CustomerName>Burleigh Point Ltd. BBG</CustomerName>
+  </Table0>
+  <Table1>
+    <_h_InvHdrID>DEL0001030</_h_InvHdrID>
+    <Invoice_Number>TI/258/18-19</Invoice_Number>
+    <Invoice_Date>2018-09-05T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>MAA0716916</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2018-09-24T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number>MAA0716916</Master_BL_Number>
+    <Container_Number />
+    <Vessel_Name>balthasar</Vessel_Name>
+    <Vessel_ETD>2018-09-24T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>34175.0000</Total_Invoice_Net_Value>
+    <Invoice_Value>34175.0000</Invoice_Value>
+    <Commission_Value>246060.0000</Commission_Value>
+    <Party_Name>Burleigh Point Ltd. BBG</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To>Burleigh Point Ltd. BBG</Ship_To>
+    <ShipToName>Burleigh Point Ltd. BBG</ShipToName>
+    <ShipToState />
+    <ShipToCountry>USA</ShipToCountry>
+    <Port_of_Discharge>USA</Port_of_Discharge>
+    <Color_ />
+    <Customer_PO_No />
+    <Customer_Department />
+    <Customer_Item_Ref />
+    <Shipped_Qty>0.0000</Shipped_Qty>
+    <Price_Per_Unit>0.0000</Price_Per_Unit>
+    <Commission_Page>0.0000</Commission_Page>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>DEL0001056</_h_InvHdrID>
+    <Invoice_Number>TI/264/18-19</Invoice_Number>
+    <Invoice_Date>2018-09-06T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>MAA0717369</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2018-10-01T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number>MAA0717369</Master_BL_Number>
+    <Container_Number />
+    <Vessel_Name>NYK</Vessel_Name>
+    <Vessel_ETD>2018-10-01T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>29680.0000</Total_Invoice_Net_Value>
+    <Invoice_Value>29680.0000</Invoice_Value>
+    <Commission_Value>213696.0000</Commission_Value>
+    <Party_Name>Burleigh Point Ltd. BBG</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To>Burleigh Point Ltd. BBG</Ship_To>
+    <ShipToName>Burleigh Point Ltd. BBG</ShipToName>
+    <ShipToState />
+    <ShipToCountry>USA</ShipToCountry>
+    <Port_of_Discharge>USA</Port_of_Discharge>
+    <Color_ />
+    <Customer_PO_No />
+    <Customer_Department />
+    <Customer_Item_Ref />
+    <Shipped_Qty>0.0000</Shipped_Qty>
+    <Price_Per_Unit>0.0000</Price_Per_Unit>
+    <Commission_Page>0.0000</Commission_Page>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>DEL0001070</_h_InvHdrID>
+    <Invoice_Number>TI/267/18-19</Invoice_Number>
+    <Invoice_Date>2018-09-08T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>MAA0720350</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2018-10-12T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number>MAA0720350</Master_BL_Number>
+    <Container_Number />
+    <Vessel_Name>MOL</Vessel_Name>
+    <Vessel_ETD>2018-10-12T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>15300.0000</Total_Invoice_Net_Value>
+    <Invoice_Value>15300.0000</Invoice_Value>
+    <Commission_Value>110160.0000</Commission_Value>
+    <Party_Name>Burleigh Point Ltd. BBG</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To>Burleigh Point Ltd. BBG</Ship_To>
+    <ShipToName>Burleigh Point Ltd. BBG</ShipToName>
+    <ShipToState />
+    <ShipToCountry>USA</ShipToCountry>
+    <Port_of_Discharge>USA</Port_of_Discharge>
+    <Color_ />
+    <Customer_PO_No />
+    <Customer_Department />
+    <Customer_Item_Ref />
+    <Shipped_Qty>0.0000</Shipped_Qty>
+    <Price_Per_Unit>0.0000</Price_Per_Unit>
+    <Commission_Page>0.0000</Commission_Page>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>DEL0001058</_h_InvHdrID>
+    <Invoice_Number>TI/286/18-19</Invoice_Number>
+    <Invoice_Date>2018-09-21T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>MAA0717369</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2018-10-01T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number>MAA0717369</Master_BL_Number>
+    <Container_Number />
+    <Vessel_Name>NY K</Vessel_Name>
+    <Vessel_ETD>2018-10-01T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>23800.0000</Total_Invoice_Net_Value>
+    <Invoice_Value>23800.0000</Invoice_Value>
+    <Commission_Value>171360.0000</Commission_Value>
+    <Party_Name>Burleigh Point Ltd. BBG</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To>Burleigh Point Ltd. BBG</Ship_To>
+    <ShipToName>Burleigh Point Ltd. BBG</ShipToName>
+    <ShipToState />
+    <ShipToCountry>USA</ShipToCountry>
+    <Port_of_Discharge>USA</Port_of_Discharge>
+    <Color_ />
+    <Customer_PO_No />
+    <Customer_Department />
+    <Customer_Item_Ref />
+    <Shipped_Qty>0.0000</Shipped_Qty>
+    <Price_Per_Unit>0.0000</Price_Per_Unit>
+    <Commission_Page>0.0000</Commission_Page>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>DEL0001160</_h_InvHdrID>
+    <Invoice_Number>TI/287/18-19</Invoice_Number>
+    <Invoice_Date>2018-09-22T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>MAA0721229</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2018-10-16T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number>MAA0721229</Master_BL_Number>
+    <Container_Number />
+    <Vessel_Name>SEASPAN FRASER</Vessel_Name>
+    <Vessel_ETD>2018-10-16T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>36721.6000</Total_Invoice_Net_Value>
+    <Invoice_Value>36721.6000</Invoice_Value>
+    <Commission_Value>264395.5200</Commission_Value>
+    <Party_Name>Burleigh Point Ltd. BBG</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To>Burleigh Point Ltd. BBG</Ship_To>
+    <ShipToName>Burleigh Point Ltd. BBG</ShipToName>
+    <ShipToState />
+    <ShipToCountry>USA</ShipToCountry>
+    <Port_of_Discharge>USA</Port_of_Discharge>
+    <Color_ />
+    <Customer_PO_No />
+    <Customer_Department />
+    <Customer_Item_Ref />
+    <Shipped_Qty>0.0000</Shipped_Qty>
+    <Price_Per_Unit>0.0000</Price_Per_Unit>
+    <Commission_Page>0.0000</Commission_Page>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>DEL0001163</_h_InvHdrID>
+    <Invoice_Number>TI/288/18-19</Invoice_Number>
+    <Invoice_Date>2018-09-22T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>MAA0721229</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2018-10-16T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number>MAA0721229</Master_BL_Number>
+    <Container_Number />
+    <Vessel_Name>SEASPAN FRASER,</Vessel_Name>
+    <Vessel_ETD>2018-10-16T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>50712.6500</Total_Invoice_Net_Value>
+    <Invoice_Value>50712.6500</Invoice_Value>
+    <Commission_Value>365131.4400</Commission_Value>
+    <Party_Name>Burleigh Point Ltd. BBG</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To>Burleigh Point Ltd. BBG</Ship_To>
+    <ShipToName>Burleigh Point Ltd. BBG</ShipToName>
+    <ShipToState />
+    <ShipToCountry>USA</ShipToCountry>
+    <Port_of_Discharge>USA</Port_of_Discharge>
+    <Color_ />
+    <Customer_PO_No />
+    <Customer_Department />
+    <Customer_Item_Ref />
+    <Shipped_Qty>0.0000</Shipped_Qty>
+    <Price_Per_Unit>0.0000</Price_Per_Unit>
+    <Commission_Page>0.0000</Commission_Page>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>DEL0001162</_h_InvHdrID>
+    <Invoice_Number>TI/289/18-19</Invoice_Number>
+    <Invoice_Date>2018-09-22T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>MAA0721229</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2018-10-16T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number>MAA0721229</Master_BL_Number>
+    <Container_Number />
+    <Vessel_Name>SEASPAN FRASER.</Vessel_Name>
+    <Vessel_ETD>2018-10-16T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>21600.0000</Total_Invoice_Net_Value>
+    <Invoice_Value>21600.0000</Invoice_Value>
+    <Commission_Value>155520.0000</Commission_Value>
+    <Party_Name>Burleigh Point Ltd. BBG</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To>Burleigh Point Ltd. BBG</Ship_To>
+    <ShipToName>Burleigh Point Ltd. BBG</ShipToName>
+    <ShipToState />
+    <ShipToCountry>USA</ShipToCountry>
+    <Port_of_Discharge>USA</Port_of_Discharge>
+    <Color_ />
+    <Customer_PO_No />
+    <Customer_Department />
+    <Customer_Item_Ref />
+    <Shipped_Qty>0.0000</Shipped_Qty>
+    <Price_Per_Unit>0.0000</Price_Per_Unit>
+    <Commission_Page>0.0000</Commission_Page>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>DEL0001161</_h_InvHdrID>
+    <Invoice_Number>TI/290/18-19</Invoice_Number>
+    <Invoice_Date>2018-09-22T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>MAA0721229</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2018-10-16T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number>MAA0721229</Master_BL_Number>
+    <Container_Number />
+    <Vessel_Name>SEASPAN. FRASER</Vessel_Name>
+    <Vessel_ETD>2018-10-16T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>37508.2500</Total_Invoice_Net_Value>
+    <Invoice_Value>37508.2500</Invoice_Value>
+    <Commission_Value>270059.7600</Commission_Value>
+    <Party_Name>Burleigh Point Ltd. BBG</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To>Burleigh Point Ltd. BBG</Ship_To>
+    <ShipToName>Burleigh Point Ltd. BBG</ShipToName>
+    <ShipToState />
+    <ShipToCountry>USA</ShipToCountry>
+    <Port_of_Discharge>USA</Port_of_Discharge>
+    <Color_ />
+    <Customer_PO_No />
+    <Customer_Department />
+    <Customer_Item_Ref />
+    <Shipped_Qty>0.0000</Shipped_Qty>
+    <Price_Per_Unit>0.0000</Price_Per_Unit>
+    <Commission_Page>0.0000</Commission_Page>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>DEL0001028</_h_InvHdrID>
+    <Invoice_Number>TI/291/18-19</Invoice_Number>
+    <Invoice_Date>2018-09-22T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>100065244</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2018-10-06T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number>100065244</Master_BL_Number>
+    <Container_Number />
+    <Vessel_Name>SFO</Vessel_Name>
+    <Vessel_ETD>2018-10-06T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>21201.5500</Total_Invoice_Net_Value>
+    <Invoice_Value>21201.5500</Invoice_Value>
+    <Commission_Value>152651.5200</Commission_Value>
+    <Party_Name>Burleigh Point Ltd. BBG</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To>Burleigh Point Ltd. BBG</Ship_To>
+    <ShipToName>Burleigh Point Ltd. BBG</ShipToName>
+    <ShipToState />
+    <ShipToCountry>USA</ShipToCountry>
+    <Port_of_Discharge>USA</Port_of_Discharge>
+    <Color_ />
+    <Customer_PO_No />
+    <Customer_Department />
+    <Customer_Item_Ref />
+    <Shipped_Qty>0.0000</Shipped_Qty>
+    <Price_Per_Unit>0.0000</Price_Per_Unit>
+    <Commission_Page>0.0000</Commission_Page>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>DEL0000987</_h_InvHdrID>
+    <Invoice_Number>TI/292/18-19</Invoice_Number>
+    <Invoice_Date>2018-09-26T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>09855277132</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2018-10-04T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number>09855277132</Master_BL_Number>
+    <Container_Number />
+    <Vessel_Name>L HR</Vessel_Name>
+    <Vessel_ETD>2018-10-04T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>6000.0000</Total_Invoice_Net_Value>
+    <Invoice_Value>6000.0000</Invoice_Value>
+    <Commission_Value>43200.0000</Commission_Value>
+    <Party_Name>Burleigh Point Ltd. BBG</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To>Burleigh Point Ltd. BBG</Ship_To>
+    <ShipToName>Burleigh Point Ltd. BBG</ShipToName>
+    <ShipToState />
+    <ShipToCountry>USA</ShipToCountry>
+    <Port_of_Discharge>USA</Port_of_Discharge>
+    <Color_ />
+    <Customer_PO_No />
+    <Customer_Department />
+    <Customer_Item_Ref />
+    <Shipped_Qty>0.0000</Shipped_Qty>
+    <Price_Per_Unit>0.0000</Price_Per_Unit>
+    <Commission_Page>0.0000</Commission_Page>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>DEL0001082</_h_InvHdrID>
+    <Invoice_Number>TI/295/18-19</Invoice_Number>
+    <Invoice_Date>2018-10-03T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>09855307641</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2018-10-17T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number>09855307641</Master_BL_Number>
+    <Container_Number />
+    <Vessel_Name>AI</Vessel_Name>
+    <Vessel_ETD>2018-10-17T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>11391.0000</Total_Invoice_Net_Value>
+    <Invoice_Value>11391.0000</Invoice_Value>
+    <Commission_Value>82015.2000</Commission_Value>
+    <Party_Name>Burleigh Point Ltd. BBG</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To>Burleigh Point Ltd. BBG</Ship_To>
+    <ShipToName>Burleigh Point Ltd. BBG</ShipToName>
+    <ShipToState />
+    <ShipToCountry>USA</ShipToCountry>
+    <Port_of_Discharge>USA</Port_of_Discharge>
+    <Color_ />
+    <Customer_PO_No />
+    <Customer_Department />
+    <Customer_Item_Ref />
+    <Shipped_Qty>0.0000</Shipped_Qty>
+    <Price_Per_Unit>0.0000</Price_Per_Unit>
+    <Commission_Page>0.0000</Commission_Page>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>DEL0001081</_h_InvHdrID>
+    <Invoice_Number>TI/304/18-19</Invoice_Number>
+    <Invoice_Date>2018-10-05T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>09855307486</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2018-10-05T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number>09855307486</Master_BL_Number>
+    <Container_Number />
+    <Vessel_Name>AI</Vessel_Name>
+    <Vessel_ETD>2018-10-05T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>17859.2500</Total_Invoice_Net_Value>
+    <Invoice_Value>17859.2500</Invoice_Value>
+    <Commission_Value>128586.9600</Commission_Value>
+    <Party_Name>Burleigh Point Ltd. BBG</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To>Burleigh Point Ltd. BBG</Ship_To>
+    <ShipToName>Burleigh Point Ltd. BBG</ShipToName>
+    <ShipToState />
+    <ShipToCountry>USA</ShipToCountry>
+    <Port_of_Discharge>USA</Port_of_Discharge>
+    <Color_ />
+    <Customer_PO_No />
+    <Customer_Department />
+    <Customer_Item_Ref />
+    <Shipped_Qty>0.0000</Shipped_Qty>
+    <Price_Per_Unit>0.0000</Price_Per_Unit>
+    <Commission_Page>0.0000</Commission_Page>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>DEL0001142</_h_InvHdrID>
+    <Invoice_Number>TI/305/18-19</Invoice_Number>
+    <Invoice_Date>2018-10-05T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>MAA360490</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2018-10-15T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number>MAA360490</Master_BL_Number>
+    <Container_Number />
+    <Vessel_Name>LAX</Vessel_Name>
+    <Vessel_ETD>2018-10-15T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>24030.0000</Total_Invoice_Net_Value>
+    <Invoice_Value>24030.0000</Invoice_Value>
+    <Commission_Value>173016.0000</Commission_Value>
+    <Party_Name>Burleigh Point Ltd. BBG</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To>Burleigh Point Ltd. BBG</Ship_To>
+    <ShipToName>Burleigh Point Ltd. BBG</ShipToName>
+    <ShipToState />
+    <ShipToCountry>USA</ShipToCountry>
+    <Port_of_Discharge>USA</Port_of_Discharge>
+    <Color_ />
+    <Customer_PO_No />
+    <Customer_Department />
+    <Customer_Item_Ref />
+    <Shipped_Qty>0.0000</Shipped_Qty>
+    <Price_Per_Unit>0.0000</Price_Per_Unit>
+    <Commission_Page>0.0000</Commission_Page>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>DEL0001059</_h_InvHdrID>
+    <Invoice_Number>TI/261/18-19</Invoice_Number>
+    <Invoice_Date>2018-10-06T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>MAA337934</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2018-09-24T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number>MAA337934</Master_BL_Number>
+    <Container_Number />
+    <Vessel_Name>baltha,sar</Vessel_Name>
+    <Vessel_ETD>2018-09-24T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>7085.0000</Total_Invoice_Net_Value>
+    <Invoice_Value>7085.0000</Invoice_Value>
+    <Commission_Value>51012.0000</Commission_Value>
+    <Party_Name>Burleigh Point Ltd. BBG</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To>Burleigh Point Ltd. BBG</Ship_To>
+    <ShipToName>Burleigh Point Ltd. BBG</ShipToName>
+    <ShipToState />
+    <ShipToCountry>USA</ShipToCountry>
+    <Port_of_Discharge>Mexico</Port_of_Discharge>
+    <Color_ />
+    <Customer_PO_No />
+    <Customer_Department />
+    <Customer_Item_Ref />
+    <Shipped_Qty>0.0000</Shipped_Qty>
+    <Price_Per_Unit>0.0000</Price_Per_Unit>
+    <Commission_Page>0.0000</Commission_Page>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>DEL0001115</_h_InvHdrID>
+    <Invoice_Number>TI/309/18-19</Invoice_Number>
+    <Invoice_Date>2018-10-08T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>098-55307840</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2018-10-23T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number>098-55307840</Master_BL_Number>
+    <Container_Number />
+    <Vessel_Name>LAX</Vessel_Name>
+    <Vessel_ETD>2018-10-23T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>10228.6000</Total_Invoice_Net_Value>
+    <Invoice_Value>10228.6000</Invoice_Value>
+    <Commission_Value>73645.9200</Commission_Value>
+    <Party_Name>Burleigh Point Ltd. BBG</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To>Burleigh Point Ltd. BBG</Ship_To>
+    <ShipToName>Burleigh Point Ltd. BBG</ShipToName>
+    <ShipToState />
+    <ShipToCountry>USA</ShipToCountry>
+    <Port_of_Discharge>USA</Port_of_Discharge>
+    <Color_ />
+    <Customer_PO_No />
+    <Customer_Department />
+    <Customer_Item_Ref />
+    <Shipped_Qty>0.0000</Shipped_Qty>
+    <Price_Per_Unit>0.0000</Price_Per_Unit>
+    <Commission_Page>0.0000</Commission_Page>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>DEL0001113</_h_InvHdrID>
+    <Invoice_Number>TI/314/18-19</Invoice_Number>
+    <Invoice_Date>2018-10-11T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>09855307755</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2018-10-20T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number>09855307755</Master_BL_Number>
+    <Container_Number />
+    <Vessel_Name>SFO</Vessel_Name>
+    <Vessel_ETD>2018-10-20T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>29400.0000</Total_Invoice_Net_Value>
+    <Invoice_Value>29400.0000</Invoice_Value>
+    <Commission_Value>211680.0000</Commission_Value>
+    <Party_Name>Burleigh Point Ltd. BBG</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To>Burleigh Point Ltd. BBG</Ship_To>
+    <ShipToName>Burleigh Point Ltd. BBG</ShipToName>
+    <ShipToState />
+    <ShipToCountry>USA</ShipToCountry>
+    <Port_of_Discharge>USA</Port_of_Discharge>
+    <Color_ />
+    <Customer_PO_No />
+    <Customer_Department />
+    <Customer_Item_Ref />
+    <Shipped_Qty>0.0000</Shipped_Qty>
+    <Price_Per_Unit>0.0000</Price_Per_Unit>
+    <Commission_Page>0.0000</Commission_Page>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>DEL0001114</_h_InvHdrID>
+    <Invoice_Number>TI/342/18-19</Invoice_Number>
+    <Invoice_Date>2018-10-18T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>098-55307814</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2018-10-22T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number>098-55307814</Master_BL_Number>
+    <Container_Number />
+    <Vessel_Name>SFO</Vessel_Name>
+    <Vessel_ETD>2018-10-22T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>27750.0000</Total_Invoice_Net_Value>
+    <Invoice_Value>27750.0000</Invoice_Value>
+    <Commission_Value>199800.0000</Commission_Value>
+    <Party_Name>Burleigh Point Ltd. BBG</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To>Burleigh Point Ltd. BBG</Ship_To>
+    <ShipToName>Burleigh Point Ltd. BBG</ShipToName>
+    <ShipToState />
+    <ShipToCountry>USA</ShipToCountry>
+    <Port_of_Discharge>USA</Port_of_Discharge>
+    <Color_ />
+    <Customer_PO_No />
+    <Customer_Department />
+    <Customer_Item_Ref />
+    <Shipped_Qty>0.0000</Shipped_Qty>
+    <Price_Per_Unit>0.0000</Price_Per_Unit>
+    <Commission_Page>0.0000</Commission_Page>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>DEL0001177</_h_InvHdrID>
+    <Invoice_Number>TI/294/18-19</Invoice_Number>
+    <Invoice_Date>2018-10-03T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>MAA0722514</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2018-10-21T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number>MAA0722514</Master_BL_Number>
+    <Container_Number />
+    <Vessel_Name>NYK, FURANO,</Vessel_Name>
+    <Vessel_ETD>2018-10-21T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>5850.0000</Total_Invoice_Net_Value>
+    <Invoice_Value>5850.0000</Invoice_Value>
+    <Commission_Value>42120.0000</Commission_Value>
+    <Party_Name>Burleigh Point Ltd. BBG</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To>Burleigh Point Ltd. BBG</Ship_To>
+    <ShipToName>Burleigh Point Ltd. BBG</ShipToName>
+    <ShipToState />
+    <ShipToCountry>USA</ShipToCountry>
+    <Port_of_Discharge>USA</Port_of_Discharge>
+    <Color_ />
+    <Customer_PO_No />
+    <Customer_Department />
+    <Customer_Item_Ref />
+    <Shipped_Qty>0.0000</Shipped_Qty>
+    <Price_Per_Unit>0.0000</Price_Per_Unit>
+    <Commission_Page>0.0000</Commission_Page>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>DEL0001178</_h_InvHdrID>
+    <Invoice_Number>TI/300/18-19</Invoice_Number>
+    <Invoice_Date>2018-10-04T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>MAA0722514</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2018-10-21T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number>MAA0722514</Master_BL_Number>
+    <Container_Number />
+    <Vessel_Name>NYK. FURANO,</Vessel_Name>
+    <Vessel_ETD>2018-10-21T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>65171.6500</Total_Invoice_Net_Value>
+    <Invoice_Value>65171.6500</Invoice_Value>
+    <Commission_Value>469236.2400</Commission_Value>
+    <Party_Name>Burleigh Point Ltd. BBG</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To>Burleigh Point Ltd. BBG</Ship_To>
+    <ShipToName>Burleigh Point Ltd. BBG</ShipToName>
+    <ShipToState />
+    <ShipToCountry>USA</ShipToCountry>
+    <Port_of_Discharge>USA</Port_of_Discharge>
+    <Color_ />
+    <Customer_PO_No />
+    <Customer_Department />
+    <Customer_Item_Ref />
+    <Shipped_Qty>0.0000</Shipped_Qty>
+    <Price_Per_Unit>0.0000</Price_Per_Unit>
+    <Commission_Page>0.0000</Commission_Page>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>DEL0001180</_h_InvHdrID>
+    <Invoice_Number>TI/302/18-19</Invoice_Number>
+    <Invoice_Date>2018-10-05T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>MAA0722514</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2018-10-21T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number>MAA0722514</Master_BL_Number>
+    <Container_Number />
+    <Vessel_Name>NYK FURANO.</Vessel_Name>
+    <Vessel_ETD>2018-10-21T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>61381.5000</Total_Invoice_Net_Value>
+    <Invoice_Value>61381.5000</Invoice_Value>
+    <Commission_Value>441946.8000</Commission_Value>
+    <Party_Name>Burleigh Point Ltd. BBG</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To>Burleigh Point Ltd. BBG</Ship_To>
+    <ShipToName>Burleigh Point Ltd. BBG</ShipToName>
+    <ShipToState />
+    <ShipToCountry>USA</ShipToCountry>
+    <Port_of_Discharge>USA</Port_of_Discharge>
+    <Color_ />
+    <Customer_PO_No />
+    <Customer_Department />
+    <Customer_Item_Ref />
+    <Shipped_Qty>0.0000</Shipped_Qty>
+    <Price_Per_Unit>0.0000</Price_Per_Unit>
+    <Commission_Page>0.0000</Commission_Page>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>DEL0001184</_h_InvHdrID>
+    <Invoice_Number>TI/303/18-19</Invoice_Number>
+    <Invoice_Date>2018-10-05T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>MAA0722514</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2018-10-21T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number>MAA0722514</Master_BL_Number>
+    <Container_Number />
+    <Vessel_Name>NYK, FURANO</Vessel_Name>
+    <Vessel_ETD>2018-10-21T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>7308.0000</Total_Invoice_Net_Value>
+    <Invoice_Value>7308.0000</Invoice_Value>
+    <Commission_Value>52617.6000</Commission_Value>
+    <Party_Name>Burleigh Point Ltd. BBG</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To>Burleigh Point Ltd. BBG</Ship_To>
+    <ShipToName>Burleigh Point Ltd. BBG</ShipToName>
+    <ShipToState />
+    <ShipToCountry>USA</ShipToCountry>
+    <Port_of_Discharge>USA</Port_of_Discharge>
+    <Color_ />
+    <Customer_PO_No />
+    <Customer_Department />
+    <Customer_Item_Ref />
+    <Shipped_Qty>0.0000</Shipped_Qty>
+    <Price_Per_Unit>0.0000</Price_Per_Unit>
+    <Commission_Page>0.0000</Commission_Page>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>DEL0001179</_h_InvHdrID>
+    <Invoice_Number>TI/301/18-19</Invoice_Number>
+    <Invoice_Date>2018-10-21T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>MAA0722514</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2018-10-21T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number>MAA0722514</Master_BL_Number>
+    <Container_Number />
+    <Vessel_Name>NYK</Vessel_Name>
+    <Vessel_ETD>2018-10-21T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>62736.5000</Total_Invoice_Net_Value>
+    <Invoice_Value>62736.5000</Invoice_Value>
+    <Commission_Value>451702.8000</Commission_Value>
+    <Party_Name>Burleigh Point Ltd. BBG</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To>Burleigh Point Ltd. BBG</Ship_To>
+    <ShipToName>Burleigh Point Ltd. BBG</ShipToName>
+    <ShipToState />
+    <ShipToCountry>USA</ShipToCountry>
+    <Port_of_Discharge>USA</Port_of_Discharge>
+    <Color_ />
+    <Customer_PO_No />
+    <Customer_Department />
+    <Customer_Item_Ref />
+    <Shipped_Qty>0.0000</Shipped_Qty>
+    <Price_Per_Unit>0.0000</Price_Per_Unit>
+    <Commission_Page>0.0000</Commission_Page>
+  </Table1>
+  <Table2>
+    <_h_InvHdrID>DEL0001030</_h_InvHdrID>
+    <Invoice_Number>TI/258/18-19</Invoice_Number>
+    <DNAmount>246060.0000</DNAmount>
+    <Customer_PO_No>BT5251</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>J317TBWI</Customer_Item_Ref>
+    <Customer_Item_Descr>WILD LENGTHS</Customer_Item_Descr>
+    <Shipped_Qty>800.0000</Shipped_Qty>
+    <Price_Per_Unit>11.9000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>9520</Invoice_Value>
+    <Total_Invoice_Net_Value>9520</Total_Invoice_Net_Value>
+    <Commission_Value>68544.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001030</_h_InvHdrID>
+    <Invoice_Number>TI/258/18-19</Invoice_Number>
+    <DNAmount>246060.0000</DNAmount>
+    <Customer_PO_No>BT5252</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK WHITE</Color_>
+    <Customer_Item_Ref>J307QBDE</Customer_Item_Ref>
+    <Customer_Item_Descr>DESERT ADVANTURE</Customer_Item_Descr>
+    <Shipped_Qty>1140.0000</Shipped_Qty>
+    <Price_Per_Unit>8.0000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>9120</Invoice_Value>
+    <Total_Invoice_Net_Value>9120</Total_Invoice_Net_Value>
+    <Commission_Value>65664.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001030</_h_InvHdrID>
+    <Invoice_Number>TI/258/18-19</Invoice_Number>
+    <DNAmount>246060.0000</DNAmount>
+    <Customer_PO_No>BT522N</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK WHITE</Color_>
+    <Customer_Item_Ref>J307QBDE</Customer_Item_Ref>
+    <Customer_Item_Descr>DESERT ADVANTURE</Customer_Item_Descr>
+    <Shipped_Qty>210.0000</Shipped_Qty>
+    <Price_Per_Unit>8.5000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>1785</Invoice_Value>
+    <Total_Invoice_Net_Value>1785</Total_Invoice_Net_Value>
+    <Commission_Value>12852.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001030</_h_InvHdrID>
+    <Invoice_Number>TI/258/18-19</Invoice_Number>
+    <DNAmount>246060.0000</DNAmount>
+    <Customer_PO_No>BT5213</Customer_PO_No>
+    <Customer_Department />
+    <Color_>SAGE</Color_>
+    <Customer_Item_Ref>JN02TBJU</Customer_Item_Ref>
+    <Customer_Item_Descr>JUMP TIDE
+</Customer_Item_Descr>
+    <Shipped_Qty>1000.0000</Shipped_Qty>
+    <Price_Per_Unit>7.7500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>7750</Invoice_Value>
+    <Total_Invoice_Net_Value>7750</Total_Invoice_Net_Value>
+    <Commission_Value>55800.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001030</_h_InvHdrID>
+    <Invoice_Number>TI/258/18-19</Invoice_Number>
+    <DNAmount>246060.0000</DNAmount>
+    <Customer_PO_No>BT5221</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>J503TBLI</Customer_Item_Ref>
+    <Customer_Item_Descr>LIGHT IT UP</Customer_Item_Descr>
+    <Shipped_Qty>1000.0000</Shipped_Qty>
+    <Price_Per_Unit>6.0000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>6000</Invoice_Value>
+    <Total_Invoice_Net_Value>6000</Total_Invoice_Net_Value>
+    <Commission_Value>43200.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001059</_h_InvHdrID>
+    <Invoice_Number>TI/261/18-19</Invoice_Number>
+    <DNAmount>51012.0000</DNAmount>
+    <Customer_PO_No>XBT525</Customer_PO_No>
+    <Customer_Department />
+    <Color_>WHITE CAP</Color_>
+    <Customer_Item_Ref>JN03TBLI</Customer_Item_Ref>
+    <Customer_Item_Descr>LIGHT THE NIGHT</Customer_Item_Descr>
+    <Shipped_Qty>100.0000</Shipped_Qty>
+    <Price_Per_Unit>10.5000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>1050</Invoice_Value>
+    <Total_Invoice_Net_Value>1050</Total_Invoice_Net_Value>
+    <Commission_Value>7560.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001059</_h_InvHdrID>
+    <Invoice_Number>TI/261/18-19</Invoice_Number>
+    <DNAmount>51012.0000</DNAmount>
+    <Customer_PO_No>XBT520</Customer_PO_No>
+    <Customer_Department />
+    <Color_>DEJA BLUE</Color_>
+    <Customer_Item_Ref>JN03TBLI</Customer_Item_Ref>
+    <Customer_Item_Descr>LIGHT THE NIGHT</Customer_Item_Descr>
+    <Shipped_Qty>100.0000</Shipped_Qty>
+    <Price_Per_Unit>10.5000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>1050</Invoice_Value>
+    <Total_Invoice_Net_Value>1050</Total_Invoice_Net_Value>
+    <Commission_Value>7560.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001059</_h_InvHdrID>
+    <Invoice_Number>TI/261/18-19</Invoice_Number>
+    <DNAmount>51012.0000</DNAmount>
+    <Customer_PO_No>XBS550</Customer_PO_No>
+    <Customer_Department />
+    <Color_>TUMERIC</Color_>
+    <Customer_Item_Ref>JD55SBSU</Customer_Item_Ref>
+    <Customer_Item_Descr>SUNTRIP SLIP MIDI DRESS</Customer_Item_Descr>
+    <Shipped_Qty>100.0000</Shipped_Qty>
+    <Price_Per_Unit>8.5000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>850</Invoice_Value>
+    <Total_Invoice_Net_Value>850</Total_Invoice_Net_Value>
+    <Commission_Value>6120.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001059</_h_InvHdrID>
+    <Invoice_Number>TI/261/18-19</Invoice_Number>
+    <DNAmount>51012.0000</DNAmount>
+    <Customer_PO_No>XBS551</Customer_PO_No>
+    <Customer_Department />
+    <Color_>TUMERIC</Color_>
+    <Customer_Item_Ref>JN20SBVI</Customer_Item_Ref>
+    <Customer_Item_Descr>VIDA SUNTRIP PLAYSUIT</Customer_Item_Descr>
+    <Shipped_Qty>100.0000</Shipped_Qty>
+    <Price_Per_Unit>8.0000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>800</Invoice_Value>
+    <Total_Invoice_Net_Value>800</Total_Invoice_Net_Value>
+    <Commission_Value>5760.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001059</_h_InvHdrID>
+    <Invoice_Number>TI/261/18-19</Invoice_Number>
+    <DNAmount>51012.0000</DNAmount>
+    <Customer_PO_No>XBT524</Customer_PO_No>
+    <Customer_Department />
+    <Color_>GOLDEN HOUR</Color_>
+    <Customer_Item_Ref>J921TBSU</Customer_Item_Ref>
+    <Customer_Item_Descr>SUN DREAMER</Customer_Item_Descr>
+    <Shipped_Qty>100.0000</Shipped_Qty>
+    <Price_Per_Unit>5.9500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>595</Invoice_Value>
+    <Total_Invoice_Net_Value>595</Total_Invoice_Net_Value>
+    <Commission_Value>4284.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001059</_h_InvHdrID>
+    <Invoice_Number>TI/261/18-19</Invoice_Number>
+    <DNAmount>51012.0000</DNAmount>
+    <Customer_PO_No>XBT540</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>J317TBWI</Customer_Item_Ref>
+    <Customer_Item_Descr>WILD LENGTHS</Customer_Item_Descr>
+    <Shipped_Qty>100.0000</Shipped_Qty>
+    <Price_Per_Unit>11.9000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>1190</Invoice_Value>
+    <Total_Invoice_Net_Value>1190</Total_Invoice_Net_Value>
+    <Commission_Value>8568.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001059</_h_InvHdrID>
+    <Invoice_Number>TI/261/18-19</Invoice_Number>
+    <DNAmount>51012.0000</DNAmount>
+    <Customer_PO_No>XBT541</Customer_PO_No>
+    <Customer_Department />
+    <Color_>RED CLAY </Color_>
+    <Customer_Item_Ref>J204TBWI</Customer_Item_Ref>
+    <Customer_Item_Descr>WILD PURSUIT</Customer_Item_Descr>
+    <Shipped_Qty>100.0000</Shipped_Qty>
+    <Price_Per_Unit>7.7500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>775</Invoice_Value>
+    <Total_Invoice_Net_Value>775</Total_Invoice_Net_Value>
+    <Commission_Value>5580.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001059</_h_InvHdrID>
+    <Invoice_Number>TI/261/18-19</Invoice_Number>
+    <DNAmount>51012.0000</DNAmount>
+    <Customer_PO_No>XBT536</Customer_PO_No>
+    <Customer_Department />
+    <Color_>SAGE</Color_>
+    <Customer_Item_Ref>JN02TBJU</Customer_Item_Ref>
+    <Customer_Item_Descr>JUMP TIDE
+</Customer_Item_Descr>
+    <Shipped_Qty>100.0000</Shipped_Qty>
+    <Price_Per_Unit>7.7500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>775</Invoice_Value>
+    <Total_Invoice_Net_Value>775</Total_Invoice_Net_Value>
+    <Commission_Value>5580.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001056</_h_InvHdrID>
+    <Invoice_Number>TI/264/18-19</Invoice_Number>
+    <DNAmount>213696.0000</DNAmount>
+    <Customer_PO_No>BT5240</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>JD36TBSP</Customer_Item_Ref>
+    <Customer_Item_Descr>SPRING FORWARD</Customer_Item_Descr>
+    <Shipped_Qty>400.0000</Shipped_Qty>
+    <Price_Per_Unit>8.1500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>3260</Invoice_Value>
+    <Total_Invoice_Net_Value>3260</Total_Invoice_Net_Value>
+    <Commission_Value>23472.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001056</_h_InvHdrID>
+    <Invoice_Number>TI/264/18-19</Invoice_Number>
+    <DNAmount>213696.0000</DNAmount>
+    <Customer_PO_No>BT5050</Customer_PO_No>
+    <Customer_Department />
+    <Color_>WHITE CAP</Color_>
+    <Customer_Item_Ref>JN03TBLI</Customer_Item_Ref>
+    <Customer_Item_Descr>LIGHT THE NIGHT</Customer_Item_Descr>
+    <Shipped_Qty>700.0000</Shipped_Qty>
+    <Price_Per_Unit>10.5000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>7350</Invoice_Value>
+    <Total_Invoice_Net_Value>7350</Total_Invoice_Net_Value>
+    <Commission_Value>52920.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001056</_h_InvHdrID>
+    <Invoice_Number>TI/264/18-19</Invoice_Number>
+    <DNAmount>213696.0000</DNAmount>
+    <Customer_PO_No>BT5243</Customer_PO_No>
+    <Customer_Department />
+    <Color_>HAVANA RED </Color_>
+    <Customer_Item_Ref>JD04TBLI</Customer_Item_Ref>
+    <Customer_Item_Descr>LITTLE FLIRT</Customer_Item_Descr>
+    <Shipped_Qty>1100.0000</Shipped_Qty>
+    <Price_Per_Unit>10.1000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>11110</Invoice_Value>
+    <Total_Invoice_Net_Value>11110</Total_Invoice_Net_Value>
+    <Commission_Value>79992.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001056</_h_InvHdrID>
+    <Invoice_Number>TI/264/18-19</Invoice_Number>
+    <DNAmount>213696.0000</DNAmount>
+    <Customer_PO_No>BT5049</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>JN01TBPL</Customer_Item_Ref>
+    <Customer_Item_Descr>PLAY ALL DAY
+</Customer_Item_Descr>
+    <Shipped_Qty>800.0000</Shipped_Qty>
+    <Price_Per_Unit>9.9500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>7959.9999999999991</Invoice_Value>
+    <Total_Invoice_Net_Value>7959.9999999999991</Total_Invoice_Net_Value>
+    <Commission_Value>57312.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001070</_h_InvHdrID>
+    <Invoice_Number>TI/267/18-19</Invoice_Number>
+    <DNAmount>110160.0000</DNAmount>
+    <Customer_PO_No>BT503B</Customer_PO_No>
+    <Customer_Department />
+    <Color_>GOLDEN HOUR</Color_>
+    <Customer_Item_Ref>J301QBWA</Customer_Item_Ref>
+    <Customer_Item_Descr>WANDERING SOUL</Customer_Item_Descr>
+    <Shipped_Qty>2000.0000</Shipped_Qty>
+    <Price_Per_Unit>7.4500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>14900</Invoice_Value>
+    <Total_Invoice_Net_Value>14900</Total_Invoice_Net_Value>
+    <Commission_Value>107280.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001070</_h_InvHdrID>
+    <Invoice_Number>TI/267/18-19</Invoice_Number>
+    <DNAmount>110160.0000</DNAmount>
+    <Customer_PO_No>BT8184</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK WHITE</Color_>
+    <Customer_Item_Ref>J307QBDE</Customer_Item_Ref>
+    <Customer_Item_Descr>DESERT ADVANTURE</Customer_Item_Descr>
+    <Shipped_Qty>50.0000</Shipped_Qty>
+    <Price_Per_Unit>8.0000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>400</Invoice_Value>
+    <Total_Invoice_Net_Value>400</Total_Invoice_Net_Value>
+    <Commission_Value>2880.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001058</_h_InvHdrID>
+    <Invoice_Number>TI/286/18-19</Invoice_Number>
+    <DNAmount>171360.0000</DNAmount>
+    <Customer_PO_No>BT504B</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>J317TBWI</Customer_Item_Ref>
+    <Customer_Item_Descr>WILD LENGTHS</Customer_Item_Descr>
+    <Shipped_Qty>2000.0000</Shipped_Qty>
+    <Price_Per_Unit>11.9000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>23800</Invoice_Value>
+    <Total_Invoice_Net_Value>23800</Total_Invoice_Net_Value>
+    <Commission_Value>171360.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001160</_h_InvHdrID>
+    <Invoice_Number>TI/287/18-19</Invoice_Number>
+    <DNAmount>264395.5200</DNAmount>
+    <Customer_PO_No>BT5217</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>J302TBSO</Customer_Item_Ref>
+    <Customer_Item_Descr>SO PRO</Customer_Item_Descr>
+    <Shipped_Qty>182.0000</Shipped_Qty>
+    <Price_Per_Unit>8.1000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>1474.2</Invoice_Value>
+    <Total_Invoice_Net_Value>1474.2</Total_Invoice_Net_Value>
+    <Commission_Value>10614.2400</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001160</_h_InvHdrID>
+    <Invoice_Number>TI/287/18-19</Invoice_Number>
+    <DNAmount>264395.5200</DNAmount>
+    <Customer_PO_No>BT5219</Customer_PO_No>
+    <Customer_Department />
+    <Color_>WHITE CAP</Color_>
+    <Customer_Item_Ref>JK02TBSK</Customer_Item_Ref>
+    <Customer_Item_Descr>SKIP IT</Customer_Item_Descr>
+    <Shipped_Qty>586.0000</Shipped_Qty>
+    <Price_Per_Unit>7.2500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>4248.5</Invoice_Value>
+    <Total_Invoice_Net_Value>4248.5</Total_Invoice_Net_Value>
+    <Commission_Value>30589.2000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001160</_h_InvHdrID>
+    <Invoice_Number>TI/287/18-19</Invoice_Number>
+    <DNAmount>264395.5200</DNAmount>
+    <Customer_PO_No>BT5249</Customer_PO_No>
+    <Customer_Department />
+    <Color_>GOLDEN HOUR</Color_>
+    <Customer_Item_Ref>J921TBSU</Customer_Item_Ref>
+    <Customer_Item_Descr>SUN DREAMER</Customer_Item_Descr>
+    <Shipped_Qty>800.0000</Shipped_Qty>
+    <Price_Per_Unit>5.9500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>4760</Invoice_Value>
+    <Total_Invoice_Net_Value>4760</Total_Invoice_Net_Value>
+    <Commission_Value>34272.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001160</_h_InvHdrID>
+    <Invoice_Number>TI/287/18-19</Invoice_Number>
+    <DNAmount>264395.5200</DNAmount>
+    <Customer_PO_No>BT518N</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>JN01TBPL</Customer_Item_Ref>
+    <Customer_Item_Descr>PLAY ALL DAY
+</Customer_Item_Descr>
+    <Shipped_Qty>240.0000</Shipped_Qty>
+    <Price_Per_Unit>10.4500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>2508</Invoice_Value>
+    <Total_Invoice_Net_Value>2508</Total_Invoice_Net_Value>
+    <Commission_Value>18057.6000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001160</_h_InvHdrID>
+    <Invoice_Number>TI/287/18-19</Invoice_Number>
+    <DNAmount>264395.5200</DNAmount>
+    <Customer_PO_No>BT5212</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>JN01TBPL</Customer_Item_Ref>
+    <Customer_Item_Descr>PLAY ALL DAY
+</Customer_Item_Descr>
+    <Shipped_Qty>782.0000</Shipped_Qty>
+    <Price_Per_Unit>9.9500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>7780.9</Invoice_Value>
+    <Total_Invoice_Net_Value>7780.9</Total_Invoice_Net_Value>
+    <Commission_Value>56022.4800</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001160</_h_InvHdrID>
+    <Invoice_Number>TI/287/18-19</Invoice_Number>
+    <DNAmount>264395.5200</DNAmount>
+    <Customer_PO_No>BT528T</Customer_PO_No>
+    <Customer_Department />
+    <Color_>ISLAND GREEN</Color_>
+    <Customer_Item_Ref>JD05TBST</Customer_Item_Ref>
+    <Customer_Item_Descr>SWEET PIE</Customer_Item_Descr>
+    <Shipped_Qty>2134.0000</Shipped_Qty>
+    <Price_Per_Unit>7.2500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>15471.5</Invoice_Value>
+    <Total_Invoice_Net_Value>15471.5</Total_Invoice_Net_Value>
+    <Commission_Value>111394.8000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001160</_h_InvHdrID>
+    <Invoice_Number>TI/287/18-19</Invoice_Number>
+    <DNAmount>264395.5200</DNAmount>
+    <Customer_PO_No>BT536T</Customer_PO_No>
+    <Customer_Department />
+    <Color_>ISLAND GREEN</Color_>
+    <Customer_Item_Ref>JD05TBST</Customer_Item_Ref>
+    <Customer_Item_Descr>SWEET PIE</Customer_Item_Descr>
+    <Shipped_Qty>66.0000</Shipped_Qty>
+    <Price_Per_Unit>7.2500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>478.5</Invoice_Value>
+    <Total_Invoice_Net_Value>478.5</Total_Invoice_Net_Value>
+    <Commission_Value>3445.2000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001163</_h_InvHdrID>
+    <Invoice_Number>TI/288/18-19</Invoice_Number>
+    <DNAmount>365131.4400</DNAmount>
+    <Customer_PO_No>BT8035</Customer_PO_No>
+    <Customer_Department />
+    <Color_>RED CLAY </Color_>
+    <Customer_Item_Ref>J204TBWI</Customer_Item_Ref>
+    <Customer_Item_Descr>WILD PURSUIT</Customer_Item_Descr>
+    <Shipped_Qty>1427.0000</Shipped_Qty>
+    <Price_Per_Unit>7.7500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>11059.25</Invoice_Value>
+    <Total_Invoice_Net_Value>11059.25</Total_Invoice_Net_Value>
+    <Commission_Value>79626.6000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001163</_h_InvHdrID>
+    <Invoice_Number>TI/288/18-19</Invoice_Number>
+    <DNAmount>365131.4400</DNAmount>
+    <Customer_PO_No>BT8035</Customer_PO_No>
+    <Customer_Department />
+    <Color_>SAGE</Color_>
+    <Customer_Item_Ref>J204TBWI</Customer_Item_Ref>
+    <Customer_Item_Descr>WILD PURSUIT</Customer_Item_Descr>
+    <Shipped_Qty>1200.0000</Shipped_Qty>
+    <Price_Per_Unit>7.7500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>9300</Invoice_Value>
+    <Total_Invoice_Net_Value>9300</Total_Invoice_Net_Value>
+    <Commission_Value>66960.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001163</_h_InvHdrID>
+    <Invoice_Number>TI/288/18-19</Invoice_Number>
+    <DNAmount>365131.4400</DNAmount>
+    <Customer_PO_No>BT87BV</Customer_PO_No>
+    <Customer_Department />
+    <Color_>SAGE</Color_>
+    <Customer_Item_Ref>J204TBWI</Customer_Item_Ref>
+    <Customer_Item_Descr>WILD PURSUIT</Customer_Item_Descr>
+    <Shipped_Qty>450.0000</Shipped_Qty>
+    <Price_Per_Unit>7.7500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>3487.5</Invoice_Value>
+    <Total_Invoice_Net_Value>3487.5</Total_Invoice_Net_Value>
+    <Commission_Value>25110.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001163</_h_InvHdrID>
+    <Invoice_Number>TI/288/18-19</Invoice_Number>
+    <DNAmount>365131.4400</DNAmount>
+    <Customer_PO_No>BT86BV</Customer_PO_No>
+    <Customer_Department />
+    <Color_>SAGE</Color_>
+    <Customer_Item_Ref>J204TBWI</Customer_Item_Ref>
+    <Customer_Item_Descr>WILD PURSUIT</Customer_Item_Descr>
+    <Shipped_Qty>400.0000</Shipped_Qty>
+    <Price_Per_Unit>7.7500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>3100</Invoice_Value>
+    <Total_Invoice_Net_Value>3100</Total_Invoice_Net_Value>
+    <Commission_Value>22320.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001163</_h_InvHdrID>
+    <Invoice_Number>TI/288/18-19</Invoice_Number>
+    <DNAmount>365131.4400</DNAmount>
+    <Customer_PO_No>BT803B</Customer_PO_No>
+    <Customer_Department />
+    <Color_>RED CLAY </Color_>
+    <Customer_Item_Ref>J204TBWI</Customer_Item_Ref>
+    <Customer_Item_Descr>WILD PURSUIT</Customer_Item_Descr>
+    <Shipped_Qty>900.0000</Shipped_Qty>
+    <Price_Per_Unit>7.7500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>6975</Invoice_Value>
+    <Total_Invoice_Net_Value>6975</Total_Invoice_Net_Value>
+    <Commission_Value>50220.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001163</_h_InvHdrID>
+    <Invoice_Number>TI/288/18-19</Invoice_Number>
+    <DNAmount>365131.4400</DNAmount>
+    <Customer_PO_No>BT8023</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK WHITE</Color_>
+    <Customer_Item_Ref>J317TBWI</Customer_Item_Ref>
+    <Customer_Item_Descr>WILD LENGTHS</Customer_Item_Descr>
+    <Shipped_Qty>600.0000</Shipped_Qty>
+    <Price_Per_Unit>11.9000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>7140</Invoice_Value>
+    <Total_Invoice_Net_Value>7140</Total_Invoice_Net_Value>
+    <Commission_Value>51408.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001163</_h_InvHdrID>
+    <Invoice_Number>TI/288/18-19</Invoice_Number>
+    <DNAmount>365131.4400</DNAmount>
+    <Customer_PO_No>BT8023</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>J317TBWI</Customer_Item_Ref>
+    <Customer_Item_Descr>WILD LENGTHS</Customer_Item_Descr>
+    <Shipped_Qty>811.0000</Shipped_Qty>
+    <Price_Per_Unit>11.9000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>9650.9</Invoice_Value>
+    <Total_Invoice_Net_Value>9650.9</Total_Invoice_Net_Value>
+    <Commission_Value>69486.4800</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001162</_h_InvHdrID>
+    <Invoice_Number>TI/289/18-19</Invoice_Number>
+    <DNAmount>155520.0000</DNAmount>
+    <Customer_PO_No>BT804B</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK WHITE</Color_>
+    <Customer_Item_Ref>J307QBDE</Customer_Item_Ref>
+    <Customer_Item_Descr>DESERT ADVANTURE</Customer_Item_Descr>
+    <Shipped_Qty>2000.0000</Shipped_Qty>
+    <Price_Per_Unit>8.0000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>16000</Invoice_Value>
+    <Total_Invoice_Net_Value>16000</Total_Invoice_Net_Value>
+    <Commission_Value>115200.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001162</_h_InvHdrID>
+    <Invoice_Number>TI/289/18-19</Invoice_Number>
+    <DNAmount>155520.0000</DNAmount>
+    <Customer_PO_No>BT8033</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK WHITE</Color_>
+    <Customer_Item_Ref>J307QBDE</Customer_Item_Ref>
+    <Customer_Item_Descr>DESERT ADVANTURE</Customer_Item_Descr>
+    <Shipped_Qty>700.0000</Shipped_Qty>
+    <Price_Per_Unit>8.0000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>5600</Invoice_Value>
+    <Total_Invoice_Net_Value>5600</Total_Invoice_Net_Value>
+    <Commission_Value>40320.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001161</_h_InvHdrID>
+    <Invoice_Number>TI/290/18-19</Invoice_Number>
+    <DNAmount>270059.7600</DNAmount>
+    <Customer_PO_No>BT5211</Customer_PO_No>
+    <Customer_Department />
+    <Color_>WHITE CAP</Color_>
+    <Customer_Item_Ref>JD16TBBE</Customer_Item_Ref>
+    <Customer_Item_Descr>BEST DRESSED</Customer_Item_Descr>
+    <Shipped_Qty>673.0000</Shipped_Qty>
+    <Price_Per_Unit>8.6500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>5821.45</Invoice_Value>
+    <Total_Invoice_Net_Value>5821.45</Total_Invoice_Net_Value>
+    <Commission_Value>41914.4400</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001161</_h_InvHdrID>
+    <Invoice_Number>TI/290/18-19</Invoice_Number>
+    <DNAmount>270059.7600</DNAmount>
+    <Customer_PO_No>BT8022</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>J301QBWA</Customer_Item_Ref>
+    <Customer_Item_Descr>WANDERING SOUL</Customer_Item_Descr>
+    <Shipped_Qty>1432.0000</Shipped_Qty>
+    <Price_Per_Unit>7.4500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>10668.4</Invoice_Value>
+    <Total_Invoice_Net_Value>10668.4</Total_Invoice_Net_Value>
+    <Commission_Value>76812.4800</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001161</_h_InvHdrID>
+    <Invoice_Number>TI/290/18-19</Invoice_Number>
+    <DNAmount>270059.7600</DNAmount>
+    <Customer_PO_No>BT8022</Customer_PO_No>
+    <Customer_Department />
+    <Color_>GOLDEN HOUR</Color_>
+    <Customer_Item_Ref>J301QBWA</Customer_Item_Ref>
+    <Customer_Item_Descr>WANDERING SOUL</Customer_Item_Descr>
+    <Shipped_Qty>1722.0000</Shipped_Qty>
+    <Price_Per_Unit>7.4500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>12828.9</Invoice_Value>
+    <Total_Invoice_Net_Value>12828.9</Total_Invoice_Net_Value>
+    <Commission_Value>92368.0800</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001161</_h_InvHdrID>
+    <Invoice_Number>TI/290/18-19</Invoice_Number>
+    <DNAmount>270059.7600</DNAmount>
+    <Customer_PO_No>BT8018</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>J201TBBO</Customer_Item_Ref>
+    <Customer_Item_Descr>BORN TO RIDE</Customer_Item_Descr>
+    <Shipped_Qty>800.0000</Shipped_Qty>
+    <Price_Per_Unit>5.5000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>4400</Invoice_Value>
+    <Total_Invoice_Net_Value>4400</Total_Invoice_Net_Value>
+    <Commission_Value>31680.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001161</_h_InvHdrID>
+    <Invoice_Number>TI/290/18-19</Invoice_Number>
+    <DNAmount>270059.7600</DNAmount>
+    <Customer_PO_No>BT8018</Customer_PO_No>
+    <Customer_Department />
+    <Color_>HAVANA RED </Color_>
+    <Customer_Item_Ref>J201TBBO</Customer_Item_Ref>
+    <Customer_Item_Descr>BORN TO RIDE</Customer_Item_Descr>
+    <Shipped_Qty>689.0000</Shipped_Qty>
+    <Price_Per_Unit>5.5000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>3789.5</Invoice_Value>
+    <Total_Invoice_Net_Value>3789.5</Total_Invoice_Net_Value>
+    <Commission_Value>27284.4000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001028</_h_InvHdrID>
+    <Invoice_Number>TI/291/18-19</Invoice_Number>
+    <DNAmount>152651.5200</DNAmount>
+    <Customer_PO_No>BT534A</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>J302TBSO</Customer_Item_Ref>
+    <Customer_Item_Descr>SO PRO</Customer_Item_Descr>
+    <Shipped_Qty>598.0000</Shipped_Qty>
+    <Price_Per_Unit>8.1000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>4843.8</Invoice_Value>
+    <Total_Invoice_Net_Value>4843.8</Total_Invoice_Net_Value>
+    <Commission_Value>34875.3600</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001028</_h_InvHdrID>
+    <Invoice_Number>TI/291/18-19</Invoice_Number>
+    <DNAmount>152651.5200</DNAmount>
+    <Customer_PO_No>BT537A</Customer_PO_No>
+    <Customer_Department />
+    <Color_>WHITE CAP</Color_>
+    <Customer_Item_Ref>JK02TBSK</Customer_Item_Ref>
+    <Customer_Item_Descr>SKIP IT</Customer_Item_Descr>
+    <Shipped_Qty>214.0000</Shipped_Qty>
+    <Price_Per_Unit>7.2500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>1551.5</Invoice_Value>
+    <Total_Invoice_Net_Value>1551.5</Total_Invoice_Net_Value>
+    <Commission_Value>11170.8000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001028</_h_InvHdrID>
+    <Invoice_Number>TI/291/18-19</Invoice_Number>
+    <DNAmount>152651.5200</DNAmount>
+    <Customer_PO_No>BT521A</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>JN01TBPL</Customer_Item_Ref>
+    <Customer_Item_Descr>PLAY ALL DAY
+</Customer_Item_Descr>
+    <Shipped_Qty>320.0000</Shipped_Qty>
+    <Price_Per_Unit>9.9500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>3184</Invoice_Value>
+    <Total_Invoice_Net_Value>3184</Total_Invoice_Net_Value>
+    <Commission_Value>22924.8000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001028</_h_InvHdrID>
+    <Invoice_Number>TI/291/18-19</Invoice_Number>
+    <DNAmount>152651.5200</DNAmount>
+    <Customer_PO_No>BT519N</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>J302TBSO</Customer_Item_Ref>
+    <Customer_Item_Descr>SO PRO</Customer_Item_Descr>
+    <Shipped_Qty>120.0000</Shipped_Qty>
+    <Price_Per_Unit>8.6000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>1032</Invoice_Value>
+    <Total_Invoice_Net_Value>1032</Total_Invoice_Net_Value>
+    <Commission_Value>7430.4000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001028</_h_InvHdrID>
+    <Invoice_Number>TI/291/18-19</Invoice_Number>
+    <DNAmount>152651.5200</DNAmount>
+    <Customer_PO_No>BT530A</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>JN01TBPL</Customer_Item_Ref>
+    <Customer_Item_Descr>PLAY ALL DAY
+</Customer_Item_Descr>
+    <Shipped_Qty>58.0000</Shipped_Qty>
+    <Price_Per_Unit>9.9500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>577.09999999999991</Invoice_Value>
+    <Total_Invoice_Net_Value>577.09999999999991</Total_Invoice_Net_Value>
+    <Commission_Value>4155.1200</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001028</_h_InvHdrID>
+    <Invoice_Number>TI/291/18-19</Invoice_Number>
+    <DNAmount>152651.5200</DNAmount>
+    <Customer_PO_No>BT535A</Customer_PO_No>
+    <Customer_Department />
+    <Color_>WHITE CAP</Color_>
+    <Customer_Item_Ref>JD16TBBE</Customer_Item_Ref>
+    <Customer_Item_Descr>BEST DRESSED</Customer_Item_Descr>
+    <Shipped_Qty>827.0000</Shipped_Qty>
+    <Price_Per_Unit>8.6500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>7153.55</Invoice_Value>
+    <Total_Invoice_Net_Value>7153.55</Total_Invoice_Net_Value>
+    <Commission_Value>51505.5600</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001028</_h_InvHdrID>
+    <Invoice_Number>TI/291/18-19</Invoice_Number>
+    <DNAmount>152651.5200</DNAmount>
+    <Customer_PO_No>BT807A</Customer_PO_No>
+    <Customer_Department />
+    <Color_>HAVANA RED </Color_>
+    <Customer_Item_Ref>J201TBBO</Customer_Item_Ref>
+    <Customer_Item_Descr>BORN TO RIDE</Customer_Item_Descr>
+    <Shipped_Qty>111.0000</Shipped_Qty>
+    <Price_Per_Unit>5.5000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>610.5</Invoice_Value>
+    <Total_Invoice_Net_Value>610.5</Total_Invoice_Net_Value>
+    <Commission_Value>4395.6000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001028</_h_InvHdrID>
+    <Invoice_Number>TI/291/18-19</Invoice_Number>
+    <DNAmount>152651.5200</DNAmount>
+    <Customer_PO_No>BT805A</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>J317TBWI</Customer_Item_Ref>
+    <Customer_Item_Descr>WILD LENGTHS</Customer_Item_Descr>
+    <Shipped_Qty>189.0000</Shipped_Qty>
+    <Price_Per_Unit>11.9000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>2249.1</Invoice_Value>
+    <Total_Invoice_Net_Value>2249.1</Total_Invoice_Net_Value>
+    <Commission_Value>16193.5200</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0000987</_h_InvHdrID>
+    <Invoice_Number>TI/292/18-19</Invoice_Number>
+    <DNAmount>43200.0000</DNAmount>
+    <Customer_PO_No>BT5239</Customer_PO_No>
+    <Customer_Department />
+    <Color_>HAVANA RED </Color_>
+    <Customer_Item_Ref>JD05TBAI</Customer_Item_Ref>
+    <Customer_Item_Descr>AIR DANCER</Customer_Item_Descr>
+    <Shipped_Qty>800.0000</Shipped_Qty>
+    <Price_Per_Unit>7.5000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>6000</Invoice_Value>
+    <Total_Invoice_Net_Value>6000</Total_Invoice_Net_Value>
+    <Commission_Value>43200.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001177</_h_InvHdrID>
+    <Invoice_Number>TI/294/18-19</Invoice_Number>
+    <DNAmount>42120.0000</DNAmount>
+    <Customer_PO_No>BT5222</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>J504TBSU</Customer_Item_Ref>
+    <Customer_Item_Descr>SUMMER FLING</Customer_Item_Descr>
+    <Shipped_Qty>975.0000</Shipped_Qty>
+    <Price_Per_Unit>6.0000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>5850</Invoice_Value>
+    <Total_Invoice_Net_Value>5850</Total_Invoice_Net_Value>
+    <Commission_Value>42120.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001082</_h_InvHdrID>
+    <Invoice_Number>TI/295/18-19</Invoice_Number>
+    <DNAmount>82015.2000</DNAmount>
+    <Customer_PO_No>BT5223</Customer_PO_No>
+    <Customer_Department />
+    <Color_>WHITE CAP</Color_>
+    <Customer_Item_Ref>J904TBRE</Customer_Item_Ref>
+    <Customer_Item_Descr>RETRO BABE</Customer_Item_Descr>
+    <Shipped_Qty>700.0000</Shipped_Qty>
+    <Price_Per_Unit>6.1500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>4305</Invoice_Value>
+    <Total_Invoice_Net_Value>4305</Total_Invoice_Net_Value>
+    <Commission_Value>30996.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001082</_h_InvHdrID>
+    <Invoice_Number>TI/295/18-19</Invoice_Number>
+    <DNAmount>82015.2000</DNAmount>
+    <Customer_PO_No>BT539A</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>J504TBSU</Customer_Item_Ref>
+    <Customer_Item_Descr>SUMMER FLING</Customer_Item_Descr>
+    <Shipped_Qty>261.0000</Shipped_Qty>
+    <Price_Per_Unit>6.0000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>1566</Invoice_Value>
+    <Total_Invoice_Net_Value>1566</Total_Invoice_Net_Value>
+    <Commission_Value>11275.2000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001082</_h_InvHdrID>
+    <Invoice_Number>TI/295/18-19</Invoice_Number>
+    <DNAmount>82015.2000</DNAmount>
+    <Customer_PO_No>BT520N</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>J504TBSU</Customer_Item_Ref>
+    <Customer_Item_Descr>SUMMER FLING</Customer_Item_Descr>
+    <Shipped_Qty>180.0000</Shipped_Qty>
+    <Price_Per_Unit>6.5000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>1170</Invoice_Value>
+    <Total_Invoice_Net_Value>1170</Total_Invoice_Net_Value>
+    <Commission_Value>8424.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001082</_h_InvHdrID>
+    <Invoice_Number>TI/295/18-19</Invoice_Number>
+    <DNAmount>82015.2000</DNAmount>
+    <Customer_PO_No>BT5158</Customer_PO_No>
+    <Customer_Department />
+    <Color_>SUNSET RED</Color_>
+    <Customer_Item_Ref>GN01TBWI</Customer_Item_Ref>
+    <Customer_Item_Descr>WILD JUMPS</Customer_Item_Descr>
+    <Shipped_Qty>600.0000</Shipped_Qty>
+    <Price_Per_Unit>7.2500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>4350</Invoice_Value>
+    <Total_Invoice_Net_Value>4350</Total_Invoice_Net_Value>
+    <Commission_Value>31320.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001178</_h_InvHdrID>
+    <Invoice_Number>TI/300/18-19</Invoice_Number>
+    <DNAmount>469236.2400</DNAmount>
+    <Customer_PO_No>BT8080</Customer_PO_No>
+    <Customer_Department />
+    <Color_>ISLAND GREEN</Color_>
+    <Customer_Item_Ref>JD12TBBE</Customer_Item_Ref>
+    <Customer_Item_Descr>BEST DRESSED</Customer_Item_Descr>
+    <Shipped_Qty>3680.0000</Shipped_Qty>
+    <Price_Per_Unit>8.1500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>29992</Invoice_Value>
+    <Total_Invoice_Net_Value>29992</Total_Invoice_Net_Value>
+    <Commission_Value>215942.4000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001178</_h_InvHdrID>
+    <Invoice_Number>TI/300/18-19</Invoice_Number>
+    <DNAmount>469236.2400</DNAmount>
+    <Customer_PO_No>BT5215</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK &amp; WHITE</Color_>
+    <Customer_Item_Ref>J203PBRO</Customer_Item_Ref>
+    <Customer_Item_Descr>ROAD TRIPPIN YD</Customer_Item_Descr>
+    <Shipped_Qty>829.0000</Shipped_Qty>
+    <Price_Per_Unit>5.5000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>4559.5</Invoice_Value>
+    <Total_Invoice_Net_Value>4559.5</Total_Invoice_Net_Value>
+    <Commission_Value>32828.4000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001178</_h_InvHdrID>
+    <Invoice_Number>TI/300/18-19</Invoice_Number>
+    <DNAmount>469236.2400</DNAmount>
+    <Customer_PO_No>BT5215</Customer_PO_No>
+    <Customer_Department />
+    <Color_>WHITE CAP</Color_>
+    <Customer_Item_Ref>J203PBRO</Customer_Item_Ref>
+    <Customer_Item_Descr>ROAD TRIPPIN YD</Customer_Item_Descr>
+    <Shipped_Qty>829.0000</Shipped_Qty>
+    <Price_Per_Unit>5.5000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>4559.5</Invoice_Value>
+    <Total_Invoice_Net_Value>4559.5</Total_Invoice_Net_Value>
+    <Commission_Value>32828.4000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001178</_h_InvHdrID>
+    <Invoice_Number>TI/300/18-19</Invoice_Number>
+    <DNAmount>469236.2400</DNAmount>
+    <Customer_PO_No>BT5247</Customer_PO_No>
+    <Customer_Department />
+    <Color_>DEJA BLUE</Color_>
+    <Customer_Item_Ref>J203PBRO</Customer_Item_Ref>
+    <Customer_Item_Descr>ROAD TRIPPIN YD</Customer_Item_Descr>
+    <Shipped_Qty>840.0000</Shipped_Qty>
+    <Price_Per_Unit>5.5000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>4620</Invoice_Value>
+    <Total_Invoice_Net_Value>4620</Total_Invoice_Net_Value>
+    <Commission_Value>33264.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001178</_h_InvHdrID>
+    <Invoice_Number>TI/300/18-19</Invoice_Number>
+    <DNAmount>469236.2400</DNAmount>
+    <Customer_PO_No>BT5220</Customer_PO_No>
+    <Customer_Department />
+    <Color_>WHITE CAP</Color_>
+    <Customer_Item_Ref>J502TBBA</Customer_Item_Ref>
+    <Customer_Item_Descr>BABES ALL DAY</Customer_Item_Descr>
+    <Shipped_Qty>447.0000</Shipped_Qty>
+    <Price_Per_Unit>6.9500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>3106.65</Invoice_Value>
+    <Total_Invoice_Net_Value>3106.65</Total_Invoice_Net_Value>
+    <Commission_Value>22367.8800</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001178</_h_InvHdrID>
+    <Invoice_Number>TI/300/18-19</Invoice_Number>
+    <DNAmount>469236.2400</DNAmount>
+    <Customer_PO_No>BT5244</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>JD26TBAI</Customer_Item_Ref>
+    <Customer_Item_Descr>AIR DANCER</Customer_Item_Descr>
+    <Shipped_Qty>470.0000</Shipped_Qty>
+    <Price_Per_Unit>8.0000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>3760</Invoice_Value>
+    <Total_Invoice_Net_Value>3760</Total_Invoice_Net_Value>
+    <Commission_Value>27072.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001178</_h_InvHdrID>
+    <Invoice_Number>TI/300/18-19</Invoice_Number>
+    <DNAmount>469236.2400</DNAmount>
+    <Customer_PO_No>BT8024</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>J503TBLI</Customer_Item_Ref>
+    <Customer_Item_Descr>LIGHT IT UP</Customer_Item_Descr>
+    <Shipped_Qty>2429.0000</Shipped_Qty>
+    <Price_Per_Unit>6.0000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>14574</Invoice_Value>
+    <Total_Invoice_Net_Value>14574</Total_Invoice_Net_Value>
+    <Commission_Value>104932.8000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001179</_h_InvHdrID>
+    <Invoice_Number>TI/301/18-19</Invoice_Number>
+    <DNAmount>451702.8000</DNAmount>
+    <Customer_PO_No>BT8019</Customer_PO_No>
+    <Customer_Department />
+    <Color_>OFF BLACK</Color_>
+    <Customer_Item_Ref>J202EROA</Customer_Item_Ref>
+    <Customer_Item_Descr>ROAD TRIPPIN</Customer_Item_Descr>
+    <Shipped_Qty>3300.0000</Shipped_Qty>
+    <Price_Per_Unit>5.5000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>18150</Invoice_Value>
+    <Total_Invoice_Net_Value>18150</Total_Invoice_Net_Value>
+    <Commission_Value>130680.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001179</_h_InvHdrID>
+    <Invoice_Number>TI/301/18-19</Invoice_Number>
+    <DNAmount>451702.8000</DNAmount>
+    <Customer_PO_No>BT8019</Customer_PO_No>
+    <Customer_Department />
+    <Color_>RED CLAY </Color_>
+    <Customer_Item_Ref>J202EROA</Customer_Item_Ref>
+    <Customer_Item_Descr>ROAD TRIPPIN</Customer_Item_Descr>
+    <Shipped_Qty>2255.0000</Shipped_Qty>
+    <Price_Per_Unit>5.5000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>12402.5</Invoice_Value>
+    <Total_Invoice_Net_Value>12402.5</Total_Invoice_Net_Value>
+    <Commission_Value>89298.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001179</_h_InvHdrID>
+    <Invoice_Number>TI/301/18-19</Invoice_Number>
+    <DNAmount>451702.8000</DNAmount>
+    <Customer_PO_No>BT8019</Customer_PO_No>
+    <Customer_Department />
+    <Color_>SAGE</Color_>
+    <Customer_Item_Ref>J202EROA</Customer_Item_Ref>
+    <Customer_Item_Descr>ROAD TRIPPIN</Customer_Item_Descr>
+    <Shipped_Qty>1800.0000</Shipped_Qty>
+    <Price_Per_Unit>5.5000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>9900</Invoice_Value>
+    <Total_Invoice_Net_Value>9900</Total_Invoice_Net_Value>
+    <Commission_Value>71280.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001179</_h_InvHdrID>
+    <Invoice_Number>TI/301/18-19</Invoice_Number>
+    <DNAmount>451702.8000</DNAmount>
+    <Customer_PO_No>BT5241</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>JN02TBJU</Customer_Item_Ref>
+    <Customer_Item_Descr>JUMP TIDE
+</Customer_Item_Descr>
+    <Shipped_Qty>251.0000</Shipped_Qty>
+    <Price_Per_Unit>7.7500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>1945.25</Invoice_Value>
+    <Total_Invoice_Net_Value>1945.25</Total_Invoice_Net_Value>
+    <Commission_Value>14005.8000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001179</_h_InvHdrID>
+    <Invoice_Number>TI/301/18-19</Invoice_Number>
+    <DNAmount>451702.8000</DNAmount>
+    <Customer_PO_No>BT5241</Customer_PO_No>
+    <Customer_Department />
+    <Color_>DEJA BLUE</Color_>
+    <Customer_Item_Ref>JN02TBJU</Customer_Item_Ref>
+    <Customer_Item_Descr>JUMP TIDE
+</Customer_Item_Descr>
+    <Shipped_Qty>815.0000</Shipped_Qty>
+    <Price_Per_Unit>7.7500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>6316.25</Invoice_Value>
+    <Total_Invoice_Net_Value>6316.25</Total_Invoice_Net_Value>
+    <Commission_Value>45477.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001179</_h_InvHdrID>
+    <Invoice_Number>TI/301/18-19</Invoice_Number>
+    <DNAmount>451702.8000</DNAmount>
+    <Customer_PO_No>BT500B</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>JN02TBJU</Customer_Item_Ref>
+    <Customer_Item_Descr>JUMP TIDE
+</Customer_Item_Descr>
+    <Shipped_Qty>600.0000</Shipped_Qty>
+    <Price_Per_Unit>7.7500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>4650</Invoice_Value>
+    <Total_Invoice_Net_Value>4650</Total_Invoice_Net_Value>
+    <Commission_Value>33480.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001179</_h_InvHdrID>
+    <Invoice_Number>TI/301/18-19</Invoice_Number>
+    <DNAmount>451702.8000</DNAmount>
+    <Customer_PO_No>BT8030</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>JD36TBSP</Customer_Item_Ref>
+    <Customer_Item_Descr>SPRING FORWARD</Customer_Item_Descr>
+    <Shipped_Qty>1150.0000</Shipped_Qty>
+    <Price_Per_Unit>8.1500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>9372.5</Invoice_Value>
+    <Total_Invoice_Net_Value>9372.5</Total_Invoice_Net_Value>
+    <Commission_Value>67482.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001180</_h_InvHdrID>
+    <Invoice_Number>TI/302/18-19</Invoice_Number>
+    <DNAmount>441946.8000</DNAmount>
+    <Customer_PO_No>BT8034</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>JD04TBLI</Customer_Item_Ref>
+    <Customer_Item_Descr>LITTLE FLIRT</Customer_Item_Descr>
+    <Shipped_Qty>1250.0000</Shipped_Qty>
+    <Price_Per_Unit>10.1000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>12625</Invoice_Value>
+    <Total_Invoice_Net_Value>12625</Total_Invoice_Net_Value>
+    <Commission_Value>90900.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001180</_h_InvHdrID>
+    <Invoice_Number>TI/302/18-19</Invoice_Number>
+    <DNAmount>441946.8000</DNAmount>
+    <Customer_PO_No>BT8034</Customer_PO_No>
+    <Customer_Department />
+    <Color_>HAVANA RED </Color_>
+    <Customer_Item_Ref>JD04TBLI</Customer_Item_Ref>
+    <Customer_Item_Descr>LITTLE FLIRT</Customer_Item_Descr>
+    <Shipped_Qty>1000.0000</Shipped_Qty>
+    <Price_Per_Unit>10.1000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>10100</Invoice_Value>
+    <Total_Invoice_Net_Value>10100</Total_Invoice_Net_Value>
+    <Commission_Value>72720.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001180</_h_InvHdrID>
+    <Invoice_Number>TI/302/18-19</Invoice_Number>
+    <DNAmount>441946.8000</DNAmount>
+    <Customer_PO_No>BT806B</Customer_PO_No>
+    <Customer_Department />
+    <Color_>HAVANA RED </Color_>
+    <Customer_Item_Ref>JD04TBLI</Customer_Item_Ref>
+    <Customer_Item_Descr>LITTLE FLIRT</Customer_Item_Descr>
+    <Shipped_Qty>900.0000</Shipped_Qty>
+    <Price_Per_Unit>10.1000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>9090</Invoice_Value>
+    <Total_Invoice_Net_Value>9090</Total_Invoice_Net_Value>
+    <Commission_Value>65448.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001180</_h_InvHdrID>
+    <Invoice_Number>TI/302/18-19</Invoice_Number>
+    <DNAmount>441946.8000</DNAmount>
+    <Customer_PO_No>BT8028</Customer_PO_No>
+    <Customer_Department />
+    <Color_>HAVANA RED </Color_>
+    <Customer_Item_Ref>JD05TBAI</Customer_Item_Ref>
+    <Customer_Item_Descr>AIR DANCER</Customer_Item_Descr>
+    <Shipped_Qty>1300.0000</Shipped_Qty>
+    <Price_Per_Unit>7.5000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>9750</Invoice_Value>
+    <Total_Invoice_Net_Value>9750</Total_Invoice_Net_Value>
+    <Commission_Value>70200.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001180</_h_InvHdrID>
+    <Invoice_Number>TI/302/18-19</Invoice_Number>
+    <DNAmount>441946.8000</DNAmount>
+    <Customer_PO_No>BT5192</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>J507TBSE</Customer_Item_Ref>
+    <Customer_Item_Descr>SECRET TELLS</Customer_Item_Descr>
+    <Shipped_Qty>382.0000</Shipped_Qty>
+    <Price_Per_Unit>9.7500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>3724.5</Invoice_Value>
+    <Total_Invoice_Net_Value>3724.5</Total_Invoice_Net_Value>
+    <Commission_Value>26816.4000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001180</_h_InvHdrID>
+    <Invoice_Number>TI/302/18-19</Invoice_Number>
+    <DNAmount>441946.8000</DNAmount>
+    <Customer_PO_No>BT527T</Customer_PO_No>
+    <Customer_Department />
+    <Color_>WHITE CAP</Color_>
+    <Customer_Item_Ref>J301TBWT</Customer_Item_Ref>
+    <Customer_Item_Descr>WANDERING SOUL</Customer_Item_Descr>
+    <Shipped_Qty>2095.0000</Shipped_Qty>
+    <Price_Per_Unit>7.4500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>15607.75</Invoice_Value>
+    <Total_Invoice_Net_Value>15607.75</Total_Invoice_Net_Value>
+    <Commission_Value>112375.8000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001180</_h_InvHdrID>
+    <Invoice_Number>TI/302/18-19</Invoice_Number>
+    <DNAmount>441946.8000</DNAmount>
+    <Customer_PO_No>BT539T</Customer_PO_No>
+    <Customer_Department />
+    <Color_>WHITE CAP</Color_>
+    <Customer_Item_Ref>J301TBWT</Customer_Item_Ref>
+    <Customer_Item_Descr>WANDERING SOUL</Customer_Item_Descr>
+    <Shipped_Qty>65.0000</Shipped_Qty>
+    <Price_Per_Unit>7.4500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>484.25</Invoice_Value>
+    <Total_Invoice_Net_Value>484.25</Total_Invoice_Net_Value>
+    <Commission_Value>3486.6000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001184</_h_InvHdrID>
+    <Invoice_Number>TI/303/18-19</Invoice_Number>
+    <DNAmount>52617.6000</DNAmount>
+    <Customer_PO_No>BT5245</Customer_PO_No>
+    <Customer_Department />
+    <Color_>WHITE CAP</Color_>
+    <Customer_Item_Ref>JN03TBLI</Customer_Item_Ref>
+    <Customer_Item_Descr>LIGHT THE NIGHT</Customer_Item_Descr>
+    <Shipped_Qty>696.0000</Shipped_Qty>
+    <Price_Per_Unit>10.5000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>7308</Invoice_Value>
+    <Total_Invoice_Net_Value>7308</Total_Invoice_Net_Value>
+    <Commission_Value>52617.6000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001081</_h_InvHdrID>
+    <Invoice_Number>TI/304/18-19</Invoice_Number>
+    <DNAmount>128586.9600</DNAmount>
+    <Customer_PO_No>BT803A</Customer_PO_No>
+    <Customer_Department />
+    <Color_>GOLDEN HOUR</Color_>
+    <Customer_Item_Ref>J301QBWA</Customer_Item_Ref>
+    <Customer_Item_Descr>WANDERING SOUL</Customer_Item_Descr>
+    <Shipped_Qty>260.0000</Shipped_Qty>
+    <Price_Per_Unit>7.4500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>1937</Invoice_Value>
+    <Total_Invoice_Net_Value>1937</Total_Invoice_Net_Value>
+    <Commission_Value>13946.4000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001081</_h_InvHdrID>
+    <Invoice_Number>TI/304/18-19</Invoice_Number>
+    <DNAmount>128586.9600</DNAmount>
+    <Customer_PO_No>BT804A</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>J301QBWA</Customer_Item_Ref>
+    <Customer_Item_Descr>WANDERING SOUL</Customer_Item_Descr>
+    <Shipped_Qty>222.0000</Shipped_Qty>
+    <Price_Per_Unit>7.4500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>1653.9</Invoice_Value>
+    <Total_Invoice_Net_Value>1653.9</Total_Invoice_Net_Value>
+    <Commission_Value>11908.0800</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001081</_h_InvHdrID>
+    <Invoice_Number>TI/304/18-19</Invoice_Number>
+    <DNAmount>128586.9600</DNAmount>
+    <Customer_PO_No>BT538A</Customer_PO_No>
+    <Customer_Department />
+    <Color_>WHITE CAP</Color_>
+    <Customer_Item_Ref>J502TBBA</Customer_Item_Ref>
+    <Customer_Item_Descr>BABES ALL DAY</Customer_Item_Descr>
+    <Shipped_Qty>353.0000</Shipped_Qty>
+    <Price_Per_Unit>6.9500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>2453.35</Invoice_Value>
+    <Total_Invoice_Net_Value>2453.35</Total_Invoice_Net_Value>
+    <Commission_Value>17664.1200</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001081</_h_InvHdrID>
+    <Invoice_Number>TI/304/18-19</Invoice_Number>
+    <DNAmount>128586.9600</DNAmount>
+    <Customer_PO_No>BT536A</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>JD26TBAI</Customer_Item_Ref>
+    <Customer_Item_Descr>AIR DANCER</Customer_Item_Descr>
+    <Shipped_Qty>530.0000</Shipped_Qty>
+    <Price_Per_Unit>8.0000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>4240</Invoice_Value>
+    <Total_Invoice_Net_Value>4240</Total_Invoice_Net_Value>
+    <Commission_Value>30528.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001081</_h_InvHdrID>
+    <Invoice_Number>TI/304/18-19</Invoice_Number>
+    <DNAmount>128586.9600</DNAmount>
+    <Customer_PO_No>BT89BV</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>JD04TBLI</Customer_Item_Ref>
+    <Customer_Item_Descr>LITTLE FLIRT</Customer_Item_Descr>
+    <Shipped_Qty>480.0000</Shipped_Qty>
+    <Price_Per_Unit>10.1000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>4848</Invoice_Value>
+    <Total_Invoice_Net_Value>4848</Total_Invoice_Net_Value>
+    <Commission_Value>34905.6000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001081</_h_InvHdrID>
+    <Invoice_Number>TI/304/18-19</Invoice_Number>
+    <DNAmount>128586.9600</DNAmount>
+    <Customer_PO_No>BT88BV</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>JD04TBLI</Customer_Item_Ref>
+    <Customer_Item_Descr>LITTLE FLIRT</Customer_Item_Descr>
+    <Shipped_Qty>270.0000</Shipped_Qty>
+    <Price_Per_Unit>10.1000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>2727</Invoice_Value>
+    <Total_Invoice_Net_Value>2727</Total_Invoice_Net_Value>
+    <Commission_Value>19634.4000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001142</_h_InvHdrID>
+    <Invoice_Number>TI/305/18-19</Invoice_Number>
+    <DNAmount>173016.0000</DNAmount>
+    <Customer_PO_No>BT540A</Customer_PO_No>
+    <Customer_Department />
+    <Color_>BLACK</Color_>
+    <Customer_Item_Ref>J507TBSE</Customer_Item_Ref>
+    <Customer_Item_Descr>SECRET TELLS</Customer_Item_Descr>
+    <Shipped_Qty>1168.0000</Shipped_Qty>
+    <Price_Per_Unit>9.7500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>11388</Invoice_Value>
+    <Total_Invoice_Net_Value>11388</Total_Invoice_Net_Value>
+    <Commission_Value>81993.6000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001142</_h_InvHdrID>
+    <Invoice_Number>TI/305/18-19</Invoice_Number>
+    <DNAmount>173016.0000</DNAmount>
+    <Customer_PO_No>BT531A</Customer_PO_No>
+    <Customer_Department />
+    <Color_>WHITE CAP</Color_>
+    <Customer_Item_Ref>JN03TBLI</Customer_Item_Ref>
+    <Customer_Item_Descr>LIGHT THE NIGHT</Customer_Item_Descr>
+    <Shipped_Qty>1004.0000</Shipped_Qty>
+    <Price_Per_Unit>10.5000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>10542</Invoice_Value>
+    <Total_Invoice_Net_Value>10542</Total_Invoice_Net_Value>
+    <Commission_Value>75902.4000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001142</_h_InvHdrID>
+    <Invoice_Number>TI/305/18-19</Invoice_Number>
+    <DNAmount>173016.0000</DNAmount>
+    <Customer_PO_No>BT524A</Customer_PO_No>
+    <Customer_Department />
+    <Color_>WHITE CAP</Color_>
+    <Customer_Item_Ref>JN03TBLI</Customer_Item_Ref>
+    <Customer_Item_Descr>LIGHT THE NIGHT</Customer_Item_Descr>
+    <Shipped_Qty>200.0000</Shipped_Qty>
+    <Price_Per_Unit>10.5000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>2100</Invoice_Value>
+    <Total_Invoice_Net_Value>2100</Total_Invoice_Net_Value>
+    <Commission_Value>15120.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001115</_h_InvHdrID>
+    <Invoice_Number>TI/309/18-19</Invoice_Number>
+    <DNAmount>73645.9200</DNAmount>
+    <Customer_PO_No>BT501B</Customer_PO_No>
+    <Customer_Department />
+    <Color_>HAVANA RED </Color_>
+    <Customer_Item_Ref>JN04TBPL</Customer_Item_Ref>
+    <Customer_Item_Descr>PLAY ALL DAY
+</Customer_Item_Descr>
+    <Shipped_Qty>600.0000</Shipped_Qty>
+    <Price_Per_Unit>9.9500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>5970</Invoice_Value>
+    <Total_Invoice_Net_Value>5970</Total_Invoice_Net_Value>
+    <Commission_Value>42984.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001115</_h_InvHdrID>
+    <Invoice_Number>TI/309/18-19</Invoice_Number>
+    <DNAmount>73645.9200</DNAmount>
+    <Customer_PO_No>BT525A</Customer_PO_No>
+    <Customer_Department />
+    <Color_>HAVANA RED </Color_>
+    <Customer_Item_Ref>JN04TBPL</Customer_Item_Ref>
+    <Customer_Item_Descr>PLAY ALL DAY
+</Customer_Item_Descr>
+    <Shipped_Qty>372.0000</Shipped_Qty>
+    <Price_Per_Unit>9.9500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>3701.3999999999996</Invoice_Value>
+    <Total_Invoice_Net_Value>3701.3999999999996</Total_Invoice_Net_Value>
+    <Commission_Value>26650.0800</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001115</_h_InvHdrID>
+    <Invoice_Number>TI/309/18-19</Invoice_Number>
+    <DNAmount>73645.9200</DNAmount>
+    <Customer_PO_No>BT532A</Customer_PO_No>
+    <Customer_Department />
+    <Color_>HAVANA RED </Color_>
+    <Customer_Item_Ref>JN04TBPL</Customer_Item_Ref>
+    <Customer_Item_Descr>PLAY ALL DAY
+</Customer_Item_Descr>
+    <Shipped_Qty>56.0000</Shipped_Qty>
+    <Price_Per_Unit>9.9500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>557.19999999999993</Invoice_Value>
+    <Total_Invoice_Net_Value>557.19999999999993</Total_Invoice_Net_Value>
+    <Commission_Value>4011.8400</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001113</_h_InvHdrID>
+    <Invoice_Number>TI/314/18-19</Invoice_Number>
+    <DNAmount>211680.0000</DNAmount>
+    <Customer_PO_No>BT502B</Customer_PO_No>
+    <Customer_Department />
+    <Color_>WHITE CAP</Color_>
+    <Customer_Item_Ref>JN03TBLI</Customer_Item_Ref>
+    <Customer_Item_Descr>LIGHT THE NIGHT</Customer_Item_Descr>
+    <Shipped_Qty>2800.0000</Shipped_Qty>
+    <Price_Per_Unit>10.5000</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>29400</Invoice_Value>
+    <Total_Invoice_Net_Value>29400</Total_Invoice_Net_Value>
+    <Commission_Value>211680.0000</Commission_Value>
+  </Table2>
+  <Table2>
+    <_h_InvHdrID>DEL0001114</_h_InvHdrID>
+    <Invoice_Number>TI/342/18-19</Invoice_Number>
+    <DNAmount>199800.0000</DNAmount>
+    <Customer_PO_No>BT516B</Customer_PO_No>
+    <Customer_Department />
+    <Color_>HAVANA RED </Color_>
+    <Customer_Item_Ref>J553TBRB</Customer_Item_Ref>
+    <Customer_Item_Descr>RAY OF LIGHT</Customer_Item_Descr>
+    <Shipped_Qty>3000.0000</Shipped_Qty>
+    <Price_Per_Unit>9.2500</Price_Per_Unit>
+    <Commission_Page>10.0000</Commission_Page>
+    <Commission_Type>0</Commission_Type>
+    <CurrConv>72.0000</CurrConv>
+    <Invoice_Value>27750</Invoice_Value>
+    <Total_Invoice_Net_Value>27750</Total_Invoice_Net_Value>
+    <Commission_Value>199800.0000</Commission_Value>
+  </Table2>
+  <Table4>
+    <chrVal1>Terms &amp; Conditions:-  :- Note : PLEASE MAKE CHEQUE/DD FAVOURING : "DIVINE SOURCING?" PAYABLE AT NEW DELHI.  :- Commission as agreed by and between the parties and shall be payable at the time of final Inspection of goods.  :- We can accept 07 days post dated cheque in INR.  :- We do not accept outstation cheque.  :- Exchange rate as applicable on the date of invoice as per website  www.xe.com.  :- All disputes are subject to Delhi jurisdiction only.</chrVal1>
+    <IMAGE_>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</IMAGE_>
+    <imageName>EastEndApparels.jpg</imageName>
+    <CompanyImage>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</CompanyImage>
+    <CompanyimageName>BuyerEaseLogo.jpg</CompanyimageName>
+  </Table4>
+</NewDataSet>

@@ -1,0 +1,220 @@
+
+<html>
+<body>
+<!--<style type="text/css">
+    body   {margin:10; font:arial,helvetica; background:menu}
+    button {width:5em}
+    table.CTab  {cursor:pointer}
+</style>-->
+
+<script type="text/javascript" language="javascript">
+ 
+    function CTabCLICK()
+        {
+            SEL.innerHTML = RGB.innerText;
+            SAMP.style.backgroundColor = event.srcElement.title;
+        }
+
+    function CTabOVER()
+        {
+            text = event.srcElement.title;
+            if (! text) return;
+            if (text != event.srcElement.bgColor) text += " (" + event.srcElement.bgColor + ")";
+            RGB.innerText = text;
+            RGB.style.fontSize = "xx-small"
+        }
+
+    function CTabOUT()
+        {
+            RGB.innerText = " ";
+        }
+
+    function Done()
+        {
+            window.returnValue = SAMP.style.backgroundColor;
+            window.close();
+        }
+ </script>
+
+    <center>
+        <table style="cursor:pointer" id="ColorTable" border="1" cellspacing="0" cellpadding="0" onclick="CTabCLICK();" onmouseover="CTabOVER();" onmouseout="CTabOUT();">
+            <tr>
+                <td style="background:aliceblue" title="aliceblue">&nbsp;&nbsp;&nbsp;</td>
+                <td style="background:antiquewhite" title="antiquewhite">&nbsp;&nbsp;&nbsp;</td>
+                <td style="background:aqua" title="aqua">&nbsp;&nbsp;&nbsp;</td>
+                <td style="background:aquamarine" title="aquamarine">&nbsp;&nbsp;&nbsp;</td>
+                <td style="background:azure" title="azure">&nbsp;&nbsp;&nbsp;</td>
+                <td style="background:beige" title="beige">&nbsp;&nbsp;&nbsp;</td>
+                <td style="background:bisque" title="bisque">&nbsp;&nbsp;&nbsp;</td>
+                <td style="background:black" title="black">&nbsp;&nbsp;&nbsp;</td>
+                <td style="background:blanchedalmond" title="blanchedalmond">&nbsp;&nbsp;&nbsp;</td>
+                <td style="background:blue" title="blue">&nbsp;&nbsp;&nbsp;</td>
+                <td style="background:blueviolet" title="blueviolet">&nbsp;&nbsp;&nbsp;</td>
+                <td style="background:brown" title="brown">&nbsp;&nbsp;&nbsp;</td>
+                <td style="background:burlywood" title="burlywood">&nbsp;&nbsp;&nbsp;</td>
+                <td style="background:cadetblue" title="cadetblue">&nbsp;&nbsp;&nbsp;</td>
+                <td style="background:chartreuse" title="chartreuse">&nbsp;&nbsp;&nbsp;</td>
+                <td style="background:chocolate" title="chocolate">&nbsp;&nbsp;&nbsp;</td>
+            </tr>     
+            <tr>
+                <td style="background:coral" title="coral">&nbsp;</td>
+                <td style="background:cornflower" title="cornflower">&nbsp;</td>
+                <td style="background:cornsilk" title="cornsilk">&nbsp;</td>
+                <td style="background:crimson" title="crimson">&nbsp;</td>
+                <td style="background:cyan" title="cyan">&nbsp;</td>
+                <td style="background:darkblue" title="darkblue">&nbsp;</td>
+                <td style="background:darkcyan" title="darkcyan">&nbsp;</td>
+                <td style="background:darkgoldenrod" title="darkgoldenrod">&nbsp;</td>
+                <td style="background:darkgray" title="darkgray">&nbsp;</td>
+                <td style="background:darkgreen" title="darkgreen">&nbsp;</td>
+                <td style="background:darkkhaki" title="darkkhaki">&nbsp;</td>
+                <td style="background:darkmagenta" title="darkmagenta">&nbsp;</td>
+                <td style="background:darkolivegreen" title="darkolivegreen">&nbsp;</td>
+                <td style="background:darkorange" title="darkorange">&nbsp;</td>
+                <td style="background:darkorchid" title="darkorchid">&nbsp;</td>
+                <td style="background:darkred" title="darkred">&nbsp;</td>
+            </tr>
+            <tr>
+                <td style="background:darksalmon" title="darksalmon">&nbsp;</td>
+                <td style="background:darkseagreen" title="darkseagreen">&nbsp;</td>
+                <td style="background:darkslateblue" title="darkslateblue">&nbsp;</td>
+                <td style="background:darkslategray" title="darkslategray">&nbsp;</td>
+                <td style="background:darkturquoise" title="darkturquoise">&nbsp;</td>
+                <td style="background:darkviolet" title="darkviolet">&nbsp;</td>
+                <td style="background:deeppink" title="deeppink">&nbsp;</td>
+                <td style="background:deepskyblue" title="deepskyblue">&nbsp;</td>
+                <td style="background:dimgray" title="dimgray">&nbsp;</td>
+                <td style="background:dodgerblue" title="dodgerblue">&nbsp;</td>
+                <td style="background:firebrick" title="firebrick">&nbsp;</td>
+                <td style="background:floralwhite" title="floralwhite">&nbsp;</td>
+                <td style="background:forestgreen" title="forestgreen">&nbsp;</td>
+                <td style="background:fuchia" title="fuchia">&nbsp;</td>
+                <td style="background:gainsboro" title="gainsboro">&nbsp;</td>
+                <td style="background:ghostwhite" title="ghostwhite">&nbsp;</td>
+            </tr>
+            <tr>
+                <td style="background:gold" title="gold">&nbsp;</td>
+                <td style="background:goldenrod" title="goldenrod">&nbsp;</td>
+                <td style="background:gray" title="gray">&nbsp;</td>
+                <td style="background:green" title="green">&nbsp;</td>
+                <td style="background:greenyellow" title="greenyellow">&nbsp;</td>
+                <td style="background:honeydew" title="honeydew">&nbsp;</td>
+                <td style="background:hotpink" title="hotpink">&nbsp;</td>
+                <td style="background:indianred" title="indianred">&nbsp;</td>
+                <td style="background:indigo" title="indigo">&nbsp;</td>
+                <td style="background:ivory" title="ivory">&nbsp;</td>
+                <td style="background:khaki" title="khaki">&nbsp;</td>
+                <td style="background:lavender" title="lavender">&nbsp;</td>
+                <td style="background:lavenderblush" title="lavenderblush">&nbsp;</td>
+                <td style="background:lawngreen" title="lawngreen">&nbsp;</td>
+                <td style="background:lemonchiffon" title="lemonchiffon">&nbsp;</td>
+                <td style="background:lightblue" title="lightblue">&nbsp;</td>
+            </tr>    
+            <tr>
+                <td style="background:lightcoral" title="lightcoral">&nbsp;</td>
+                <td style="background:lightcyan" title="lightcyan">&nbsp;</td>
+                <td style="background:lightgoldenrodyellow" title="lightgoldenrodyellow">&nbsp;</td>
+                <td style="background:lightgreen" title="lightgreen">&nbsp;</td>
+                <td style="background:lightgrey" title="lightgrey">&nbsp;</td>
+                <td style="background:lightpink" title="lightpink">&nbsp;</td>
+                <td style="background:lightsalmon" title="lightsalmon">&nbsp;</td>
+                <td style="background:lightseagreen" title="lightseagreen">&nbsp;</td>
+                <td style="background:lightskyblue" title="lightskyblue">&nbsp;</td>
+                <td style="background:lightslategray" title="lightslategray">&nbsp;</td>
+                <td style="background:lightsteelblue" title="lightsteelblue">&nbsp;</td>
+                <td style="background:lightyellow" title="lightyellow">&nbsp;</td>
+                <td style="background:lime" title="lime">&nbsp;</td>
+                <td style="background:limegreen" title="limegreen">&nbsp;</td>
+                <td style="background:linen" title="linen">&nbsp;</td>
+                <td style="background:magenta" title="magenta">&nbsp;</td>
+            </tr>    
+            <tr>
+                <td style="background:maroon" title="maroon">&nbsp;</td>
+                <td style="background:mediumaquamarine" title="mediumaquamarine">&nbsp;</td>
+                <td style="background:mediumblue" title="mediumblue">&nbsp;</td>
+                <td style="background:mediumorchid" title="mediumorchid">&nbsp;</td>
+                <td style="background:mediumpurple" title="mediumpurple">&nbsp;</td>
+                <td style="background:mediumseagreen" title="mediumseagreen">&nbsp;</td>
+                <td style="background:mediumslateblue" title="mediumslateblue">&nbsp;</td>
+                <td style="background:mediumspringgreen" title="mediumspringgreen">&nbsp;</td>
+                <td style="background:mediumturquoise" title="mediumturquoise">&nbsp;</td>
+                <td style="background:mediumvioletred" title="mediumvioletred">&nbsp;</td>
+                <td style="background:midnightblue" title="midnightblue">&nbsp;</td>
+                <td style="background:mintcream" title="mintcream">&nbsp;</td>
+                <td style="background:mistyrose" title="mistyrose">&nbsp;</td>
+                <td style="background:moccasin" title="moccasin">&nbsp;</td>
+                <td style="background:navajowhite" title="navajowhite">&nbsp;</td>
+                <td style="background:navy" title="navy">&nbsp;</td>
+            </tr>    
+            <tr>
+                <td style="background:oldlace" title="oldlace">&nbsp;</td>
+                <td style="background:olive" title="olive">&nbsp;</td>
+                <td style="background:olivedrab" title="olivedrab">&nbsp;</td>
+                <td style="background:orange" title="orange">&nbsp;</td>
+                <td style="background:orangered" title="orangered">&nbsp;</td>
+                <td style="background:orchid" title="orchid">&nbsp;</td>
+                <td style="background:palegoldenrod" title="palegoldenrod">&nbsp;</td>
+                <td style="background:palegreen" title="palegreen">&nbsp;</td>
+                <td style="background:paleturquoise" title="paleturquoise">&nbsp;</td>
+                <td style="background:palevioletred" title="palevioletred">&nbsp;</td>
+                <td style="background:papayawhip" title="papayawhip">&nbsp;</td>
+                <td style="background:peachpuff" title="peachpuff">&nbsp;</td>
+                <td style="background:peru" title="peru">&nbsp;</td>
+                <td style="background:pink" title="pink">&nbsp;</td>
+                <td style="background:plum" title="plum">&nbsp;</td>
+                <td style="background:powderblue" title="powderblue">&nbsp;</td>
+            </tr>    
+            <tr>
+                <td style="background:purple" title="purple">&nbsp;</td>
+                <td style="background:red" title="red">&nbsp;</td>
+                <td style="background:rosybrown" title="rosybrown">&nbsp;</td>
+                <td style="background:royalblue" title="royalblue">&nbsp;</td>
+                <td style="background:saddlebrown" title="saddlebrown">&nbsp;</td>
+                <td style="background:salmon" title="salmon">&nbsp;</td>
+                <td style="background:sandybrown" title="sandybrown">&nbsp;</td>
+                <td style="background:seagreen" title="seagreen">&nbsp;</td>
+                <td style="background:seashell" title="seashell">&nbsp;</td>
+                <td style="background:sienna" title="sienna">&nbsp;</td>
+                <td style="background:silver" title="silver">&nbsp;</td>
+                <td style="background:skyblue" title="skyblue">&nbsp;</td>
+                <td style="background:slateblue" title="slateblue">&nbsp;</td>
+                <td style="background:slategray" title="slategray">&nbsp;</td>
+                <td style="background:snow" title="snow">&nbsp;</td>
+                <td style="background:springgreen" title="springgreen">&nbsp;</td>
+            </tr>     
+            <tr>
+                <td style="background:steelblue" title="steelblue">&nbsp;</td>
+                <td style="background:tan" title="tan">&nbsp;</td>
+                <td style="background:teal" title="teal">&nbsp;</td>
+                <td style="background:thistle" title="thistle">&nbsp;</td>
+                <td style="background:tomato" title="tomato">&nbsp;</td>
+                <td style="background:turquoise" title="turquoise">&nbsp;</td>
+                <td style="background:violet" title="violet">&nbsp;</td>
+                <td style="background:wheat" title="wheat">&nbsp;</td>
+                <td style="background:white" title="white">&nbsp;</td>
+                <td style="background:whitesmoke" title="whitesmoke">&nbsp;</td>
+                <td style="background:yellow" title="yellow">&nbsp;</td>
+                <td style="background:yellowgreen" title="yellowgreen">&nbsp;</td>
+                <td colspan="4" style="background:silver" title="silver">&nbsp;</td>
+            </tr>
+        </table>
+        <div id="RGB">&nbsp;</div>
+        <br>
+        <div style="font-size :xx-small">
+            Selected: 
+                <table border="1" cellpadding="2" cellspacing="0">
+                    <tr>
+                        <td id="SEL" style="font-size:xx-small ">
+                            (None -- click on a color to select)
+                        </td>
+                        <td id="SAMP">&nbsp;&nbsp;</td>
+                    </tr>
+                </table>
+        </div>
+        <button id="Ok" onclick="Done()">Done</button>
+        <button onclick ="window.close();">Cancel</button>
+    </center>
+    <br>
+</body>    
+</html>
+

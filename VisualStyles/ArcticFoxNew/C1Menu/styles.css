@@ -1,0 +1,737 @@
+/* =========== ArcticFox C1Menu =========================================== */
+/* Flexible theme  */
+
+
+/* Default sizes */
+.C1Menu_ArcticFoxNew-C1Vertical, .C1Menu_ArcticFoxNew-C1Context-C1Vertical, .C1Menu_ArcticFoxNew .C1SubMenu-C1Vertical
+{
+    width: auto;
+}
+.C1Menu_ArcticFoxNew .C1SubMenu-C1Vertical
+{
+    width: auto;
+}
+
+/*=========================
+	Containers
+===========================*/
+.C1Menu_ArcticFoxNew
+{
+    white-space: nowrap;
+}
+
+.C1Menu_ArcticFoxNew-C1Horizontal
+{
+    font-family: Verdana ;
+    font-weight :bold ;
+    font-size :11px;
+    display: block;
+    padding: 0;
+    margin: 0;
+    background: #C7C7C7 url(Images/menu-horizontal.png) repeat-x 0 -120px;
+    border: solid 1px #999999;
+    width: auto; /* min-height:32px; */
+}
+
+.C1DesignMode-C1Menu_ArcticFoxNew-C1Horizontal
+{
+    height: 32px;
+}
+
+.C1DesignMode-C1Menu_ArcticFoxNew-C1Vertical > .C1ScrollContainer > .c1-v-flow > .C1MenuItem
+{
+    height: 32px;
+}
+
+.C1Menu_ArcticFoxNew-C1Context-C1Horizontal, .C1Menu_ArcticFoxNew .C1SubMenu-C1Horizontal
+{
+    font-family: Verdana ;
+    font-weight :bold ;
+    font-size :11px;
+    display: block;
+    padding: 0;
+    margin: 0;
+    background: #C7C7C7 url(Images/menu-horizontal.png) repeat-x 0 -120px;
+    border: solid 1px #999999;
+    width: 100%; /* height:32px; */
+}
+.C1Menu_ArcticFoxNew-C1Vertical, .C1Menu_ArcticFoxNew-C1Context-C1Vertical, .C1Menu_ArcticFoxNew .C1SubMenu-C1Vertical
+{
+    display: block;
+    float: left;
+    padding: 0;
+    margin: 0;
+    background: #C6C6C6 url(Images/menu-horizontal.png) repeat-x 0 -300px;
+    border: solid 1px #999999;
+}
+.C1Menu_ArcticFoxNew .c1-v-flow, .C1Menu_ArcticFoxNew .c1-h-flow
+{
+    display: block;
+    padding: 0;
+    margin: 0;
+    width: 100%; /*height: 100%;*/
+}
+.C1Menu_ArcticFoxNew .c1-h-flow
+{
+    height: 100%;
+}
+.C1Menu_ArcticFoxNew .C1ScrollContainer
+{
+    display: block;
+    padding: 0;
+    margin: 0;
+    border: solid 1px #fff;
+}
+
+.C1Menu_ArcticFoxNew .C1SubMenu .c1-v-flow
+{
+    display: block;
+    float: left;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    height: 100%;
+}
+.C1Menu_ArcticFoxNew .c1-v-flow
+{
+    float: left;
+}
+.C1Menu_ArcticFoxNew .c1-h-child
+{
+    display: block;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+    width: auto;
+    height: 100%;
+}
+
+/* Vertical Menu items*/
+.C1Menu_ArcticFoxNew .c1-v-child, .C1Menu_ArcticFoxNew .C1SubMenu .c1-v-child
+{
+    display: block;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    text-align: left;
+}
+/*====================
+	 Heading Items
+======================*/
+.C1Menu_ArcticFoxNew .C1Heading
+{
+    display: block;
+    float: left;
+    margin: 0;
+    padding: 0;
+    background: #999 url(Images/menu-horizontal.png) repeat-x 0 -40px;
+    vertical-align: middle;
+}
+.C1Menu_ArcticFoxNew .c1-v-child .C1Heading, .C1Menu_ArcticFoxNew .C1SubMenu .c1-v-child .C1Heading
+{
+    display: block;
+    float: none;
+    margin: 0;
+    padding: 0;
+    background: #999 url(Images/menu-horizontal.png) repeat-x 0 -40px;
+}
+.C1Menu_ArcticFoxNew .c1-h-child .C1Heading, .C1Menu_ArcticFoxNew .C1SubMenu .c1-h-child .C1Heading
+{
+    display: block;
+    height: 100%;
+    margin: 0;
+    padding: 1px;
+    width: auto;
+    background: #999 url(Images/menu-horizontal.png) repeat-x right -17px;
+}
+.C1Menu_ArcticFoxNew .c1-v-child .C1Heading .C1TextNode
+{
+    display: block;
+    float: none;
+    padding: .2em 0 .1em 0;
+    font-weight: 900;
+    margin: 0;
+    color: #fff;
+    text-align: left;
+    vertical-align: middle;
+    font-family: Verdana ;
+    font-weight :bold ;
+    font-size : 11px;
+}
+.C1Menu_ArcticFoxNew .c1-h-child .C1Heading .C1TextNode
+{
+    display: block;
+    padding: .3em 10px .3em 10px;
+    font-weight: 900;
+    margin: 0;
+    color: #fff;
+    text-align: left;
+    vertical-align: middle;
+    font-family: Verdana ;
+    font-weight :bold ;
+    font-size : 11px;
+}
+/*=========================
+	Disabled Item
+===========================*/
+.C1Menu_ArcticFoxNew .C1Disabled .C1TextNode
+{
+    color: #666;
+}
+/*=============================
+	Seperator
+===============================*/
+.C1Menu_ArcticFoxNew .c1-v-child .C1Separator, .C1Menu_ArcticFoxNew .C1SubMenu .c1-v-child .C1Separator
+{
+    background: url(Images/menu-horizontal.png) repeat-x 0 -14px;
+    width: 100%;
+    height: 2px;
+    line-height: 2px;
+    padding: 0;
+    margin: 1px 2%;
+}
+.C1Menu_ArcticFoxNew .c1-h-child .C1Separator, .C1Menu_ArcticFoxNew .C1SubMenu .c1-h-child .C1Separator
+{
+    background: url(Images/arcticfox_horiz_separator1.gif) repeat-y center center;
+    width: 3px;
+    height: 100%;
+    line-height: 28px;
+    padding: 0;
+    margin: 0;
+}
+/* Link Item */
+
+
+
+.C1Menu_ArcticFoxNew .C1Link
+{
+    cursor: pointer;
+    outline: none;
+    display: block;
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    font-weight: 100;
+    vertical-align: middle;
+    float: left;
+    font-family: Verdana ;
+    font-weight :bold ;
+    font-size : 11px;
+}
+.C1Menu_ArcticFoxNew .c1-v-child .C1Link
+{
+    border-bottom: solid 0px;
+    border-top: solid 0px;
+    border-left: solid 0px;
+    border-right: solid 0px;
+    padding-bottom: 1px;
+    padding-top: 1px;
+    padding-left: 0px;
+    padding-right: 0px;
+    display: block;
+    width: 100%;
+    text-decoration: none;
+}
+
+
+.C1Menu_ArcticFoxNew .c1-h-child .C1Link
+{
+    border-bottom: solid 0px;
+    border-top: solid 0px;
+    border-left: solid 0px;
+    border-right: solid 0px;
+    padding-bottom: 0px;
+    padding-top: 0px;
+    padding-left: 1px;
+    padding-right: 1px;
+    display: block;
+    width: auto;
+    height: 100%;
+    text-decoration: none;
+}
+
+
+
+/* Link Item  - Active, Hover, or Focus */
+.C1Menu_ArcticFoxNew .C1Active, .C1Menu_ArcticFoxNew .C1Hover, .C1Menu_ArcticFoxNew .C1Focus, .C1Menu_ArcticFoxNew .C1Opened
+{
+    display: block;
+    background: #FDFDFD url(Images/menu-horizontal.png) repeat-x 0 -210px;
+    text-decoration: none;
+}
+
+.C1Menu_ArcticFoxNew .C1CheckableSupport .C1Checked
+{
+    display: block;
+    background: #FDFDFD url(Images/menu-horizontal.png) repeat-x 0 -210px;
+    text-decoration: none;
+}
+
+.C1Menu_ArcticFoxNew .c1-v-flow .C1Active, .C1Menu_ArcticFoxNew .c1-v-flow .C1Hover, .C1Menu_ArcticFoxNew .c1-v-flow .C1Focus, .C1Menu_ArcticFoxNew .c1-v-flow .C1Opened
+{
+    border-bottom: solid 1px #999;
+    border-top: solid 1px #999;
+    border-left: solid 0px;
+    border-right: solid 0px;
+    padding-bottom: 0px;
+    padding-top: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+}
+
+.C1Menu_ArcticFoxNew .c1-h-flow .C1Hover, .C1Menu_ArcticFoxNew .c1-h-flow .C1Active, .C1Menu_ArcticFoxNew .c1-h-flow .C1Focus, .C1Menu_ArcticFoxNew .c1-h-flow .C1Opened
+{
+    border-bottom: solid 0px;
+    border-top: solid 0px;
+    border-left: solid 1px #999;
+    border-right: solid 1px #999;
+    padding-bottom: 0px;
+    padding-top: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+}
+
+/* Text in Link, Header, or other item */
+
+.C1Menu_ArcticFoxNew .C1TextNode
+{
+    display: block;
+    padding: .3em 10px .3em 10px;
+    margin: 0;
+    color: #fff;
+    text-align: left;
+    vertical-align: middle;
+}
+.C1Menu_ArcticFoxNew .c1-h-child .C1TextNode
+{
+    vertical-align: middle;
+    margin-top: 2px;
+}
+.C1Menu_ArcticFoxNew .c1-v-child .C1TextNode
+{
+    margin-top: 0px;
+}
+
+/* Text in link */
+
+.C1Menu_ArcticFoxNew .C1Link .C1TextNode
+{
+    color: #333333;
+    vertical-align: middle;
+    text-decoration: none;
+    display: block;
+}
+
+.C1Menu_ArcticFoxNew .C1Hover .C1TextNode
+{
+    color: #333333;
+    vertical-align: middle;
+    text-decoration: none;
+}
+
+.C1Menu_ArcticFoxNew .c1-h-flow .C1Closed .C1TextNode, .C1Menu_ArcticFoxNew .C1SubMenu .c1-h-flow .C1Closed .C1TextNode
+{
+    background: url(Images/menu.png) no-repeat right -17px;
+    margin: 0 5px 0 0;
+    margin-top: 2px;
+    vertical-align: middle;
+}
+.C1Menu_ArcticFoxNew .c1-h-child .C1Opened .C1TextNode, .C1Menu_ArcticFoxNew .C1SubMenu .c1-h-child .C1Opened .C1TextNode
+{
+    background: url(Images/menu.png) no-repeat right -17px;
+    margin: 0 5px 0 0;
+    margin-top: 2px;
+    vertical-align: middle;
+}
+
+
+.C1Menu_ArcticFoxNew .C1SubMenu .c1-v-flow .C1Closed .C1TextNode
+{
+    background: url(Images/menu.png) no-repeat right -85px;
+    margin: 0 5px 0 0;
+}
+
+.C1Menu_ArcticFoxNew .C1SubMenu .c1-v-flow .C1Opened .C1TextNode
+{
+    background: url(Images/menu.png) no-repeat right -85px;
+    margin: 0 5px 0 0;
+}
+
+
+.C1Menu_ArcticFoxNew .C1SubMenu .C1SubMenu .c1-v-flow .C1Opened .C1TextNode
+{
+    background: url(Images/menu.png) no-repeat right -91px;
+    margin: 0 5px 0 0;
+}
+
+.C1Menu_ArcticFoxNew .C1SubMenu .C1SubMenu .c1-v-flow .C1Closed .C1TextNode
+{
+    background: url(Images/menu.png) no-repeat right -91px;
+    margin: 0 5px 0 0;
+}
+
+
+
+.C1Menu_ArcticFoxNew .c1-v-child .C1Closed .C1TextNode
+{
+    background: url(Images/menu.png) no-repeat right -91px;
+    margin: 0 5px 0 0;
+}
+.C1Menu_ArcticFoxNew .c1-v-child .C1Opened .C1TextNode
+{
+    background: url(Images/menu.png) no-repeat right -91px;
+    margin: 0 5px 0 0;
+}
+
+.C1Menu_ArcticFoxNew .c1-v-flow .C1ListItem
+{
+    display: block;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+    width: 100%;
+}
+
+
+.C1Menu_ArcticFoxNew .c1-v-flow .C1Link .C1RightImage
+{
+    padding: 0 0 0 5px;
+    margin: 0;
+    vertical-align: middle;
+}
+.C1Menu_ArcticFoxNew .c1-v-flow .C1Link .C1LeftImage
+{
+    padding: 0 5px 0 0;
+    margin: 0;
+    vertical-align: middle;
+}
+.C1Menu_ArcticFoxNew .c1-h-flow .C1Link .C1RightImage
+{
+    padding: 0 0 0 5px;
+    margin: 0;
+    vertical-align: middle;
+}
+.C1Menu_ArcticFoxNew .c1-h-flow .C1Link .C1LeftImage
+{
+    padding: 0 5px 0 0;
+    margin: 0;
+    vertical-align: middle;
+}
+
+
+/* ----------- Submenu ----------- */
+.C1Menu_ArcticFoxNew .C1SubMenu .C1ScrollContainer
+{
+    border: 0;
+}
+.C1Menu_ArcticFoxNew .C1SubMenu-C1Vertical
+{
+    display: block;
+    background: #F5F5F5 url(Images/menu-horizontal.png) repeat-x 0 -450px;
+}
+.C1Menu_ArcticFoxNew-C1Vertical .C1SubMenu-C1Vertical
+{
+    margin: 0 0 0 0;
+}
+.C1Menu_ArcticFoxNew-C1Context-C1Vertical .C1SubMenu-C1Vertical
+{
+    margin: -1px 0 0 -2px;
+}
+.C1Menu_ArcticFoxNew-C1Horizontal .C1SubMenu-C1Vertical, .C1Menu_ArcticFoxNew-C1Context-C1Horizontal .C1SubMenu-C1Vertical
+{
+    margin: 0 0 0 0;
+}
+.C1Menu_ArcticFoxNew .C1SubMenu-C1Horizontal
+{
+    display: block;
+    background: #FFFFFF url(Images/menu-horizontal.png) repeat-x 0 -450px;
+    width: auto;
+}
+.C1Menu_ArcticFoxNew-C1Vertical .C1SubMenu-C1Horizontal, .C1Menu_ArcticFoxNew-C1Context-C1Vertical .C1SubMenu-C1Horizontal
+{
+    margin: 0 0 0 -2px;
+}
+.C1Menu_ArcticFoxNew-C1Horizontal .C1SubMenu-C1Horizontal, .C1Menu_ArcticFoxNew-C1Context-C1Horizontal .C1SubMenu-C1Horizontal
+{
+    margin: 0 0 0 0;
+}
+.C1Menu_ArcticFoxNew .C1SubMenu .c1-v-flow
+{
+    display: block;
+    width: 100%;
+}
+.C1Menu_ArcticFoxNew .C1SubMenu .c1-h-flow
+{
+    display: block;
+    float: left;
+}
+/* Sub menu vertical item */
+.C1Menu_ArcticFoxNew .C1SubMenu .c1-v-child
+{
+    display: block;
+    width: 100%;
+}
+.C1Menu_ArcticFoxNew .C1SubMenu .c1-h-child
+{
+    display: block;
+    width: auto;
+}
+/* Header Item */
+.C1Menu_ArcticFoxNew .C1SubMenu .c1-v-child .C1Heading
+{
+    display: block;
+    float: left;
+    width: 100%;
+}
+.C1Menu_ArcticFoxNew .C1SubMenu .c1-h-flow .C1Heading
+{
+    display: block;
+    float: left;
+}
+.C1Menu_ArcticFoxNew .C1SubMenu .c1-v-flow .C1Link
+{
+    border-bottom: solid 0px;
+    border-top: solid 0px;
+    border-left: solid 0px;
+    border-right: solid 0px;
+    padding-bottom: 1px;
+    padding-top: 1px;
+    padding-left: 0px;
+    padding-right: 0px;
+    display: block;
+    width: 100%;
+}
+
+.C1Menu_ArcticFoxNew .C1SubMenu .c1-h-flow .C1Link
+{
+    border-bottom: solid 0px;
+    border-top: solid 0px;
+    border-left: solid 0px;
+    border-right: solid 0px;
+    padding-bottom: 0px;
+    padding-top: 0px;
+    padding-left: 1px;
+    padding-right: 1px;
+}
+
+.C1Menu_ArcticFoxNew .C1SubMenu .c1-v-flow .C1Hover, .C1Menu_ArcticFoxNew .C1SubMenu .c1-v-flow .C1Active, .C1Menu_ArcticFoxNew .C1SubMenu .c1-v-flow .C1Focus, .C1Menu_ArcticFoxNew .C1SubMenu .c1-v-flow .C1Opened
+{
+    border-bottom: solid 1px #999;
+    border-top: solid 1px #999;
+    border-left: solid 0px;
+    border-right: solid 0px;
+    padding-bottom: 0px;
+    padding-top: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    background: #C7C7C7 url(Images/menu-horizontal.png) repeat-x 0 -120px;
+}
+
+.C1Menu_ArcticFoxNew .C1SubMenu .C1CheckableSupport .c1-v-flow .C1Checked
+{
+    border-bottom: solid 1px #999;
+    border-top: solid 1px #999;
+    border-left: solid 0px;
+    border-right: solid 0px;
+    padding-bottom: 0px;
+    padding-top: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    background: #C7C7C7 url(Images/menu-horizontal.png) repeat-x 0 -120px;
+}
+
+.C1Menu_ArcticFoxNew .C1SubMenu .c1-h-flow .C1Hover, .C1Menu_ArcticFox .C1SubMenu .c1-h-flow .C1Active, .C1Menu_ArcticFoxNew .C1SubMenu .c1-h-flow .C1Focus, .C1Menu_ArcticFoxNew .C1SubMenu .c1-h-flow .C1Opened
+{
+    border-bottom: solid 0px;
+    border-top: solid 0px;
+    border-left: solid 1px #999;
+    border-right: solid 1px #999;
+    padding-bottom: 0px;
+    padding-top: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    background: #C7C7C7 url(Images/menu-horizontal.png) repeat-x 0 -120px;
+}
+
+.C1Menu_ArcticFoxNew .C1SubMenu .C1CheckableSupport .c1-h-flow .C1Checked
+{
+    border-bottom: solid 0px;
+    border-top: solid 0px;
+    border-left: solid 1px #999;
+    border-right: solid 1px #999;
+    padding-bottom: 0px;
+    padding-top: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    background: #C7C7C7 url(Images/menu-horizontal.png) repeat-x 0 -120px;
+}
+
+
+/* ----------- Sub Group ----------- */
+.C1Menu_ArcticFoxNew .c1-h-flow .C1SubGroup
+{
+}
+
+.C1Menu_ArcticFoxNew .c1-v-flow .C1SubGroup
+{
+    width: 96%;
+    margin: 0 2%;
+}
+.C1Menu_ArcticFoxNew .c1-v-flow .C1SubGroup .c1-v-flow
+{
+    width: 100%;
+}
+
+.C1Menu_ArcticFoxNew .c1-v-flow .C1SubGroup .C1ScrollContainer
+{
+    border: solid 1px #ffffff;
+    display: block;
+}
+.C1Menu_ArcticFoxNew .c1-v-flow .C1SubGroup .C1ScrollContainer .flow-panel
+{
+    float: none;
+}
+
+
+/*==============================
+	Flush first and last menu items with border.
+================================*/
+.C1Menu_ArcticFoxNew .c1-h-flow .C1FirstItem > a.C1Link, .C1Menu_ArcticFoxNew .C1SubMenu .c1-h-flow .C1FirstItem > a.C1Link, .C1Menu_ArcticFoxNew .C1SubMenu .C1SubMenu .c1-h-flow .C1FirstItem > a.C1Link
+{
+    border-left: solid 0px;
+    padding-left: 1px;
+}
+
+/*.C1Menu_ArcticFoxNew .c1-h-flow .C1LastItem a.C1Link,*/
+.C1Menu_ArcticFoxNew .C1SubMenu .c1-h-flow .C1LastItem > a.C1Link, .C1Menu_ArcticFoxNew .C1SubMenu .C1SubMenu .c1-h-flow .C1LastItem > a.C1Link
+{
+    border-right: solid 0px;
+    padding-right: 1px;
+}
+
+.C1Menu_ArcticFoxNew .c1-v-flow .C1FirstItem > a.C1Link, .C1Menu_ArcticFoxNew .C1SubMenu .c1-v-flow .C1FirstItem > a.C1Link, .C1Menu_ArcticFoxNew .C1SubMenu .C1SubMenu .c1-v-flow .C1FirstItem > a.C1Link
+{
+    border-top: solid 0px;
+    padding-top: 1px;
+}
+.C1Menu_ArcticFoxNew .c1-v-flow .C1LastItem > a.C1Link, .C1Menu_ArcticFoxNew .C1SubMenu .c1-v-flow .C1LastItem > a.C1Link, .C1Menu_ArcticFoxNew .C1SubMenu .C1SubMenu .c1-v-flow .C1LastItem > a.C1Link
+{
+    border-bottom: solid 0px;
+    padding-bottom: 1px;
+}
+/*==============================
+	Positioning the 3rd+ level SubMenus
+================================*/
+.C1Menu_ArcticFoxNew-C1Vertical .C1SubMenu-C1Vertical .C1SubMenu-C1Vertical, .C1Menu_ArcticFoxNew-C1Context-C1Vertical .C1SubMenu-C1Vertical .C1SubMenu-C1Vertical
+{
+    margin: -1px 0 0 -1px;
+}
+.C1Menu_ArcticFoxNew-C1Horizontal .C1SubMenu-C1Vertical .C1SubMenu-C1Vertical, .C1Menu_ArcticFoxNew-C1Context-C1Horizontal .C1SubMenu-C1Vertical .C1SubMenu-C1Vertical
+{
+    margin: -2px 0 0 -1px;
+}
+.C1Menu_ArcticFoxNew .C1SubMenu-C1Horizontal .C1SubMenu-C1Vertical
+{
+    margin: -1px 0 0 -1px;
+}
+.C1Menu_ArcticFoxNew .C1SubMenu .C1SubMenu-C1Vertical .C1SubMenu-C1Vertical
+{
+    margin: -1px 0 0 -1px;
+}
+.C1Menu_ArcticFoxNew .C1SubMenu-C1Vertical .C1SubMenu-C1Horizontal
+{
+    margin: 0 0 0 -1px;
+}
+.C1Menu_ArcticFoxNew .C1SubMenu-C1Horizontal .C1SubMenu-C1Horizontal
+{
+    margin: 0 0 0 0;
+}
+/*=========================
+	Scroll Settings
+===========================*/
+.C1Menu_ArcticFoxNew .C1ScrollContainer
+{
+    border: solid 1px #fff;
+    display: block;
+}
+.C1DesignMode-C1Menu_ArcticFoxNew-C1Horizontal .C1SubGroup .C1ScrollContainer, .C1DesignMode-C1Menu_ArcticFoxNew-C1Horizontal .C1SubGroup .C1ScrollContainer .c1-h-flow
+{
+    width: auto;
+}
+/*
+* html .C1Menu_ArcticFoxNew .C1SubGroup .C1ScrollContainer
+{
+	width:1px;
+}*/
+.C1Menu_ArcticFoxNew_ScrollButtonRight, .C1Menu_ArcticFoxNew_ScrollButtonLeft
+{
+    font-size: 0px;
+    width: 8px;
+    height: 20px;
+    overflow: visible;
+    cursor: pointer;
+    opacity: .5;
+    -moz-opacity: 0.5;
+    -khtml-opacity: 0.5;
+    filter: alpha(opacity=50);
+    font-family: Verdana ;
+    font-weight :bold ;
+    font-size :11px;
+}
+.C1Menu_ArcticFoxNew_ScrollButtonTop, .C1Menu_ArcticFoxNew_ScrollButtonBottom
+{
+    font-size: 0px;
+    height: 8px;
+    width: 20px;
+    overflow: visible;
+    cursor: pointer;
+    opacity: .5;
+    -moz-opacity: 0.5;
+    -khtml-opacity: 0.5;
+    filter: alpha(opacity=50);
+    font-family: Verdana ;
+    font-weight :bold ;
+    font-size :11px;
+}
+
+.C1Menu_ArcticFoxNew_ScrollButtonTop
+{
+    margin: 0 0 0 0;
+    background: #c7c7c7 url(Images/menu.png) center -238px no-repeat;
+    border-bottom: solid 1px #999999;
+}
+.C1Menu_ArcticFoxNew_ScrollButtonRight
+{
+    margin: 0 0 0 0;
+    background: #c7c7c7 url(Images/menu.png) center -199px no-repeat;
+    border-left: solid 1px #999999;
+}
+.C1Menu_ArcticFoxNew_ScrollButtonBottom
+{
+    margin: 0 0 0 0;
+    background: #c7c7c7 url(Images/menu.png) center -136px no-repeat;
+    border-top: solid 1px #999999;
+}
+.C1Menu_ArcticFoxNew_ScrollButtonLeft
+{
+    margin: 0 0 0 0;
+    background: #c7c7c7 url(Images/menu.png) center -164px no-repeat;
+    border-right: solid 1px #999999;
+}
+
+.C1Menu_ArcticFoxNew_ScrollButtonActiveTop, .C1Menu_ArcticFoxNew_ScrollButtonActiveRight, .C1Menu_ArcticFoxNew_ScrollButtonActiveBottom, .C1Menu_ArcticFoxNew_ScrollButtonActiveLeft
+{
+    opacity: .99;
+    -moz-opacity: .99;
+    -khtml-opacity: .99;
+    filter: alpha(opacity=99);
+}
+
+.C1Menu_ArcticFoxNew_ScrollButtonDisabledTop, .C1Menu_ArcticFoxNew_ScrollButtonDisabledRight, .C1Menu_ArcticFoxNew_ScrollButtonDisabledBottom, .C1Menu_ArcticFoxNew_ScrollButtonDisabledLeft
+{
+    opacity: .00;
+    -moz-opacity: 0.00;
+    -khtml-opacity: 0.00;
+    filter: alpha(opacity=0);
+    display: none;
+}

@@ -1,0 +1,1756 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="Compliance" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyImage" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="imageName" type="xs:string" minOccurs="0" />
+                <xs:element name="Customer" type="xs:string" minOccurs="0" />
+                <xs:element name="AuditDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="InTime" type="xs:string" minOccurs="0" />
+                <xs:element name="InTimeFlag" type="xs:int" minOccurs="0" />
+                <xs:element name="OutTime" type="xs:string" minOccurs="0" />
+                <xs:element name="OutTimeFlag" type="xs:int" minOccurs="0" />
+                <xs:element name="Auditor" type="xs:string" minOccurs="0" />
+                <xs:element name="AuditType" type="xs:string" minOccurs="0" />
+                <xs:element name="MarksObtained" type="xs:int" minOccurs="0" />
+                <xs:element name="GradeAchieved" type="xs:string" minOccurs="0" />
+                <xs:element name="GradeColor" type="xs:string" minOccurs="0" />
+                <xs:element name="Vendor" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorContact" type="xs:string" minOccurs="0" />
+                <xs:element name="Location" type="xs:string" minOccurs="0" />
+                <xs:element name="Address" type="xs:string" minOccurs="0" />
+                <xs:element name="City" type="xs:string" minOccurs="0" />
+                <xs:element name="Zip" type="xs:string" minOccurs="0" />
+                <xs:element name="State" type="xs:string" minOccurs="0" />
+                <xs:element name="Country" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="PhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="PhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="PhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="Remarks" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="ComplianceID" type="xs:string" minOccurs="0" />
+                <xs:element name="SectionID" type="xs:string" minOccurs="0" />
+                <xs:element name="Section" type="xs:string" minOccurs="0" />
+                <xs:element name="SectionSeqNo" type="xs:int" minOccurs="0" />
+                <xs:element name="SubSectionID" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSection" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSectionSeqNo" type="xs:int" minOccurs="0" />
+                <xs:element name="Count0" type="xs:int" minOccurs="0" />
+                <xs:element name="Count1" type="xs:int" minOccurs="0" />
+                <xs:element name="Count2" type="xs:int" minOccurs="0" />
+                <xs:element name="TotalQues" type="xs:int" minOccurs="0" />
+                <xs:element name="CriticalFailed" type="xs:int" minOccurs="0" />
+                <xs:element name="ObtainedMarks" type="xs:int" minOccurs="0" />
+                <xs:element name="MaxMarks" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="ComplianceID" type="xs:string" minOccurs="0" />
+                <xs:element name="SectionID" type="xs:string" minOccurs="0" />
+                <xs:element name="Section" type="xs:string" minOccurs="0" />
+                <xs:element name="SectionSeqNo" type="xs:int" minOccurs="0" />
+                <xs:element name="SectionRating" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="SectionMaxRating" type="xs:int" minOccurs="0" />
+                <xs:element name="SectionCaption1" type="xs:string" minOccurs="0" />
+                <xs:element name="SectionCaption2" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSectionID" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSection" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSectionSeqNo" type="xs:int" minOccurs="0" />
+                <xs:element name="SubSectionRating" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="SubSectionMaxRating" type="xs:int" minOccurs="0" />
+                <xs:element name="SubSectionCaption1" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSectionCaption2" type="xs:string" minOccurs="0" />
+                <xs:element name="QuesRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="QuesDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="QuesCritical" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="QuesMaxMarks" type="xs:int" minOccurs="0" />
+                <xs:element name="QuesSeqNo" type="xs:int" minOccurs="0" />
+                <xs:element name="Critical" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="Applicable" type="xs:int" minOccurs="0" />
+                <xs:element name="ObtainedMarks" type="xs:int" minOccurs="0" />
+                <xs:element name="MaxMarks" type="xs:int" minOccurs="0" />
+                <xs:element name="Info1" type="xs:int" minOccurs="0" />
+                <xs:element name="Info2" type="xs:int" minOccurs="0" />
+                <xs:element name="Comments" type="xs:string" minOccurs="0" />
+                <xs:element name="Remarks" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <pRowID>DEL0000056</pRowID>
+    <Compliance>SOCIAL COMPLIANCE</Compliance>
+    <CompanyName>Krimson</CompanyName>
+    <Company_CIN></Company_CIN>
+    <CompanyImage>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</CompanyImage>
+    <imageName>HomeImg02.gif</imageName>
+    <Customer />
+    <AuditDate>2013-12-03T00:00:00+05:30</AuditDate>
+    <InTime>20:04</InTime>
+    <InTimeFlag>1</InTimeFlag>
+    <OutTime>20:04</OutTime>
+    <OutTimeFlag>1</OutTimeFlag>
+    <Auditor>Administrator</Auditor>
+    <AuditType>Initial Onsite</AuditType>
+    <MarksObtained>84</MarksObtained>
+    <GradeAchieved>B</GradeAchieved>
+    <GradeColor>#FFFF33</GradeColor>
+    <Vendor>00021570 - NANTONG DONEHERE</Vendor>
+    <VendorContact />
+    <Location />
+    <Address />
+    <City />
+    <Zip />
+    <State />
+    <Country />
+    <CountryCode />
+    <CityCode />
+    <PhoneNo1 />
+    <PhoneNo2 />
+    <PhoneNo3 />
+    <Remarks />
+  </Table0>
+  <Table1>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000040</SectionID>
+    <Section>CHILD's  LABOUR</Section>
+    <SectionSeqNo>2</SectionSeqNo>
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <Count0>2</Count0>
+    <Count1>0</Count1>
+    <Count2>3</Count2>
+    <TotalQues>5</TotalQues>
+    <CriticalFailed>0</CriticalFailed>
+    <ObtainedMarks>16</ObtainedMarks>
+    <MaxMarks>16</MaxMarks>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000041</SectionID>
+    <Section>EMPLOYEE DOCUMENTS</Section>
+    <SectionSeqNo>3</SectionSeqNo>
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <Count0>2</Count0>
+    <Count1>1</Count1>
+    <Count2>2</Count2>
+    <TotalQues>5</TotalQues>
+    <CriticalFailed>0</CriticalFailed>
+    <ObtainedMarks>16</ObtainedMarks>
+    <MaxMarks>20</MaxMarks>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000042</SectionID>
+    <Section>WORKING HOURS</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <Count0>2</Count0>
+    <Count1>2</Count1>
+    <Count2>26</Count2>
+    <TotalQues>30</TotalQues>
+    <CriticalFailed>0</CriticalFailed>
+    <ObtainedMarks>13</ObtainedMarks>
+    <MaxMarks>21</MaxMarks>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000043</SectionID>
+    <Section>COMPENSATION</Section>
+    <SectionSeqNo>5</SectionSeqNo>
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <Count0>3</Count0>
+    <Count1>1</Count1>
+    <Count2>6</Count2>
+    <TotalQues>10</TotalQues>
+    <CriticalFailed>0</CriticalFailed>
+    <ObtainedMarks>24</ObtainedMarks>
+    <MaxMarks>24</MaxMarks>
+  </Table1>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000040</SectionID>
+    <Section>CHILD's  LABOUR</Section>
+    <SectionSeqNo>2</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>8</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000453</QuesRowID>
+    <QuesDescr>Is any Minor Is working</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>10</QuesMaxMarks>
+    <QuesSeqNo>1</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>0</Applicable>
+    <ObtainedMarks>10</ObtainedMarks>
+    <MaxMarks>10</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000040</SectionID>
+    <Section>CHILD's  LABOUR</Section>
+    <SectionSeqNo>2</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>8</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000278</QuesRowID>
+    <QuesDescr>Are all workers above  the legal minimum working age?</QuesDescr>
+    <QuesCritical>1</QuesCritical>
+    <QuesMaxMarks>6</QuesMaxMarks>
+    <QuesSeqNo>2</QuesSeqNo>
+    <Critical>1</Critical>
+    <Applicable>0</Applicable>
+    <ObtainedMarks>6</ObtainedMarks>
+    <MaxMarks>6</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000040</SectionID>
+    <Section>CHILD's  LABOUR</Section>
+    <SectionSeqNo>2</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>8</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000279</QuesRowID>
+    <QuesDescr>Are there any young workers employed?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>3</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>0</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000040</SectionID>
+    <Section>CHILD's  LABOUR</Section>
+    <SectionSeqNo>2</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>8</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000280</QuesRowID>
+    <QuesDescr>Are the working hours for young workers within the legal limit, if any?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>6</QuesMaxMarks>
+    <QuesSeqNo>4</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>6</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000040</SectionID>
+    <Section>CHILD's  LABOUR</Section>
+    <SectionSeqNo>2</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>8</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000281</QuesRowID>
+    <QuesDescr>Are all workers above the age of 18 years?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>5</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>0</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000041</SectionID>
+    <Section>EMPLOYEE DOCUMENTS</Section>
+    <SectionSeqNo>3</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000455</QuesRowID>
+    <QuesDescr>This section is not applicable.</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>10</QuesMaxMarks>
+    <QuesSeqNo>1</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>0</Applicable>
+    <ObtainedMarks>10</ObtainedMarks>
+    <MaxMarks>10</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000041</SectionID>
+    <Section>EMPLOYEE DOCUMENTS</Section>
+    <SectionSeqNo>3</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000282</QuesRowID>
+    <QuesDescr>Are labor contracts maintained for all workers?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>4</QuesMaxMarks>
+    <QuesSeqNo>2</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>1</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>4</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000041</SectionID>
+    <Section>EMPLOYEE DOCUMENTS</Section>
+    <SectionSeqNo>3</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000283</QuesRowID>
+    <QuesDescr>Are age proof documents maintained for all workers?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>4</QuesMaxMarks>
+    <QuesSeqNo>3</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>4</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000041</SectionID>
+    <Section>EMPLOYEE DOCUMENTS</Section>
+    <SectionSeqNo>3</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000284</QuesRowID>
+    <QuesDescr>If there are workers between 14 to 18 years (young workers), are all legally required documents maintained.</QuesDescr>
+    <QuesCritical>1</QuesCritical>
+    <QuesMaxMarks>6</QuesMaxMarks>
+    <QuesSeqNo>4</QuesSeqNo>
+    <Critical>1</Critical>
+    <Applicable>0</Applicable>
+    <ObtainedMarks>6</ObtainedMarks>
+    <MaxMarks>6</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000041</SectionID>
+    <Section>EMPLOYEE DOCUMENTS</Section>
+    <SectionSeqNo>3</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000454</QuesRowID>
+    <QuesDescr>This section is not applicable.</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>10</QuesMaxMarks>
+    <QuesSeqNo>5</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>10</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000042</SectionID>
+    <Section>WORKING HOURS</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000456</QuesRowID>
+    <QuesDescr>This section is not applicable.</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>10</QuesMaxMarks>
+    <QuesSeqNo>1</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>0</Applicable>
+    <ObtainedMarks>10</ObtainedMarks>
+    <MaxMarks>10</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000042</SectionID>
+    <Section>WORKING HOURS</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000285</QuesRowID>
+    <QuesDescr>Is the regular working hours (8 hours) within the legal limit?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>5</QuesMaxMarks>
+    <QuesSeqNo>2</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>5</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000042</SectionID>
+    <Section>WORKING HOURS</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000286</QuesRowID>
+    <QuesDescr>Does the facility have more than one shift per day, if so give details?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>3</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>1</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>0</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000042</SectionID>
+    <Section>WORKING HOURS</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000287</QuesRowID>
+    <QuesDescr>What are the work timings?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>4</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>0</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000042</SectionID>
+    <Section>WORKING HOURS</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000288</QuesRowID>
+    <QuesDescr>Does the facility maintain time records for all workers?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>5</QuesMaxMarks>
+    <QuesSeqNo>5</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>1</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>5</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000042</SectionID>
+    <Section>WORKING HOURS</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000289</QuesRowID>
+    <QuesDescr>How are time records maintained?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>6</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>0</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000042</SectionID>
+    <Section>WORKING HOURS</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000290</QuesRowID>
+    <QuesDescr>Do time records reflect time in and time out?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>4</QuesMaxMarks>
+    <QuesSeqNo>7</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>4</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000042</SectionID>
+    <Section>WORKING HOURS</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000291</QuesRowID>
+    <QuesDescr>Does the facility conduct overtime?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>8</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>0</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000042</SectionID>
+    <Section>WORKING HOURS</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000292</QuesRowID>
+    <QuesDescr>Do the time records reflect overtime hours worked?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>4</QuesMaxMarks>
+    <QuesSeqNo>9</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>4</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000042</SectionID>
+    <Section>WORKING HOURS</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000293</QuesRowID>
+    <QuesDescr>What is the average number of hours worked (normal+ overtime)?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>10</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>0</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000042</SectionID>
+    <Section>WORKING HOURS</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000294</QuesRowID>
+    <QuesDescr>Do the time records match employee statements?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>4</QuesMaxMarks>
+    <QuesSeqNo>11</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>4</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000042</SectionID>
+    <Section>WORKING HOURS</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000408</QuesRowID>
+    <QuesDescr>If no, how many workers reported and what did the workers report?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>12</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>0</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000042</SectionID>
+    <Section>WORKING HOURS</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000409</QuesRowID>
+    <QuesDescr>How many breaks are there during the day and what are the timings?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>13</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>0</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000042</SectionID>
+    <Section>WORKING HOURS</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000295</QuesRowID>
+    <QuesDescr>Are the breaks compliant with the law?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>4</QuesMaxMarks>
+    <QuesSeqNo>14</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>4</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000042</SectionID>
+    <Section>WORKING HOURS</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000405</QuesRowID>
+    <QuesDescr>PEAK SEASON/ SEASONAL FACTORY
+</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>15</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>0</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000042</SectionID>
+    <Section>WORKING HOURS</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000406</QuesRowID>
+    <QuesDescr>Which months comprise of peak season (Maximum 3 months of peak season)?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>16</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>0</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000042</SectionID>
+    <Section>WORKING HOURS</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000407</QuesRowID>
+    <QuesDescr>Are the working hours less than 72 hours per week?</QuesDescr>
+    <QuesCritical>1</QuesCritical>
+    <QuesMaxMarks>6</QuesMaxMarks>
+    <QuesSeqNo>17</QuesSeqNo>
+    <Critical>1</Critical>
+    <Applicable>0</Applicable>
+    <ObtainedMarks>3</ObtainedMarks>
+    <MaxMarks>6</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000042</SectionID>
+    <Section>WORKING HOURS</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000297</QuesRowID>
+    <QuesDescr>Has the facility worked on less than 4 Sundays (in a total of 3 months)?</QuesDescr>
+    <QuesCritical>1</QuesCritical>
+    <QuesMaxMarks>6</QuesMaxMarks>
+    <QuesSeqNo>18</QuesSeqNo>
+    <Critical>1</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>6</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000042</SectionID>
+    <Section>WORKING HOURS</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000298</QuesRowID>
+    <QuesDescr>Are the working hours less than 72 hours but more than 60 hours per week?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>4</QuesMaxMarks>
+    <QuesSeqNo>19</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>4</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000042</SectionID>
+    <Section>WORKING HOURS</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000299</QuesRowID>
+    <QuesDescr>Has the facility worked on less than 4 Sundays but not consecutively + conducting 2 hours overtime on weekdays?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>4</QuesMaxMarks>
+    <QuesSeqNo>20</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>4</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000042</SectionID>
+    <Section>WORKING HOURS</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000441</QuesRowID>
+    <QuesDescr>Are the working hours less than 60 hours per week?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>21</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>2</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000042</SectionID>
+    <Section>WORKING HOURS</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000442</QuesRowID>
+    <QuesDescr>Has the facility not worked on 3 Sundays in months but not consecutively?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>22</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>2</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000042</SectionID>
+    <Section>WORKING HOURS</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000443</QuesRowID>
+    <QuesDescr>NON-PEAK SEASON / SEASONAL FACTORY (when not in season)</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>23</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>0</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000042</SectionID>
+    <Section>WORKING HOURS</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000444</QuesRowID>
+    <QuesDescr>Which months comprise of non- peak season?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>24</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>0</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000042</SectionID>
+    <Section>WORKING HOURS</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000445</QuesRowID>
+    <QuesDescr>Are the working hours less than 60 hours per week?</QuesDescr>
+    <QuesCritical>1</QuesCritical>
+    <QuesMaxMarks>6</QuesMaxMarks>
+    <QuesSeqNo>25</QuesSeqNo>
+    <Critical>1</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>6</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000042</SectionID>
+    <Section>WORKING HOURS</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000446</QuesRowID>
+    <QuesDescr>Has the facility worked on less than 2 Sundays?</QuesDescr>
+    <QuesCritical>1</QuesCritical>
+    <QuesMaxMarks>6</QuesMaxMarks>
+    <QuesSeqNo>26</QuesSeqNo>
+    <Critical>1</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>6</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000042</SectionID>
+    <Section>WORKING HOURS</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000447</QuesRowID>
+    <QuesDescr>Are the working hours within the legal limit of 2 hours a day/ 50 hours a quarter but less than 60 hours per week?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>4</QuesMaxMarks>
+    <QuesSeqNo>27</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>4</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000042</SectionID>
+    <Section>WORKING HOURS</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000448</QuesRowID>
+    <QuesDescr>Has the facility worked for less than 1 Sunday?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>4</QuesMaxMarks>
+    <QuesSeqNo>28</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>4</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000042</SectionID>
+    <Section>WORKING HOURS</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000449</QuesRowID>
+    <QuesDescr>Are the working hours within the legal limit?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>29</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>2</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000042</SectionID>
+    <Section>WORKING HOURS</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000450</QuesRowID>
+    <QuesDescr>No work conducted on Sundays?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>30</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>2</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000043</SectionID>
+    <Section>COMPENSATION</Section>
+    <SectionSeqNo>5</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000457</QuesRowID>
+    <QuesDescr>This section is not applicable.</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>10</QuesMaxMarks>
+    <QuesSeqNo>1</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>0</Applicable>
+    <ObtainedMarks>10</ObtainedMarks>
+    <MaxMarks>10</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000043</SectionID>
+    <Section>COMPENSATION</Section>
+    <SectionSeqNo>5</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000301</QuesRowID>
+    <QuesDescr>Are all workers paid above the legal minimum wage?</QuesDescr>
+    <QuesCritical>1</QuesCritical>
+    <QuesMaxMarks>6</QuesMaxMarks>
+    <QuesSeqNo>2</QuesSeqNo>
+    <Critical>1</Critical>
+    <Applicable>0</Applicable>
+    <ObtainedMarks>6</ObtainedMarks>
+    <MaxMarks>6</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000043</SectionID>
+    <Section>COMPENSATION</Section>
+    <SectionSeqNo>5</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000302</QuesRowID>
+    <QuesDescr>Are all workers paid (7th) in time?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>3</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>1</Applicable>
+    <ObtainedMarks>2</ObtainedMarks>
+    <MaxMarks>2</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000043</SectionID>
+    <Section>COMPENSATION</Section>
+    <SectionSeqNo>5</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000410</QuesRowID>
+    <QuesDescr>If not, then by what date are they paid salaries?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>4</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>0</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000043</SectionID>
+    <Section>COMPENSATION</Section>
+    <SectionSeqNo>5</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000303</QuesRowID>
+    <QuesDescr>Are workers given a wage slip along with the salary?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>5</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>1</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000043</SectionID>
+    <Section>COMPENSATION</Section>
+    <SectionSeqNo>5</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000304</QuesRowID>
+    <QuesDescr>Are there any piece rate workers?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>6</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>0</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000043</SectionID>
+    <Section>COMPENSATION</Section>
+    <SectionSeqNo>5</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000305</QuesRowID>
+    <QuesDescr>If so, are they paid the minimum wage?</QuesDescr>
+    <QuesCritical>1</QuesCritical>
+    <QuesMaxMarks>6</QuesMaxMarks>
+    <QuesSeqNo>7</QuesSeqNo>
+    <Critical>1</Critical>
+    <Applicable>0</Applicable>
+    <ObtainedMarks>6</ObtainedMarks>
+    <MaxMarks>6</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000043</SectionID>
+    <Section>COMPENSATION</Section>
+    <SectionSeqNo>5</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000306</QuesRowID>
+    <QuesDescr>Are overtime hours compensated?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>6</QuesMaxMarks>
+    <QuesSeqNo>8</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>6</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000043</SectionID>
+    <Section>COMPENSATION</Section>
+    <SectionSeqNo>5</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000307</QuesRowID>
+    <QuesDescr>Is overtime compensated at 100%?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>5</QuesMaxMarks>
+    <QuesSeqNo>9</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>5</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000056</pRowID>
+    <ComplianceID>DEL0000039</ComplianceID>
+    <SectionID>DEL0000043</SectionID>
+    <Section>COMPENSATION</Section>
+    <SectionSeqNo>5</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>10</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSectionID xml:space="preserve">          </SubSectionID>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesRowID>DEL0000308</QuesRowID>
+    <QuesDescr>Is overtime paid as (200%) per legal requirement?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>10</QuesSeqNo>
+    <Critical>0</Critical>
+    <Applicable>2</Applicable>
+    <ObtainedMarks>0</ObtainedMarks>
+    <MaxMarks>2</MaxMarks>
+    <Info1>0</Info1>
+    <Info2>0</Info2>
+    <Comments />
+    <Remarks />
+  </Table2>
+</NewDataSet>

@@ -1,0 +1,177 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="POtype" type="xs:int" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvNo" type="xs:string" minOccurs="0" />
+                <xs:element name="InvDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Currency" type="xs:string" minOccurs="0" />
+                <xs:element name="PaymentTerms" type="xs:string" minOccurs="0" />
+                <xs:element name="PriceTerm" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipModeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PreCarrigeBy" type="xs:string" minOccurs="0" />
+                <xs:element name="PlaceReceipt" type="xs:string" minOccurs="0" />
+                <xs:element name="FinalDestinaton" type="xs:string" minOccurs="0" />
+                <xs:element name="PortofLoading" type="xs:string" minOccurs="0" />
+                <xs:element name="PortLoading" type="xs:string" minOccurs="0" />
+                <xs:element name="PortofDischarge" type="xs:string" minOccurs="0" />
+                <xs:element name="PortDischarge" type="xs:string" minOccurs="0" />
+                <xs:element name="TotaNetWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TotalGrossWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TotalCBM" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TotalNoCarton" type="xs:int" minOccurs="0" />
+                <xs:element name="CartonSeries" type="xs:string" minOccurs="0" />
+                <xs:element name="VesselDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="AwbDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ConsignerName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsignerAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryOfOrigin" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryOfFinalDestination" type="xs:string" minOccurs="0" />
+                <xs:element name="ShowSetDetails" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="ICApprovedBy" type="xs:string" minOccurs="0" />
+                <xs:element name="ICApprovedByDesignation" type="xs:string" minOccurs="0" />
+                <xs:element name="itemdesc" type="xs:string" minOccurs="0" />
+                <xs:element name="CartonRunningNo" type="xs:string" minOccurs="0" />
+                <xs:element name="SignatoryDate" type="xs:dateTime" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="InvPOItemDtlID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PerCartonSeries" type="xs:string" minOccurs="0" />
+                <xs:element name="PerCartonSeries1" type="xs:string" minOccurs="0" />
+                <xs:element name="PerCartonSeries2" type="xs:string" minOccurs="0" />
+                <xs:element name="TotalQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="UnitDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="HeaderAndFooter" type="xs:string" minOccurs="0" />
+                <xs:element name="SectionID" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <POtype>1</POtype>
+    <pRowID>DEL0032588</pRowID>
+    <InvNo>121213</InvNo>
+    <InvDt>2013-10-03T00:00:00+05:30</InvDt>
+    <Currency>£</Currency>
+    <PaymentTerms>DP</PaymentTerms>
+    <PriceTerm />
+    <ShipModeDescr>Air</ShipModeDescr>
+    <PreCarrigeBy />
+    <PlaceReceipt />
+    <FinalDestinaton>UK FELIXSTOWE</FinalDestinaton>
+    <PortofLoading>DEL0001625</PortofLoading>
+    <PortLoading>JNPT</PortLoading>
+    <PortofDischarge>DEL0002687</PortofDischarge>
+    <PortDischarge>UK FELIXSTOWE</PortDischarge>
+    <TotaNetWt>23700.0000</TotaNetWt>
+    <TotalGrossWt>26250.0000</TotalGrossWt>
+    <TotalCBM>0.3300</TotalCBM>
+    <TotalNoCarton>135</TotalNoCarton>
+    <CartonSeries />
+    <VesselDescr>MERSEK</VesselDescr>
+    <AwbDate>2013-11-11T00:00:00+05:30</AwbDate>
+    <ConsignerName>A.A Overseas-Vikas Exports</ConsignerName>
+    <Company_CIN />
+    <ConsignerAddress>190, Gautam Nagar, Gulmohar Park
+New Delhi - 110049
+Delhi - India</ConsignerAddress>
+    <BuyerPONo />
+    <CountryOfOrigin>India</CountryOfOrigin>
+    <CountryOfFinalDestination />
+    <ShowSetDetails>1</ShowSetDetails>
+    <ICApprovedBy>Suresh Saini</ICApprovedBy>
+    <ICApprovedByDesignation>Accounts Executive</ICApprovedByDesignation>
+    <itemdesc>AIRPLANES, ALMIRAH, Dresses, HELMET
+Cotton Viscose</itemdesc>
+    <CartonRunningNo>1 to135</CartonRunningNo>
+    <SignatoryDate>2014-07-10T00:00:00+05:30</SignatoryDate>
+  </Table0>
+  <Table1>
+    <InvPOItemDtlID>DEL0137476</InvPOItemDtlID>
+    <InvItemDescr>SHIFT DRESS - CAGL-SD - MED  LIME    1</InvItemDescr>
+    <PerCartonSeries />
+    <PerCartonSeries1 />
+    <PerCartonSeries2 />
+    <TotalQty>1500.0000</TotalQty>
+    <UnitDescr>Pc</UnitDescr>
+  </Table1>
+  <Table1>
+    <InvPOItemDtlID>DEL0137477</InvPOItemDtlID>
+    <InvItemDescr>ARMOIRE GLASS CABINET</InvItemDescr>
+    <PerCartonSeries />
+    <PerCartonSeries1 />
+    <PerCartonSeries2 />
+    <TotalQty>5000.0000</TotalQty>
+    <UnitDescr>Pc</UnitDescr>
+  </Table1>
+  <Table1>
+    <InvPOItemDtlID>DEL0137478</InvPOItemDtlID>
+    <InvItemDescr>SAMPLE-2924</InvItemDescr>
+    <PerCartonSeries />
+    <PerCartonSeries1 />
+    <PerCartonSeries2 />
+    <TotalQty>1000.0000</TotalQty>
+    <UnitDescr>Pc</UnitDescr>
+  </Table1>
+  <Table1>
+    <InvPOItemDtlID>DEL0137479</InvPOItemDtlID>
+    <InvItemDescr>Chloe jute dress BD-005 in chocolate color. (S)</InvItemDescr>
+    <PerCartonSeries />
+    <PerCartonSeries1 />
+    <PerCartonSeries2 />
+    <TotalQty>100.0000</TotalQty>
+    <UnitDescr>Pc</UnitDescr>
+  </Table1>
+  <Table1>
+    <InvPOItemDtlID>DEL0137480</InvPOItemDtlID>
+    <InvItemDescr>WOODEN HELMET ( ASSORTED)</InvItemDescr>
+    <PerCartonSeries />
+    <PerCartonSeries1 />
+    <PerCartonSeries2 />
+    <TotalQty>1000.0000</TotalQty>
+    <UnitDescr>Pc</UnitDescr>
+  </Table1>
+  <Table1>
+    <InvPOItemDtlID>DEL0137479</InvPOItemDtlID>
+    <InvItemDescr>Chloe jute dress BD-005 in chocolate color. (S)</InvItemDescr>
+    <PerCartonSeries />
+    <PerCartonSeries1 />
+    <PerCartonSeries2 />
+    <TotalQty>50.0000</TotalQty>
+    <UnitDescr>Pc</UnitDescr>
+  </Table1>
+  <Table2>
+    <HeaderAndFooter>Header - we A C Brothers international declare. We A C Brothers international declare we A C Brothers international declare we A C Brothers international declare we A C Brothers international declare we A C Brothers international declare we A C Brothers international declare</HeaderAndFooter>
+    <SectionID>02</SectionID>
+  </Table2>
+  <Table2>
+    <HeaderAndFooter>We declare, that the information, set forth in this declaration is correct and true to the best of our information, knowledge and belief :</HeaderAndFooter>
+    <SectionID>02</SectionID>
+  </Table2>
+  <Table2>
+    <HeaderAndFooter>FOOTER WE A C BROTHERS INTERNATIONAL DECLARE FOOTER WE A C BROTHERS INTERNATIONAL DECLAREFOOTER WE A C BROTHERS INTERNATIONAL DECLAREFOOTER WE A C BROTHERS INTERNATIONAL DECLAREFOOTER WE A C BROTHERS INTERNATIONAL DECLAREFOOTER WE A C BROTHERS INTERNATIONAL DECLAREFOOTER WE A C BROTHERS INTERNATIONAL DECLAREFOOTER WE A C BROTHERS INTERNATIONAL DECLAREFOOTER WE A C BROTHERS INTERNATIONAL DECLAREFOOTER WE A C BROTHERS INTERNATIONAL DECLAREFOOTER WE A C BROTHERS INTERNATIONAL DECLAREFOOTER WE A C BROTHERS INTERNATIONAL DECLAREFOOTER WE A C BROTHERS INTERNATIONAL DECLAREFOOTER WE A C BROTHERS INTERNATIONAL DECLAREFOOTER WE A C BROTHERS INTERNATIONAL DECLAREFOOTER WE A C BROTHERS INTERNATIONAL DECLAREFOOTER WE A C BROTHERS INTERNATIONAL DECLAREFOOTER WE A C BROTHERS  FOOTER ---</HeaderAndFooter>
+    <SectionID>10</SectionID>
+  </Table2>
+</NewDataSet>

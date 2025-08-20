@@ -1,0 +1,214 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyImage" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="imageName" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorName" type="xs:string" minOccurs="0" />
+                <xs:element name="AuditDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="AuditorName" type="xs:string" minOccurs="0" />
+                <xs:element name="Compliance" type="xs:string" minOccurs="0" />
+                <xs:element name="AuditType" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="HdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="ComplianceID" type="xs:string" minOccurs="0" />
+                <xs:element name="SectionDesc" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSection" type="xs:string" minOccurs="0" />
+                <xs:element name="SectionSeq" type="xs:int" minOccurs="0" />
+                <xs:element name="SubSectionSeq" type="xs:int" minOccurs="0" />
+                <xs:element name="DisplaySection" type="xs:string" minOccurs="0" />
+                <xs:element name="ParentID" type="xs:string" minOccurs="0" />
+                <xs:element name="CAP" type="xs:string" minOccurs="0" />
+                <xs:element name="Comments" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <pRowID>DEL0000286</pRowID>
+    <CompanyName>Divine Sourcing</CompanyName>
+    <Company_CIN />
+    <CompanyImage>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</CompanyImage>
+    <imageName>HomeImg02.gif</imageName>
+    <VendorName>Emrusa Jewellers</VendorName>
+    <AuditDate>2012-10-04T00:00:00+05:30</AuditDate>
+    <AuditorName>Vivek Sharma</AuditorName>
+    <Compliance>Social Compliance not in use from 1st Feb 2014</Compliance>
+    <AuditType>Initial Onsite</AuditType>
+  </Table0>
+  <Table1>
+    <pRowID>DEL0001409</pRowID>
+    <HdrID>DEL0000286</HdrID>
+    <ComplianceID>DEL0000067</ComplianceID>
+    <SectionDesc>Social Compliance not in use from 1st Feb 2014</SectionDesc>
+    <SubSection>Licences</SubSection>
+    <SectionSeq>8</SectionSeq>
+    <SubSectionSeq>10</SubSectionSeq>
+    <DisplaySection>Licences</DisplaySection>
+    <ParentID>DEL0000067</ParentID>
+    <CAP>Factory license under the Factories Act, 1948 or registration under the Shops &amp; Establishments Act is not available. Emrusa Jewellers must obtain either a factory license or registration under the Shops &amp; Establishments Act in accordance with the applicable laws within 60 days of the receipt of this report.</CAP>
+    <Comments>Factory license under the Factories Act, 1948 or registration under the Shops &amp; Establishments Act is not available.</Comments>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0001409</pRowID>
+    <HdrID>DEL0000286</HdrID>
+    <ComplianceID>DEL0000067</ComplianceID>
+    <SectionDesc>Social Compliance not in use from 1st Feb 2014</SectionDesc>
+    <SubSection>Licences</SubSection>
+    <SectionSeq>8</SectionSeq>
+    <SubSectionSeq>10</SubSectionSeq>
+    <DisplaySection>Licences</DisplaySection>
+    <ParentID>DEL0000067</ParentID>
+    <CAP>Gold plating work is carried out. Consent/NOC/exemption letter of the Rajasthan State Pollution Control Board is not available. Consent/NOC/exemption letter of the Rajasthan State Pollution Control Board must be obtained within 60 days of the receipt of this report.</CAP>
+    <Comments>Gold plating work is carried out. Consent/NOC/exemption letter of the Rajasthan State Pollution Control Board is not available.</Comments>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0001409</pRowID>
+    <HdrID>DEL0000286</HdrID>
+    <ComplianceID>DEL0000067</ComplianceID>
+    <SectionDesc>Social Compliance not in use from 1st Feb 2014</SectionDesc>
+    <SubSection>Licences</SubSection>
+    <SectionSeq>8</SectionSeq>
+    <SubSectionSeq>10</SubSectionSeq>
+    <DisplaySection>Licences</DisplaySection>
+    <ParentID>DEL0000067</ParentID>
+    <CAP>Compressor is available but it's examination and testing reports are not available. Compressor must be tested and examined in accordance with the law within 15 days of the receipt of this report. Compressor must be installed at a safe location in the factory.</CAP>
+    <Comments>Compressor is available but it's examination and testing reports are not available.</Comments>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0001410</pRowID>
+    <HdrID>DEL0000286</HdrID>
+    <ComplianceID>DEL0000067</ComplianceID>
+    <SectionDesc>Social Compliance not in use from 1st Feb 2014</SectionDesc>
+    <SubSection>Health &amp; Safety</SubSection>
+    <SectionSeq>8</SectionSeq>
+    <SubSectionSeq>11</SubSectionSeq>
+    <DisplaySection>Health &amp; Safety</DisplaySection>
+    <ParentID>DEL0000067</ParentID>
+    <CAP>Exits are available but many exit doors open inwards. Exit doors must open outwards. In the interim, inward opening doors must be locked in open position during the working hours. This must be done immediately.</CAP>
+    <Comments>Exits are available but many exit doors open inwards.</Comments>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0001410</pRowID>
+    <HdrID>DEL0000286</HdrID>
+    <ComplianceID>DEL0000067</ComplianceID>
+    <SectionDesc>Social Compliance not in use from 1st Feb 2014</SectionDesc>
+    <SubSection>Health &amp; Safety</SubSection>
+    <SectionSeq>8</SectionSeq>
+    <SubSectionSeq>11</SubSectionSeq>
+    <DisplaySection>Health &amp; Safety</DisplaySection>
+    <ParentID>DEL0000067</ParentID>
+    <CAP>Fire alarm system is not installed. Electronic fire alarm system with battery backup must be installed within 15 days of the receipt of this report. Metal bell at the main entrance on the ground floor should be provided as a backup.</CAP>
+    <Comments>Fire alarm system is not installed.</Comments>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0001410</pRowID>
+    <HdrID>DEL0000286</HdrID>
+    <ComplianceID>DEL0000067</ComplianceID>
+    <SectionDesc>Social Compliance not in use from 1st Feb 2014</SectionDesc>
+    <SubSection>Health &amp; Safety</SubSection>
+    <SectionSeq>8</SectionSeq>
+    <SubSectionSeq>11</SubSectionSeq>
+    <DisplaySection>Health &amp; Safety</DisplaySection>
+    <ParentID>DEL0000067</ParentID>
+    <CAP>Evacuation maps displayed are too small in relation to the size of the rooms. Size of the evacuation maps should be 2 feet X 2 feet.</CAP>
+    <Comments>Evacuation maps displayed are too small in relation to the size of the rooms.</Comments>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0001410</pRowID>
+    <HdrID>DEL0000286</HdrID>
+    <ComplianceID>DEL0000067</ComplianceID>
+    <SectionDesc>Social Compliance not in use from 1st Feb 2014</SectionDesc>
+    <SubSection>Health &amp; Safety</SubSection>
+    <SectionSeq>8</SectionSeq>
+    <SubSectionSeq>11</SubSectionSeq>
+    <DisplaySection>Health &amp; Safety</DisplaySection>
+    <ParentID>DEL0000067</ParentID>
+    <CAP>Interim first aid training certificates have expired. Emrusa Jewellers must collect final training certificates within 7 days of the receipt of this report.</CAP>
+    <Comments>Interim first aid training certificates have expired.</Comments>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0001410</pRowID>
+    <HdrID>DEL0000286</HdrID>
+    <ComplianceID>DEL0000067</ComplianceID>
+    <SectionDesc>Social Compliance not in use from 1st Feb 2014</SectionDesc>
+    <SubSection>Health &amp; Safety</SubSection>
+    <SectionSeq>8</SectionSeq>
+    <SubSectionSeq>11</SubSectionSeq>
+    <DisplaySection>Health &amp; Safety</DisplaySection>
+    <ParentID>DEL0000067</ParentID>
+    <CAP>Toilets are without ceramic wall tiles
+Solution:- Wall ceramic tiles are desirable because without them it becomes very difficult to keep toilets clean at all times.
+</CAP>
+    <Comments />
+  </Table1>
+  <Table1>
+    <pRowID>DEL0001410</pRowID>
+    <HdrID>DEL0000286</HdrID>
+    <ComplianceID>DEL0000067</ComplianceID>
+    <SectionDesc>Social Compliance not in use from 1st Feb 2014</SectionDesc>
+    <SubSection>Health &amp; Safety</SubSection>
+    <SectionSeq>8</SectionSeq>
+    <SubSectionSeq>11</SubSectionSeq>
+    <DisplaySection>Health &amp; Safety</DisplaySection>
+    <ParentID>DEL0000067</ParentID>
+    <CAP>(a) Carbon filter masks and aprons are not available. carbon filter masks and chemical resistant aprons must be provided to workers immediately. (b) Medical examination records of workers using/handling chemicals are not available. Workers using/handling chemicals must be medically examined every six months and records/reports be kept in the record file.</CAP>
+    <Comments>Carbon filter masks and aprons are not available. Medical examination records of workers using/handling chemicals are not available.</Comments>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0001410</pRowID>
+    <HdrID>DEL0000286</HdrID>
+    <ComplianceID>DEL0000067</ComplianceID>
+    <SectionDesc>Social Compliance not in use from 1st Feb 2014</SectionDesc>
+    <SubSection>Health &amp; Safety</SubSection>
+    <SectionSeq>8</SectionSeq>
+    <SubSectionSeq>11</SubSectionSeq>
+    <DisplaySection>Health &amp; Safety</DisplaySection>
+    <ParentID>DEL0000067</ParentID>
+    <CAP>MSDS file is available. MSDS summary is not displayed in the gold plating work area. MSDS summary in Hindi must be displayed in the gold plating work area immediately.</CAP>
+    <Comments>MSDS file is available. MSDS summary is not displayed in the gold plating work area.</Comments>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0001410</pRowID>
+    <HdrID>DEL0000286</HdrID>
+    <ComplianceID>DEL0000067</ComplianceID>
+    <SectionDesc>Social Compliance not in use from 1st Feb 2014</SectionDesc>
+    <SubSection>Health &amp; Safety</SubSection>
+    <SectionSeq>8</SectionSeq>
+    <SubSectionSeq>11</SubSectionSeq>
+    <DisplaySection>Health &amp; Safety</DisplaySection>
+    <ParentID>DEL0000067</ParentID>
+    <CAP>Gold plating work is carried out at the factory. Emergency eye wash facility must be installed inside the gold plating work room within 7 days of the receipt of this report.</CAP>
+    <Comments>Gold plating work is carried out at the factory.</Comments>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0001410</pRowID>
+    <HdrID>DEL0000286</HdrID>
+    <ComplianceID>DEL0000067</ComplianceID>
+    <SectionDesc>Social Compliance not in use from 1st Feb 2014</SectionDesc>
+    <SubSection>Health &amp; Safety</SubSection>
+    <SectionSeq>8</SectionSeq>
+    <SubSectionSeq>11</SubSectionSeq>
+    <DisplaySection>Health &amp; Safety</DisplaySection>
+    <ParentID>DEL0000067</ParentID>
+    <CAP>Electrical wires were without conduit pipes in the gold plating work area. All electrical wiring must be provided conduit pipes immediately.</CAP>
+    <Comments>Electrical wires were without conduit pipes in the gold plating work area.</Comments>
+  </Table1>
+</NewDataSet>

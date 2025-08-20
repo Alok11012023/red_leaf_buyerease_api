@@ -1,0 +1,292 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="InspectionDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="CustomerID" type="xs:string" minOccurs="0" />
+                <xs:element name="Customer" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorID" type="xs:string" minOccurs="0" />
+                <xs:element name="Vendor" type="xs:string" minOccurs="0" />
+                <xs:element name="InspAbbrv" type="xs:string" minOccurs="0" />
+                <xs:element name="QualityLevel" type="xs:string" minOccurs="0" />
+                <xs:element name="QualityLevel1" type="xs:string" minOccurs="0" />
+                <xs:element name="InspectorID" type="xs:string" minOccurs="0" />
+                <xs:element name="Inspector" type="xs:string" minOccurs="0" />
+                <xs:element name="QRID" type="xs:string" minOccurs="0" />
+                <xs:element name="QR" type="xs:string" minOccurs="0" />
+                <xs:element name="ActivityID" type="xs:string" minOccurs="0" />
+                <xs:element name="InspActivityID" type="xs:string" minOccurs="0" />
+                <xs:element name="Activity" type="xs:string" minOccurs="0" />
+                <xs:element name="RptType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="DefectListType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="Status" type="xs:string" minOccurs="0" />
+                <xs:element name="StatusDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorContact" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="RptFormat" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="RptDefectFormat" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="Suppressreport" type="xs:int" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCity" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyZip" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyState" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyFax" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="FinalCompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="FinalCompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="MRname" type="xs:string" minOccurs="0" />
+                <xs:element name="PortName" type="xs:string" minOccurs="0" />
+                <xs:element name="IsVendorAcceptance" type="xs:int" minOccurs="0" />
+                <xs:element name="VendorAcceptanceOn" type="xs:dateTime" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="ItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="DeliveryDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="MainDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="OrderQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="InspectedTillDate" type="xs:decimal" minOccurs="0" />
+                <xs:element name="AvailableQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="InspectedQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="CriticalDefect" type="xs:int" minOccurs="0" />
+                <xs:element name="MajorDefect" type="xs:int" minOccurs="0" />
+                <xs:element name="MinorDefect" type="xs:int" minOccurs="0" />
+                <xs:element name="InvoiceNO" type="xs:string" minOccurs="0" />
+                <xs:element name="CriticalDefectsAllowed" type="xs:int" minOccurs="0" />
+                <xs:element name="MajorDefectsAllowed" type="xs:int" minOccurs="0" />
+                <xs:element name="MinorDefectsAllowed" type="xs:int" minOccurs="0" />
+                <xs:element name="QRCritialDefectsAllowed" type="xs:int" minOccurs="0" />
+                <xs:element name="QrMajorDefectsAllowed" type="xs:int" minOccurs="0" />
+                <xs:element name="QRMinorDefectsAllowed" type="xs:int" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="POItemDtlRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRHdrId" type="xs:string" minOccurs="0" />
+                <xs:element name="AllowedInspectionQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="AcceptedQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="FurtherInspectionReqd" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="CartonsPacked" type="xs:int" minOccurs="0" />
+                <xs:element name="AllowedCartonInspection" type="xs:int" minOccurs="0" />
+                <xs:element name="CartonsInspected" type="xs:int" minOccurs="0" />
+                <xs:element name="PONO" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="IIPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Column1" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorDescrDtl" type="xs:string" minOccurs="0" />
+                <xs:element name="Product" type="xs:string" minOccurs="0" />
+                <xs:element name="CartonsPacked1" type="xs:int" minOccurs="0" />
+                <xs:element name="CartonsInspected1" type="xs:int" minOccurs="0" />
+                <xs:element name="MR" type="xs:string" minOccurs="0" />
+                <xs:element name="DefectDescription" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="ContextID" type="xs:string" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="Type" type="xs:string" minOccurs="0" />
+                <xs:element name="UDPDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="UDPValue" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table3">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="Comments" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table4">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QrItemDtlRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPono" type="xs:string" minOccurs="0" />
+                <xs:element name="POID" type="xs:string" minOccurs="0" />
+                <xs:element name="PONO" type="xs:string" minOccurs="0" />
+                <xs:element name="IIPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="POItemDtlRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="DefectType" type="xs:string" minOccurs="0" />
+                <xs:element name="DefectDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="DefectivePieceSeqNo" type="xs:int" minOccurs="0" />
+                <xs:element name="IsDefect" type="xs:int" minOccurs="0" />
+                <xs:element name="DefectComments" type="xs:string" minOccurs="0" />
+                <xs:element name="CriticalDefect" type="xs:int" minOccurs="0" />
+                <xs:element name="MajorDefect" type="xs:int" minOccurs="0" />
+                <xs:element name="MinorDefect" type="xs:int" minOccurs="0" />
+                <xs:element name="ItemImageName" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemImage" type="xs:base64Binary" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table5">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyImage" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="imageName" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table6">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="UDP1" type="xs:string" minOccurs="0" />
+                <xs:element name="UDPValue1" type="xs:string" minOccurs="0" />
+                <xs:element name="UDP2" type="xs:string" minOccurs="0" />
+                <xs:element name="UDPValue2" type="xs:string" minOccurs="0" />
+                <xs:element name="QRhdrID" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table7">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="ActivityID" type="xs:string" minOccurs="0" />
+                <xs:element name="ActivityDs" type="xs:string" minOccurs="0" />
+                <xs:element name="DeliveryDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="CustomerItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="DeliveryDt1" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="PKG_ME_MASTER_fINDINGwt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="POTnARowID" type="xs:string" minOccurs="0" />
+                <xs:element name="TestDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ValidUpto" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="TestReportName" type="xs:string" minOccurs="0" />
+                <xs:element name="FileExtn" type="xs:string" minOccurs="0" />
+                <xs:element name="TestRemarks" type="xs:string" minOccurs="0" />
+                <xs:element name="IsExpired" type="xs:int" minOccurs="0" />
+                <xs:element name="FileIcon" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <pRowID>DEL0000001</pRowID>
+    <InspectionDt>2018-03-12T00:00:00+05:30</InspectionDt>
+    <CustomerID>DEL0000063</CustomerID>
+    <Customer>Ripcurl Australia (Pty) Ltd.</Customer>
+    <VendorID>DEL0000040</VendorID>
+    <Vendor>R.K. &amp; Company</Vendor>
+    <InspAbbrv>G-II</InspAbbrv>
+    <QualityLevel>AQL 6.5</QualityLevel>
+    <QualityLevel1>AQL 6.5</QualityLevel1>
+    <InspectorID>DEL0000002</InspectorID>
+    <Inspector>Administrator</Inspector>
+    <QRID>DEL0000002</QRID>
+    <QR>Administrator</QR>
+    <ActivityID>SYS3</ActivityID>
+    <InspActivityID>SYS0000003</InspActivityID>
+    <Activity>Final</Activity>
+    <RptType>0</RptType>
+    <DefectListType>1</DefectListType>
+    <Status>40</Status>
+    <StatusDescr>Accepted</StatusDescr>
+    <VendorContact />
+    <VendorAddress>R.K. &amp; Company</VendorAddress>
+    <RptFormat>0</RptFormat>
+    <RptDefectFormat>0</RptDefectFormat>
+    <Suppressreport>0</Suppressreport>
+    <CompanyName>East End Apparels</CompanyName>
+    <Company_CIN />
+    <CompanyAddress>zcz</CompanyAddress>
+    <CompanyCity>zxc</CompanyCity>
+    <CompanyZip>zc</CompanyZip>
+    <CompanyState />
+    <CompanyCountryID>DEL0001496</CompanyCountryID>
+    <CompanyCountryDescr>Australia</CompanyCountryDescr>
+    <CompanyCountryCode>+61</CompanyCountryCode>
+    <CompanyCityCode />
+    <CompanyPhoneNo1>xc</CompanyPhoneNo1>
+    <CompanyPhoneNo2>cxz</CompanyPhoneNo2>
+    <CompanyPhoneNo3>xc</CompanyPhoneNo3>
+    <CompanyFax>xc</CompanyFax>
+    <CompanyEmail>xc</CompanyEmail>
+    <CompanyWebURL>xc</CompanyWebURL>
+    <FinalCompanyName>East End Apparels</FinalCompanyName>
+    <FinalCompanyAddress>zcz, zxc - zc, AustraliaPhone: +61-xc / cxz / xcFax: xc</FinalCompanyAddress>
+    <MRname>sandip</MRname>
+    <PortName />
+    <IsVendorAcceptance>0</IsVendorAcceptance>
+  </Table0>
+  <Table1>
+    <ItemNo>BA00000004</ItemNo>
+    <DeliveryDt>2018-05-30T00:00:00+05:30</DeliveryDt>
+    <MainDescr>ISHKA COSMETIC BAG</MainDescr>
+    <OrderQty>240.0000</OrderQty>
+    <InspectedTillDate>0.0000</InspectedTillDate>
+    <AvailableQty>240.0000</AvailableQty>
+    <InspectedQty>32.0000</InspectedQty>
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <InvoiceNO>1234567</InvoiceNO>
+    <CriticalDefectsAllowed>0</CriticalDefectsAllowed>
+    <MajorDefectsAllowed>0</MajorDefectsAllowed>
+    <MinorDefectsAllowed>0</MinorDefectsAllowed>
+    <QRCritialDefectsAllowed>0</QRCritialDefectsAllowed>
+    <QrMajorDefectsAllowed>0</QrMajorDefectsAllowed>
+    <QRMinorDefectsAllowed>0</QRMinorDefectsAllowed>
+    <pRowID>DEL0000001</pRowID>
+    <POItemDtlRowID>DEL0000207</POItemDtlRowID>
+    <QRHdrId>DEL0000001</QRHdrId>
+    <AllowedInspectionQty>32.0000</AllowedInspectionQty>
+    <AcceptedQty>240.0000</AcceptedQty>
+    <FurtherInspectionReqd>0</FurtherInspectionReqd>
+    <CartonsPacked>0</CartonsPacked>
+    <AllowedCartonInspection>6</AllowedCartonInspection>
+    <CartonsInspected>6</CartonsInspected>
+    <PONO>01085223</PONO>
+    <BuyerPONo>01085223</BuyerPONo>
+    <IIPONo>DEL287                                            </IIPONo>
+    <CustomerItemRef />
+    <VendorItemRef />
+    <ColorDescr>NAVY</ColorDescr>
+    <Column1>DEL0002107</Column1>
+    <ColorDescrDtl>NAVY</ColorDescrDtl>
+    <Product>Bag</Product>
+    <CartonsPacked1>0</CartonsPacked1>
+    <CartonsInspected1>6</CartonsInspected1>
+    <MR>sandip</MR>
+    <DefectDescription />
+  </Table1>
+  <Table5>
+    <CompanyName>East End Apparels</CompanyName>
+    <CompanyImage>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</CompanyImage>
+    <imageName>BuyerEaseLogo.jpg</imageName>
+  </Table5>
+</NewDataSet>

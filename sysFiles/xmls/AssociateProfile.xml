@@ -1,0 +1,283 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="AssoID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoType" type="xs:string" minOccurs="0" />
+                <xs:element name="Name" type="xs:string" minOccurs="0" />
+                <xs:element name="DisplayName" type="xs:string" minOccurs="0" />
+                <xs:element name="Abbrv" type="xs:string" minOccurs="0" />
+                <xs:element name="GroupID" type="xs:string" minOccurs="0" />
+                <xs:element name="GroupDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="AddressRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="Address" type="xs:string" minOccurs="0" />
+                <xs:element name="City" type="xs:string" minOccurs="0" />
+                <xs:element name="Zip" type="xs:string" minOccurs="0" />
+                <xs:element name="State" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryName" type="xs:string" minOccurs="0" />
+                <xs:element name="ZoneID" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="PhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="PhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="PhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="Fax" type="xs:string" minOccurs="0" />
+                <xs:element name="Email" type="xs:string" minOccurs="0" />
+                <xs:element name="WebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="IntroBy" type="xs:string" minOccurs="0" />
+                <xs:element name="CategoryID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoCategoryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="SeasonID" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyID" type="xs:string" minOccurs="0" />
+                <xs:element name="Currency" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipViaID" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipVia" type="xs:string" minOccurs="0" />
+                <xs:element name="PriceTermID" type="xs:string" minOccurs="0" />
+                <xs:element name="PriceTerm" type="xs:string" minOccurs="0" />
+                <xs:element name="PayTermID" type="xs:string" minOccurs="0" />
+                <xs:element name="PaymentTerm" type="xs:string" minOccurs="0" />
+                <xs:element name="EstYear" type="xs:int" minOccurs="0" />
+                <xs:element name="TurnoverYear" type="xs:int" minOccurs="0" />
+                <xs:element name="DollarTurnover" type="xs:string" minOccurs="0" />
+                <xs:element name="RsTurnOver" type="xs:string" minOccurs="0" />
+                <xs:element name="chkApprove" type="xs:int" minOccurs="0" />
+                <xs:element name="ApproveDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="TeamType" type="xs:string" minOccurs="0" />
+                <xs:element name="TeamDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="spProduct" type="xs:string" minOccurs="0" />
+                <xs:element name="spDept" type="xs:string" minOccurs="0" />
+                <xs:element name="spSeason" type="xs:string" minOccurs="0" />
+                <xs:element name="spCompliance" type="xs:string" minOccurs="0" />
+                <xs:element name="spActivities" type="xs:string" minOccurs="0" />
+                <xs:element name="spAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="spContact" type="xs:string" minOccurs="0" />
+                <xs:element name="spClients" type="xs:string" minOccurs="0" />
+                <xs:element name="spMoreDetails" type="xs:string" minOccurs="0" />
+                <xs:element name="spComments" type="xs:string" minOccurs="0" />
+                <xs:element name="spMandatoryEncl" type="xs:string" minOccurs="0" />
+                <xs:element name="spEnclousers" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="SubTeamID" type="xs:string" minOccurs="0" />
+                <xs:element name="SubTeamDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="AssoID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoType" type="xs:string" minOccurs="0" />
+                <xs:element name="ProductRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="ProductID" type="xs:string" minOccurs="0" />
+                <xs:element name="ProductDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="SubCategoryID" type="xs:string" minOccurs="0" />
+                <xs:element name="SubCategoryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CategoryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CategoryDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table3">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="AssoID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoType" type="xs:string" minOccurs="0" />
+                <xs:element name="DeptRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="DeptGenMstID" type="xs:string" minOccurs="0" />
+                <xs:element name="DeptDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table4">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="AssoID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoType" type="xs:string" minOccurs="0" />
+                <xs:element name="SeasonRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="SeasonGenMstID" type="xs:string" minOccurs="0" />
+                <xs:element name="SeasonDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="DefaultSeasonID" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table5">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="AssoID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoType" type="xs:string" minOccurs="0" />
+                <xs:element name="ComplianceRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="ComplianceDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="SignDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table6">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="AssoID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoType" type="xs:string" minOccurs="0" />
+                <xs:element name="ActivityRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="ActivityDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="SeqNo" type="xs:int" minOccurs="0" />
+                <xs:element name="StartsAfter" type="xs:short" minOccurs="0" />
+                <xs:element name="DaysReqd" type="xs:short" minOccurs="0" />
+                <xs:element name="NotRqdForRepeat" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="ResponsibilityID" type="xs:string" minOccurs="0" />
+                <xs:element name="Responsibility" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table7">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="AssoID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoType" type="xs:string" minOccurs="0" />
+                <xs:element name="AddressRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="AddrType" type="xs:string" minOccurs="0" />
+                <xs:element name="AddrTypeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Name" type="xs:string" minOccurs="0" />
+                <xs:element name="DisplayName" type="xs:string" minOccurs="0" />
+                <xs:element name="Address" type="xs:string" minOccurs="0" />
+                <xs:element name="City" type="xs:string" minOccurs="0" />
+                <xs:element name="Zip" type="xs:string" minOccurs="0" />
+                <xs:element name="State" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryName" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="PhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="PhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="PhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="Fax" type="xs:string" minOccurs="0" />
+                <xs:element name="Email" type="xs:string" minOccurs="0" />
+                <xs:element name="WebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="ZoneID" type="xs:string" minOccurs="0" />
+                <xs:element name="ZoneDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table8">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="AssoID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoType" type="xs:string" minOccurs="0" />
+                <xs:element name="ContactRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="ContType" type="xs:string" minOccurs="0" />
+                <xs:element name="ContTypeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Name" type="xs:string" minOccurs="0" />
+                <xs:element name="DisplayName" type="xs:string" minOccurs="0" />
+                <xs:element name="Designation" type="xs:string" minOccurs="0" />
+                <xs:element name="StationAt" type="xs:string" minOccurs="0" />
+                <xs:element name="DirectNo" type="xs:string" minOccurs="0" />
+                <xs:element name="Extension" type="xs:string" minOccurs="0" />
+                <xs:element name="MobileNo" type="xs:string" minOccurs="0" />
+                <xs:element name="Email" type="xs:string" minOccurs="0" />
+                <xs:element name="WebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="ResiAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="City" type="xs:string" minOccurs="0" />
+                <xs:element name="Zip" type="xs:string" minOccurs="0" />
+                <xs:element name="State" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryName" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="PhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="PhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="PhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="Fax" type="xs:string" minOccurs="0" />
+                <xs:element name="DateOfBirth" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="DateOfAnniv" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Remarks" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table9">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="AssoID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoType" type="xs:string" minOccurs="0" />
+                <xs:element name="ClientRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="ClientName" type="xs:string" minOccurs="0" />
+                <xs:element name="USTurnover" type="xs:string" minOccurs="0" />
+                <xs:element name="TurnoverYear" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table10">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="AssoID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoType" type="xs:string" minOccurs="0" />
+                <xs:element name="UDPRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="UDPID" type="xs:string" minOccurs="0" />
+                <xs:element name="UDPDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="UDPValue" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table11">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="AssoID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoType" type="xs:string" minOccurs="0" />
+                <xs:element name="CommentsRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="Description" type="xs:string" minOccurs="0" />
+                <xs:element name="ModifiedDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="UserName" type="xs:string" minOccurs="0" />
+                <xs:element name="ViewTime" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table12">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="AssoID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoType" type="xs:string" minOccurs="0" />
+                <xs:element name="MandEnclRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="MandEnclType" type="xs:string" minOccurs="0" />
+                <xs:element name="MandEnclFileTypeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="MandEnclTitle" type="xs:string" minOccurs="0" />
+                <xs:element name="MandEnclUploadDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="MandEnclFileDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Approve" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="ApproveDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ApprovedBy" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table13">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="AssoID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoType" type="xs:string" minOccurs="0" />
+                <xs:element name="EnclRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="EnclType" type="xs:string" minOccurs="0" />
+                <xs:element name="EnclFileTypeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="EnclTitle" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table14">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyImage" type="xs:base64Binary" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+</NewDataSet>

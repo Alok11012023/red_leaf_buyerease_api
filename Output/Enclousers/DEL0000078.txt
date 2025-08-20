@@ -1,0 +1,457 @@
+Qus:- Get computer detail
+
+Ans:- string[] sComputerName;
+try
+{
+sComputerName = System.Net.Dns.GetHostEntry(HttpContext.Current.Request.ServerVariables["remote_addr"]).HostName.Split(new Char[] { '.' });
+}
+
+
+Qus:- Get User Ip Address
+
+Ans:- HttpContext.Current.Request.UserHostAddress;
+
+
+
+Qus: Make Grid view on run time
+Ans:         public void BindGrid(bool CreateColumns)
+        {
+
+            #region " Load Data "
+            // ---- Load Data -------------------------------------------------------
+            try
+            {
+                if (ViewState["_retDs"] != null)
+                    _retDs = (DataSet)ViewState["_retDs"];
+                if (_retDs == null || _retDs.Tables.Count < 1)
+                {
+                    if (CommonBL.MyOptionID != "207035000")
+                        _retDs = CommonBL.LoadNavigationData(CommonBL.MyOptionID, CommonBL.GetFormDictionaryParam("GenID"), CommonBL.DashBoardGlobalValues["CommunityID"], hdSelection.Value.ToString());
+                    else
+                    {
+
+                        objReport.UptoLevel = (int)Converts.ToDouble(CommonBL.GetDictionaryValue(objReport.SetParameterList, "UptoLevel"));
+                        objReport.Level = (int)Converts.ToDouble(CommonBL.GetDictionaryValue(objReport.SetParameterList, "Level"));
+
+                        objReport.LoadData();
+                        _retDs = objReport._dataSet;
+
+                    }
+                }
+                if (_retDs == null || _retDs.Tables.Count < 1)
+                { FailureText.Text = CommonBL.Message; return; }
+                ViewState["_retDs"] = _retDs;
+            }
+            catch (Exception ex)
+            { FailureText.Text = ex.Message; return; }
+            // ----------------------------------------------------------------------
+            #endregion
+
+            #region " Identify Consumption "
+            // ---- Identify Consumption --------------------------------------------
+            //if (_retDs.Tables[0].Columns.Contains("recEnable"))
+            //{ _TotalLicencesConsumed = _retDs.Tables[0].Select("recEnable > 0").Length; }
+            //else
+            //{ _TotalLicencesConsumed = _retDs.Tables[0].Rows.Count; }
+            _TotalLicencesConsumed = (int)Converts.ToDouble(GetMasterSetting("total_licences_consumed"));
+
+            if (CreateColumns)
+            { TotalLicencesAllowed = (int)Converts.ToDouble(GetMasterSetting("total_licences_allowed")); }
+            // ----------------------------------------------------------------------
+            #endregion
+
+            #region " Pre-Format Grid "
+            // ---- Force Page Computations -----------------------------------------
+            if (PrintMode == 0)
+                // gvNavigator.PageSize = Math.Max(6, (int)Converts.ToDouble(CommonBL.GetUserOrCommunityOrGLobalValue("PageSize")));
+                gvNavigator.PageSize = Math.Max(5, (int)Converts.ToDouble(hdPageSize.Value));
+            else
+                gvNavigator.PageSize = _retDs.Tables[0].Rows.Count + 1;
+            gvNavigator.AllowPaging = (PrintMode == 0);
+            gvNavigator.AllowSorting = (PrintMode == 0);
+
+
+            if (CreateColumns)
+                CreateMasterColumns();
+            // ----------------------------------------------------------------------
+
+            // ---- Format Grid -----------------------------------------------------
+            gvNavigator.OptimizePartialRendering = true;
+            gvNavigator.GroupingStyle.HorizontalAlign = HorizontalAlign.Center;
+            gvNavigator.HeaderStyle.HorizontalAlign = HorizontalAlign.Center;
+            // ----------------------------------------------------------------------
+
+            // ---- Set Grid Scrolling ----------------------------------------------
+            if (PrintMode == 0)
+            {
+                gvNavigator.Height = new Unit(CommonBL.ScreenHeight - ((DisplayMaster) ? CommonBL.ProjectMasterHeight : CommonBL.BlankMasterHeight) - NavigationHeaderHeight, UnitType.Pixel);
+            }
+            this.gvNavigator.ScrollSettings.ScrollMode = C1GridViewScrollMode.ScrollBar;
+            this.gvNavigator.ScrollSettings.ScrollOrientation = C1.Web.UI.DOMScrollOrientation.Vertical;
+            // ----------------------------------------------------------------------
+            #endregion
+
+            #region " Bind Data "
+            // ---- Bind Data -------------------------------------------------------
+            gvNavigator.DataSource = _retDs.Tables[0];
+            gvNavigator.DataBind();
+            // ----------------------------------------------------------------------
+            #endregion
+
+            #region " Format Grid "
+            // ---- Format Grid -----------------------------------------------------
+            gvNavigator.AllowPaging = (gvNavigator.PageCount > 1);
+            try
+            {
+                gvNavigator.HeaderRow.Fixed = true;
+
+            }
+            catch { }
+            // ----------------------------------------------------------------------
+
+            // ---- Build Caption - Consumptions ------------------------------------
+            string sVal = TotalLicencesConsumed.ToString("##,##0");
+            if (TotalLicencesAllowed > 0) sVal += " of " + TotalLicencesAllowed.ToString("##,##0") + "";
+            sVal += " used";
+            SubHeaderText.Text = sVal;
+            tlbNavigatorToolBar.DisplayVisible = (PrintMode == 0);
+            switch (PrintMode)
+            {
+                case 6: ExportToExcel(); break;
+                case 7: ExportToWord(); break;
+            }
+            // ----------------------------------------------------------------------
+            #endregion
+        }
+        protected void gvNavigator_RowDataBound(object sender, C1GridViewRowEventArgs e)
+        {
+            if (e.Row.RowType != C1GridViewRowType.DataRow) return;
+            //if (iMainDescrCol == 0)
+            iMainDescrCol = 2;
+
+            int iCol;
+            string sVal, sUrl, sCaption;
+            bool bCan;
+
+            #region " Set Row Click "
+            // ---- Set Row Click ---------------------------------------------------
+            if (PrintMode < 1)
+            {
+                sVal = CommonBL.MyOptionID.Substring(0, 9);
+                if (!string.IsNullOrEmpty(CommonBL.GetFormDictionaryParam("GenID"))) sVal += "|" + CommonBL.GetFormDictionaryParam("GenID");
+                sUrl = CommonBL.ProjectDetails(FSL.Web.Business.FrontCommon.ProjectInfoTypeEnum.pathWebFormController)
+                    + "?OptionID=" + sVal + "&MID=" + e.Row.Cells[0].Text + "&DisplayMaster=2";
+
+                sCaption = CommonBL.GetFormDictionaryParam("Caption") + " Details";
+                if (iMainDescrCol > 0 && !string.IsNullOrEmpty(e.Row.Cells[iMainDescrCol].Text))
+                    sCaption += " - " + e.Row.Cells[iMainDescrCol].Text;
+
+                sVal = "javascript:ShowC1Window('" + sUrl.Replace("'", "&#39;") + "', '" + sCaption.Replace("'", "&#39;") + "', "
+                    + " " + GetMasterSetting("EntryLeft") + ", " + GetMasterSetting("EntryTop") + ", "
+                    + " " + GetMasterSetting("EntryWidth") + ", " + GetMasterSetting("EntryHeight") + ", 1, 1);";
+
+                e.Row.Attributes.Add("ondblclick", sVal);
+            }
+            // ----------------------------------------------------------------------
+            #endregion
+
+            #region " Set Status Column "
+            // ---- Set Status Column -----------------------------------------------
+            if (PrintMode < 5)
+            {
+                iCol = e.Row.Cells.Count - 2;
+
+                if (!Converts.ToBoolean(e.Row.Cells[iCol].Text))
+                {
+                    e.Row.Cells[iMainDescrCol].Font.Strikeout = true;
+                    sUrl = "";
+                    if (CommonBL.MyOptionID.Split('|')[0] == "202068000")
+                    { sVal = "~/Images/disable.gif"; sCaption = "User Account is locked"; }
+                    else 
+                    { sVal = "~/Images/disable1.gif"; sCaption = CommonBL.GetFormDictionaryParam("Caption") + " is deactivated"; }
+                    e.Row.Cells[1].Controls.Add(CommonBL.PutHtmlImage(sVal, sCaption, sUrl));
+                }
+            }
+            // ----------------------------------------------------------------------
+            #endregion
+
+            #region " Set Master Specific Cells "
+            // ---- Set Each Cell ---------------------------------------------------
+            RowDataBoundMaster(e);
+            // ----------------------------------------------------------------------
+            #endregion
+
+            if (CommonBL.MyOptionID == "207035000") return;
+
+            #region " Set Delete Column "
+            // ---- Set Delete Column -----------------------------------------------
+            iCol = e.Row.Cells.Count - 1;
+            sVal = e.Row.Cells[0].Text;
+            bCan = (e.Row.Cells[iCol].Visible && !sVal.StartsWith("SY"));   // (CommonBL.CheckUserRights("021"))
+            if (CommonBL.MyOptionID.Split('|')[0] == "202078000")
+            {
+                if (bCan) bCan = (Strings.IsNullOrEmpty(CommonBL.GetDashboardGlobal("CommunityID"))
+                    || Converts.ToDouble(e.Row.Cells[e.Row.Cells.Count - 4].Text) < 1);     // Is System
+            }
+            if (bCan)
+            {
+                //sVal = "javascript:OpenDeleteRecord('" + e.Row.Cells[0].Text + "','Delete " + CommonBL.GetFormDictionaryParam("Caption") + " : " + e.Row.Cells[iMainDescrCol].Text + " ');";
+
+                sUrl = CommonBL.ProjectDetails(FSL.Web.Business.FrontCommon.ProjectInfoTypeEnum.pathWebFormController)
+                    + "?OptionID=deleterecord&ContextType=" + CommonBL.MyOptionID.Split('|')[0] + "&ContextID=" + e.Row.Cells[0].Text + "&DisplayMaster=2"
+                    + "&Caption=" + CommonBL.GetFormDictionaryParam("Caption") + "";
+                if (!string.IsNullOrEmpty(CommonBL.GetFormDictionaryParam("GenID"))) sUrl += "&GenID=" + CommonBL.GetFormDictionaryParam("GenID");
+                sCaption = "Delete " + CommonBL.GetFormDictionaryParam("Caption") + ": " + e.Row.Cells[iMainDescrCol].Text + "";
+
+                sVal = "javascript:ShowC1Window('" + sUrl.Replace("'", "&#39;") + "', '" + sCaption.Replace("'", "&#39;") + "', 180, 40, 550, 550, 1, 1);";
+
+                e.Row.Cells[iCol].Controls.Add(CommonBL.PutHtmlImage("~/Images/trash.gif", sCaption, sVal));
+            }
+            // ----------------------------------------------------------------------
+            #endregion
+
+            #region " Set Each Cell "
+            // ---- Set Each Cell ---------------------------------------------------
+            for (iCol = 1; iCol < e.Row.Cells.Count; iCol++)
+            {
+                if (PrintMode < 1) e.Row.Cells[iCol].Style.Add("cursor", "pointer");
+                if (!string.IsNullOrEmpty(e.Row.Cells[iCol].Text))
+                    e.Row.Cells[iCol].Text = e.Row.Cells[iCol].Text.Replace("<br />", " ");
+            }
+            // ----------------------------------------------------------------------
+            #endregion
+
+        }
+
+
+ private void CreateColumns_ManageCommunity()
+        {
+            C1Band c1bd;
+            iMainDescrCol = 2;
+            // ---- ID & Status -----------------------------------------------------
+            this.gvNavigator.Columns.Add(CommonBL.C1Grid_CreateBoundField("ID", "", "", HorizontalAlign.NotSet, false, false));
+            this.gvNavigator.Columns.Add(CommonBL.C1Grid_CreateTemplateField("", "30px", HorizontalAlign.Left, PrintMode == 0, false));
+            // ----------------------------------------------------------------------
+
+            // ---- Company Details -------------------------------------------------
+            this.gvNavigator.Columns.Add(CommonBL.C1Grid_CreateBoundField("CompanyName", "Name", "", HorizontalAlign.Left, true, true));
+            c1bd = new C1Band();
+            c1bd.HeaderText = "Community Details";
+            c1bd.Columns.Add(CommonBL.C1Grid_CreateBoundField("Abbrv", "Code", "50px", HorizontalAlign.Left, true, true));
+            c1bd.Columns.Add(CommonBL.C1Grid_CreateBoundField("Address", "Location", "", HorizontalAlign.Left, true, true));
+            c1bd.Columns.Add(CommonBL.C1Grid_CreateBoundField("Email", "Email", "", HorizontalAlign.Left, CommonBL.ScreenWidth > 900 || PrintMode > 0, true));
+            c1bd.Columns.Add(CommonBL.C1Grid_CreateBoundField("URL", "Website", "", HorizontalAlign.Left, PrintMode > 0, true));
+            c1bd.Columns.Add(CommonBL.C1Grid_CreateTemplateField("", "30px", HorizontalAlign.Left, PrintMode == 0, false));
+            c1bd.Columns.Add(CommonBL.C1Grid_CreateBoundField("Phone", "Phone", "", HorizontalAlign.Left, true, true));
+            this.gvNavigator.Columns.Add(c1bd);
+            // ----------------------------------------------------------------------
+
+            // ---- Contact Details -------------------------------------------------
+            c1bd = new C1Band();
+            c1bd.HeaderText = "License Details";
+            c1bd.Columns.Add(CommonBL.C1Grid_CreateBoundField("EditionString", "Edition", "70px", HorizontalAlign.Left, CommonBL.ScreenWidth > 1100 || PrintMode > 0, true));
+            c1bd.Columns.Add(CommonBL.C1Grid_CreateBoundField("NoOfUsersString", "Users", "65px", HorizontalAlign.Left, true, true));
+            c1bd.Columns.Add(CommonBL.C1Grid_CreateBoundField("NoOfCustomersString", "Companies", "75px", HorizontalAlign.Left, CommonBL.ScreenWidth > 900 || PrintMode > 0, true));
+            c1bd.Columns.Add(CommonBL.C1Grid_CreateBoundField("DiskSpaceString", "Disk Space", "65px", HorizontalAlign.Left, CommonBL.ScreenWidth > 1100 || PrintMode > 0, true));
+            c1bd.Columns.Add(CommonBL.C1Grid_CreateBoundField("EmailString", "Email", "80px", HorizontalAlign.Left, CommonBL.ScreenWidth > 1100 || PrintMode > 0, true));
+            c1bd.Columns.Add(CommonBL.C1Grid_CreateBoundField("SMSString", "SMS", "80px", HorizontalAlign.Left, CommonBL.ScreenWidth > 1100 || PrintMode > 0, true));
+            c1bd.Columns.Add(CommonBL.C1Grid_CreateBoundField("LastLoggedIn", "Last Logged-In", "70px", HorizontalAlign.Left, true, true));
+            c1bd.Columns.Add(CommonBL.C1Grid_CreateBoundField("PaymentString", "Dues", "90px", HorizontalAlign.Left, true, true));
+            this.gvNavigator.Columns.Add(c1bd);
+            // ----------------------------------------------------------------------
+
+            // ---- Status Column ---------------------------------------------------
+            c1bd.Columns.Add(CommonBL.C1Grid_CreateTemplateField("", "36px", HorizontalAlign.Left, CommonBL.ValidateUserAccess("207139000", "", false) && PrintMode == 0, false));
+            c1bd.Columns.Add(CommonBL.C1Grid_CreateBoundField("AlertString", "Alert", "20px", HorizontalAlign.Left, false, false));
+            c1bd.Columns.Add(CommonBL.C1Grid_CreateBoundField("recEnable", "Status", "20px", HorizontalAlign.Left, false, false));
+            // ----------------------------------------------------------------------
+
+            // ---- Delete Column ---------------------------------------------------
+            this.gvNavigator.Columns.Add(CommonBL.C1Grid_CreateTemplateField("", "40px", HorizontalAlign.Left, CommonBL.ValidateUserAccess("021", false) && PrintMode == 0, false));
+            // ----------------------------------------------------------------------
+        }
+        private void RowDataBound_ManageCommunity(C1GridViewRowEventArgs e)
+        {
+            int iCol;
+            string sVal = "";
+
+            #region " Set Status Column "
+            // ---- Set Alert Column ------------------------------------------------
+            if (gvNavigator.Columns[1].Visible)
+            {
+                iCol = e.Row.Cells.Count - 2;
+                sVal = e.Row.Cells[e.Row.Cells.Count - 3].Text;
+                if (Converts.ToBoolean(e.Row.Cells[iCol].Text) && !string.IsNullOrEmpty(sVal.Replace("&nbsp;", "")))
+                {
+                    e.Row.Cells[1].Controls.Clear();
+                    e.Row.Cells[1].Controls.Add(CommonBL.PutHtmlImage("~/Images/alert.gif", sVal, ""));
+                }
+            }
+            // ----------------------------------------------------------------------
+            #endregion
+            #region " Set Community Access Rights Column "
+            // ---- Set Set User Access Rights Column -------------------------------
+            if (gvNavigator.Columns[5].Visible)
+            {
+                iCol = e.Row.Cells.Count - 4;
+                sVal = CommonBL.ProjectDetails(FSL.Web.Business.FrontCommon.ProjectInfoTypeEnum.pathWebFormController)
+                    + "?OptionID=207139000&ComID=" + CommonBL.CommunityAbbrv + "&DisplayMaster=0&CommunityID=" + e.Row.Cells[0].Text + "";
+                sVal = "javascript:Navigate2URL('" + sVal + "',1);";
+                e.Row.Cells[iCol].Controls.Add(CommonBL.PutHtmlImage("~/Images/wizard.gif", "Set Community Access Rights for " + e.Row.Cells[2].Text, sVal));
+            }
+            // ----------------------------------------------------------------------
+            #endregion
+            #region " Set WebLink Column "
+            // ---- Set WebLink Column ----------------------------------------------
+            if (((C1.Web.UI.Controls.C1GridView.C1Band)(gvNavigator.Columns[3])).Columns[4].Visible && !string.IsNullOrEmpty(e.Row.Cells[6].Text.Replace("&nbsp;", "")))
+            {
+                e.Row.Cells[7].Controls.Clear();
+                sVal = e.Row.Cells[6].Text;
+                if (!sVal.ToLower().StartsWith("http:")) sVal = "http://" + sVal;
+                // sVal = CommonBL.ResolveUrl(sVal);
+                sVal = "javascript:Navigate2URL('" + sVal.Replace("'", "&#39;") + "', 1);";
+                e.Row.Cells[7].Controls.Add(CommonBL.PutHtmlImage("~/Images/wlink.gif", e.Row.Cells[6].Text, sVal));
+            }
+            // ----------------------------------------------------------------------
+            #endregion
+
+        }
+	public C1BoundField C1Grid_CreateBoundField(string DataField, string HeaderText, string ColWidth, HorizontalAlign Align, bool IsVisible, bool IsWrappable)
+        {
+            return C1Grid_CreateBoundField(DataField, HeaderText, ColWidth, Align, IsVisible, IsWrappable, AggregateEnum.None, null, OutlineMode.None);
+        }
+       public C1BoundField C1Grid_CreateBoundField(string DataField, string HeaderText, string ColWidth, HorizontalAlign Align, bool IsVisible, bool IsWrappable, AggregateEnum Aggregate, string GroupHeaderText, OutlineMode OutLine)
+        {
+            System.Web.UI.WebControls.UnitConverter C = new UnitConverter();
+
+            C1BoundField field = new C1BoundField();
+            field.DataField = DataField;
+            field.HeaderText = HeaderText;
+            field.ItemStyle.Width = (System.Web.UI.WebControls.Unit)C.ConvertFromString(ColWidth);
+            field.HeaderStyle.HorizontalAlign = HorizontalAlign.Center;
+            field.ItemStyle.HorizontalAlign = Align;
+            field.SortExpression = DataField;
+            field.Visible = IsVisible;
+            field.ItemStyle.Wrap = IsWrappable;
+            field.Aggregate = Aggregate;
+            if (!string.IsNullOrEmpty(GroupHeaderText))
+            {
+                field.GroupInfo.HeaderText = GroupHeaderText + "{0}";
+                field.GroupInfo.OutlineMode = OutLine;
+            }
+            return (C1BoundField)field;
+        }
+
+
+
+
+Qus: Gv to word
+Ans:public void ExportToWord()
+        {
+
+            string content = DataGridToWord(gvNavigator);
+            string sVal = CommonBL.GetFormDictionaryParam("Caption") + "List";
+
+            sVal = sVal.Replace(" ", "").Replace("/", "").Replace("\\", "").Replace("(", "").Replace(")", "");
+            //'clean up the response.object
+            Response.Clear();
+            Response.Buffer = true;
+            Response.AddHeader("content-disposition", "attachment;filename=" + sVal + ".doc");
+            Response.Charset = "";
+
+            //'set the response mime type for word
+            Response.ContentType = "application/vnd.ms-word";
+            Response.ContentEncoding = new System.Text.UTF8Encoding();
+            Response.Write(content);
+            Response.End();
+        }
+        public string DataGridToWord(C1.Web.UI.Controls.C1GridView.C1GridView dgExport)
+        {
+
+            //'create a string writers
+            System.IO.StringWriter stringWrite = new System.IO.StringWriter();
+            //    'create an htmltextwriter which uses the stringwriter
+            System.Web.UI.HtmlTextWriter htmlWrite = new HtmlTextWriter(stringWrite);
+            C1.Web.UI.Controls.C1GridView.C1GridView dg = new C1GridView();
+            dg = dgExport;
+
+            //'Make the header text bold
+            dg.HeaderStyle.Font.Bold = true;
+            dg.AllowSorting = false;
+            dg.AllowPaging = false;
+            dg.AllowCustomPaging = false;
+
+            Control parent = dg.Parent;
+            parent.Controls.Remove(dg);
+            dg.RenderControl(htmlWrite);
+            parent.Controls.Add(dg);
+            return stringWrite.ToString();
+
+        }
+
+
+Qus:-If Else in Html
+Ans:<% if (intStatus == 0)
+         { %>  <p> hello yes <%} %>
+      <%else { %> <P> hello not</p>  <%} %>
+
+Qus:- Write Xml FIle from dataset
+Ans:-  _status = 0;
+            _message = "";
+            _Path = Path + "sysFiles\\dbInfo.xml";
+
+            if (File.Exists(_Path))
+            {
+                try
+                {
+                    File.Delete(_Path);
+                }
+                catch (Exception e1)
+                {
+                    _status = 2005;
+                    _message = "Error: " + e1.Message + " while deleting file : " + _Path + ".";
+                    return;
+                }
+            }
+
+           DataSet ds = new DataSet();
+           DataTable dt = new DataTable();
+           dt.Columns.Add("DatabaseServerName");
+          
+           dt.Columns.Add("DatabaseName");
+           
+           dt.Columns.Add("DatabaseServerUID");
+        
+           dt.Columns.Add("DatabaseServerPWD");
+          
+          // dt.Columns.Add("ApplicationPhysicalPath");
+           //dt.Columns.Add("ApplicationWebPath");
+        
+
+           DataRow dr = dt.NewRow();
+           dr[0] = DatabaseServerName;
+
+           dr[1] = DatabaseName;
+
+           dr[2] = DatabaseServerUID;
+
+           dr[3] = DatabaseServerPWD;
+
+
+          // dr[4] = ApplicationPhysicalPath;
+          // dr[5] = ApplicationWebPath;
+
+           dt.Rows.Add(dr);
+           dt.AcceptChanges();
+           ds.Tables.Add(dt);
+           ds.AcceptChanges();
+           try
+           {
+               ds.WriteXml(_Path);
+           }
+           catch (Exception e2)
+           {
+               _status = 2006;
+               _message = "Error: " + e2.Message + " while writing file : " + _Path + ".";
+               return;
+           }

@@ -1,0 +1,98 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="EnquiryID" type="xs:string" minOccurs="0" />
+                <xs:element name="MRTeam" type="xs:string" minOccurs="0" />
+                <xs:element name="TeamID" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerID" type="xs:string" minOccurs="0" />
+                <xs:element name="DeptID" type="xs:string" minOccurs="0" />
+                <xs:element name="EnquryType" type="xs:string" minOccurs="0" />
+                <xs:element name="Status" type="xs:string" minOccurs="0" />
+                <xs:element name="EnqSource" type="xs:string" minOccurs="0" />
+                <xs:element name="Subject" type="xs:string" minOccurs="0" />
+                <xs:element name="EnquiryDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Customer" type="xs:string" minOccurs="0" />
+                <xs:element name="Team" type="xs:string" minOccurs="0" />
+                <xs:element name="MR" type="xs:string" minOccurs="0" />
+                <xs:element name="DepartmentName" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="FUpDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="BuyerComment" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyComment" type="xs:string" minOccurs="0" />
+                <xs:element name="AttachmentCount" type="xs:int" minOccurs="0" />
+                <xs:element name="DigitalCount" type="xs:int" minOccurs="0" />
+                <xs:element name="recEnable" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="EnquiryID" type="xs:string" minOccurs="0" />
+                <xs:element name="FollowUpID" type="xs:string" minOccurs="0" />
+                <xs:element name="Title" type="xs:string" minOccurs="0" />
+                <xs:element name="ImageName" type="xs:string" minOccurs="0" />
+                <xs:element name="Image" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="ContextID" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <EnquiryID>DEL5</EnquiryID>
+    <MRTeam>DEL0000014</MRTeam>
+    <TeamID>DEL0000003</TeamID>
+    <CustomerID>DEL0000088</CustomerID>
+    <DeptID>DEL0000018</DeptID>
+    <EnquryType>0</EnquryType>
+    <Status>Open</Status>
+    <EnqSource xml:space="preserve">          </EnqSource>
+    <EnquiryDt>2016-05-14T00:00:00+05:30</EnquiryDt>
+    <Customer>ACLAND HOLDINGS LIMITED</Customer>
+    <Team>Business Unit II</Team>
+    <MR>Ishant Bhardwaj</MR>
+    <DepartmentName>CANDLE-LIGHTING</DepartmentName>
+  </Table0>
+  <Table1>
+    <pRowID>DEL0000006</pRowID>
+    <FUpDate>2016-05-14T00:00:00+05:30</FUpDate>
+    <BuyerComment>sfgsfs</BuyerComment>
+    <CompanyComment>sdfsdfsf</CompanyComment>
+    <AttachmentCount>0</AttachmentCount>
+    <DigitalCount>0</DigitalCount>
+    <recEnable>1</recEnable>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0000007</pRowID>
+    <FUpDate>2016-05-14T00:00:00+05:30</FUpDate>
+    <BuyerComment>sdfsdfs</BuyerComment>
+    <CompanyComment>sdfsfsf</CompanyComment>
+    <AttachmentCount>0</AttachmentCount>
+    <DigitalCount>0</DigitalCount>
+    <recEnable>1</recEnable>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0000008</pRowID>
+    <FUpDate>2016-05-14T00:00:00+05:30</FUpDate>
+    <BuyerComment>sdfsfsf</BuyerComment>
+    <CompanyComment>sfsfsfsfsfsfs</CompanyComment>
+    <AttachmentCount>0</AttachmentCount>
+    <DigitalCount>0</DigitalCount>
+    <recEnable>1</recEnable>
+  </Table1>
+</NewDataSet>

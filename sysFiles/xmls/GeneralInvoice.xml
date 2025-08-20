@@ -1,0 +1,125 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvoiceNo" type="xs:string" minOccurs="0" />
+                <xs:element name="InvoiceDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Caption" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="invoiceDescription" type="xs:string" minOccurs="0" />
+                <xs:element name="tempInvoiceNo" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorInvoiceNo" type="xs:string" minOccurs="0" />
+                <xs:element name="TaxAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Remarks" type="xs:string" minOccurs="0" />
+                <xs:element name="Status" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="PurchaseOrderNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="OrderRefNo" type="xs:string" minOccurs="0" />
+                <xs:element name="OrderQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ItemPrice" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TotalAmt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="UnitID" type="xs:string" minOccurs="0" />
+                <xs:element name="UnitDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvoiceHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="TaxHeadID" type="xs:string" minOccurs="0" />
+                <xs:element name="TaxHeadName" type="xs:string" minOccurs="0" />
+                <xs:element name="SeqNo" type="xs:int" minOccurs="0" />
+                <xs:element name="TaxFormulaType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="TaxFormulaValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TaxCalculateValue" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <pRowID>DEL0000015</pRowID>
+    <InvoiceNo>FSL-3</InvoiceNo>
+    <InvoiceDate>2015-03-31T00:00:00+05:30</InvoiceDate>
+    <Caption>General InVoice Report</Caption>
+    <CompanyID>DEL0000762</CompanyID>
+    <CompanyName>Frontline Securities Ltd.</CompanyName>
+    <invoiceDescription>Update test for new Invoice</invoiceDescription>
+    <tempInvoiceNo>DEL15</tempInvoiceNo>
+    <VendorInvoiceNo>testven</VendorInvoiceNo>
+    <TaxAmount>336.0000</TaxAmount>
+    <Remarks>Remark for Test</Remarks>
+    <Status>00</Status>
+  </Table0>
+  <Table1>
+    <pRowID>DEL0000120</pRowID>
+    <PurchaseOrderNo>PO011</PurchaseOrderNo>
+    <ItemDescr>test description</ItemDescr>
+    <OrderRefNo>001</OrderRefNo>
+    <OrderQty>10.0000</OrderQty>
+    <ItemPrice>20.0000</ItemPrice>
+    <TotalAmt>200.0000</TotalAmt>
+    <UnitID />
+    <UnitDescr />
+  </Table1>
+  <Table1>
+    <pRowID>DEL0000133</pRowID>
+    <PurchaseOrderNo>PO011</PurchaseOrderNo>
+    <ItemDescr>test description</ItemDescr>
+    <OrderRefNo>001</OrderRefNo>
+    <OrderQty>10.0000</OrderQty>
+    <ItemPrice>20.0000</ItemPrice>
+    <TotalAmt>200.0000</TotalAmt>
+    <UnitID>DEL0002657</UnitID>
+    <UnitDescr>KM</UnitDescr>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0000134</pRowID>
+    <PurchaseOrderNo>PO012</PurchaseOrderNo>
+    <ItemDescr>pur001</ItemDescr>
+    <OrderRefNo>002</OrderRefNo>
+    <OrderQty>20.0000</OrderQty>
+    <ItemPrice>200.0000</ItemPrice>
+    <TotalAmt>4000.0000</TotalAmt>
+    <UnitID>DEL0001483</UnitID>
+    <UnitDescr>Gms</UnitDescr>
+  </Table1>
+  <Table2>
+    <pRowID>DEL0000005</pRowID>
+    <InvoiceHdrID>DEL0000015</InvoiceHdrID>
+    <TaxHeadID>DEL0002711</TaxHeadID>
+    <TaxHeadName>Service Tax</TaxHeadName>
+    <SeqNo>1</SeqNo>
+    <TaxFormulaType>0</TaxFormulaType>
+    <TaxFormulaValue>5.0000</TaxFormulaValue>
+    <TaxCalculateValue>210.0000</TaxCalculateValue>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000009</pRowID>
+    <InvoiceHdrID>DEL0000015</InvoiceHdrID>
+    <TaxHeadID>DEL0002724</TaxHeadID>
+    <TaxHeadName>Vat</TaxHeadName>
+    <SeqNo>2</SeqNo>
+    <TaxFormulaType>0</TaxFormulaType>
+    <TaxFormulaValue>3.0000</TaxFormulaValue>
+    <TaxCalculateValue>126.0000</TaxCalculateValue>
+  </Table2>
+</NewDataSet>

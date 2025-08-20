@@ -1,0 +1,2541 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="InspectionDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="CustomerID" type="xs:string" minOccurs="0" />
+                <xs:element name="Customer" type="xs:string" minOccurs="0" />
+                <xs:element name="Department" type="xs:string" minOccurs="0" />
+                <xs:element name="InspAbbrv" type="xs:string" minOccurs="0" />
+                <xs:element name="QualityLevel" type="xs:string" minOccurs="0" />
+                <xs:element name="QualityLevel1" type="xs:string" minOccurs="0" />
+                <xs:element name="InspectorID" type="xs:string" minOccurs="0" />
+                <xs:element name="Inspector" type="xs:string" minOccurs="0" />
+                <xs:element name="QRID" type="xs:string" minOccurs="0" />
+                <xs:element name="QR" type="xs:string" minOccurs="0" />
+                <xs:element name="Activity" type="xs:string" minOccurs="0" />
+                <xs:element name="ActivityId" type="xs:string" minOccurs="0" />
+                <xs:element name="RptType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="DefectListType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="Status" type="xs:string" minOccurs="0" />
+                <xs:element name="StatusDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="RptFormat" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="RptDefectFormat" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="Suppressreport" type="xs:int" minOccurs="0" />
+                <xs:element name="TypeofInspectionID" type="xs:string" minOccurs="0" />
+                <xs:element name="TypeofInspection" type="xs:string" minOccurs="0" />
+                <xs:element name="InspectionPlanID" type="xs:string" minOccurs="0" />
+                <xs:element name="InspectionPlan" type="xs:string" minOccurs="0" />
+                <xs:element name="SamplingPlanID" type="xs:string" minOccurs="0" />
+                <xs:element name="SamplingPlan" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorID" type="xs:string" minOccurs="0" />
+                <xs:element name="Vendor" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorContact" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorName" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCity" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorZip" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorState" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorFax" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="FinalVendorAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAbbrv" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCity" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyZip" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyState" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyFax" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyImage" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="FinalCompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryName" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryCity" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryZip" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryState" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryFax" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="FinalFactoryAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="QPA" type="xs:string" minOccurs="0" />
+                <xs:element name="QPAEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="QPAPhone" type="xs:string" minOccurs="0" />
+                <xs:element name="LR" type="xs:string" minOccurs="0" />
+                <xs:element name="MR" type="xs:string" minOccurs="0" />
+                <xs:element name="InspectionRemarks" type="xs:string" minOccurs="0" />
+                <xs:element name="CenterSignatory" type="xs:int" minOccurs="0" />
+                <xs:element name="MRCaption" type="xs:string" minOccurs="0" />
+                <xs:element name="LRCaption" type="xs:string" minOccurs="0" />
+                <xs:element name="QRCaption" type="xs:string" minOccurs="0" />
+                <xs:element name="QPACaption" type="xs:string" minOccurs="0" />
+                <xs:element name="NextActivityPlanDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="NextActivity" type="xs:string" minOccurs="0" />
+                <xs:element name="IsVendorAcceptance" type="xs:int" minOccurs="0" />
+                <xs:element name="VendorAcceptanceOn" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ArrivalTime" type="xs:string" minOccurs="0" />
+                <xs:element name="InspStartTime" type="xs:string" minOccurs="0" />
+                <xs:element name="CompleteTime" type="xs:string" minOccurs="0" />
+                <xs:element name="IsShowActivityTime" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table01">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="InspectionMode" type="xs:short" minOccurs="0" />
+                <xs:element name="DefectListType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="CustomerItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ProductDescription" type="xs:string" minOccurs="0" />
+                <xs:element name="ProductSize" type="xs:string" minOccurs="0" />
+                <xs:element name="POID" type="xs:string" minOccurs="0" />
+                <xs:element name="PONo" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="POStatus" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorDescrDtl" type="xs:string" minOccurs="0" />
+                <xs:element name="Product" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="QuantityEntryMode" type="xs:int" minOccurs="0" />
+                <xs:element name="Overall_InspectionResult" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_App_InspectionResult" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_Me_InspectionResult" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_InspectionResult" type="xs:string" minOccurs="0" />
+                <xs:element name="OnSiteTest_InspectionResult" type="xs:string" minOccurs="0" />
+                <xs:element name="WorkmanShip_InspectionResult" type="xs:string" minOccurs="0" />
+                <xs:element name="LatestDelDt" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipVia" type="xs:string" minOccurs="0" />
+                <xs:element name="OrderQty" type="xs:string" minOccurs="0" />
+                <xs:element name="AcceptedQty" type="xs:string" minOccurs="0" />
+                <xs:element name="AvailableQty" type="xs:string" minOccurs="0" />
+                <xs:element name="CriticalDefectsAllowed" type="xs:int" minOccurs="0" />
+                <xs:element name="MajorDefectsAllowed" type="xs:int" minOccurs="0" />
+                <xs:element name="MinorDefectsAllowed" type="xs:int" minOccurs="0" />
+                <xs:element name="CriticalDefect" type="xs:int" minOccurs="0" />
+                <xs:element name="MajorDefect" type="xs:int" minOccurs="0" />
+                <xs:element name="MinorDefect" type="xs:int" minOccurs="0" />
+                <xs:element name="TotalDefect" type="xs:int" minOccurs="0" />
+                <xs:element name="CartonsPacked" type="xs:int" minOccurs="0" />
+                <xs:element name="AllowedCartonInspection" type="xs:int" minOccurs="0" />
+                <xs:element name="CartonsInspected" type="xs:int" minOccurs="0" />
+                <xs:element name="SrNo" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSrNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSrNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSrNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSrNo4" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSrNo5" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSrNo6" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSrNo7" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSrNo8" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSrNo9" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSrNo10" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSrNo11" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSrNo12" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSrNo13" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSrNo14" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSrNo15" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="Comments" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="EnclosuresName" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table3">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="UDP1" type="xs:string" minOccurs="0" />
+                <xs:element name="UDPValue1" type="xs:string" minOccurs="0" />
+                <xs:element name="UDP2" type="xs:string" minOccurs="0" />
+                <xs:element name="UDPValue2" type="xs:string" minOccurs="0" />
+                <xs:element name="QRhdrID" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table31">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="Overall_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Qty_Remark" type="xs:string" minOccurs="0" />
+                <xs:element name="Qty_Pallet_Order_Qty" type="xs:int" minOccurs="0" />
+                <xs:element name="Qty_Master_Order_Qty" type="xs:int" minOccurs="0" />
+                <xs:element name="Qty_Inner_Order_Qty" type="xs:int" minOccurs="0" />
+                <xs:element name="Qty_Unit_Order_Qty" type="xs:int" minOccurs="0" />
+                <xs:element name="Qty_Unit_Inspected_Qty" type="xs:int" minOccurs="0" />
+                <xs:element name="Qty_Pallet_Packed_Qty" type="xs:int" minOccurs="0" />
+                <xs:element name="Qty_Pallet_Packed_Page" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Qty_Master_Packed_Qty" type="xs:int" minOccurs="0" />
+                <xs:element name="Qty_Master_Packed_Page" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Qty_Inner_Packed_Qty" type="xs:int" minOccurs="0" />
+                <xs:element name="Qty_Inner_Packed_Page" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Qty_Unit_Packed_Qty" type="xs:int" minOccurs="0" />
+                <xs:element name="Qty_Unit_Packed_Page" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Qty_Unit_Unpacked_Qty" type="xs:int" minOccurs="0" />
+                <xs:element name="Qty_Unit_Unpacked_Page" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Qty_Unit_Unfinished_Qty" type="xs:int" minOccurs="0" />
+                <xs:element name="Qty_Unit_Unfinished_Page" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Qty_Unit_Accepted_Qty" type="xs:int" minOccurs="0" />
+                <xs:element name="Qty_Unit_Accepted_Page" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Qty_Unit_Offered_Qty" type="xs:int" minOccurs="0" />
+                <xs:element name="Qty_Unit_Offered_Page" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Qty_Unit_POShort_Qty" type="xs:int" minOccurs="0" />
+                <xs:element name="Qty_Unit_POShort_Page" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_App_InspectionLevelDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_App_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_App_Remark" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_App_Pallet_SampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_App_Pallet_SampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_App_Pallet_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_App_Master_SampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_App_Master_SampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_App_Master_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_App_Inner_SampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_App_Inner_SampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_App_Inner_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_App_Unit_SampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_App_Unit_SampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_App_Unit_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_App_ShippingMark_SampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_App_ShippingMark_SampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_App_ShippingMark_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_Me_InspectionLevelDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_Me_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_Me_Remark" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_Me_Pallet_SampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_Me_Pallet_SampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Pallet_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_Me_Pallet_SpecificationL" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Pallet_SpecificationB" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Pallet_SpecificationH" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Pallet_SpecificationWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Pallet_SpecificationQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Pallet_FindingL" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Pallet_FindingB" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Pallet_FindingH" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Pallet_FindingWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Pallet_FindingQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Master_SampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_Me_Master_SampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Master_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_Me_Master_SpecificationL" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Master_SpecificationB" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Master_SpecificationH" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Master_SpecificationWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Master_SpecificationQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Master_FindingL" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Master_FindingB" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Master_FindingH" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Master_FindingWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Master_FindingQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Inner_SampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_Me_Inner_SampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Inner_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_Me_Inner_SpecificationL" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Inner_SpecificationB" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Inner_SpecificationH" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Inner_SpecificationWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Inner_SpecificationQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Inner_FindingL" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Inner_FindingB" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Inner_FindingH" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Inner_FindingWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Inner_FindingQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Unit_SampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_Me_Unit_SampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Unit_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_Me_Unit_SpecificationL" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Unit_SpecificationB" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Unit_SpecificationH" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Unit_SpecificationWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Unit_FindingL" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Unit_FindingB" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Unit_FindingH" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Unit_FindingWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Barcode_InspectionLevelDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_Remark" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_SampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_SampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Barcode_PalletInspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_Pallet_Specification" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_Pallet_Visual" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_Pallet_Scan" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_MasterSampleDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_MasterSampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Barcode_MasterInspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_Master_Specification" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_Master_Visual" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_Master_Scan" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_InnerSampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_InnerSampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Barcode_InnerInspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_Inner_Specification" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_Inner_Visual" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_Inner_Scan" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_UnitSampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_UnitSampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Barcode_UnitInspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_Unit_Specification" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_Unit_Visual" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_Unit_Scan" type="xs:string" minOccurs="0" />
+                <xs:element name="OnSiteTest_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="OnSiteTest_Remark" type="xs:string" minOccurs="0" />
+                <xs:element name="OnSiteTest_IsApplicable" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="WorkmanShip_QRInspectionLevelDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="WorkmanShip_QLMajorDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="WorkmanShip_QLMinorDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="WorkmanShip_SampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="WorkmanShip_SampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="WorkmanShip_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="WorkmanShip_Remark" type="xs:string" minOccurs="0" />
+                <xs:element name="DefaultImageName" type="xs:string" minOccurs="0" />
+                <xs:element name="DefaultDigitalImage" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="ItemMeasure_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemMeasurement_Remark" type="xs:string" minOccurs="0" />
+                <xs:element name="ProdSpec_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ProductSpecification_Remark" type="xs:string" minOccurs="0" />
+                <xs:element name="Overall_InspectionResultID" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table4">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="QrPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="DescrID" type="xs:string" minOccurs="0" />
+                <xs:element name="DescrIDDs" type="xs:string" minOccurs="0" />
+                <xs:element name="SampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="SampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="InspectionResultDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table5">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="QrPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="SamplePurposeID" type="xs:string" minOccurs="0" />
+                <xs:element name="SamplePurposeDs" type="xs:string" minOccurs="0" />
+                <xs:element name="SampleNumber" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table6">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="QrPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="OnSiteTestDs" type="xs:string" minOccurs="0" />
+                <xs:element name="InspectionLevelDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="SampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="OnSite_SampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="InspectionResultDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table7">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="ImgTitle" type="xs:string" minOccurs="0" />
+                <xs:element name="DigitalImage" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="ImageName" type="xs:string" minOccurs="0" />
+                <xs:element name="ImageExtn" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table8">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="QrPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="DefectID" type="xs:string" minOccurs="0" />
+                <xs:element name="DefectCode" type="xs:string" minOccurs="0" />
+                <xs:element name="DefectName" type="xs:string" minOccurs="0" />
+                <xs:element name="DCLTypeID" type="xs:string" minOccurs="0" />
+                <xs:element name="DCLTypeDs" type="xs:string" minOccurs="0" />
+                <xs:element name="DCLTypeSeq" type="xs:decimal" minOccurs="0" />
+                <xs:element name="DefectComments" type="xs:string" minOccurs="0" />
+                <xs:element name="CriticalDefect" type="xs:int" minOccurs="0" />
+                <xs:element name="MajorDefect" type="xs:int" minOccurs="0" />
+                <xs:element name="MinorDefect" type="xs:int" minOccurs="0" />
+                <xs:element name="TotalDefects" type="xs:int" minOccurs="0" />
+                <xs:element name="chkCritical" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="chkMajor" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="chkMinor" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="CriticalType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="MajorType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="MinorType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="SampleRqstCriticalRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="POItemHdrCriticalRowID" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table9">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemMeasurementDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Finding" type="xs:string" minOccurs="0" />
+                <xs:element name="SampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="InspectionResultDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table91">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemId" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRParamID" type="xs:string" minOccurs="0" />
+                <xs:element name="Name" type="xs:string" minOccurs="0" />
+                <xs:element name="Caption" type="xs:string" minOccurs="0" />
+                <xs:element name="IsApplicable" type="xs:short" minOccurs="0" />
+                <xs:element name="OptionValue" type="xs:string" minOccurs="0" />
+                <xs:element name="OptionSelected" type="xs:short" minOccurs="0" />
+                <xs:element name="OptionSelectedValue" type="xs:string" minOccurs="0" />
+                <xs:element name="PromptType" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Position" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Remarks" type="xs:string" minOccurs="0" />
+                <xs:element name="recDirty" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table92">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRParamID" type="xs:string" minOccurs="0" />
+                <xs:element name="Name" type="xs:string" minOccurs="0" />
+                <xs:element name="Caption" type="xs:string" minOccurs="0" />
+                <xs:element name="IsApplicable" type="xs:short" minOccurs="0" />
+                <xs:element name="OptionValue" type="xs:string" minOccurs="0" />
+                <xs:element name="OptionSelected" type="xs:short" minOccurs="0" />
+                <xs:element name="OptionSelectedValue" type="xs:string" minOccurs="0" />
+                <xs:element name="PromptType" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Position" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Remarks" type="xs:string" minOccurs="0" />
+                <xs:element name="recDirty" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table10">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="PackagingAppearance" type="xs:int" minOccurs="0" />
+                <xs:element name="PackagingMeasurement" type="xs:int" minOccurs="0" />
+                <xs:element name="CartonPackDetails" type="xs:int" minOccurs="0" />
+                <xs:element name="Barcodes" type="xs:int" minOccurs="0" />
+                <xs:element name="OnSiteTest" type="xs:int" minOccurs="0" />
+                <xs:element name="Workmanship" type="xs:int" minOccurs="0" />
+                <xs:element name="SamplePurpose" type="xs:int" minOccurs="0" />
+                <xs:element name="ItemMeasurement" type="xs:int" minOccurs="0" />
+                <xs:element name="TestReport" type="xs:int" minOccurs="0" />
+                <xs:element name="Digital" type="xs:int" minOccurs="0" />
+                <xs:element name="ShowSizeQty" type="xs:int" minOccurs="0" />
+                <xs:element name="ShowShipToQty" type="xs:int" minOccurs="0" />
+                <xs:element name="ProductSpecification" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table11">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="ActivityID" type="xs:string" minOccurs="0" />
+                <xs:element name="ActivityDs" type="xs:string" minOccurs="0" />
+                <xs:element name="DeliveryDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="POTnARowID" type="xs:string" minOccurs="0" />
+                <xs:element name="TestDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ValidUpto" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="TestReportName" type="xs:string" minOccurs="0" />
+                <xs:element name="FileExtn" type="xs:string" minOccurs="0" />
+                <xs:element name="TestRemarks" type="xs:string" minOccurs="0" />
+                <xs:element name="IsExpired" type="xs:int" minOccurs="0" />
+                <xs:element name="FileIcon" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table12">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="POID" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeID" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeGroupDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="OrderQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="AvailableQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="AcceptedQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="EarlierInspected" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table121">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="POID" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToID" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="OrderQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="AvailableQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="AcceptedQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="EarlierInspected" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table122">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="POID" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeID" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeGroupDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToID" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="OrderQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="AvailableQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="AcceptedQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="EarlierInspected" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table13">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QrPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeID" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeGroupDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table14">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QrPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="ProdSpecsID" type="xs:string" minOccurs="0" />
+                <xs:element name="ProdSpecsDs" type="xs:string" minOccurs="0" />
+                <xs:element name="ProdSpecsValue" type="xs:string" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="SampleSizeID" type="xs:string" minOccurs="0" />
+                <xs:element name="SampleSizeIDValue" type="xs:int" minOccurs="0" />
+                <xs:element name="InspectionResultID" type="xs:string" minOccurs="0" />
+                <xs:element name="Finding" type="xs:string" minOccurs="0" />
+                <xs:element name="SeqNo" type="xs:int" minOccurs="0" />
+                <xs:element name="recDirty" type="xs:int" minOccurs="0" />
+                <xs:element name="IsSelected" type="xs:int" minOccurs="0" />
+                <xs:element name="recType" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table15">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRPOItemDtlID" type="xs:string" minOccurs="0" />
+                <xs:element name="QrPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="POItemDtlRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="Status" type="xs:int" minOccurs="0" />
+                <xs:element name="POID" type="xs:string" minOccurs="0" />
+                <xs:element name="PONo" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="ProductDescription" type="xs:string" minOccurs="0" />
+                <xs:element name="ProductSize" type="xs:string" minOccurs="0" />
+                <xs:element name="ActivityID" type="xs:string" minOccurs="0" />
+                <xs:element name="InnerQty" type="xs:int" minOccurs="0" />
+                <xs:element name="OrderQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="InnerQty1" type="xs:int" minOccurs="0" />
+                <xs:element name="MasterQty" type="xs:int" minOccurs="0" />
+                <xs:element name="PalletQty" type="xs:int" minOccurs="0" />
+                <xs:element name="NoOfInner" type="xs:decimal" minOccurs="0" />
+                <xs:element name="NoOfMaster" type="xs:decimal" minOccurs="0" />
+                <xs:element name="NoOfPallet" type="xs:decimal" minOccurs="0" />
+                <xs:element name="VendorAddressID" type="xs:string" minOccurs="0" />
+                <xs:element name="IDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="IDimn" type="xs:string" minOccurs="0" />
+                <xs:element name="BarCodeCaption" type="xs:string" minOccurs="0" />
+                <xs:element name="UPCNo" type="xs:string" minOccurs="0" />
+                <xs:element name="CBM" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Weight" type="xs:decimal" minOccurs="0" />
+                <xs:element name="IPDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="IPDimn" type="xs:string" minOccurs="0" />
+                <xs:element name="InnerBarCode" type="xs:string" minOccurs="0" />
+                <xs:element name="InnerBarCodeValue" type="xs:string" minOccurs="0" />
+                <xs:element name="IPCBM" type="xs:decimal" minOccurs="0" />
+                <xs:element name="IPWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="IPQty" type="xs:int" minOccurs="0" />
+                <xs:element name="MPType" type="xs:string" minOccurs="0" />
+                <xs:element name="OPDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="MstPackBarCode" type="xs:string" minOccurs="0" />
+                <xs:element name="MstPackBarCodeValue" type="xs:string" minOccurs="0" />
+                <xs:element name="OPCBM" type="xs:decimal" minOccurs="0" />
+                <xs:element name="OPWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="OPQty" type="xs:int" minOccurs="0" />
+                <xs:element name="PalletDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PalletDimn" type="xs:string" minOccurs="0" />
+                <xs:element name="PalletBarCode" type="xs:string" minOccurs="0" />
+                <xs:element name="PalletBarCodeValue" type="xs:string" minOccurs="0" />
+                <xs:element name="PalletCBM" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PalletWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PalletQty1" type="xs:int" minOccurs="0" />
+                <xs:element name="WeightUnit" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="EarlierInspected" type="xs:decimal" minOccurs="0" />
+                <xs:element name="AcceptedQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="AvailableQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Qty_Unit_SizeWise" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeToDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table16">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="IsSize" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ItemSizeGroupID" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToCount" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <pRowID>DEL0000004</pRowID>
+    <InspectionDt>2024-09-14T00:00:00+05:30</InspectionDt>
+    <CustomerID>DEL0000002</CustomerID>
+    <Customer>JAMES LANE</Customer>
+    <Department xml:space="preserve"> </Department>
+    <InspAbbrv>G-II</InspAbbrv>
+    <QualityLevel>AQL 2.5</QualityLevel>
+    <QualityLevel1>AQL 4.0</QualityLevel1>
+    <InspectorID>DEL0000003</InspectorID>
+    <Inspector>Administrator</Inspector>
+    <QRID>DEL0000002</QRID>
+    <QR>Administrator</QR>
+    <Activity>Final</Activity>
+    <ActivityId>SYS0000003</ActivityId>
+    <RptType>0</RptType>
+    <DefectListType>4</DefectListType>
+    <Status>00</Status>
+    <StatusDescr>Making a Plan</StatusDescr>
+    <RptFormat>0</RptFormat>
+    <RptDefectFormat>0</RptDefectFormat>
+    <Suppressreport>0</Suppressreport>
+    <TypeofInspectionID xml:space="preserve">          </TypeofInspectionID>
+    <TypeofInspection />
+    <InspectionPlanID xml:space="preserve">          </InspectionPlanID>
+    <InspectionPlan />
+    <SamplingPlanID xml:space="preserve">          </SamplingPlanID>
+    <SamplingPlan />
+    <VendorID>DEL0000025</VendorID>
+    <Vendor>THE SHIVALIKA RUGS</Vendor>
+    <VendorContact />
+    <VendorName>THE SHIVALIKA RUGS</VendorName>
+    <VendorAddress>Panipat</VendorAddress>
+    <VendorCity />
+    <VendorZip />
+    <VendorState />
+    <VendorCountryID>DEL0002813</VendorCountryID>
+    <VendorCountryDescr>India</VendorCountryDescr>
+    <VendorCountryCode />
+    <VendorCityCode />
+    <VendorPhoneNo1 />
+    <VendorPhoneNo2 />
+    <VendorPhoneNo3 />
+    <VendorFax />
+    <VendorEmail>virendra.tuteja@shivalikarugsltd.com</VendorEmail>
+    <VendorWebURL />
+    <FinalVendorAddress>Panipat, India</FinalVendorAddress>
+    <CompanyName>Meraki Sourcing &amp; Inspection Services</CompanyName>
+    <CompanyAbbrv />
+    <Company_CIN />
+    <CompanyAddress />
+    <CompanyCity />
+    <CompanyZip />
+    <CompanyState />
+    <CompanyCountryID xml:space="preserve">          </CompanyCountryID>
+    <CompanyCountryDescr />
+    <CompanyCountryCode />
+    <CompanyCityCode />
+    <CompanyPhoneNo1 />
+    <CompanyPhoneNo2 />
+    <CompanyPhoneNo3 />
+    <CompanyFax />
+    <CompanyEmail />
+    <CompanyWebURL />
+    <CompanyImage>/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAD0APQDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3+iiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigD//2Q==</CompanyImage>
+    <FinalCompanyAddress />
+    <FactoryName>THE SHIVALIKA RUGS</FactoryName>
+    <FactoryAddress>Panipat</FactoryAddress>
+    <FactoryCity />
+    <FactoryZip />
+    <FactoryState />
+    <FactoryCountryID>DEL0002813</FactoryCountryID>
+    <FactoryCountryDescr>India</FactoryCountryDescr>
+    <FactoryCountryCode />
+    <FactoryCityCode />
+    <FactoryPhoneNo1 />
+    <FactoryPhoneNo2 />
+    <FactoryPhoneNo3 />
+    <FactoryFax />
+    <FactoryEmail>virendra.tuteja@shivalikarugsltd.com</FactoryEmail>
+    <FactoryWebURL />
+    <FinalFactoryAddress>Panipat, India</FinalFactoryAddress>
+    <BuyerPONo>71694</BuyerPONo>
+    <QPA />
+    <QPAEmail />
+    <QPAPhone />
+    <LR>Administrator</LR>
+    <MR>Administrator</MR>
+    <InspectionRemarks>Remarks</InspectionRemarks>
+    <CenterSignatory>0</CenterSignatory>
+    <MRCaption>Merchandise Resource</MRCaption>
+    <LRCaption>Logistic Resource</LRCaption>
+    <QRCaption>Quality Resource</QRCaption>
+    <QPACaption />
+    <NextActivityPlanDate>1900-01-01T00:00:00+05:30</NextActivityPlanDate>
+    <NextActivity />
+    <IsVendorAcceptance>0</IsVendorAcceptance>
+    <ArrivalTime />
+    <InspStartTime />
+    <CompleteTime />
+    <IsShowActivityTime>0</IsShowActivityTime>
+  </Table0>
+  <Table01>
+    <pRowID>DEL0000015</pRowID>
+    <QRHdrID>DEL0000004</QRHdrID>
+    <InspectionMode>0</InspectionMode>
+    <DefectListType>4</DefectListType>
+    <CustomerItemRef>201PRIPOU045MUL</CustomerItemRef>
+    <ItemID>DEL0000007</ItemID>
+    <ItemNo>BUSHRA-BUS-373</ItemNo>
+    <ProductDescription>Prisha Pouf Round 45W x 45H cm</ProductDescription>
+    <ProductSize />
+    <POID>DEL0000009</POID>
+    <PONo />
+    <BuyerPONo>71694</BuyerPONo>
+    <POStatus />
+    <ColorDescrDtl />
+    <Product>POUF</Product>
+    <ShipToDescr />
+    <QuantityEntryMode>0</QuantityEntryMode>
+    <Overall_InspectionResult />
+    <PKG_App_InspectionResult />
+    <PKG_Me_InspectionResult />
+    <Barcode_InspectionResult />
+    <OnSiteTest_InspectionResult />
+    <WorkmanShip_InspectionResult />
+    <LatestDelDt>21-Sep-2024</LatestDelDt>
+    <ShipVia />
+    <OrderQty>10</OrderQty>
+    <AcceptedQty>0</AcceptedQty>
+    <AvailableQty>0</AvailableQty>
+    <CriticalDefectsAllowed>0</CriticalDefectsAllowed>
+    <MajorDefectsAllowed>0</MajorDefectsAllowed>
+    <MinorDefectsAllowed>0</MinorDefectsAllowed>
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <TotalDefect>0</TotalDefect>
+    <CartonsPacked>0</CartonsPacked>
+    <AllowedCartonInspection>0</AllowedCartonInspection>
+    <CartonsInspected>0</CartonsInspected>
+    <SrNo>1</SrNo>
+    <SubSrNo1>1.1</SubSrNo1>
+    <SubSrNo2 />
+    <SubSrNo3 />
+    <SubSrNo4 />
+    <SubSrNo5>1.2</SubSrNo5>
+    <SubSrNo6>1.3</SubSrNo6>
+    <SubSrNo7>1.4</SubSrNo7>
+    <SubSrNo8>1.5</SubSrNo8>
+    <SubSrNo9>1.6</SubSrNo9>
+    <SubSrNo10>1.7</SubSrNo10>
+    <SubSrNo11>1.8</SubSrNo11>
+    <SubSrNo12>1.9</SubSrNo12>
+    <SubSrNo13>0</SubSrNo13>
+    <SubSrNo14>1.10</SubSrNo14>
+    <SubSrNo15>1.11</SubSrNo15>
+  </Table01>
+  <Table01>
+    <pRowID>DEL0000016</pRowID>
+    <QRHdrID>DEL0000004</QRHdrID>
+    <InspectionMode>0</InspectionMode>
+    <DefectListType>4</DefectListType>
+    <CustomerItemRef>201UMAPOU045MUL</CustomerItemRef>
+    <ItemID>DEL0000008</ItemID>
+    <ItemNo>DAPPLED-DP-134 POUF</ItemNo>
+    <ProductDescription>Uma Pouf Round 45W x 45H cm</ProductDescription>
+    <ProductSize />
+    <POID>DEL0000009</POID>
+    <PONo />
+    <BuyerPONo>71694</BuyerPONo>
+    <POStatus />
+    <ColorDescrDtl />
+    <Product>POUF</Product>
+    <ShipToDescr />
+    <QuantityEntryMode>0</QuantityEntryMode>
+    <Overall_InspectionResult />
+    <PKG_App_InspectionResult />
+    <PKG_Me_InspectionResult />
+    <Barcode_InspectionResult />
+    <OnSiteTest_InspectionResult />
+    <WorkmanShip_InspectionResult />
+    <LatestDelDt>21-Sep-2024</LatestDelDt>
+    <ShipVia />
+    <OrderQty>11</OrderQty>
+    <AcceptedQty>0</AcceptedQty>
+    <AvailableQty>0</AvailableQty>
+    <CriticalDefectsAllowed>0</CriticalDefectsAllowed>
+    <MajorDefectsAllowed>0</MajorDefectsAllowed>
+    <MinorDefectsAllowed>0</MinorDefectsAllowed>
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <TotalDefect>0</TotalDefect>
+    <CartonsPacked>0</CartonsPacked>
+    <AllowedCartonInspection>0</AllowedCartonInspection>
+    <CartonsInspected>0</CartonsInspected>
+    <SrNo>2</SrNo>
+    <SubSrNo1>2.1</SubSrNo1>
+    <SubSrNo2 />
+    <SubSrNo3 />
+    <SubSrNo4 />
+    <SubSrNo5>2.2</SubSrNo5>
+    <SubSrNo6>2.3</SubSrNo6>
+    <SubSrNo7>2.4</SubSrNo7>
+    <SubSrNo8>2.5</SubSrNo8>
+    <SubSrNo9>2.6</SubSrNo9>
+    <SubSrNo10>2.7</SubSrNo10>
+    <SubSrNo11>2.8</SubSrNo11>
+    <SubSrNo12>2.9</SubSrNo12>
+    <SubSrNo13>0</SubSrNo13>
+    <SubSrNo14>2.10</SubSrNo14>
+    <SubSrNo15>2.11</SubSrNo15>
+  </Table01>
+  <Table01>
+    <pRowID>DEL0000017</pRowID>
+    <QRHdrID>DEL0000004</QRHdrID>
+    <InspectionMode>0</InspectionMode>
+    <DefectListType>4</DefectListType>
+    <CustomerItemRef>201UMA160230MUL</CustomerItemRef>
+    <ItemID>DEL0000009</ItemID>
+    <ItemNo>DAPPLED-DP-134</ItemNo>
+    <ProductDescription>Uma Floor Rug 160W x 230L cm</ProductDescription>
+    <ProductSize />
+    <POID>DEL0000009</POID>
+    <PONo />
+    <BuyerPONo>71694</BuyerPONo>
+    <POStatus />
+    <ColorDescrDtl />
+    <Product>FLOOR RUG</Product>
+    <ShipToDescr />
+    <QuantityEntryMode>0</QuantityEntryMode>
+    <Overall_InspectionResult />
+    <PKG_App_InspectionResult />
+    <PKG_Me_InspectionResult />
+    <Barcode_InspectionResult />
+    <OnSiteTest_InspectionResult />
+    <WorkmanShip_InspectionResult />
+    <LatestDelDt>21-Sep-2024</LatestDelDt>
+    <ShipVia />
+    <OrderQty>10</OrderQty>
+    <AcceptedQty>0</AcceptedQty>
+    <AvailableQty>0</AvailableQty>
+    <CriticalDefectsAllowed>0</CriticalDefectsAllowed>
+    <MajorDefectsAllowed>0</MajorDefectsAllowed>
+    <MinorDefectsAllowed>0</MinorDefectsAllowed>
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <TotalDefect>0</TotalDefect>
+    <CartonsPacked>0</CartonsPacked>
+    <AllowedCartonInspection>0</AllowedCartonInspection>
+    <CartonsInspected>0</CartonsInspected>
+    <SrNo>3</SrNo>
+    <SubSrNo1>3.1</SubSrNo1>
+    <SubSrNo2 />
+    <SubSrNo3 />
+    <SubSrNo4 />
+    <SubSrNo5>3.2</SubSrNo5>
+    <SubSrNo6>3.3</SubSrNo6>
+    <SubSrNo7>3.4</SubSrNo7>
+    <SubSrNo8>3.5</SubSrNo8>
+    <SubSrNo9>3.6</SubSrNo9>
+    <SubSrNo10>3.7</SubSrNo10>
+    <SubSrNo11>3.8</SubSrNo11>
+    <SubSrNo12>3.9</SubSrNo12>
+    <SubSrNo13>0</SubSrNo13>
+    <SubSrNo14>3.10</SubSrNo14>
+    <SubSrNo15>3.11</SubSrNo15>
+  </Table01>
+  <Table01>
+    <pRowID>DEL0000018</pRowID>
+    <QRHdrID>DEL0000004</QRHdrID>
+    <InspectionMode>0</InspectionMode>
+    <DefectListType>4</DefectListType>
+    <CustomerItemRef>201UMA200300MUL</CustomerItemRef>
+    <ItemID>DEL0000010</ItemID>
+    <ItemNo>DAPPLED-DP-134</ItemNo>
+    <ProductDescription>Uma Floor Rug 200W x 300L cm</ProductDescription>
+    <ProductSize />
+    <POID>DEL0000009</POID>
+    <PONo />
+    <BuyerPONo>71694</BuyerPONo>
+    <POStatus />
+    <ColorDescrDtl />
+    <Product>FLOOR RUG</Product>
+    <ShipToDescr />
+    <QuantityEntryMode>0</QuantityEntryMode>
+    <Overall_InspectionResult />
+    <PKG_App_InspectionResult />
+    <PKG_Me_InspectionResult />
+    <Barcode_InspectionResult />
+    <OnSiteTest_InspectionResult />
+    <WorkmanShip_InspectionResult />
+    <LatestDelDt>21-Sep-2024</LatestDelDt>
+    <ShipVia />
+    <OrderQty>10</OrderQty>
+    <AcceptedQty>0</AcceptedQty>
+    <AvailableQty>0</AvailableQty>
+    <CriticalDefectsAllowed>0</CriticalDefectsAllowed>
+    <MajorDefectsAllowed>0</MajorDefectsAllowed>
+    <MinorDefectsAllowed>0</MinorDefectsAllowed>
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <TotalDefect>0</TotalDefect>
+    <CartonsPacked>0</CartonsPacked>
+    <AllowedCartonInspection>0</AllowedCartonInspection>
+    <CartonsInspected>0</CartonsInspected>
+    <SrNo>4</SrNo>
+    <SubSrNo1>4.1</SubSrNo1>
+    <SubSrNo2 />
+    <SubSrNo3 />
+    <SubSrNo4 />
+    <SubSrNo5>4.2</SubSrNo5>
+    <SubSrNo6>4.3</SubSrNo6>
+    <SubSrNo7>4.4</SubSrNo7>
+    <SubSrNo8>4.5</SubSrNo8>
+    <SubSrNo9>4.6</SubSrNo9>
+    <SubSrNo10>4.7</SubSrNo10>
+    <SubSrNo11>4.8</SubSrNo11>
+    <SubSrNo12>4.9</SubSrNo12>
+    <SubSrNo13>0</SubSrNo13>
+    <SubSrNo14>4.10</SubSrNo14>
+    <SubSrNo15>4.11</SubSrNo15>
+  </Table01>
+  <Table01>
+    <pRowID>DEL0000019</pRowID>
+    <QRHdrID>DEL0000004</QRHdrID>
+    <InspectionMode>0</InspectionMode>
+    <DefectListType>4</DefectListType>
+    <CustomerItemRef>201TAZ160230MUL</CustomerItemRef>
+    <ItemID>DEL0000012</ItemID>
+    <ItemNo>MUGHAL-MG-112</ItemNo>
+    <ProductDescription>Taza Floor Rug 160W x 230L cm</ProductDescription>
+    <ProductSize />
+    <POID>DEL0000009</POID>
+    <PONo />
+    <BuyerPONo>71694</BuyerPONo>
+    <POStatus />
+    <ColorDescrDtl />
+    <Product>FLOOR RUG</Product>
+    <ShipToDescr />
+    <QuantityEntryMode>0</QuantityEntryMode>
+    <Overall_InspectionResult />
+    <PKG_App_InspectionResult />
+    <PKG_Me_InspectionResult />
+    <Barcode_InspectionResult />
+    <OnSiteTest_InspectionResult />
+    <WorkmanShip_InspectionResult />
+    <LatestDelDt>21-Sep-2024</LatestDelDt>
+    <ShipVia />
+    <OrderQty>18</OrderQty>
+    <AcceptedQty>0</AcceptedQty>
+    <AvailableQty>0</AvailableQty>
+    <CriticalDefectsAllowed>0</CriticalDefectsAllowed>
+    <MajorDefectsAllowed>0</MajorDefectsAllowed>
+    <MinorDefectsAllowed>0</MinorDefectsAllowed>
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <TotalDefect>0</TotalDefect>
+    <CartonsPacked>0</CartonsPacked>
+    <AllowedCartonInspection>0</AllowedCartonInspection>
+    <CartonsInspected>0</CartonsInspected>
+    <SrNo>5</SrNo>
+    <SubSrNo1>5.1</SubSrNo1>
+    <SubSrNo2 />
+    <SubSrNo3 />
+    <SubSrNo4 />
+    <SubSrNo5>5.2</SubSrNo5>
+    <SubSrNo6>5.3</SubSrNo6>
+    <SubSrNo7>5.4</SubSrNo7>
+    <SubSrNo8>5.5</SubSrNo8>
+    <SubSrNo9>5.6</SubSrNo9>
+    <SubSrNo10>5.7</SubSrNo10>
+    <SubSrNo11>5.8</SubSrNo11>
+    <SubSrNo12>5.9</SubSrNo12>
+    <SubSrNo13>0</SubSrNo13>
+    <SubSrNo14>5.10</SubSrNo14>
+    <SubSrNo15>5.11</SubSrNo15>
+  </Table01>
+  <Table01>
+    <pRowID>DEL0000020</pRowID>
+    <QRHdrID>DEL0000004</QRHdrID>
+    <InspectionMode>0</InspectionMode>
+    <DefectListType>4</DefectListType>
+    <CustomerItemRef>201PRI160230MUL</CustomerItemRef>
+    <ItemID>DEL0000015</ItemID>
+    <ItemNo>BUSHRA-BUS-373</ItemNo>
+    <ProductDescription>Prisha Floor Rug 160W x 230L cm</ProductDescription>
+    <ProductSize />
+    <POID>DEL0000009</POID>
+    <PONo />
+    <BuyerPONo>71694</BuyerPONo>
+    <POStatus />
+    <ColorDescrDtl />
+    <Product>FLOOR RUG</Product>
+    <ShipToDescr />
+    <QuantityEntryMode>0</QuantityEntryMode>
+    <Overall_InspectionResult />
+    <PKG_App_InspectionResult />
+    <PKG_Me_InspectionResult />
+    <Barcode_InspectionResult />
+    <OnSiteTest_InspectionResult />
+    <WorkmanShip_InspectionResult />
+    <LatestDelDt>21-Sep-2024</LatestDelDt>
+    <ShipVia />
+    <OrderQty>10</OrderQty>
+    <AcceptedQty>0</AcceptedQty>
+    <AvailableQty>0</AvailableQty>
+    <CriticalDefectsAllowed>0</CriticalDefectsAllowed>
+    <MajorDefectsAllowed>0</MajorDefectsAllowed>
+    <MinorDefectsAllowed>0</MinorDefectsAllowed>
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <TotalDefect>0</TotalDefect>
+    <CartonsPacked>0</CartonsPacked>
+    <AllowedCartonInspection>0</AllowedCartonInspection>
+    <CartonsInspected>0</CartonsInspected>
+    <SrNo>6</SrNo>
+    <SubSrNo1>6.1</SubSrNo1>
+    <SubSrNo2 />
+    <SubSrNo3 />
+    <SubSrNo4 />
+    <SubSrNo5>6.2</SubSrNo5>
+    <SubSrNo6>6.3</SubSrNo6>
+    <SubSrNo7>6.4</SubSrNo7>
+    <SubSrNo8>6.5</SubSrNo8>
+    <SubSrNo9>6.6</SubSrNo9>
+    <SubSrNo10>6.7</SubSrNo10>
+    <SubSrNo11>6.8</SubSrNo11>
+    <SubSrNo12>6.9</SubSrNo12>
+    <SubSrNo13>0</SubSrNo13>
+    <SubSrNo14>6.10</SubSrNo14>
+    <SubSrNo15>6.11</SubSrNo15>
+  </Table01>
+  <Table01>
+    <pRowID>DEL0000021</pRowID>
+    <QRHdrID>DEL0000004</QRHdrID>
+    <InspectionMode>0</InspectionMode>
+    <DefectListType>4</DefectListType>
+    <CustomerItemRef>201PRI160230MUL</CustomerItemRef>
+    <ItemID>DEL0000015</ItemID>
+    <ItemNo>BUSHRA-BUS-373</ItemNo>
+    <ProductDescription>Prisha%20Floor%20Rug%20160W%20x%20230L%20cm</ProductDescription>
+    <ProductSize />
+    <POID>DEL0000009</POID>
+    <PONo />
+    <BuyerPONo>71694</BuyerPONo>
+    <POStatus />
+    <ColorDescrDtl />
+    <Product>FLOOR RUG</Product>
+    <ShipToDescr />
+    <QuantityEntryMode>0</QuantityEntryMode>
+    <Overall_InspectionResult />
+    <PKG_App_InspectionResult />
+    <PKG_Me_InspectionResult />
+    <Barcode_InspectionResult />
+    <OnSiteTest_InspectionResult />
+    <WorkmanShip_InspectionResult />
+    <LatestDelDt>21-Sep-2024</LatestDelDt>
+    <ShipVia />
+    <OrderQty>10</OrderQty>
+    <AcceptedQty>0</AcceptedQty>
+    <AvailableQty>0</AvailableQty>
+    <CriticalDefectsAllowed>0</CriticalDefectsAllowed>
+    <MajorDefectsAllowed>0</MajorDefectsAllowed>
+    <MinorDefectsAllowed>0</MinorDefectsAllowed>
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <TotalDefect>0</TotalDefect>
+    <CartonsPacked>0</CartonsPacked>
+    <AllowedCartonInspection>0</AllowedCartonInspection>
+    <CartonsInspected>0</CartonsInspected>
+    <SrNo>7</SrNo>
+    <SubSrNo1>7.1</SubSrNo1>
+    <SubSrNo2 />
+    <SubSrNo3 />
+    <SubSrNo4 />
+    <SubSrNo5>7.2</SubSrNo5>
+    <SubSrNo6>7.3</SubSrNo6>
+    <SubSrNo7>7.4</SubSrNo7>
+    <SubSrNo8>7.5</SubSrNo8>
+    <SubSrNo9>7.6</SubSrNo9>
+    <SubSrNo10>7.7</SubSrNo10>
+    <SubSrNo11>7.8</SubSrNo11>
+    <SubSrNo12>7.9</SubSrNo12>
+    <SubSrNo13>0</SubSrNo13>
+    <SubSrNo14>7.10</SubSrNo14>
+    <SubSrNo15>7.11</SubSrNo15>
+  </Table01>
+  <Table31>
+    <QRHdrID>DEL0000004</QRHdrID>
+    <QRPOItemHdrID>DEL0000015</QRPOItemHdrID>
+    <ItemID>DEL0000007</ItemID>
+    <Overall_InspectionResultDescr />
+    <Qty_Remark />
+    <Qty_Unit_Order_Qty>10</Qty_Unit_Order_Qty>
+    <Qty_Pallet_Packed_Qty>0</Qty_Pallet_Packed_Qty>
+    <Qty_Pallet_Packed_Page>0</Qty_Pallet_Packed_Page>
+    <Qty_Master_Packed_Qty>0</Qty_Master_Packed_Qty>
+    <Qty_Master_Packed_Page>0</Qty_Master_Packed_Page>
+    <Qty_Inner_Packed_Qty>0</Qty_Inner_Packed_Qty>
+    <Qty_Inner_Packed_Page>0</Qty_Inner_Packed_Page>
+    <Qty_Unit_Packed_Qty>0</Qty_Unit_Packed_Qty>
+    <Qty_Unit_Packed_Page>0</Qty_Unit_Packed_Page>
+    <Qty_Unit_Unpacked_Page>0</Qty_Unit_Unpacked_Page>
+    <Qty_Unit_Unfinished_Page>0</Qty_Unit_Unfinished_Page>
+    <Qty_Unit_Accepted_Page>0</Qty_Unit_Accepted_Page>
+    <Qty_Unit_Offered_Page>0</Qty_Unit_Offered_Page>
+    <Qty_Unit_POShort_Qty>10</Qty_Unit_POShort_Qty>
+    <Qty_Unit_POShort_Page>100</Qty_Unit_POShort_Page>
+    <PKG_App_InspectionLevelDescr>G-II</PKG_App_InspectionLevelDescr>
+    <PKG_App_InspectionResultDescr />
+    <PKG_App_Remark />
+    <PKG_App_Pallet_SampleSizeDescr />
+    <PKG_App_Pallet_SampleSizeNumVal>0.0000</PKG_App_Pallet_SampleSizeNumVal>
+    <PKG_App_Pallet_InspectionResultDescr />
+    <PKG_App_Master_SampleSizeDescr />
+    <PKG_App_Master_SampleSizeNumVal>0.0000</PKG_App_Master_SampleSizeNumVal>
+    <PKG_App_Master_InspectionResultDescr />
+    <PKG_App_Inner_SampleSizeDescr />
+    <PKG_App_Inner_SampleSizeNumVal>0.0000</PKG_App_Inner_SampleSizeNumVal>
+    <PKG_App_Inner_InspectionResultDescr />
+    <PKG_App_Unit_SampleSizeDescr />
+    <PKG_App_Unit_SampleSizeNumVal>0.0000</PKG_App_Unit_SampleSizeNumVal>
+    <PKG_App_Unit_InspectionResultDescr />
+    <PKG_App_ShippingMark_SampleSizeDescr />
+    <PKG_App_ShippingMark_SampleSizeNumVal>0.0000</PKG_App_ShippingMark_SampleSizeNumVal>
+    <PKG_App_ShippingMark_InspectionResultDescr />
+    <PKG_Me_InspectionLevelDescr>G-II</PKG_Me_InspectionLevelDescr>
+    <PKG_Me_Remark />
+    <PKG_Me_Pallet_SampleSizeDescr />
+    <PKG_Me_Pallet_SampleSizeNumVal>0.0000</PKG_Me_Pallet_SampleSizeNumVal>
+    <PKG_Me_Pallet_SpecificationL>0.00</PKG_Me_Pallet_SpecificationL>
+    <PKG_Me_Pallet_SpecificationB>0.00</PKG_Me_Pallet_SpecificationB>
+    <PKG_Me_Pallet_SpecificationH>0.00</PKG_Me_Pallet_SpecificationH>
+    <PKG_Me_Pallet_SpecificationWt>0.00</PKG_Me_Pallet_SpecificationWt>
+    <PKG_Me_Pallet_SpecificationQty>0.00</PKG_Me_Pallet_SpecificationQty>
+    <PKG_Me_Pallet_FindingL>0</PKG_Me_Pallet_FindingL>
+    <PKG_Me_Pallet_FindingB>0</PKG_Me_Pallet_FindingB>
+    <PKG_Me_Pallet_FindingH>0</PKG_Me_Pallet_FindingH>
+    <PKG_Me_Pallet_FindingWt>0</PKG_Me_Pallet_FindingWt>
+    <PKG_Me_Pallet_FindingQty>0</PKG_Me_Pallet_FindingQty>
+    <PKG_Me_Master_SampleSizeDescr />
+    <PKG_Me_Master_SampleSizeNumVal>0.0000</PKG_Me_Master_SampleSizeNumVal>
+    <PKG_Me_Master_SpecificationL>53</PKG_Me_Master_SpecificationL>
+    <PKG_Me_Master_SpecificationB>53</PKG_Me_Master_SpecificationB>
+    <PKG_Me_Master_SpecificationH>53</PKG_Me_Master_SpecificationH>
+    <PKG_Me_Master_SpecificationWt>5</PKG_Me_Master_SpecificationWt>
+    <PKG_Me_Master_SpecificationQty>0.00</PKG_Me_Master_SpecificationQty>
+    <PKG_Me_Master_FindingL>53</PKG_Me_Master_FindingL>
+    <PKG_Me_Master_FindingB>53</PKG_Me_Master_FindingB>
+    <PKG_Me_Master_FindingH>53</PKG_Me_Master_FindingH>
+    <PKG_Me_Master_FindingWt>5</PKG_Me_Master_FindingWt>
+    <PKG_Me_Master_FindingQty>0</PKG_Me_Master_FindingQty>
+    <PKG_Me_Inner_SampleSizeDescr />
+    <PKG_Me_Inner_SampleSizeNumVal>0.0000</PKG_Me_Inner_SampleSizeNumVal>
+    <PKG_Me_Inner_SpecificationL>0.00</PKG_Me_Inner_SpecificationL>
+    <PKG_Me_Inner_SpecificationB>0.00</PKG_Me_Inner_SpecificationB>
+    <PKG_Me_Inner_SpecificationH>0.00</PKG_Me_Inner_SpecificationH>
+    <PKG_Me_Inner_SpecificationWt>0.00</PKG_Me_Inner_SpecificationWt>
+    <PKG_Me_Inner_SpecificationQty>0.00</PKG_Me_Inner_SpecificationQty>
+    <PKG_Me_Inner_FindingL>0</PKG_Me_Inner_FindingL>
+    <PKG_Me_Inner_FindingB>0</PKG_Me_Inner_FindingB>
+    <PKG_Me_Inner_FindingH>0</PKG_Me_Inner_FindingH>
+    <PKG_Me_Inner_FindingWt>0</PKG_Me_Inner_FindingWt>
+    <PKG_Me_Inner_FindingQty>0</PKG_Me_Inner_FindingQty>
+    <PKG_Me_Unit_SampleSizeDescr />
+    <PKG_Me_Unit_SampleSizeNumVal>0.0000</PKG_Me_Unit_SampleSizeNumVal>
+    <PKG_Me_Unit_SpecificationL>45</PKG_Me_Unit_SpecificationL>
+    <PKG_Me_Unit_SpecificationB>45</PKG_Me_Unit_SpecificationB>
+    <PKG_Me_Unit_SpecificationH>45</PKG_Me_Unit_SpecificationH>
+    <PKG_Me_Unit_SpecificationWt>3.1</PKG_Me_Unit_SpecificationWt>
+    <PKG_Me_Unit_FindingL>45</PKG_Me_Unit_FindingL>
+    <PKG_Me_Unit_FindingB>45</PKG_Me_Unit_FindingB>
+    <PKG_Me_Unit_FindingH>45</PKG_Me_Unit_FindingH>
+    <PKG_Me_Unit_FindingWt>3.1</PKG_Me_Unit_FindingWt>
+    <Barcode_InspectionLevelDescr>G-II</Barcode_InspectionLevelDescr>
+    <Barcode_Remark />
+    <Barcode_SampleSizeDescr />
+    <Barcode_SampleSizeNumVal>0.0000</Barcode_SampleSizeNumVal>
+    <Barcode_Pallet_Specification>-- Not Specified --</Barcode_Pallet_Specification>
+    <Barcode_Pallet_Visual />
+    <Barcode_Pallet_Scan />
+    <Barcode_MasterSampleDescr />
+    <Barcode_MasterSampleSizeNumVal>0.0000</Barcode_MasterSampleSizeNumVal>
+    <Barcode_Master_Specification>-- Not Specified --</Barcode_Master_Specification>
+    <Barcode_Master_Visual />
+    <Barcode_Master_Scan />
+    <Barcode_InnerSampleSizeDescr />
+    <Barcode_InnerSampleSizeNumVal>0.0000</Barcode_InnerSampleSizeNumVal>
+    <Barcode_Inner_Specification>-- Not Specified --</Barcode_Inner_Specification>
+    <Barcode_Inner_Visual />
+    <Barcode_Inner_Scan />
+    <Barcode_UnitSampleSizeDescr />
+    <Barcode_UnitSampleSizeNumVal>0.0000</Barcode_UnitSampleSizeNumVal>
+    <Barcode_Unit_Specification>-- Not Specified --</Barcode_Unit_Specification>
+    <Barcode_Unit_Visual />
+    <Barcode_Unit_Scan />
+    <OnSiteTest_Remark />
+    <OnSiteTest_IsApplicable>1</OnSiteTest_IsApplicable>
+    <WorkmanShip_QRInspectionLevelDescr>G-II</WorkmanShip_QRInspectionLevelDescr>
+    <WorkmanShip_QLMajorDescr>AQL 2.5</WorkmanShip_QLMajorDescr>
+    <WorkmanShip_QLMinorDescr>AQL 4.0</WorkmanShip_QLMinorDescr>
+    <WorkmanShip_SampleSizeDescr />
+    <WorkmanShip_SampleSizeNumVal>0.0000</WorkmanShip_SampleSizeNumVal>
+    <WorkmanShip_Remark />
+    <DefaultImageName>DEL0000025.jpg</DefaultImageName>
+    <DefaultDigitalImage>/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAD0APQDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3+iiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigD//2Q==</DefaultDigitalImage>
+    <ItemMeasurement_Remark />
+    <ProductSpecification_Remark />
+    <Overall_InspectionResultID xml:space="preserve">          </Overall_InspectionResultID>
+  </Table31>
+  <Table31>
+    <QRHdrID>DEL0000004</QRHdrID>
+    <QRPOItemHdrID>DEL0000016</QRPOItemHdrID>
+    <ItemID>DEL0000008</ItemID>
+    <Overall_InspectionResultDescr />
+    <Qty_Remark />
+    <Qty_Unit_Order_Qty>11</Qty_Unit_Order_Qty>
+    <Qty_Pallet_Packed_Qty>0</Qty_Pallet_Packed_Qty>
+    <Qty_Pallet_Packed_Page>0</Qty_Pallet_Packed_Page>
+    <Qty_Master_Packed_Qty>0</Qty_Master_Packed_Qty>
+    <Qty_Master_Packed_Page>0</Qty_Master_Packed_Page>
+    <Qty_Inner_Packed_Qty>0</Qty_Inner_Packed_Qty>
+    <Qty_Inner_Packed_Page>0</Qty_Inner_Packed_Page>
+    <Qty_Unit_Packed_Qty>0</Qty_Unit_Packed_Qty>
+    <Qty_Unit_Packed_Page>0</Qty_Unit_Packed_Page>
+    <Qty_Unit_Unpacked_Page>0</Qty_Unit_Unpacked_Page>
+    <Qty_Unit_Unfinished_Page>0</Qty_Unit_Unfinished_Page>
+    <Qty_Unit_Accepted_Page>0</Qty_Unit_Accepted_Page>
+    <Qty_Unit_Offered_Page>0</Qty_Unit_Offered_Page>
+    <Qty_Unit_POShort_Qty>11</Qty_Unit_POShort_Qty>
+    <Qty_Unit_POShort_Page>100</Qty_Unit_POShort_Page>
+    <PKG_App_InspectionLevelDescr>G-II</PKG_App_InspectionLevelDescr>
+    <PKG_App_InspectionResultDescr />
+    <PKG_App_Remark />
+    <PKG_App_Pallet_SampleSizeDescr />
+    <PKG_App_Pallet_SampleSizeNumVal>0.0000</PKG_App_Pallet_SampleSizeNumVal>
+    <PKG_App_Pallet_InspectionResultDescr />
+    <PKG_App_Master_SampleSizeDescr />
+    <PKG_App_Master_SampleSizeNumVal>0.0000</PKG_App_Master_SampleSizeNumVal>
+    <PKG_App_Master_InspectionResultDescr />
+    <PKG_App_Inner_SampleSizeDescr />
+    <PKG_App_Inner_SampleSizeNumVal>0.0000</PKG_App_Inner_SampleSizeNumVal>
+    <PKG_App_Inner_InspectionResultDescr />
+    <PKG_App_Unit_SampleSizeDescr />
+    <PKG_App_Unit_SampleSizeNumVal>0.0000</PKG_App_Unit_SampleSizeNumVal>
+    <PKG_App_Unit_InspectionResultDescr />
+    <PKG_App_ShippingMark_SampleSizeDescr />
+    <PKG_App_ShippingMark_SampleSizeNumVal>0.0000</PKG_App_ShippingMark_SampleSizeNumVal>
+    <PKG_App_ShippingMark_InspectionResultDescr />
+    <PKG_Me_InspectionLevelDescr>G-II</PKG_Me_InspectionLevelDescr>
+    <PKG_Me_Remark />
+    <PKG_Me_Pallet_SampleSizeDescr />
+    <PKG_Me_Pallet_SampleSizeNumVal>0.0000</PKG_Me_Pallet_SampleSizeNumVal>
+    <PKG_Me_Pallet_SpecificationL>0.00</PKG_Me_Pallet_SpecificationL>
+    <PKG_Me_Pallet_SpecificationB>0.00</PKG_Me_Pallet_SpecificationB>
+    <PKG_Me_Pallet_SpecificationH>0.00</PKG_Me_Pallet_SpecificationH>
+    <PKG_Me_Pallet_SpecificationWt>0.00</PKG_Me_Pallet_SpecificationWt>
+    <PKG_Me_Pallet_SpecificationQty>0.00</PKG_Me_Pallet_SpecificationQty>
+    <PKG_Me_Pallet_FindingL>0</PKG_Me_Pallet_FindingL>
+    <PKG_Me_Pallet_FindingB>0</PKG_Me_Pallet_FindingB>
+    <PKG_Me_Pallet_FindingH>0</PKG_Me_Pallet_FindingH>
+    <PKG_Me_Pallet_FindingWt>0</PKG_Me_Pallet_FindingWt>
+    <PKG_Me_Pallet_FindingQty>0</PKG_Me_Pallet_FindingQty>
+    <PKG_Me_Master_SampleSizeDescr />
+    <PKG_Me_Master_SampleSizeNumVal>0.0000</PKG_Me_Master_SampleSizeNumVal>
+    <PKG_Me_Master_SpecificationL>53</PKG_Me_Master_SpecificationL>
+    <PKG_Me_Master_SpecificationB>53</PKG_Me_Master_SpecificationB>
+    <PKG_Me_Master_SpecificationH>53</PKG_Me_Master_SpecificationH>
+    <PKG_Me_Master_SpecificationWt>6.1</PKG_Me_Master_SpecificationWt>
+    <PKG_Me_Master_SpecificationQty>0.00</PKG_Me_Master_SpecificationQty>
+    <PKG_Me_Master_FindingL>53</PKG_Me_Master_FindingL>
+    <PKG_Me_Master_FindingB>53</PKG_Me_Master_FindingB>
+    <PKG_Me_Master_FindingH>53</PKG_Me_Master_FindingH>
+    <PKG_Me_Master_FindingWt>6.1</PKG_Me_Master_FindingWt>
+    <PKG_Me_Master_FindingQty>0</PKG_Me_Master_FindingQty>
+    <PKG_Me_Inner_SampleSizeDescr />
+    <PKG_Me_Inner_SampleSizeNumVal>0.0000</PKG_Me_Inner_SampleSizeNumVal>
+    <PKG_Me_Inner_SpecificationL>0.00</PKG_Me_Inner_SpecificationL>
+    <PKG_Me_Inner_SpecificationB>0.00</PKG_Me_Inner_SpecificationB>
+    <PKG_Me_Inner_SpecificationH>0.00</PKG_Me_Inner_SpecificationH>
+    <PKG_Me_Inner_SpecificationWt>0.00</PKG_Me_Inner_SpecificationWt>
+    <PKG_Me_Inner_SpecificationQty>0.00</PKG_Me_Inner_SpecificationQty>
+    <PKG_Me_Inner_FindingL>0</PKG_Me_Inner_FindingL>
+    <PKG_Me_Inner_FindingB>0</PKG_Me_Inner_FindingB>
+    <PKG_Me_Inner_FindingH>0</PKG_Me_Inner_FindingH>
+    <PKG_Me_Inner_FindingWt>0</PKG_Me_Inner_FindingWt>
+    <PKG_Me_Inner_FindingQty>0</PKG_Me_Inner_FindingQty>
+    <PKG_Me_Unit_SampleSizeDescr />
+    <PKG_Me_Unit_SampleSizeNumVal>0.0000</PKG_Me_Unit_SampleSizeNumVal>
+    <PKG_Me_Unit_SpecificationL>45</PKG_Me_Unit_SpecificationL>
+    <PKG_Me_Unit_SpecificationB>45</PKG_Me_Unit_SpecificationB>
+    <PKG_Me_Unit_SpecificationH>45</PKG_Me_Unit_SpecificationH>
+    <PKG_Me_Unit_SpecificationWt>3.9</PKG_Me_Unit_SpecificationWt>
+    <PKG_Me_Unit_FindingL>45</PKG_Me_Unit_FindingL>
+    <PKG_Me_Unit_FindingB>45</PKG_Me_Unit_FindingB>
+    <PKG_Me_Unit_FindingH>45</PKG_Me_Unit_FindingH>
+    <PKG_Me_Unit_FindingWt>3.9</PKG_Me_Unit_FindingWt>
+    <Barcode_InspectionLevelDescr>G-II</Barcode_InspectionLevelDescr>
+    <Barcode_Remark />
+    <Barcode_SampleSizeDescr />
+    <Barcode_SampleSizeNumVal>0.0000</Barcode_SampleSizeNumVal>
+    <Barcode_Pallet_Specification>-- Not Specified --</Barcode_Pallet_Specification>
+    <Barcode_Pallet_Visual />
+    <Barcode_Pallet_Scan />
+    <Barcode_MasterSampleDescr />
+    <Barcode_MasterSampleSizeNumVal>0.0000</Barcode_MasterSampleSizeNumVal>
+    <Barcode_Master_Specification>-- Not Specified --</Barcode_Master_Specification>
+    <Barcode_Master_Visual />
+    <Barcode_Master_Scan />
+    <Barcode_InnerSampleSizeDescr />
+    <Barcode_InnerSampleSizeNumVal>0.0000</Barcode_InnerSampleSizeNumVal>
+    <Barcode_Inner_Specification>-- Not Specified --</Barcode_Inner_Specification>
+    <Barcode_Inner_Visual />
+    <Barcode_Inner_Scan />
+    <Barcode_UnitSampleSizeDescr />
+    <Barcode_UnitSampleSizeNumVal>0.0000</Barcode_UnitSampleSizeNumVal>
+    <Barcode_Unit_Specification>-- Not Specified --</Barcode_Unit_Specification>
+    <Barcode_Unit_Visual />
+    <Barcode_Unit_Scan />
+    <OnSiteTest_Remark />
+    <OnSiteTest_IsApplicable>1</OnSiteTest_IsApplicable>
+    <WorkmanShip_QRInspectionLevelDescr>G-II</WorkmanShip_QRInspectionLevelDescr>
+    <WorkmanShip_QLMajorDescr>AQL 2.5</WorkmanShip_QLMajorDescr>
+    <WorkmanShip_QLMinorDescr>AQL 4.0</WorkmanShip_QLMinorDescr>
+    <WorkmanShip_SampleSizeDescr />
+    <WorkmanShip_SampleSizeNumVal>0.0000</WorkmanShip_SampleSizeNumVal>
+    <WorkmanShip_Remark />
+    <DefaultImageName>DEL0000026.jpg</DefaultImageName>
+    <DefaultDigitalImage>/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAD0APQDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3+iiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigD//2Q==</DefaultDigitalImage>
+    <ItemMeasurement_Remark />
+    <ProductSpecification_Remark />
+    <Overall_InspectionResultID xml:space="preserve">          </Overall_InspectionResultID>
+  </Table31>
+  <Table31>
+    <QRHdrID>DEL0000004</QRHdrID>
+    <QRPOItemHdrID>DEL0000017</QRPOItemHdrID>
+    <ItemID>DEL0000009</ItemID>
+    <Overall_InspectionResultDescr />
+    <Qty_Remark />
+    <Qty_Unit_Order_Qty>10</Qty_Unit_Order_Qty>
+    <Qty_Pallet_Packed_Qty>0</Qty_Pallet_Packed_Qty>
+    <Qty_Pallet_Packed_Page>0</Qty_Pallet_Packed_Page>
+    <Qty_Master_Packed_Qty>0</Qty_Master_Packed_Qty>
+    <Qty_Master_Packed_Page>0</Qty_Master_Packed_Page>
+    <Qty_Inner_Packed_Qty>0</Qty_Inner_Packed_Qty>
+    <Qty_Inner_Packed_Page>0</Qty_Inner_Packed_Page>
+    <Qty_Unit_Packed_Qty>0</Qty_Unit_Packed_Qty>
+    <Qty_Unit_Packed_Page>0</Qty_Unit_Packed_Page>
+    <Qty_Unit_Unpacked_Page>0</Qty_Unit_Unpacked_Page>
+    <Qty_Unit_Unfinished_Page>0</Qty_Unit_Unfinished_Page>
+    <Qty_Unit_Accepted_Page>0</Qty_Unit_Accepted_Page>
+    <Qty_Unit_Offered_Page>0</Qty_Unit_Offered_Page>
+    <Qty_Unit_POShort_Qty>10</Qty_Unit_POShort_Qty>
+    <Qty_Unit_POShort_Page>100</Qty_Unit_POShort_Page>
+    <PKG_App_InspectionLevelDescr>G-II</PKG_App_InspectionLevelDescr>
+    <PKG_App_InspectionResultDescr />
+    <PKG_App_Remark />
+    <PKG_App_Pallet_SampleSizeDescr />
+    <PKG_App_Pallet_SampleSizeNumVal>0.0000</PKG_App_Pallet_SampleSizeNumVal>
+    <PKG_App_Pallet_InspectionResultDescr />
+    <PKG_App_Master_SampleSizeDescr />
+    <PKG_App_Master_SampleSizeNumVal>0.0000</PKG_App_Master_SampleSizeNumVal>
+    <PKG_App_Master_InspectionResultDescr />
+    <PKG_App_Inner_SampleSizeDescr />
+    <PKG_App_Inner_SampleSizeNumVal>0.0000</PKG_App_Inner_SampleSizeNumVal>
+    <PKG_App_Inner_InspectionResultDescr />
+    <PKG_App_Unit_SampleSizeDescr />
+    <PKG_App_Unit_SampleSizeNumVal>0.0000</PKG_App_Unit_SampleSizeNumVal>
+    <PKG_App_Unit_InspectionResultDescr />
+    <PKG_App_ShippingMark_SampleSizeDescr />
+    <PKG_App_ShippingMark_SampleSizeNumVal>0.0000</PKG_App_ShippingMark_SampleSizeNumVal>
+    <PKG_App_ShippingMark_InspectionResultDescr />
+    <PKG_Me_InspectionLevelDescr>G-II</PKG_Me_InspectionLevelDescr>
+    <PKG_Me_Remark />
+    <PKG_Me_Pallet_SampleSizeDescr />
+    <PKG_Me_Pallet_SampleSizeNumVal>0.0000</PKG_Me_Pallet_SampleSizeNumVal>
+    <PKG_Me_Pallet_SpecificationL>0.00</PKG_Me_Pallet_SpecificationL>
+    <PKG_Me_Pallet_SpecificationB>0.00</PKG_Me_Pallet_SpecificationB>
+    <PKG_Me_Pallet_SpecificationH>0.00</PKG_Me_Pallet_SpecificationH>
+    <PKG_Me_Pallet_SpecificationWt>0.00</PKG_Me_Pallet_SpecificationWt>
+    <PKG_Me_Pallet_SpecificationQty>0.00</PKG_Me_Pallet_SpecificationQty>
+    <PKG_Me_Pallet_FindingL>0</PKG_Me_Pallet_FindingL>
+    <PKG_Me_Pallet_FindingB>0</PKG_Me_Pallet_FindingB>
+    <PKG_Me_Pallet_FindingH>0</PKG_Me_Pallet_FindingH>
+    <PKG_Me_Pallet_FindingWt>0</PKG_Me_Pallet_FindingWt>
+    <PKG_Me_Pallet_FindingQty>0</PKG_Me_Pallet_FindingQty>
+    <PKG_Me_Master_SampleSizeDescr />
+    <PKG_Me_Master_SampleSizeNumVal>0.0000</PKG_Me_Master_SampleSizeNumVal>
+    <PKG_Me_Master_SpecificationL>163</PKG_Me_Master_SpecificationL>
+    <PKG_Me_Master_SpecificationB>17</PKG_Me_Master_SpecificationB>
+    <PKG_Me_Master_SpecificationH>17</PKG_Me_Master_SpecificationH>
+    <PKG_Me_Master_SpecificationWt>9.5</PKG_Me_Master_SpecificationWt>
+    <PKG_Me_Master_SpecificationQty>0.00</PKG_Me_Master_SpecificationQty>
+    <PKG_Me_Master_FindingL>163</PKG_Me_Master_FindingL>
+    <PKG_Me_Master_FindingB>17</PKG_Me_Master_FindingB>
+    <PKG_Me_Master_FindingH>17</PKG_Me_Master_FindingH>
+    <PKG_Me_Master_FindingWt>9.5</PKG_Me_Master_FindingWt>
+    <PKG_Me_Master_FindingQty>0</PKG_Me_Master_FindingQty>
+    <PKG_Me_Inner_SampleSizeDescr />
+    <PKG_Me_Inner_SampleSizeNumVal>0.0000</PKG_Me_Inner_SampleSizeNumVal>
+    <PKG_Me_Inner_SpecificationL>0.00</PKG_Me_Inner_SpecificationL>
+    <PKG_Me_Inner_SpecificationB>0.00</PKG_Me_Inner_SpecificationB>
+    <PKG_Me_Inner_SpecificationH>0.00</PKG_Me_Inner_SpecificationH>
+    <PKG_Me_Inner_SpecificationWt>0.00</PKG_Me_Inner_SpecificationWt>
+    <PKG_Me_Inner_SpecificationQty>0.00</PKG_Me_Inner_SpecificationQty>
+    <PKG_Me_Inner_FindingL>0</PKG_Me_Inner_FindingL>
+    <PKG_Me_Inner_FindingB>0</PKG_Me_Inner_FindingB>
+    <PKG_Me_Inner_FindingH>0</PKG_Me_Inner_FindingH>
+    <PKG_Me_Inner_FindingWt>0</PKG_Me_Inner_FindingWt>
+    <PKG_Me_Inner_FindingQty>0</PKG_Me_Inner_FindingQty>
+    <PKG_Me_Unit_SampleSizeDescr />
+    <PKG_Me_Unit_SampleSizeNumVal>0.0000</PKG_Me_Unit_SampleSizeNumVal>
+    <PKG_Me_Unit_SpecificationL>160</PKG_Me_Unit_SpecificationL>
+    <PKG_Me_Unit_SpecificationB>210</PKG_Me_Unit_SpecificationB>
+    <PKG_Me_Unit_SpecificationH>0.00</PKG_Me_Unit_SpecificationH>
+    <PKG_Me_Unit_SpecificationWt>7.8</PKG_Me_Unit_SpecificationWt>
+    <PKG_Me_Unit_FindingL>160</PKG_Me_Unit_FindingL>
+    <PKG_Me_Unit_FindingB>210</PKG_Me_Unit_FindingB>
+    <PKG_Me_Unit_FindingH>0</PKG_Me_Unit_FindingH>
+    <PKG_Me_Unit_FindingWt>7.8</PKG_Me_Unit_FindingWt>
+    <Barcode_InspectionLevelDescr>G-II</Barcode_InspectionLevelDescr>
+    <Barcode_Remark />
+    <Barcode_SampleSizeDescr />
+    <Barcode_SampleSizeNumVal>0.0000</Barcode_SampleSizeNumVal>
+    <Barcode_Pallet_Specification>-- Not Specified --</Barcode_Pallet_Specification>
+    <Barcode_Pallet_Visual />
+    <Barcode_Pallet_Scan />
+    <Barcode_MasterSampleDescr />
+    <Barcode_MasterSampleSizeNumVal>0.0000</Barcode_MasterSampleSizeNumVal>
+    <Barcode_Master_Specification>-- Not Specified --</Barcode_Master_Specification>
+    <Barcode_Master_Visual />
+    <Barcode_Master_Scan />
+    <Barcode_InnerSampleSizeDescr />
+    <Barcode_InnerSampleSizeNumVal>0.0000</Barcode_InnerSampleSizeNumVal>
+    <Barcode_Inner_Specification>-- Not Specified --</Barcode_Inner_Specification>
+    <Barcode_Inner_Visual />
+    <Barcode_Inner_Scan />
+    <Barcode_UnitSampleSizeDescr />
+    <Barcode_UnitSampleSizeNumVal>0.0000</Barcode_UnitSampleSizeNumVal>
+    <Barcode_Unit_Specification>201UMA160230MUL</Barcode_Unit_Specification>
+    <Barcode_Unit_Visual>201UMA160230MUL</Barcode_Unit_Visual>
+    <Barcode_Unit_Scan />
+    <OnSiteTest_Remark />
+    <OnSiteTest_IsApplicable>1</OnSiteTest_IsApplicable>
+    <WorkmanShip_QRInspectionLevelDescr>G-II</WorkmanShip_QRInspectionLevelDescr>
+    <WorkmanShip_QLMajorDescr>AQL 2.5</WorkmanShip_QLMajorDescr>
+    <WorkmanShip_QLMinorDescr>AQL 4.0</WorkmanShip_QLMinorDescr>
+    <WorkmanShip_SampleSizeDescr />
+    <WorkmanShip_SampleSizeNumVal>0.0000</WorkmanShip_SampleSizeNumVal>
+    <WorkmanShip_Remark />
+    <DefaultImageName>DEL0000027.jpg</DefaultImageName>
+    <DefaultDigitalImage>/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAD0APQDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3+iiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigD//2Q==</DefaultDigitalImage>
+    <ItemMeasurement_Remark />
+    <ProductSpecification_Remark />
+    <Overall_InspectionResultID xml:space="preserve">          </Overall_InspectionResultID>
+  </Table31>
+  <Table31>
+    <QRHdrID>DEL0000004</QRHdrID>
+    <QRPOItemHdrID>DEL0000018</QRPOItemHdrID>
+    <ItemID>DEL0000010</ItemID>
+    <Overall_InspectionResultDescr />
+    <Qty_Remark />
+    <Qty_Unit_Order_Qty>10</Qty_Unit_Order_Qty>
+    <Qty_Pallet_Packed_Qty>0</Qty_Pallet_Packed_Qty>
+    <Qty_Pallet_Packed_Page>0</Qty_Pallet_Packed_Page>
+    <Qty_Master_Packed_Qty>0</Qty_Master_Packed_Qty>
+    <Qty_Master_Packed_Page>0</Qty_Master_Packed_Page>
+    <Qty_Inner_Packed_Qty>0</Qty_Inner_Packed_Qty>
+    <Qty_Inner_Packed_Page>0</Qty_Inner_Packed_Page>
+    <Qty_Unit_Packed_Qty>0</Qty_Unit_Packed_Qty>
+    <Qty_Unit_Packed_Page>0</Qty_Unit_Packed_Page>
+    <Qty_Unit_Unpacked_Page>0</Qty_Unit_Unpacked_Page>
+    <Qty_Unit_Unfinished_Page>0</Qty_Unit_Unfinished_Page>
+    <Qty_Unit_Accepted_Page>0</Qty_Unit_Accepted_Page>
+    <Qty_Unit_Offered_Page>0</Qty_Unit_Offered_Page>
+    <Qty_Unit_POShort_Qty>10</Qty_Unit_POShort_Qty>
+    <Qty_Unit_POShort_Page>100</Qty_Unit_POShort_Page>
+    <PKG_App_InspectionLevelDescr>G-II</PKG_App_InspectionLevelDescr>
+    <PKG_App_InspectionResultDescr />
+    <PKG_App_Remark />
+    <PKG_App_Pallet_SampleSizeDescr />
+    <PKG_App_Pallet_SampleSizeNumVal>0.0000</PKG_App_Pallet_SampleSizeNumVal>
+    <PKG_App_Pallet_InspectionResultDescr />
+    <PKG_App_Master_SampleSizeDescr />
+    <PKG_App_Master_SampleSizeNumVal>0.0000</PKG_App_Master_SampleSizeNumVal>
+    <PKG_App_Master_InspectionResultDescr />
+    <PKG_App_Inner_SampleSizeDescr />
+    <PKG_App_Inner_SampleSizeNumVal>0.0000</PKG_App_Inner_SampleSizeNumVal>
+    <PKG_App_Inner_InspectionResultDescr />
+    <PKG_App_Unit_SampleSizeDescr />
+    <PKG_App_Unit_SampleSizeNumVal>0.0000</PKG_App_Unit_SampleSizeNumVal>
+    <PKG_App_Unit_InspectionResultDescr />
+    <PKG_App_ShippingMark_SampleSizeDescr />
+    <PKG_App_ShippingMark_SampleSizeNumVal>0.0000</PKG_App_ShippingMark_SampleSizeNumVal>
+    <PKG_App_ShippingMark_InspectionResultDescr />
+    <PKG_Me_InspectionLevelDescr>G-II</PKG_Me_InspectionLevelDescr>
+    <PKG_Me_Remark />
+    <PKG_Me_Pallet_SampleSizeDescr />
+    <PKG_Me_Pallet_SampleSizeNumVal>0.0000</PKG_Me_Pallet_SampleSizeNumVal>
+    <PKG_Me_Pallet_SpecificationL>0.00</PKG_Me_Pallet_SpecificationL>
+    <PKG_Me_Pallet_SpecificationB>0.00</PKG_Me_Pallet_SpecificationB>
+    <PKG_Me_Pallet_SpecificationH>0.00</PKG_Me_Pallet_SpecificationH>
+    <PKG_Me_Pallet_SpecificationWt>0.00</PKG_Me_Pallet_SpecificationWt>
+    <PKG_Me_Pallet_SpecificationQty>0.00</PKG_Me_Pallet_SpecificationQty>
+    <PKG_Me_Pallet_FindingL>0</PKG_Me_Pallet_FindingL>
+    <PKG_Me_Pallet_FindingB>0</PKG_Me_Pallet_FindingB>
+    <PKG_Me_Pallet_FindingH>0</PKG_Me_Pallet_FindingH>
+    <PKG_Me_Pallet_FindingWt>0</PKG_Me_Pallet_FindingWt>
+    <PKG_Me_Pallet_FindingQty>0</PKG_Me_Pallet_FindingQty>
+    <PKG_Me_Master_SampleSizeDescr />
+    <PKG_Me_Master_SampleSizeNumVal>0.0000</PKG_Me_Master_SampleSizeNumVal>
+    <PKG_Me_Master_SpecificationL>0.00</PKG_Me_Master_SpecificationL>
+    <PKG_Me_Master_SpecificationB>0.00</PKG_Me_Master_SpecificationB>
+    <PKG_Me_Master_SpecificationH>0.00</PKG_Me_Master_SpecificationH>
+    <PKG_Me_Master_SpecificationWt>0.00</PKG_Me_Master_SpecificationWt>
+    <PKG_Me_Master_SpecificationQty>0.00</PKG_Me_Master_SpecificationQty>
+    <PKG_Me_Master_FindingL>0</PKG_Me_Master_FindingL>
+    <PKG_Me_Master_FindingB>0</PKG_Me_Master_FindingB>
+    <PKG_Me_Master_FindingH>0</PKG_Me_Master_FindingH>
+    <PKG_Me_Master_FindingWt>0</PKG_Me_Master_FindingWt>
+    <PKG_Me_Master_FindingQty>0</PKG_Me_Master_FindingQty>
+    <PKG_Me_Inner_SampleSizeDescr />
+    <PKG_Me_Inner_SampleSizeNumVal>0.0000</PKG_Me_Inner_SampleSizeNumVal>
+    <PKG_Me_Inner_SpecificationL>0.00</PKG_Me_Inner_SpecificationL>
+    <PKG_Me_Inner_SpecificationB>0.00</PKG_Me_Inner_SpecificationB>
+    <PKG_Me_Inner_SpecificationH>0.00</PKG_Me_Inner_SpecificationH>
+    <PKG_Me_Inner_SpecificationWt>0.00</PKG_Me_Inner_SpecificationWt>
+    <PKG_Me_Inner_SpecificationQty>0.00</PKG_Me_Inner_SpecificationQty>
+    <PKG_Me_Inner_FindingL>0</PKG_Me_Inner_FindingL>
+    <PKG_Me_Inner_FindingB>0</PKG_Me_Inner_FindingB>
+    <PKG_Me_Inner_FindingH>0</PKG_Me_Inner_FindingH>
+    <PKG_Me_Inner_FindingWt>0</PKG_Me_Inner_FindingWt>
+    <PKG_Me_Inner_FindingQty>0</PKG_Me_Inner_FindingQty>
+    <PKG_Me_Unit_SampleSizeDescr />
+    <PKG_Me_Unit_SampleSizeNumVal>0.0000</PKG_Me_Unit_SampleSizeNumVal>
+    <PKG_Me_Unit_SpecificationL>0.00</PKG_Me_Unit_SpecificationL>
+    <PKG_Me_Unit_SpecificationB>0.00</PKG_Me_Unit_SpecificationB>
+    <PKG_Me_Unit_SpecificationH>0.00</PKG_Me_Unit_SpecificationH>
+    <PKG_Me_Unit_SpecificationWt>0.00</PKG_Me_Unit_SpecificationWt>
+    <PKG_Me_Unit_FindingL>0</PKG_Me_Unit_FindingL>
+    <PKG_Me_Unit_FindingB>0</PKG_Me_Unit_FindingB>
+    <PKG_Me_Unit_FindingH>0</PKG_Me_Unit_FindingH>
+    <PKG_Me_Unit_FindingWt>0</PKG_Me_Unit_FindingWt>
+    <Barcode_InspectionLevelDescr>G-II</Barcode_InspectionLevelDescr>
+    <Barcode_Remark />
+    <Barcode_SampleSizeDescr />
+    <Barcode_SampleSizeNumVal>0.0000</Barcode_SampleSizeNumVal>
+    <Barcode_Pallet_Specification>-- Not Specified --</Barcode_Pallet_Specification>
+    <Barcode_Pallet_Visual />
+    <Barcode_Pallet_Scan />
+    <Barcode_MasterSampleDescr />
+    <Barcode_MasterSampleSizeNumVal>0.0000</Barcode_MasterSampleSizeNumVal>
+    <Barcode_Master_Specification>-- Not Specified --</Barcode_Master_Specification>
+    <Barcode_Master_Visual />
+    <Barcode_Master_Scan />
+    <Barcode_InnerSampleSizeDescr />
+    <Barcode_InnerSampleSizeNumVal>0.0000</Barcode_InnerSampleSizeNumVal>
+    <Barcode_Inner_Specification>-- Not Specified --</Barcode_Inner_Specification>
+    <Barcode_Inner_Visual />
+    <Barcode_Inner_Scan />
+    <Barcode_UnitSampleSizeDescr />
+    <Barcode_UnitSampleSizeNumVal>0.0000</Barcode_UnitSampleSizeNumVal>
+    <Barcode_Unit_Specification>-- Not Specified --</Barcode_Unit_Specification>
+    <Barcode_Unit_Visual />
+    <Barcode_Unit_Scan />
+    <OnSiteTest_Remark />
+    <OnSiteTest_IsApplicable>1</OnSiteTest_IsApplicable>
+    <WorkmanShip_QRInspectionLevelDescr>G-II</WorkmanShip_QRInspectionLevelDescr>
+    <WorkmanShip_QLMajorDescr>AQL 2.5</WorkmanShip_QLMajorDescr>
+    <WorkmanShip_QLMinorDescr>AQL 4.0</WorkmanShip_QLMinorDescr>
+    <WorkmanShip_SampleSizeDescr />
+    <WorkmanShip_SampleSizeNumVal>0.0000</WorkmanShip_SampleSizeNumVal>
+    <WorkmanShip_Remark />
+    <DefaultImageName>DEL0000028.jpg</DefaultImageName>
+    <DefaultDigitalImage>/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAD0APQDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3+iiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigD//2Q==</DefaultDigitalImage>
+    <ItemMeasurement_Remark />
+    <ProductSpecification_Remark />
+    <Overall_InspectionResultID xml:space="preserve">          </Overall_InspectionResultID>
+  </Table31>
+  <Table31>
+    <QRHdrID>DEL0000004</QRHdrID>
+    <QRPOItemHdrID>DEL0000019</QRPOItemHdrID>
+    <ItemID>DEL0000012</ItemID>
+    <Overall_InspectionResultDescr />
+    <Qty_Remark />
+    <Qty_Unit_Order_Qty>18</Qty_Unit_Order_Qty>
+    <Qty_Pallet_Packed_Qty>0</Qty_Pallet_Packed_Qty>
+    <Qty_Pallet_Packed_Page>0</Qty_Pallet_Packed_Page>
+    <Qty_Master_Packed_Qty>0</Qty_Master_Packed_Qty>
+    <Qty_Master_Packed_Page>0</Qty_Master_Packed_Page>
+    <Qty_Inner_Packed_Qty>0</Qty_Inner_Packed_Qty>
+    <Qty_Inner_Packed_Page>0</Qty_Inner_Packed_Page>
+    <Qty_Unit_Packed_Qty>0</Qty_Unit_Packed_Qty>
+    <Qty_Unit_Packed_Page>0</Qty_Unit_Packed_Page>
+    <Qty_Unit_Unpacked_Page>0</Qty_Unit_Unpacked_Page>
+    <Qty_Unit_Unfinished_Page>0</Qty_Unit_Unfinished_Page>
+    <Qty_Unit_Accepted_Page>0</Qty_Unit_Accepted_Page>
+    <Qty_Unit_Offered_Page>0</Qty_Unit_Offered_Page>
+    <Qty_Unit_POShort_Qty>18</Qty_Unit_POShort_Qty>
+    <Qty_Unit_POShort_Page>100</Qty_Unit_POShort_Page>
+    <PKG_App_InspectionLevelDescr>G-II</PKG_App_InspectionLevelDescr>
+    <PKG_App_InspectionResultDescr />
+    <PKG_App_Remark />
+    <PKG_App_Pallet_SampleSizeDescr />
+    <PKG_App_Pallet_SampleSizeNumVal>0.0000</PKG_App_Pallet_SampleSizeNumVal>
+    <PKG_App_Pallet_InspectionResultDescr />
+    <PKG_App_Master_SampleSizeDescr />
+    <PKG_App_Master_SampleSizeNumVal>0.0000</PKG_App_Master_SampleSizeNumVal>
+    <PKG_App_Master_InspectionResultDescr />
+    <PKG_App_Inner_SampleSizeDescr />
+    <PKG_App_Inner_SampleSizeNumVal>0.0000</PKG_App_Inner_SampleSizeNumVal>
+    <PKG_App_Inner_InspectionResultDescr />
+    <PKG_App_Unit_SampleSizeDescr />
+    <PKG_App_Unit_SampleSizeNumVal>0.0000</PKG_App_Unit_SampleSizeNumVal>
+    <PKG_App_Unit_InspectionResultDescr />
+    <PKG_App_ShippingMark_SampleSizeDescr />
+    <PKG_App_ShippingMark_SampleSizeNumVal>0.0000</PKG_App_ShippingMark_SampleSizeNumVal>
+    <PKG_App_ShippingMark_InspectionResultDescr />
+    <PKG_Me_InspectionLevelDescr>G-II</PKG_Me_InspectionLevelDescr>
+    <PKG_Me_Remark />
+    <PKG_Me_Pallet_SampleSizeDescr />
+    <PKG_Me_Pallet_SampleSizeNumVal>0.0000</PKG_Me_Pallet_SampleSizeNumVal>
+    <PKG_Me_Pallet_SpecificationL>0.00</PKG_Me_Pallet_SpecificationL>
+    <PKG_Me_Pallet_SpecificationB>0.00</PKG_Me_Pallet_SpecificationB>
+    <PKG_Me_Pallet_SpecificationH>0.00</PKG_Me_Pallet_SpecificationH>
+    <PKG_Me_Pallet_SpecificationWt>0.00</PKG_Me_Pallet_SpecificationWt>
+    <PKG_Me_Pallet_SpecificationQty>0.00</PKG_Me_Pallet_SpecificationQty>
+    <PKG_Me_Pallet_FindingL>0</PKG_Me_Pallet_FindingL>
+    <PKG_Me_Pallet_FindingB>0</PKG_Me_Pallet_FindingB>
+    <PKG_Me_Pallet_FindingH>0</PKG_Me_Pallet_FindingH>
+    <PKG_Me_Pallet_FindingWt>0</PKG_Me_Pallet_FindingWt>
+    <PKG_Me_Pallet_FindingQty>0</PKG_Me_Pallet_FindingQty>
+    <PKG_Me_Master_SampleSizeDescr />
+    <PKG_Me_Master_SampleSizeNumVal>0.0000</PKG_Me_Master_SampleSizeNumVal>
+    <PKG_Me_Master_SpecificationL>0.00</PKG_Me_Master_SpecificationL>
+    <PKG_Me_Master_SpecificationB>0.00</PKG_Me_Master_SpecificationB>
+    <PKG_Me_Master_SpecificationH>0.00</PKG_Me_Master_SpecificationH>
+    <PKG_Me_Master_SpecificationWt>0.00</PKG_Me_Master_SpecificationWt>
+    <PKG_Me_Master_SpecificationQty>0.00</PKG_Me_Master_SpecificationQty>
+    <PKG_Me_Master_FindingL>0</PKG_Me_Master_FindingL>
+    <PKG_Me_Master_FindingB>0</PKG_Me_Master_FindingB>
+    <PKG_Me_Master_FindingH>0</PKG_Me_Master_FindingH>
+    <PKG_Me_Master_FindingWt>0</PKG_Me_Master_FindingWt>
+    <PKG_Me_Master_FindingQty>0</PKG_Me_Master_FindingQty>
+    <PKG_Me_Inner_SampleSizeDescr />
+    <PKG_Me_Inner_SampleSizeNumVal>0.0000</PKG_Me_Inner_SampleSizeNumVal>
+    <PKG_Me_Inner_SpecificationL>0.00</PKG_Me_Inner_SpecificationL>
+    <PKG_Me_Inner_SpecificationB>0.00</PKG_Me_Inner_SpecificationB>
+    <PKG_Me_Inner_SpecificationH>0.00</PKG_Me_Inner_SpecificationH>
+    <PKG_Me_Inner_SpecificationWt>0.00</PKG_Me_Inner_SpecificationWt>
+    <PKG_Me_Inner_SpecificationQty>0.00</PKG_Me_Inner_SpecificationQty>
+    <PKG_Me_Inner_FindingL>0</PKG_Me_Inner_FindingL>
+    <PKG_Me_Inner_FindingB>0</PKG_Me_Inner_FindingB>
+    <PKG_Me_Inner_FindingH>0</PKG_Me_Inner_FindingH>
+    <PKG_Me_Inner_FindingWt>0</PKG_Me_Inner_FindingWt>
+    <PKG_Me_Inner_FindingQty>0</PKG_Me_Inner_FindingQty>
+    <PKG_Me_Unit_SampleSizeDescr />
+    <PKG_Me_Unit_SampleSizeNumVal>0.0000</PKG_Me_Unit_SampleSizeNumVal>
+    <PKG_Me_Unit_SpecificationL>0.00</PKG_Me_Unit_SpecificationL>
+    <PKG_Me_Unit_SpecificationB>0.00</PKG_Me_Unit_SpecificationB>
+    <PKG_Me_Unit_SpecificationH>0.00</PKG_Me_Unit_SpecificationH>
+    <PKG_Me_Unit_SpecificationWt>0.00</PKG_Me_Unit_SpecificationWt>
+    <PKG_Me_Unit_FindingL>0</PKG_Me_Unit_FindingL>
+    <PKG_Me_Unit_FindingB>0</PKG_Me_Unit_FindingB>
+    <PKG_Me_Unit_FindingH>0</PKG_Me_Unit_FindingH>
+    <PKG_Me_Unit_FindingWt>0</PKG_Me_Unit_FindingWt>
+    <Barcode_InspectionLevelDescr>G-II</Barcode_InspectionLevelDescr>
+    <Barcode_Remark />
+    <Barcode_SampleSizeDescr />
+    <Barcode_SampleSizeNumVal>0.0000</Barcode_SampleSizeNumVal>
+    <Barcode_Pallet_Specification>-- Not Specified --</Barcode_Pallet_Specification>
+    <Barcode_Pallet_Visual />
+    <Barcode_Pallet_Scan />
+    <Barcode_MasterSampleDescr />
+    <Barcode_MasterSampleSizeNumVal>0.0000</Barcode_MasterSampleSizeNumVal>
+    <Barcode_Master_Specification>-- Not Specified --</Barcode_Master_Specification>
+    <Barcode_Master_Visual />
+    <Barcode_Master_Scan />
+    <Barcode_InnerSampleSizeDescr />
+    <Barcode_InnerSampleSizeNumVal>0.0000</Barcode_InnerSampleSizeNumVal>
+    <Barcode_Inner_Specification>-- Not Specified --</Barcode_Inner_Specification>
+    <Barcode_Inner_Visual />
+    <Barcode_Inner_Scan />
+    <Barcode_UnitSampleSizeDescr />
+    <Barcode_UnitSampleSizeNumVal>0.0000</Barcode_UnitSampleSizeNumVal>
+    <Barcode_Unit_Specification>-- Not Specified --</Barcode_Unit_Specification>
+    <Barcode_Unit_Visual />
+    <Barcode_Unit_Scan />
+    <OnSiteTest_Remark />
+    <OnSiteTest_IsApplicable>1</OnSiteTest_IsApplicable>
+    <WorkmanShip_QRInspectionLevelDescr>G-II</WorkmanShip_QRInspectionLevelDescr>
+    <WorkmanShip_QLMajorDescr>AQL 2.5</WorkmanShip_QLMajorDescr>
+    <WorkmanShip_QLMinorDescr>AQL 4.0</WorkmanShip_QLMinorDescr>
+    <WorkmanShip_SampleSizeDescr />
+    <WorkmanShip_SampleSizeNumVal>0.0000</WorkmanShip_SampleSizeNumVal>
+    <WorkmanShip_Remark />
+    <DefaultImageName>DEL0000029.jpg</DefaultImageName>
+    <DefaultDigitalImage>/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAD0APQDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3+iiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigD//2Q==</DefaultDigitalImage>
+    <ItemMeasurement_Remark />
+    <ProductSpecification_Remark />
+    <Overall_InspectionResultID xml:space="preserve">          </Overall_InspectionResultID>
+  </Table31>
+  <Table31>
+    <QRHdrID>DEL0000004</QRHdrID>
+    <QRPOItemHdrID>DEL0000020</QRPOItemHdrID>
+    <ItemID>DEL0000015</ItemID>
+    <Overall_InspectionResultDescr />
+    <Qty_Remark />
+    <Qty_Unit_Order_Qty>10</Qty_Unit_Order_Qty>
+    <Qty_Pallet_Packed_Qty>0</Qty_Pallet_Packed_Qty>
+    <Qty_Pallet_Packed_Page>0</Qty_Pallet_Packed_Page>
+    <Qty_Master_Packed_Qty>0</Qty_Master_Packed_Qty>
+    <Qty_Master_Packed_Page>0</Qty_Master_Packed_Page>
+    <Qty_Inner_Packed_Qty>0</Qty_Inner_Packed_Qty>
+    <Qty_Inner_Packed_Page>0</Qty_Inner_Packed_Page>
+    <Qty_Unit_Packed_Qty>0</Qty_Unit_Packed_Qty>
+    <Qty_Unit_Packed_Page>0</Qty_Unit_Packed_Page>
+    <Qty_Unit_Unpacked_Page>0</Qty_Unit_Unpacked_Page>
+    <Qty_Unit_Unfinished_Page>0</Qty_Unit_Unfinished_Page>
+    <Qty_Unit_Accepted_Page>0</Qty_Unit_Accepted_Page>
+    <Qty_Unit_Offered_Page>0</Qty_Unit_Offered_Page>
+    <Qty_Unit_POShort_Qty>10</Qty_Unit_POShort_Qty>
+    <Qty_Unit_POShort_Page>100</Qty_Unit_POShort_Page>
+    <PKG_App_InspectionLevelDescr>G-II</PKG_App_InspectionLevelDescr>
+    <PKG_App_InspectionResultDescr />
+    <PKG_App_Remark />
+    <PKG_App_Pallet_SampleSizeDescr />
+    <PKG_App_Pallet_SampleSizeNumVal>0.0000</PKG_App_Pallet_SampleSizeNumVal>
+    <PKG_App_Pallet_InspectionResultDescr />
+    <PKG_App_Master_SampleSizeDescr />
+    <PKG_App_Master_SampleSizeNumVal>0.0000</PKG_App_Master_SampleSizeNumVal>
+    <PKG_App_Master_InspectionResultDescr />
+    <PKG_App_Inner_SampleSizeDescr />
+    <PKG_App_Inner_SampleSizeNumVal>0.0000</PKG_App_Inner_SampleSizeNumVal>
+    <PKG_App_Inner_InspectionResultDescr />
+    <PKG_App_Unit_SampleSizeDescr />
+    <PKG_App_Unit_SampleSizeNumVal>0.0000</PKG_App_Unit_SampleSizeNumVal>
+    <PKG_App_Unit_InspectionResultDescr />
+    <PKG_App_ShippingMark_SampleSizeDescr />
+    <PKG_App_ShippingMark_SampleSizeNumVal>0.0000</PKG_App_ShippingMark_SampleSizeNumVal>
+    <PKG_App_ShippingMark_InspectionResultDescr />
+    <PKG_Me_InspectionLevelDescr>G-II</PKG_Me_InspectionLevelDescr>
+    <PKG_Me_Remark />
+    <PKG_Me_Pallet_SampleSizeDescr />
+    <PKG_Me_Pallet_SampleSizeNumVal>0.0000</PKG_Me_Pallet_SampleSizeNumVal>
+    <PKG_Me_Pallet_SpecificationL>0.00</PKG_Me_Pallet_SpecificationL>
+    <PKG_Me_Pallet_SpecificationB>0.00</PKG_Me_Pallet_SpecificationB>
+    <PKG_Me_Pallet_SpecificationH>0.00</PKG_Me_Pallet_SpecificationH>
+    <PKG_Me_Pallet_SpecificationWt>0.00</PKG_Me_Pallet_SpecificationWt>
+    <PKG_Me_Pallet_SpecificationQty>0.00</PKG_Me_Pallet_SpecificationQty>
+    <PKG_Me_Pallet_FindingL>0</PKG_Me_Pallet_FindingL>
+    <PKG_Me_Pallet_FindingB>0</PKG_Me_Pallet_FindingB>
+    <PKG_Me_Pallet_FindingH>0</PKG_Me_Pallet_FindingH>
+    <PKG_Me_Pallet_FindingWt>0</PKG_Me_Pallet_FindingWt>
+    <PKG_Me_Pallet_FindingQty>0</PKG_Me_Pallet_FindingQty>
+    <PKG_Me_Master_SampleSizeDescr />
+    <PKG_Me_Master_SampleSizeNumVal>0.0000</PKG_Me_Master_SampleSizeNumVal>
+    <PKG_Me_Master_SpecificationL>0.00</PKG_Me_Master_SpecificationL>
+    <PKG_Me_Master_SpecificationB>0.00</PKG_Me_Master_SpecificationB>
+    <PKG_Me_Master_SpecificationH>0.00</PKG_Me_Master_SpecificationH>
+    <PKG_Me_Master_SpecificationWt>0.00</PKG_Me_Master_SpecificationWt>
+    <PKG_Me_Master_SpecificationQty>0.00</PKG_Me_Master_SpecificationQty>
+    <PKG_Me_Master_FindingL>0</PKG_Me_Master_FindingL>
+    <PKG_Me_Master_FindingB>0</PKG_Me_Master_FindingB>
+    <PKG_Me_Master_FindingH>0</PKG_Me_Master_FindingH>
+    <PKG_Me_Master_FindingWt>0</PKG_Me_Master_FindingWt>
+    <PKG_Me_Master_FindingQty>0</PKG_Me_Master_FindingQty>
+    <PKG_Me_Inner_SampleSizeDescr />
+    <PKG_Me_Inner_SampleSizeNumVal>0.0000</PKG_Me_Inner_SampleSizeNumVal>
+    <PKG_Me_Inner_SpecificationL>0.00</PKG_Me_Inner_SpecificationL>
+    <PKG_Me_Inner_SpecificationB>0.00</PKG_Me_Inner_SpecificationB>
+    <PKG_Me_Inner_SpecificationH>0.00</PKG_Me_Inner_SpecificationH>
+    <PKG_Me_Inner_SpecificationWt>0.00</PKG_Me_Inner_SpecificationWt>
+    <PKG_Me_Inner_SpecificationQty>0.00</PKG_Me_Inner_SpecificationQty>
+    <PKG_Me_Inner_FindingL>0</PKG_Me_Inner_FindingL>
+    <PKG_Me_Inner_FindingB>0</PKG_Me_Inner_FindingB>
+    <PKG_Me_Inner_FindingH>0</PKG_Me_Inner_FindingH>
+    <PKG_Me_Inner_FindingWt>0</PKG_Me_Inner_FindingWt>
+    <PKG_Me_Inner_FindingQty>0</PKG_Me_Inner_FindingQty>
+    <PKG_Me_Unit_SampleSizeDescr />
+    <PKG_Me_Unit_SampleSizeNumVal>0.0000</PKG_Me_Unit_SampleSizeNumVal>
+    <PKG_Me_Unit_SpecificationL>0.00</PKG_Me_Unit_SpecificationL>
+    <PKG_Me_Unit_SpecificationB>0.00</PKG_Me_Unit_SpecificationB>
+    <PKG_Me_Unit_SpecificationH>0.00</PKG_Me_Unit_SpecificationH>
+    <PKG_Me_Unit_SpecificationWt>0.00</PKG_Me_Unit_SpecificationWt>
+    <PKG_Me_Unit_FindingL>0</PKG_Me_Unit_FindingL>
+    <PKG_Me_Unit_FindingB>0</PKG_Me_Unit_FindingB>
+    <PKG_Me_Unit_FindingH>0</PKG_Me_Unit_FindingH>
+    <PKG_Me_Unit_FindingWt>0</PKG_Me_Unit_FindingWt>
+    <Barcode_InspectionLevelDescr>G-II</Barcode_InspectionLevelDescr>
+    <Barcode_Remark />
+    <Barcode_SampleSizeDescr />
+    <Barcode_SampleSizeNumVal>0.0000</Barcode_SampleSizeNumVal>
+    <Barcode_Pallet_Specification>-- Not Specified --</Barcode_Pallet_Specification>
+    <Barcode_Pallet_Visual />
+    <Barcode_Pallet_Scan />
+    <Barcode_MasterSampleDescr />
+    <Barcode_MasterSampleSizeNumVal>0.0000</Barcode_MasterSampleSizeNumVal>
+    <Barcode_Master_Specification>-- Not Specified --</Barcode_Master_Specification>
+    <Barcode_Master_Visual />
+    <Barcode_Master_Scan />
+    <Barcode_InnerSampleSizeDescr />
+    <Barcode_InnerSampleSizeNumVal>0.0000</Barcode_InnerSampleSizeNumVal>
+    <Barcode_Inner_Specification>-- Not Specified --</Barcode_Inner_Specification>
+    <Barcode_Inner_Visual />
+    <Barcode_Inner_Scan />
+    <Barcode_UnitSampleSizeDescr />
+    <Barcode_UnitSampleSizeNumVal>0.0000</Barcode_UnitSampleSizeNumVal>
+    <Barcode_Unit_Specification>-- Not Specified --</Barcode_Unit_Specification>
+    <Barcode_Unit_Visual />
+    <Barcode_Unit_Scan />
+    <OnSiteTest_Remark />
+    <OnSiteTest_IsApplicable>1</OnSiteTest_IsApplicable>
+    <WorkmanShip_QRInspectionLevelDescr>G-II</WorkmanShip_QRInspectionLevelDescr>
+    <WorkmanShip_QLMajorDescr>AQL 2.5</WorkmanShip_QLMajorDescr>
+    <WorkmanShip_QLMinorDescr>AQL 4.0</WorkmanShip_QLMinorDescr>
+    <WorkmanShip_SampleSizeDescr />
+    <WorkmanShip_SampleSizeNumVal>0.0000</WorkmanShip_SampleSizeNumVal>
+    <WorkmanShip_Remark />
+    <DefaultImageName>DEL0000030.png</DefaultImageName>
+    <DefaultDigitalImage>/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAD0APQDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3+iiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigD//2Q==</DefaultDigitalImage>
+    <ItemMeasurement_Remark />
+    <ProductSpecification_Remark />
+    <Overall_InspectionResultID xml:space="preserve">          </Overall_InspectionResultID>
+  </Table31>
+  <Table31>
+    <QRHdrID>DEL0000004</QRHdrID>
+    <QRPOItemHdrID>DEL0000021</QRPOItemHdrID>
+    <ItemID>DEL0000015</ItemID>
+    <Overall_InspectionResultDescr />
+    <Qty_Remark />
+    <Qty_Unit_Order_Qty>10</Qty_Unit_Order_Qty>
+    <Qty_Pallet_Packed_Qty>0</Qty_Pallet_Packed_Qty>
+    <Qty_Pallet_Packed_Page>0</Qty_Pallet_Packed_Page>
+    <Qty_Master_Packed_Qty>0</Qty_Master_Packed_Qty>
+    <Qty_Master_Packed_Page>0</Qty_Master_Packed_Page>
+    <Qty_Inner_Packed_Qty>0</Qty_Inner_Packed_Qty>
+    <Qty_Inner_Packed_Page>0</Qty_Inner_Packed_Page>
+    <Qty_Unit_Packed_Qty>0</Qty_Unit_Packed_Qty>
+    <Qty_Unit_Packed_Page>0</Qty_Unit_Packed_Page>
+    <Qty_Unit_Unpacked_Page>0</Qty_Unit_Unpacked_Page>
+    <Qty_Unit_Unfinished_Page>0</Qty_Unit_Unfinished_Page>
+    <Qty_Unit_Accepted_Page>0</Qty_Unit_Accepted_Page>
+    <Qty_Unit_Offered_Page>0</Qty_Unit_Offered_Page>
+    <Qty_Unit_POShort_Qty>10</Qty_Unit_POShort_Qty>
+    <Qty_Unit_POShort_Page>100</Qty_Unit_POShort_Page>
+    <PKG_App_InspectionLevelDescr>G-II</PKG_App_InspectionLevelDescr>
+    <PKG_App_InspectionResultDescr />
+    <PKG_App_Remark />
+    <PKG_App_Pallet_SampleSizeDescr />
+    <PKG_App_Pallet_SampleSizeNumVal>0.0000</PKG_App_Pallet_SampleSizeNumVal>
+    <PKG_App_Pallet_InspectionResultDescr />
+    <PKG_App_Master_SampleSizeDescr />
+    <PKG_App_Master_SampleSizeNumVal>0.0000</PKG_App_Master_SampleSizeNumVal>
+    <PKG_App_Master_InspectionResultDescr />
+    <PKG_App_Inner_SampleSizeDescr />
+    <PKG_App_Inner_SampleSizeNumVal>0.0000</PKG_App_Inner_SampleSizeNumVal>
+    <PKG_App_Inner_InspectionResultDescr />
+    <PKG_App_Unit_SampleSizeDescr />
+    <PKG_App_Unit_SampleSizeNumVal>0.0000</PKG_App_Unit_SampleSizeNumVal>
+    <PKG_App_Unit_InspectionResultDescr />
+    <PKG_App_ShippingMark_SampleSizeDescr />
+    <PKG_App_ShippingMark_SampleSizeNumVal>0.0000</PKG_App_ShippingMark_SampleSizeNumVal>
+    <PKG_App_ShippingMark_InspectionResultDescr />
+    <PKG_Me_InspectionLevelDescr>G-II</PKG_Me_InspectionLevelDescr>
+    <PKG_Me_Remark />
+    <PKG_Me_Pallet_SampleSizeDescr />
+    <PKG_Me_Pallet_SampleSizeNumVal>0.0000</PKG_Me_Pallet_SampleSizeNumVal>
+    <PKG_Me_Pallet_SpecificationL>0.00</PKG_Me_Pallet_SpecificationL>
+    <PKG_Me_Pallet_SpecificationB>0.00</PKG_Me_Pallet_SpecificationB>
+    <PKG_Me_Pallet_SpecificationH>0.00</PKG_Me_Pallet_SpecificationH>
+    <PKG_Me_Pallet_SpecificationWt>0.00</PKG_Me_Pallet_SpecificationWt>
+    <PKG_Me_Pallet_SpecificationQty>0.00</PKG_Me_Pallet_SpecificationQty>
+    <PKG_Me_Pallet_FindingL>0</PKG_Me_Pallet_FindingL>
+    <PKG_Me_Pallet_FindingB>0</PKG_Me_Pallet_FindingB>
+    <PKG_Me_Pallet_FindingH>0</PKG_Me_Pallet_FindingH>
+    <PKG_Me_Pallet_FindingWt>0</PKG_Me_Pallet_FindingWt>
+    <PKG_Me_Pallet_FindingQty>0</PKG_Me_Pallet_FindingQty>
+    <PKG_Me_Master_SampleSizeDescr />
+    <PKG_Me_Master_SampleSizeNumVal>0.0000</PKG_Me_Master_SampleSizeNumVal>
+    <PKG_Me_Master_SpecificationL>0.00</PKG_Me_Master_SpecificationL>
+    <PKG_Me_Master_SpecificationB>0.00</PKG_Me_Master_SpecificationB>
+    <PKG_Me_Master_SpecificationH>0.00</PKG_Me_Master_SpecificationH>
+    <PKG_Me_Master_SpecificationWt>0.00</PKG_Me_Master_SpecificationWt>
+    <PKG_Me_Master_SpecificationQty>0.00</PKG_Me_Master_SpecificationQty>
+    <PKG_Me_Master_FindingL>0</PKG_Me_Master_FindingL>
+    <PKG_Me_Master_FindingB>0</PKG_Me_Master_FindingB>
+    <PKG_Me_Master_FindingH>0</PKG_Me_Master_FindingH>
+    <PKG_Me_Master_FindingWt>0</PKG_Me_Master_FindingWt>
+    <PKG_Me_Master_FindingQty>0</PKG_Me_Master_FindingQty>
+    <PKG_Me_Inner_SampleSizeDescr />
+    <PKG_Me_Inner_SampleSizeNumVal>0.0000</PKG_Me_Inner_SampleSizeNumVal>
+    <PKG_Me_Inner_SpecificationL>0.00</PKG_Me_Inner_SpecificationL>
+    <PKG_Me_Inner_SpecificationB>0.00</PKG_Me_Inner_SpecificationB>
+    <PKG_Me_Inner_SpecificationH>0.00</PKG_Me_Inner_SpecificationH>
+    <PKG_Me_Inner_SpecificationWt>0.00</PKG_Me_Inner_SpecificationWt>
+    <PKG_Me_Inner_SpecificationQty>0.00</PKG_Me_Inner_SpecificationQty>
+    <PKG_Me_Inner_FindingL>0</PKG_Me_Inner_FindingL>
+    <PKG_Me_Inner_FindingB>0</PKG_Me_Inner_FindingB>
+    <PKG_Me_Inner_FindingH>0</PKG_Me_Inner_FindingH>
+    <PKG_Me_Inner_FindingWt>0</PKG_Me_Inner_FindingWt>
+    <PKG_Me_Inner_FindingQty>0</PKG_Me_Inner_FindingQty>
+    <PKG_Me_Unit_SampleSizeDescr />
+    <PKG_Me_Unit_SampleSizeNumVal>0.0000</PKG_Me_Unit_SampleSizeNumVal>
+    <PKG_Me_Unit_SpecificationL>0.00</PKG_Me_Unit_SpecificationL>
+    <PKG_Me_Unit_SpecificationB>0.00</PKG_Me_Unit_SpecificationB>
+    <PKG_Me_Unit_SpecificationH>0.00</PKG_Me_Unit_SpecificationH>
+    <PKG_Me_Unit_SpecificationWt>0.00</PKG_Me_Unit_SpecificationWt>
+    <PKG_Me_Unit_FindingL>0</PKG_Me_Unit_FindingL>
+    <PKG_Me_Unit_FindingB>0</PKG_Me_Unit_FindingB>
+    <PKG_Me_Unit_FindingH>0</PKG_Me_Unit_FindingH>
+    <PKG_Me_Unit_FindingWt>0</PKG_Me_Unit_FindingWt>
+    <Barcode_InspectionLevelDescr>G-II</Barcode_InspectionLevelDescr>
+    <Barcode_Remark />
+    <Barcode_SampleSizeDescr />
+    <Barcode_SampleSizeNumVal>0.0000</Barcode_SampleSizeNumVal>
+    <Barcode_Pallet_Specification>-- Not Specified --</Barcode_Pallet_Specification>
+    <Barcode_Pallet_Visual />
+    <Barcode_Pallet_Scan />
+    <Barcode_MasterSampleDescr />
+    <Barcode_MasterSampleSizeNumVal>0.0000</Barcode_MasterSampleSizeNumVal>
+    <Barcode_Master_Specification>-- Not Specified --</Barcode_Master_Specification>
+    <Barcode_Master_Visual />
+    <Barcode_Master_Scan />
+    <Barcode_InnerSampleSizeDescr />
+    <Barcode_InnerSampleSizeNumVal>0.0000</Barcode_InnerSampleSizeNumVal>
+    <Barcode_Inner_Specification>-- Not Specified --</Barcode_Inner_Specification>
+    <Barcode_Inner_Visual />
+    <Barcode_Inner_Scan />
+    <Barcode_UnitSampleSizeDescr />
+    <Barcode_UnitSampleSizeNumVal>0.0000</Barcode_UnitSampleSizeNumVal>
+    <Barcode_Unit_Specification>-- Not Specified --</Barcode_Unit_Specification>
+    <Barcode_Unit_Visual />
+    <Barcode_Unit_Scan />
+    <OnSiteTest_Remark />
+    <OnSiteTest_IsApplicable>1</OnSiteTest_IsApplicable>
+    <WorkmanShip_QRInspectionLevelDescr>G-II</WorkmanShip_QRInspectionLevelDescr>
+    <WorkmanShip_QLMajorDescr>AQL 2.5</WorkmanShip_QLMajorDescr>
+    <WorkmanShip_QLMinorDescr>AQL 4.0</WorkmanShip_QLMinorDescr>
+    <WorkmanShip_SampleSizeDescr />
+    <WorkmanShip_SampleSizeNumVal>0.0000</WorkmanShip_SampleSizeNumVal>
+    <WorkmanShip_Remark />
+    <DefaultImageName>DEL0000031.png</DefaultImageName>
+    <DefaultDigitalImage>/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAD0APQDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3+iiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigD//2Q==</DefaultDigitalImage>
+    <ItemMeasurement_Remark />
+    <ProductSpecification_Remark />
+    <Overall_InspectionResultID xml:space="preserve">          </Overall_InspectionResultID>
+  </Table31>
+  <Table7>
+    <QRHdrID>DEL0000004</QRHdrID>
+    <QRPOItemHdrID>DEL0000015</QRPOItemHdrID>
+    <ItemID>DEL0000007</ItemID>
+    <ImgTitle>Product</ImgTitle>
+    <DigitalImage>/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAD0APQDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3+iiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigD//2Q==</DigitalImage>
+    <ImageName>DEL0000025.jpg</ImageName>
+    <ImageExtn>jpg</ImageExtn>
+  </Table7>
+  <Table7>
+    <QRHdrID>DEL0000004</QRHdrID>
+    <QRPOItemHdrID>DEL0000016</QRPOItemHdrID>
+    <ItemID>DEL0000008</ItemID>
+    <ImgTitle>Product</ImgTitle>
+    <DigitalImage>/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAD0APQDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3+iiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigD//2Q==</DigitalImage>
+    <ImageName>DEL0000026.jpg</ImageName>
+    <ImageExtn>jpg</ImageExtn>
+  </Table7>
+  <Table7>
+    <QRHdrID>DEL0000004</QRHdrID>
+    <QRPOItemHdrID>DEL0000017</QRPOItemHdrID>
+    <ItemID>DEL0000009</ItemID>
+    <ImgTitle>Product</ImgTitle>
+    <DigitalImage>/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAD0APQDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3+iiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigD//2Q==</DigitalImage>
+    <ImageName>DEL0000027.jpg</ImageName>
+    <ImageExtn>jpg</ImageExtn>
+  </Table7>
+  <Table7>
+    <QRHdrID>DEL0000004</QRHdrID>
+    <QRPOItemHdrID>DEL0000018</QRPOItemHdrID>
+    <ItemID>DEL0000010</ItemID>
+    <ImgTitle>Product</ImgTitle>
+    <DigitalImage>/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAD0APQDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3+iiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigD//2Q==</DigitalImage>
+    <ImageName>DEL0000028.jpg</ImageName>
+    <ImageExtn>jpg</ImageExtn>
+  </Table7>
+  <Table7>
+    <QRHdrID>DEL0000004</QRHdrID>
+    <QRPOItemHdrID>DEL0000019</QRPOItemHdrID>
+    <ItemID>DEL0000012</ItemID>
+    <ImgTitle>Product</ImgTitle>
+    <DigitalImage>/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAD0APQDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3+iiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigD//2Q==</DigitalImage>
+    <ImageName>DEL0000029.jpg</ImageName>
+    <ImageExtn>jpg</ImageExtn>
+  </Table7>
+  <Table7>
+    <QRHdrID>DEL0000004</QRHdrID>
+    <QRPOItemHdrID>DEL0000020</QRPOItemHdrID>
+    <ItemID>DEL0000015</ItemID>
+    <ImgTitle>Product</ImgTitle>
+    <DigitalImage>/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAD0APQDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3+iiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigD//2Q==</DigitalImage>
+    <ImageName>DEL0000030.png</ImageName>
+    <ImageExtn>png</ImageExtn>
+  </Table7>
+  <Table7>
+    <QRHdrID>DEL0000004</QRHdrID>
+    <QRPOItemHdrID>DEL0000021</QRPOItemHdrID>
+    <ItemID>DEL0000015</ItemID>
+    <ImgTitle>Product</ImgTitle>
+    <DigitalImage>/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAD0APQDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3+iiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigD//2Q==</DigitalImage>
+    <ImageName>DEL0000031.png</ImageName>
+    <ImageExtn>png</ImageExtn>
+  </Table7>
+  <Table10>
+    <PackagingAppearance>0</PackagingAppearance>
+    <PackagingMeasurement>0</PackagingMeasurement>
+    <CartonPackDetails>0</CartonPackDetails>
+    <Barcodes>0</Barcodes>
+    <OnSiteTest>0</OnSiteTest>
+    <Workmanship>0</Workmanship>
+    <SamplePurpose>0</SamplePurpose>
+    <ItemMeasurement>0</ItemMeasurement>
+    <TestReport>0</TestReport>
+    <Digital>0</Digital>
+    <ShowSizeQty>0</ShowSizeQty>
+    <ShowShipToQty>0</ShowShipToQty>
+    <ProductSpecification>0</ProductSpecification>
+  </Table10>
+  <Table15>
+    <QRPOItemDtlID>DEL0000016</QRPOItemDtlID>
+    <QrPOItemHdrID>DEL0000015</QrPOItemHdrID>
+    <POItemDtlRowID>DEL0000003</POItemDtlRowID>
+    <Status>0</Status>
+    <POID>DEL0000009</POID>
+    <PONo>DEL9                                              </PONo>
+    <BuyerPONo>71694</BuyerPONo>
+    <CustomerItemRef>201PRIPOU045MUL</CustomerItemRef>
+    <ProductDescription>Prisha Pouf Round 45W x 45H cm</ProductDescription>
+    <ProductSize />
+    <ActivityID>SYS0000003</ActivityID>
+    <InnerQty>0</InnerQty>
+    <OrderQty>10.0000</OrderQty>
+    <InnerQty1>0</InnerQty1>
+    <MasterQty>0</MasterQty>
+    <PalletQty>0</PalletQty>
+    <NoOfInner>0.0000</NoOfInner>
+    <NoOfMaster>0.0000</NoOfMaster>
+    <NoOfPallet>0.0000</NoOfPallet>
+    <VendorAddressID>DEL0000019</VendorAddressID>
+    <IDescr />
+    <IDimn>1x45x45x45</IDimn>
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <CBM>0.0911</CBM>
+    <Weight>3.1000</Weight>
+    <IPDescr />
+    <IPDimn>1x0x0x0</IPDimn>
+    <InnerBarCode>BarCode</InnerBarCode>
+    <InnerBarCodeValue />
+    <IPCBM>0.0000</IPCBM>
+    <IPWt>0.0000</IPWt>
+    <IPQty>0</IPQty>
+    <MPType>10</MPType>
+    <OPDescr>1x53x53x53</OPDescr>
+    <MstPackBarCode>BarCode</MstPackBarCode>
+    <MstPackBarCodeValue />
+    <OPCBM>0.1489</OPCBM>
+    <OPWt>5.0000</OPWt>
+    <OPQty>0</OPQty>
+    <PalletDescr />
+    <PalletDimn>1x0x0x0</PalletDimn>
+    <PalletBarCode>BarCode</PalletBarCode>
+    <PalletBarCodeValue />
+    <PalletCBM>0.0000</PalletCBM>
+    <PalletWt>0.0000</PalletWt>
+    <PalletQty1>0</PalletQty1>
+    <WeightUnit>0</WeightUnit>
+    <EarlierInspected>0.0000</EarlierInspected>
+    <AcceptedQty>0.0000</AcceptedQty>
+    <AvailableQty>0.0000</AvailableQty>
+    <Qty_Unit_SizeWise />
+    <SizeToDescr />
+  </Table15>
+  <Table15>
+    <QRPOItemDtlID>DEL0000017</QRPOItemDtlID>
+    <QrPOItemHdrID>DEL0000016</QrPOItemHdrID>
+    <POItemDtlRowID>DEL0000004</POItemDtlRowID>
+    <Status>0</Status>
+    <POID>DEL0000009</POID>
+    <PONo>DEL9                                              </PONo>
+    <BuyerPONo>71694</BuyerPONo>
+    <CustomerItemRef>201UMAPOU045MUL</CustomerItemRef>
+    <ProductDescription>Uma Pouf Round 45W x 45H cm</ProductDescription>
+    <ProductSize />
+    <ActivityID>SYS0000003</ActivityID>
+    <InnerQty>0</InnerQty>
+    <OrderQty>11.0000</OrderQty>
+    <InnerQty1>0</InnerQty1>
+    <MasterQty>0</MasterQty>
+    <PalletQty>0</PalletQty>
+    <NoOfInner>0.0000</NoOfInner>
+    <NoOfMaster>0.0000</NoOfMaster>
+    <NoOfPallet>0.0000</NoOfPallet>
+    <VendorAddressID>DEL0000019</VendorAddressID>
+    <IDescr />
+    <IDimn>1x45x45x45</IDimn>
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <CBM>0.0911</CBM>
+    <Weight>3.9000</Weight>
+    <IPDescr />
+    <IPDimn>1x0x0x0</IPDimn>
+    <InnerBarCode>BarCode</InnerBarCode>
+    <InnerBarCodeValue />
+    <IPCBM>0.0000</IPCBM>
+    <IPWt>0.0000</IPWt>
+    <IPQty>0</IPQty>
+    <MPType>10</MPType>
+    <OPDescr>1x53x53x53</OPDescr>
+    <MstPackBarCode>BarCode</MstPackBarCode>
+    <MstPackBarCodeValue />
+    <OPCBM>0.1489</OPCBM>
+    <OPWt>6.1000</OPWt>
+    <OPQty>0</OPQty>
+    <PalletDescr />
+    <PalletDimn>1x0x0x0</PalletDimn>
+    <PalletBarCode>BarCode</PalletBarCode>
+    <PalletBarCodeValue />
+    <PalletCBM>0.0000</PalletCBM>
+    <PalletWt>0.0000</PalletWt>
+    <PalletQty1>0</PalletQty1>
+    <WeightUnit>0</WeightUnit>
+    <EarlierInspected>0.0000</EarlierInspected>
+    <AcceptedQty>0.0000</AcceptedQty>
+    <AvailableQty>0.0000</AvailableQty>
+    <Qty_Unit_SizeWise />
+    <SizeToDescr />
+  </Table15>
+  <Table15>
+    <QRPOItemDtlID>DEL0000018</QRPOItemDtlID>
+    <QrPOItemHdrID>DEL0000017</QrPOItemHdrID>
+    <POItemDtlRowID>DEL0000005</POItemDtlRowID>
+    <Status>0</Status>
+    <POID>DEL0000009</POID>
+    <PONo>DEL9                                              </PONo>
+    <BuyerPONo>71694</BuyerPONo>
+    <CustomerItemRef>201UMA160230MUL</CustomerItemRef>
+    <ProductDescription>Uma Floor Rug 160W x 230L cm</ProductDescription>
+    <ProductSize />
+    <ActivityID>SYS0000003</ActivityID>
+    <InnerQty>0</InnerQty>
+    <OrderQty>10.0000</OrderQty>
+    <InnerQty1>0</InnerQty1>
+    <MasterQty>0</MasterQty>
+    <PalletQty>0</PalletQty>
+    <NoOfInner>0.0000</NoOfInner>
+    <NoOfMaster>0.0000</NoOfMaster>
+    <NoOfPallet>0.0000</NoOfPallet>
+    <VendorAddressID>DEL0000019</VendorAddressID>
+    <IDescr />
+    <IDimn>0x160x210x0</IDimn>
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo>201UMA160230MUL</UPCNo>
+    <CBM>0.0000</CBM>
+    <Weight>7.8000</Weight>
+    <IPDescr />
+    <IPDimn />
+    <InnerBarCode>BarCode</InnerBarCode>
+    <InnerBarCodeValue />
+    <IPCBM>0.0000</IPCBM>
+    <IPWt>0.0000</IPWt>
+    <IPQty>0</IPQty>
+    <MPType>20</MPType>
+    <OPDescr>0x163x17x17</OPDescr>
+    <MstPackBarCode>BarCode</MstPackBarCode>
+    <MstPackBarCodeValue />
+    <OPCBM>0.7719</OPCBM>
+    <OPWt>9.5000</OPWt>
+    <OPQty>0</OPQty>
+    <PalletDescr />
+    <PalletDimn />
+    <PalletBarCode>BarCode</PalletBarCode>
+    <PalletBarCodeValue />
+    <PalletCBM>0.0000</PalletCBM>
+    <PalletWt>0.0000</PalletWt>
+    <PalletQty1>0</PalletQty1>
+    <WeightUnit>0</WeightUnit>
+    <EarlierInspected>0.0000</EarlierInspected>
+    <AcceptedQty>0.0000</AcceptedQty>
+    <AvailableQty>0.0000</AvailableQty>
+    <Qty_Unit_SizeWise />
+    <SizeToDescr />
+  </Table15>
+  <Table15>
+    <QRPOItemDtlID>DEL0000019</QRPOItemDtlID>
+    <QrPOItemHdrID>DEL0000018</QrPOItemHdrID>
+    <POItemDtlRowID>DEL0000006</POItemDtlRowID>
+    <Status>0</Status>
+    <POID>DEL0000009</POID>
+    <PONo>DEL9                                              </PONo>
+    <BuyerPONo>71694</BuyerPONo>
+    <CustomerItemRef>201UMA200300MUL</CustomerItemRef>
+    <ProductDescription>Uma Floor Rug 200W x 300L cm</ProductDescription>
+    <ProductSize />
+    <ActivityID>SYS0000003</ActivityID>
+    <InnerQty>0</InnerQty>
+    <OrderQty>10.0000</OrderQty>
+    <InnerQty1>0</InnerQty1>
+    <MasterQty>0</MasterQty>
+    <PalletQty>0</PalletQty>
+    <NoOfInner>0.0000</NoOfInner>
+    <NoOfMaster>0.0000</NoOfMaster>
+    <NoOfPallet>0.0000</NoOfPallet>
+    <VendorAddressID>DEL0000019</VendorAddressID>
+    <IDescr />
+    <IDimn />
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <CBM>0.0000</CBM>
+    <Weight>0.0000</Weight>
+    <IPDescr />
+    <IPDimn />
+    <InnerBarCode>BarCode</InnerBarCode>
+    <InnerBarCodeValue />
+    <IPCBM>0.0000</IPCBM>
+    <IPWt>0.0000</IPWt>
+    <IPQty>0</IPQty>
+    <MPType />
+    <OPDescr />
+    <MstPackBarCode>BarCode</MstPackBarCode>
+    <MstPackBarCodeValue />
+    <OPCBM>0.0000</OPCBM>
+    <OPWt>0.0000</OPWt>
+    <OPQty>0</OPQty>
+    <PalletDescr />
+    <PalletDimn />
+    <PalletBarCode>BarCode</PalletBarCode>
+    <PalletBarCodeValue />
+    <PalletCBM>0.0000</PalletCBM>
+    <PalletWt>0.0000</PalletWt>
+    <PalletQty1>0</PalletQty1>
+    <WeightUnit>0</WeightUnit>
+    <EarlierInspected>0.0000</EarlierInspected>
+    <AcceptedQty>0.0000</AcceptedQty>
+    <AvailableQty>0.0000</AvailableQty>
+    <Qty_Unit_SizeWise />
+    <SizeToDescr />
+  </Table15>
+  <Table15>
+    <QRPOItemDtlID>DEL0000020</QRPOItemDtlID>
+    <QrPOItemHdrID>DEL0000019</QrPOItemHdrID>
+    <POItemDtlRowID>DEL0000007</POItemDtlRowID>
+    <Status>0</Status>
+    <POID>DEL0000009</POID>
+    <PONo>DEL9                                              </PONo>
+    <BuyerPONo>71694</BuyerPONo>
+    <CustomerItemRef>201TAZ160230MUL</CustomerItemRef>
+    <ProductDescription>Taza Floor Rug 160W x 230L cm</ProductDescription>
+    <ProductSize />
+    <ActivityID>SYS0000003</ActivityID>
+    <InnerQty>0</InnerQty>
+    <OrderQty>18.0000</OrderQty>
+    <InnerQty1>0</InnerQty1>
+    <MasterQty>0</MasterQty>
+    <PalletQty>0</PalletQty>
+    <NoOfInner>0.0000</NoOfInner>
+    <NoOfMaster>0.0000</NoOfMaster>
+    <NoOfPallet>0.0000</NoOfPallet>
+    <VendorAddressID>DEL0000019</VendorAddressID>
+    <IDescr />
+    <IDimn />
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <CBM>0.0000</CBM>
+    <Weight>0.0000</Weight>
+    <IPDescr />
+    <IPDimn />
+    <InnerBarCode>BarCode</InnerBarCode>
+    <InnerBarCodeValue />
+    <IPCBM>0.0000</IPCBM>
+    <IPWt>0.0000</IPWt>
+    <IPQty>0</IPQty>
+    <MPType />
+    <OPDescr />
+    <MstPackBarCode>BarCode</MstPackBarCode>
+    <MstPackBarCodeValue />
+    <OPCBM>0.0000</OPCBM>
+    <OPWt>0.0000</OPWt>
+    <OPQty>0</OPQty>
+    <PalletDescr />
+    <PalletDimn />
+    <PalletBarCode>BarCode</PalletBarCode>
+    <PalletBarCodeValue />
+    <PalletCBM>0.0000</PalletCBM>
+    <PalletWt>0.0000</PalletWt>
+    <PalletQty1>0</PalletQty1>
+    <WeightUnit>0</WeightUnit>
+    <EarlierInspected>0.0000</EarlierInspected>
+    <AcceptedQty>0.0000</AcceptedQty>
+    <AvailableQty>0.0000</AvailableQty>
+    <Qty_Unit_SizeWise />
+    <SizeToDescr />
+  </Table15>
+  <Table15>
+    <QRPOItemDtlID>DEL0000021</QRPOItemDtlID>
+    <QrPOItemHdrID>DEL0000020</QrPOItemHdrID>
+    <POItemDtlRowID>DEL0000008</POItemDtlRowID>
+    <Status>0</Status>
+    <POID>DEL0000009</POID>
+    <PONo>DEL9                                              </PONo>
+    <BuyerPONo>71694</BuyerPONo>
+    <CustomerItemRef>201PRI160230MUL</CustomerItemRef>
+    <ProductDescription>Prisha Floor Rug 160W x 230L cm</ProductDescription>
+    <ProductSize />
+    <ActivityID>SYS0000003</ActivityID>
+    <InnerQty>0</InnerQty>
+    <OrderQty>10.0000</OrderQty>
+    <InnerQty1>0</InnerQty1>
+    <MasterQty>0</MasterQty>
+    <PalletQty>0</PalletQty>
+    <NoOfInner>0.0000</NoOfInner>
+    <NoOfMaster>0.0000</NoOfMaster>
+    <NoOfPallet>0.0000</NoOfPallet>
+    <VendorAddressID>DEL0000019</VendorAddressID>
+    <IDescr />
+    <IDimn />
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <CBM>0.0000</CBM>
+    <Weight>0.0000</Weight>
+    <IPDescr />
+    <IPDimn />
+    <InnerBarCode>BarCode</InnerBarCode>
+    <InnerBarCodeValue />
+    <IPCBM>0.0000</IPCBM>
+    <IPWt>0.0000</IPWt>
+    <IPQty>0</IPQty>
+    <MPType />
+    <OPDescr />
+    <MstPackBarCode>BarCode</MstPackBarCode>
+    <MstPackBarCodeValue />
+    <OPCBM>0.0000</OPCBM>
+    <OPWt>0.0000</OPWt>
+    <OPQty>0</OPQty>
+    <PalletDescr />
+    <PalletDimn />
+    <PalletBarCode>BarCode</PalletBarCode>
+    <PalletBarCodeValue />
+    <PalletCBM>0.0000</PalletCBM>
+    <PalletWt>0.0000</PalletWt>
+    <PalletQty1>0</PalletQty1>
+    <WeightUnit>0</WeightUnit>
+    <EarlierInspected>0.0000</EarlierInspected>
+    <AcceptedQty>0.0000</AcceptedQty>
+    <AvailableQty>0.0000</AvailableQty>
+    <Qty_Unit_SizeWise />
+    <SizeToDescr />
+  </Table15>
+  <Table15>
+    <QRPOItemDtlID>DEL0000022</QRPOItemDtlID>
+    <QrPOItemHdrID>DEL0000021</QrPOItemHdrID>
+    <POItemDtlRowID>DEL0000009</POItemDtlRowID>
+    <Status>0</Status>
+    <POID>DEL0000009</POID>
+    <PONo>DEL9                                              </PONo>
+    <BuyerPONo>71694</BuyerPONo>
+    <CustomerItemRef>201PRI160230MUL</CustomerItemRef>
+    <ProductDescription>Prisha%20Floor%20Rug%20160W%20x%20230L%20cm</ProductDescription>
+    <ProductSize />
+    <ActivityID>SYS0000003</ActivityID>
+    <InnerQty>0</InnerQty>
+    <OrderQty>10.0000</OrderQty>
+    <InnerQty1>0</InnerQty1>
+    <MasterQty>0</MasterQty>
+    <PalletQty>0</PalletQty>
+    <NoOfInner>0.0000</NoOfInner>
+    <NoOfMaster>0.0000</NoOfMaster>
+    <NoOfPallet>0.0000</NoOfPallet>
+    <VendorAddressID>DEL0000019</VendorAddressID>
+    <IDescr />
+    <IDimn />
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <CBM>0.0000</CBM>
+    <Weight>0.0000</Weight>
+    <IPDescr />
+    <IPDimn />
+    <InnerBarCode>BarCode</InnerBarCode>
+    <InnerBarCodeValue />
+    <IPCBM>0.0000</IPCBM>
+    <IPWt>0.0000</IPWt>
+    <IPQty>0</IPQty>
+    <MPType />
+    <OPDescr />
+    <MstPackBarCode>BarCode</MstPackBarCode>
+    <MstPackBarCodeValue />
+    <OPCBM>0.0000</OPCBM>
+    <OPWt>0.0000</OPWt>
+    <OPQty>0</OPQty>
+    <PalletDescr />
+    <PalletDimn />
+    <PalletBarCode>BarCode</PalletBarCode>
+    <PalletBarCodeValue />
+    <PalletCBM>0.0000</PalletCBM>
+    <PalletWt>0.0000</PalletWt>
+    <PalletQty1>0</PalletQty1>
+    <WeightUnit>0</WeightUnit>
+    <EarlierInspected>0.0000</EarlierInspected>
+    <AcceptedQty>0.0000</AcceptedQty>
+    <AvailableQty>0.0000</AvailableQty>
+    <Qty_Unit_SizeWise />
+    <SizeToDescr />
+  </Table15>
+  <Table16>
+    <QRPOItemHdrID>DEL0000015</QRPOItemHdrID>
+    <IsSize>0.0000</IsSize>
+    <ItemSizeGroupID xml:space="preserve">          </ItemSizeGroupID>
+    <ShipToCount>0</ShipToCount>
+  </Table16>
+  <Table16>
+    <QRPOItemHdrID>DEL0000016</QRPOItemHdrID>
+    <IsSize>0.0000</IsSize>
+    <ItemSizeGroupID xml:space="preserve">          </ItemSizeGroupID>
+    <ShipToCount>0</ShipToCount>
+  </Table16>
+  <Table16>
+    <QRPOItemHdrID>DEL0000017</QRPOItemHdrID>
+    <IsSize>0.0000</IsSize>
+    <ItemSizeGroupID xml:space="preserve">          </ItemSizeGroupID>
+    <ShipToCount>0</ShipToCount>
+  </Table16>
+  <Table16>
+    <QRPOItemHdrID>DEL0000018</QRPOItemHdrID>
+    <IsSize>0.0000</IsSize>
+    <ItemSizeGroupID xml:space="preserve">          </ItemSizeGroupID>
+    <ShipToCount>0</ShipToCount>
+  </Table16>
+  <Table16>
+    <QRPOItemHdrID>DEL0000019</QRPOItemHdrID>
+    <IsSize>0.0000</IsSize>
+    <ItemSizeGroupID xml:space="preserve">          </ItemSizeGroupID>
+    <ShipToCount>0</ShipToCount>
+  </Table16>
+  <Table16>
+    <QRPOItemHdrID>DEL0000020</QRPOItemHdrID>
+    <IsSize>0.0000</IsSize>
+    <ItemSizeGroupID xml:space="preserve">          </ItemSizeGroupID>
+    <ShipToCount>0</ShipToCount>
+  </Table16>
+  <Table16>
+    <QRPOItemHdrID>DEL0000021</QRPOItemHdrID>
+    <IsSize>0.0000</IsSize>
+    <ItemSizeGroupID xml:space="preserve">          </ItemSizeGroupID>
+    <ShipToCount>0</ShipToCount>
+  </Table16>
+</NewDataSet>

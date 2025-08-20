@@ -1,0 +1,135 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="TrxDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="StockDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ChallanNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ChallanSrNo" type="xs:int" minOccurs="0" />
+                <xs:element name="TrxType" type="xs:string" minOccurs="0" />
+                <xs:element name="TrxTypeName" type="xs:string" minOccurs="0" />
+                <xs:element name="recType" type="xs:string" minOccurs="0" />
+                <xs:element name="Remarks" type="xs:string" minOccurs="0" />
+                <xs:element name="Status" type="xs:short" minOccurs="0" />
+                <xs:element name="StoreID" type="xs:string" minOccurs="0" />
+                <xs:element name="StoreName" type="xs:string" minOccurs="0" />
+                <xs:element name="FinYearID" type="xs:string" minOccurs="0" />
+                <xs:element name="FinYearName" type="xs:string" minOccurs="0" />
+                <xs:element name="ToStoreID" type="xs:string" minOccurs="0" />
+                <xs:element name="ToStoreName" type="xs:string" minOccurs="0" />
+                <xs:element name="ChallanRefNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ChallanRefDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ChallanRefID" type="xs:string" minOccurs="0" />
+                <xs:element name="RefIssueChallanNo" type="xs:string" minOccurs="0" />
+                <xs:element name="RefIssueChallanDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="RefRecvChallanID" type="xs:string" minOccurs="0" />
+                <xs:element name="RefRecvChallanNo" type="xs:string" minOccurs="0" />
+                <xs:element name="RefRecvChallanDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="InvoiceRefID" type="xs:string" minOccurs="0" />
+                <xs:element name="RefInvoiceNo" type="xs:string" minOccurs="0" />
+                <xs:element name="RefInvoiceDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="RefVesselETD" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="RefVesselActETD" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recAddDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recUserName" type="xs:string" minOccurs="0" />
+                <xs:element name="recAddUserName" type="xs:string" minOccurs="0" />
+                <xs:element name="recEnable" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="recDirty" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="ReportName" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorName" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="ExpiryCount" type="xs:int" minOccurs="0" />
+                <xs:element name="numVal1" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="ItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="StyleNo" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Rate" type="xs:double" minOccurs="0" />
+                <xs:element name="Remarks" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemID1" type="xs:string" minOccurs="0" />
+                <xs:element name="Received" type="xs:double" minOccurs="0" />
+                <xs:element name="Physical" type="xs:double" minOccurs="0" />
+                <xs:element name="Accepted" type="xs:double" minOccurs="0" />
+                <xs:element name="Rejected" type="xs:double" minOccurs="0" />
+                <xs:element name="PhysicalStockQty" type="xs:double" minOccurs="0" />
+                <xs:element name="StockQty" type="xs:double" minOccurs="0" />
+                <xs:element name="IsColor" type="xs:int" minOccurs="0" />
+                <xs:element name="IsSize" type="xs:int" minOccurs="0" />
+                <xs:element name="IsExpiry" type="xs:int" minOccurs="0" />
+                <xs:element name="ExpiryDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="StockDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="POItemDtlID" type="xs:string" minOccurs="0" />
+                <xs:element name="ChallanDtlID" type="xs:string" minOccurs="0" />
+                <xs:element name="POReference" type="xs:string" minOccurs="0" />
+                <xs:element name="UnitID" type="xs:string" minOccurs="0" />
+                <xs:element name="UnitDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <pRowID>DEL0000112</pRowID>
+    <TrxDt>2014-10-07T00:00:00+05:30</TrxDt>
+    <StockDt>2014-10-07T00:00:00+05:30</StockDt>
+    <ChallanNo>PU1-R-4</ChallanNo>
+    <ChallanSrNo>4</ChallanSrNo>
+    <TrxType>11</TrxType>
+    <TrxTypeName>Receipt from Vendor</TrxTypeName>
+    <recType>R</recType>
+    <Remarks />
+    <Status>0</Status>
+    <StoreID>DEL0002664</StoreID>
+    <StoreName>Production Unit1</StoreName>
+    <FinYearID>DEL0000009</FinYearID>
+    <FinYearName>2014-2015</FinYearName>
+    <ToStoreID xml:space="preserve">          </ToStoreID>
+    <ToStoreName />
+    <ChallanRefNo>sohan lala</ChallanRefNo>
+    <ChallanRefDt>2014-10-07T00:00:00+05:30</ChallanRefDt>
+    <ChallanRefID xml:space="preserve">          </ChallanRefID>
+    <RefIssueChallanNo />
+    <RefRecvChallanID xml:space="preserve">          </RefRecvChallanID>
+    <RefRecvChallanNo />
+    <InvoiceRefID xml:space="preserve">          </InvoiceRefID>
+    <RefInvoiceNo />
+    <recAddDt>2014-10-07T17:18:13+05:30</recAddDt>
+    <recDt>2014-10-07T17:18:13+05:30</recDt>
+    <recUserName>Administrator</recUserName>
+    <recAddUserName>Administrator</recAddUserName>
+    <recEnable>1</recEnable>
+    <recDirty>1</recDirty>
+    <ReportName> Goods Receipt Note </ReportName>
+    <CompanyID>DEL0000762</CompanyID>
+    <CompanyName>Frontline Securities Ltd.</CompanyName>
+    <Company_CIN>Frontline001</Company_CIN>
+    <CompanyAddress>B-22, SECTOR - 4, Noida - 1100055, UP - India</CompanyAddress>
+    <VendorName>Sohan Lala Pvt LTd</VendorName>
+    <VendorAddress />
+    <ExpiryCount>0</ExpiryCount>
+    <numVal1>0</numVal1>
+  </Table0>
+</NewDataSet>

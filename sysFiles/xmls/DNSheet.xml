@@ -1,0 +1,226 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="DNNo" type="xs:string" minOccurs="0" />
+                <xs:element name="DNDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="DNDueDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="DNAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="DNRemarks" type="xs:string" minOccurs="0" />
+                <xs:element name="AutoCompute" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="AssociateTypeID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssociateTypeName" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoName" type="xs:string" minOccurs="0" />
+                <xs:element name="DepartmentID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoContactID" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyID" type="xs:string" minOccurs="0" />
+                <xs:element name="Address" type="xs:string" minOccurs="0" />
+                <xs:element name="City" type="xs:string" minOccurs="0" />
+                <xs:element name="Zip" type="xs:string" minOccurs="0" />
+                <xs:element name="State" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryName" type="xs:string" minOccurs="0" />
+                <xs:element name="ZoneID" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="ReceivedTD" type="xs:decimal" minOccurs="0" />
+                <xs:element name="recAddDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recUserName" type="xs:string" minOccurs="0" />
+                <xs:element name="Status" type="xs:short" minOccurs="0" />
+                <xs:element name="Column1" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="IsSelected" type="xs:int" minOccurs="0" />
+                <xs:element name="recDirty" type="xs:int" minOccurs="0" />
+                <xs:element name="AssoID2" type="xs:string" minOccurs="0" />
+                <xs:element name="PartyName" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrConv" type="xs:decimal" minOccurs="0" />
+                <xs:element name="InvAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="CommissionAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="RecdTD" type="xs:decimal" minOccurs="0" />
+                <xs:element name="CalcDNAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="DNAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="InvHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvNo" type="xs:string" minOccurs="0" />
+                <xs:element name="InvDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="LR" type="xs:string" minOccurs="0" />
+                <xs:element name="AWBNo" type="xs:string" minOccurs="0" />
+                <xs:element name="AwbDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="VesselID" type="xs:string" minOccurs="0" />
+                <xs:element name="VesselDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ETD" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ActETD" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="CurrencyID" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Address" type="xs:string" minOccurs="0" />
+                <xs:element name="City" type="xs:string" minOccurs="0" />
+                <xs:element name="Zip" type="xs:string" minOccurs="0" />
+                <xs:element name="State" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <pRowID>DEL0000006</pRowID>
+    <DNNo>cxx</DNNo>
+    <DNDt>2009-04-15T00:00:00+05:30</DNDt>
+    <DNDueDt>2009-05-31T00:00:00+05:30</DNDueDt>
+    <DNAmount>12201.7200</DNAmount>
+    <DNRemarks />
+    <AutoCompute>1</AutoCompute>
+    <AssociateTypeID>02</AssociateTypeID>
+    <AssociateTypeName>Vendor</AssociateTypeName>
+    <AssoID>DEL0000495</AssoID>
+    <AssoName>A.M.Glass International</AssoName>
+    <DepartmentID xml:space="preserve">          </DepartmentID>
+    <AssoContactID>DEL0001379</AssoContactID>
+    <CurrencyID>DEL0000042</CurrencyID>
+    <Address>Opp. Rasna Talkies
+Bari Ka Nagla
+Bye Pass Road</Address>
+    <City>Firozabad</City>
+    <Zip>283203</Zip>
+    <State>Uttar Pradesh</State>
+    <CountryID>DEL0001056</CountryID>
+    <CountryName>India</CountryName>
+    <ZoneID>DEL0001712</ZoneID>
+    <CountryCode>+91</CountryCode>
+    <CityCode>5612</CityCode>
+    <ReceivedTD>168.0000</ReceivedTD>
+    <recAddDt>2008-12-19T14:35:49.717+05:30</recAddDt>
+    <recDt>2009-05-06T12:17:59.227+05:30</recDt>
+    <recUserName>Administrator</recUserName>
+    <Status>0</Status>
+    <Column1>Euro (€)</Column1>
+  </Table0>
+  <Table1>
+    <pRowID>DEL0000011</pRowID>
+    <IsSelected>1</IsSelected>
+    <recDirty>0</recDirty>
+    <AssoID2>DEL0000104</AssoID2>
+    <PartyName>P.M. ELECTRONICS LIMITED</PartyName>
+    <CurrConv>0.8000</CurrConv>
+    <InvAmount>50000.0000</InvAmount>
+    <CommissionAmount>2500.0000</CommissionAmount>
+    <RecdTD>93.0000</RecdTD>
+    <CalcDNAmount>2680.0000</CalcDNAmount>
+    <DNAmount>2680.0000</DNAmount>
+    <InvHdrID>DEL0001357</InvHdrID>
+    <InvNo>fsla06</InvNo>
+    <InvDt>2008-08-05T00:00:00+05:30</InvDt>
+    <LR>Sharad Jain</LR>
+    <AWBNo>fsla08</AWBNo>
+    <AwbDate>2008-08-28T00:00:00+05:30</AwbDate>
+    <VesselID>DEL0000200</VesselID>
+    <VesselDescr>fsla06</VesselDescr>
+    <ETD>2008-08-05T00:00:00+05:30</ETD>
+    <ActETD>2008-08-05T00:00:00+05:30</ActETD>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>US $</CurrencyDescr>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0000012</pRowID>
+    <IsSelected>1</IsSelected>
+    <recDirty>0</recDirty>
+    <AssoID2>DEL0000104</AssoID2>
+    <PartyName>P.M. ELECTRONICS LIMITED</PartyName>
+    <CurrConv>0.2000</CurrConv>
+    <InvAmount>2300.0000</InvAmount>
+    <CommissionAmount>161.0000</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>32.2000</CalcDNAmount>
+    <DNAmount>32.2000</DNAmount>
+    <InvHdrID>DEL0001359</InvHdrID>
+    <InvNo>NTas01</InvNo>
+    <InvDt>2008-08-21T00:00:00+05:30</InvDt>
+    <LR>Sharad Jain</LR>
+    <AWBNo>ASnt1</AWBNo>
+    <AwbDate>2009-01-01T00:00:00+05:30</AwbDate>
+    <VesselID>DEL0000017</VesselID>
+    <VesselDescr>TRLU4228608</VesselDescr>
+    <ETD>2006-08-08T00:00:00+05:30</ETD>
+    <ActETD>2008-12-19T00:00:00+05:30</ActETD>
+    <CurrencyID>DEL0000497</CurrencyID>
+    <CurrencyDescr>Rs.</CurrencyDescr>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0000013</pRowID>
+    <IsSelected>1</IsSelected>
+    <recDirty>0</recDirty>
+    <AssoID2>DEL0000104</AssoID2>
+    <PartyName>P.M. ELECTRONICS LIMITED</PartyName>
+    <CurrConv>1.5600</CurrConv>
+    <InvAmount>98400.0000</InvAmount>
+    <CommissionAmount>4920.0000</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>7675.2000</CalcDNAmount>
+    <DNAmount>7675.2000</DNAmount>
+    <InvHdrID>DEL0001362</InvHdrID>
+    <InvNo>PR02</InvNo>
+    <InvDt>2008-08-23T00:00:00+05:30</InvDt>
+    <LR>Sharad Jain</LR>
+    <AWBNo>PR01</AWBNo>
+    <AwbDate>2008-08-28T00:00:00+05:30</AwbDate>
+    <VesselID>DEL0000206</VesselID>
+    <VesselDescr>PR01</VesselDescr>
+    <ETD>2008-08-27T00:00:00+05:30</ETD>
+    <CurrencyID>DEL0000009</CurrencyID>
+    <CurrencyDescr>£</CurrencyDescr>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0000006</pRowID>
+    <IsSelected>1</IsSelected>
+    <recDirty>0</recDirty>
+    <AssoID2>DEL0000104</AssoID2>
+    <PartyName>P.M. ELECTRONICS LIMITED</PartyName>
+    <CurrConv>0.0100</CurrConv>
+    <InvAmount>3687648.0000</InvAmount>
+    <CommissionAmount>184382.4000</CommissionAmount>
+    <RecdTD>75.0000</RecdTD>
+    <CalcDNAmount>1814.3200</CalcDNAmount>
+    <DNAmount>1814.3200</DNAmount>
+    <InvHdrID>DEL0001374</InvHdrID>
+    <InvNo>fsla12</InvNo>
+    <InvDt>2008-12-16T00:00:00+05:30</InvDt>
+    <LR>Sharad Jain</LR>
+    <AWBNo>fsla123</AWBNo>
+    <AwbDate>2008-12-23T00:00:00+05:30</AwbDate>
+    <VesselID>DEL0000015</VesselID>
+    <VesselDescr>APZU4183830</VesselDescr>
+    <ETD>2006-08-11T00:00:00+05:30</ETD>
+    <ActETD>2008-12-16T00:00:00+05:30</ActETD>
+    <CurrencyID>DEL0000041</CurrencyID>
+    <CurrencyDescr>¥</CurrencyDescr>
+  </Table1>
+  <Table2>
+    <CompanyName>FSL Software Technologies Ltd.</CompanyName>
+    <Address>B-22,
+Sector 4</Address>
+    <City>Noida</City>
+    <Zip>201301</Zip>
+    <State>Uttar Predesh</State>
+  </Table2>
+</NewDataSet>

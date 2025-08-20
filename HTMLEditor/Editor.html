@@ -1,0 +1,218 @@
+<html>
+<head>
+<title></title>
+
+<!-- Styles -->
+<link rel="stylesheet" type="text/css" href="styles.css" />
+    <script src="fckeditor/fckeditor.js" type="text/javascript"></script>
+<!--<script type="text/javascript" language="javascript" src="compose.js"></script>-->
+<script type="text/javascript">
+
+var bLoad=false
+var pureText=true
+var bodyTag="<BODY MONOSPACE STYLE=\"font:10pt arial,sans-serif\">"
+var bTextMode=false
+
+public_description=new Editor
+
+    function Editor() 
+        {
+          this.put_html=SetHtml;
+          this.get_html=GetHtml;
+          this.put_text=SetText;
+          this.get_text=GetText;
+          this.CompFocus=GetCompFocus;
+        }
+
+    function GetCompFocus()
+        {
+          Composition.focus();
+        }
+
+    function GetText()
+        {
+          return Composition.document.body.innerText;
+        }
+
+    function SetText(text)
+        {
+	        text = text.replace(/\n/g, "<br>")
+	        Composition.document.body.innerHTML=text;
+	        
+        }
+
+    function GetHtml()
+        {
+          if (bTextMode) 
+            return Composition.document.body.innerText;
+          else
+              {
+                cleanHtml();
+                cleanHtml();
+                return Composition.document.body.innerHTML;
+              }
+        }
+
+    function SetHtml(sVal)
+        {
+          if (bTextMode) Composition.document.body.innerText=sVal;
+          else Composition.document.body.innerHTML=sVal;
+        }
+
+</script>
+<script type="text/javascript">
+
+
+    function FCKeditor_OnComplete( oFCKeditor ) {
+
+        oFCKeditor.Events.AttachEvent('OnBlur', function () {
+            document.getElementById("postData").innerHTML =
+                    oFCKeditor.GetHTML(true);
+        });
+            oFCKeditor.Events.AttachEvent( 'OnSelectionChange', function() {
+             document.getElementById("postData").innerHTML = 
+                    oFCKeditor.GetHTML(true);
+         });
+        
+
+     }
+
+ 
+   window.onload = function () {
+        // Automatically calculates the editor base path based on the _samples directory.
+        // This is usefull only for these samples. A real application should use something like this:
+        // oFCKeditor.BasePath = '/fckeditor/' ;	// '/fckeditor/' is the default value.
+        var sBasePath = document.location.href.substring(0, document.location.href.lastIndexOf('fckeditor')) + 'fckeditor/';
+        var oFCKeditor = new FCKeditor('FCKeditor1');
+        oFCKeditor.BasePath = sBasePath;
+        //oFCKeditor.ToolbarSet = "Basic";  
+        oFCKeditor.Height = 350;
+        //oFCKeditor.Create();
+        oFCKeditor.ReplaceTextarea();
+       
+    }
+
+	</script>
+</head>
+<body>
+
+   <textarea id ="FCKeditor1" name="FCKeditor1" rows="50" cols="80" style="width: 100%; height: 200px"></textarea>
+   
+   <div id="postData" style="display:none "></div>
+      <!--  <iframe class="Composition" width="100%" id="Composition" height="150">
+        </iframe>-->
+</body>
+    <!--<body onload="bLoad=true" style="margin:0pt; padding:2pt">
+        <form id="Form1" method="post" runat="server">
+        <div class="yToolbar" id="ParaToolbar">
+            <div class="TBHandle"></div>
+            <div id="EditMode" class="TBGen" style="width:68" title="Editing Mode">
+                <input type="checkbox" name="switchMode" onclick="setMode(switchMode.checked)" />Source
+            </div>
+             <div class="TBSep"></div>
+                <select id="ParagraphStyle" class="TBGen" title="Paragraph Format" onchange="format('formatBlock',this[this.selectedIndex].value);this.selectedIndex=0">
+                    <option class="heading" selected >Paragraph</option>
+                    <option value="Normal">Normal</option>
+                    <option value="Heading 1">Heading 1 &lt;H1&gt;</option>
+                    <option value="Heading 2">Heading 2 &lt;H2&gt;</option>
+                    <option value="Heading 3">Heading 3 &lt;H3&gt;</option>
+                    <option value="Heading 4">Heading 4 &lt;H4&gt;</option>
+                    <option value="Heading 5">Heading 5 &lt;H5&gt;</option>
+                    <option value="Heading 6">Heading 6 &lt;H6&gt;</option>
+                    <option value="Address">Address &lt;ADDR&gt;</option>
+                    <option value="Formatted">Formatted &lt;PRE&gt;</option>
+                    <option style="color:Maroon" value="removeFormat">Remove Formatting</option>
+                </select>
+                <select id="FontName" class="TBGen" title="Font Name" onchange="format('fontname',this[this.selectedIndex].value);this.selectedIndex=0">
+                    <option class="heading" selected>Font</option>
+                    <option value="Arial">Arial</option>
+                    <option value="Arial Black">Arial Black</option>
+                    <option value="Arial Narrow">Arial Narrow</option>
+                    <option value="Comic Sans MS">Comic Sans MS</option>
+                    <option value="Courier New">Courier New</option>
+                    <option value="System">System</option>
+                    <option value="Times New Roman">Times New Roman</option>
+                    <option value="Verdana">Verdana</option>
+                    <option value="Wingdings">Wingdings</option>
+                </select>
+                <select id="FontSize" class="TBGen" title="Font Size" onchange="format('fontsize',this[this.selectedIndex].value);this.selectedIndex=0">
+                    <option class="heading" selected>Size</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                </select>
+       </div>
+
+        <div class="yToolbar" id="FormatToolbar">
+            <div class="TBHandle"></div>
+            <div class="Btn" title="Bold" onclick="format('bold');" style="left: 120px; top:1px"> 
+                <img class="Ico" src="images/bold.gif" alt="Bold" width="22" height="22" />
+            </div>
+            <div class="Btn" title="Italic" onclick="format('italic')" style="left: 144px; top:1px"> 
+                <img class="Ico" src="images/italic.gif" alt="Italic" width="22" height="22" />
+            </div>
+            <div class="Btn" title="Underline" onclick="format('underline')" style="left: 166px; top:1px"> 
+                <img class="Ico" src="images/under.gif" alt="Underline" width="22" height="22" />
+            </div>
+            <div class="TBSep" style="left: 190px; top:1px"></div>
+            <div class="Btn" title="Foreground Color" onclick="foreColor()" style="left: 192px; top:1px"> 
+                <img class="Ico" src="images/tpaint.gif" alt="Forecolor" width="22" height="22" />
+            </div>
+            <div class="Btn" title="Background Color" onclick="backColor()" style="left: 216px; top:1px"> 
+                <img class="Ico" src="images/parea.gif" alt="Backcolor" width="22" height="22" />
+            </div>
+            <div class="TBSep" style="left: 240px; top:1px"></div>
+            
+            <div class="Btn" title="Align Left" onclick="format('justifyleft')" style="left: 242px; top:1px"> 
+                <img class="Ico" src="images/aleft.gif" alt="Left" width="22" height="22" />
+            </div>
+            <div class="Btn" title="Align Center" onclick="format('justifycenter')" style="left: 264px; top:1px"> 
+                <img class="Ico" src="images/center.gif" alt="Center" width="22" height="22" />
+            </div>
+            <div class="Btn" title="Align Right" onclick="format('justifyright')" style="left: 290px; top:1px"> 
+                <img class="Ico" src="images/aright.gif" alt="Right" width="22" height="22" />
+            </div>
+            <div class="TBSep" style="left: 314px; top:1px"></div>
+            <div class="Btn" title="Numbered List" onclick="format('insertorderedlist')" style="left: 316px; top:1px"> 
+                <img class="Ico" src="images/nlist.gif" alt="Numeber List" width="22" height="22" />
+            </div>
+            <div class="Btn" title="Bulletted List" onclick="format('insertunorderedlist')" style="left: 340px; top:1px"> 
+                <img class="Ico" src="images/blist.gif" alt="Bullet List" width="22" height="22" />
+            </div>
+            <div class="TBSep" style="left: 362px; top:1px"></div>
+            <div class="Btn" title="Decrease Indent" onclick="format('outdent')" style="left: 368px; top:1px"> 
+                <img class="Ico" src="images/ileft.gif" alt="Decrease Indent" width="22" height="22" />
+            </div>
+            <div class="Btn" title="Increase Indent" onclick="format('indent')" style="left: 392px; top:1px"> 
+                <img class="Ico" src="images/iright.gif" alt="Increase Indent" width="22" height="22" />
+            </div>
+            <div class="TBSep" style="left: 414px; top:1px"></div>
+            <div class="Btn" title="Cut" onclick="format('cut')" style="left: 416px; top:1px"> 
+                <img class="Ico" src="images/cut.gif" alt="Cut" width="22" height="22" />
+            </div>
+            <div class="Btn" title="Copy" onclick="format('copy')" style="left: 440px; top:1px"> 
+                <img class="Ico" src="images/copy.gif" alt"Copy" width="22" height="22" />
+            </div>
+            <div class="Btn" title="Paste" onclick="format('paste')" style="left: 464px; top:1px"> 
+                <img class="Ico" src="images/paste.gif" alt="Paste" width="22" height="22" />
+            </div>
+            <div class="TBSep" style="left: 488px; top:1px"></div>
+            <div class="Btn" title="Create Hyperlink" onclick="createLink()" style="left: 492px; top:1px"> 
+                <img class="Ico" src="images/wlink.gif" alt="" width="22" height="22" /> </div>
+            <div class="TBSep" style="left: 216px; top:1px"></div>
+        </div>
+
+   
+<script type="text/javascript">
+Composition.document.open();
+Composition.document.write(bodyTag);
+Composition.document.close();
+Composition.document.designMode="On";
+</script>
+</form> 
+</body>-->
+</html>

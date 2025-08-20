@@ -1,0 +1,282 @@
+﻿Imports Microsoft.VisualBasic
+Imports DocumentFormat.OpenXml
+Imports DocumentFormat.OpenXml.Spreadsheet
+Imports DocumentFormat.OpenXml.Packaging
+Imports DocumentFormat.OpenXml.Drawing.Spreadsheet
+Imports System.Linq
+Imports System.IO
+Imports System.Drawing
+
+Public Class OpenXMLCommon
+
+    Private workBookPart As WorkbookPart = Nothing
+    Private workSheetPart As WorksheetPart = Nothing
+    Private spreadSheet As SpreadsheetDocument = Nothing
+    Private sheetData As SheetData = Nothing
+    Private row As New Row()
+    Private sComplatePath As String
+
+    Public Sub CreateWorkBook(ByVal strComplatePath As String, Optional ByVal strSheetName As String = "")
+        sComplatePath = strComplatePath
+        Try
+            ' Create the Excel workbook
+            spreadSheet = SpreadsheetDocument.Create(sComplatePath, SpreadsheetDocumentType.Workbook)
+
+            ' Create the parts and the corresponding objects
+            ' Workbook
+            workBookPart = spreadSheet.AddWorkbookPart()
+            workBookPart.Workbook = New Workbook()
+
+            workSheetPart = workBookPart.AddNewPart(Of WorksheetPart)()
+            workSheetPart.Worksheet = New Worksheet(New SheetData())
+
+            Dim sheets As Sheets = spreadSheet.WorkbookPart.Workbook.AppendChild(Of Sheets)(New Sheets())
+
+            Dim sheet As New Sheet() With { _
+                .Id = spreadSheet.WorkbookPart.GetIdOfPart(workSheetPart), _
+                .SheetId = 1, _
+                .Name = "sheet1" _
+            }
+
+            sheets.Append(sheet)
+
+            spreadSheet.WorkbookPart.Workbook.Save()
+
+            spreadSheet.Close()
+
+        Catch exception As System.Exception
+
+        End Try
+
+    End Sub
+
+    Public Sub ActivateExcel()
+        If File.Exists(sComplatePath) Then spreadSheet = SpreadsheetDocument.Open(sComplatePath, True)
+        If IsNothing(spreadSheet) Then Exit Sub
+
+        workBookPart = spreadSheet.WorkbookPart
+        workSheetPart = workBookPart.WorksheetParts.First()
+
+        sheetData = workSheetPart.Worksheet.Elements(Of SheetData)().First()
+
+    End Sub
+
+    Public Sub ActivateRow()
+        row = New Row()
+    End Sub
+
+    Public Sub CreateCell(ByVal strCellValue As String, Optional ByVal strFieldType As String = "")
+        If IsNothing(row) Then Exit Sub
+        Dim cell As New Cell()
+        Dim cellValue As New CellValue()
+        cellValue.Text = strCellValue
+        ' cell.DataType = CellDataType(strFieldType) 'New EnumValue(Of CellValues)(CellValues.String)
+        cell.Append(cellValue)
+        row.Append(cell)
+    End Sub
+
+    Private Function CellDataType(ByVal strFieldType As String) As EnumValue(Of CellValues)
+        Select Case strFieldType
+            Case "W"
+            Case "C"
+                Return New EnumValue(Of CellValues)(CellValues.String)
+            Case "D"
+                Return New EnumValue(Of CellValues)(CellValues.Date)
+            Case "I"
+            Case "N"
+                Return New EnumValue(Of CellValues)(CellValues.Number)
+            Case "Z"
+            Case Else
+                Return New EnumValue(Of CellValues)(CellValues.String)
+        End Select
+    End Function
+
+    Public Sub AppendRow()
+        If IsNothing(sheetData) Then Exit Sub
+        sheetData.Append(row)
+    End Sub
+
+    Public Sub FinalizeExcel()
+        spreadSheet.WorkbookPart.Workbook.Save()
+        spreadSheet.Close()
+    End Sub
+
+    Public Sub InsertImage(ByVal x As Long, ByVal y As Long, ByVal width As System.Nullable(Of Long), ByVal height As System.Nullable(Of Long), ByVal sImagePath As String)
+        Try
+            Dim dp As DrawingsPart
+            Dim imgp As ImagePart
+            Dim wsd As WorksheetDrawing
+
+            Dim ipt As ImagePartType
+            Select Case Path.GetExtension(sImagePath) ''  sImagePath.Substring(sImagePath.LastIndexOf("."c) + 1).ToLower()
+                Case "png"
+                    ipt = ImagePartType.Png
+                    Exit Select
+                Case "jpg", "jpeg"
+                    ipt = ImagePartType.Jpeg
+                    Exit Select
+                Case "gif"
+                    ipt = ImagePartType.Gif
+                    Exit Select
+                Case Else
+                    Return
+            End Select
+
+            If workSheetPart.DrawingsPart Is Nothing Then
+                '----- no drawing part exists, add a new one
+
+                dp = workSheetPart.AddNewPart(Of DrawingsPart)()
+                imgp = dp.AddImagePart(ipt, workSheetPart.GetIdOfPart(dp))
+                wsd = New WorksheetDrawing()
+            Else
+                '----- use existing drawing part
+
+                dp = workSheetPart.DrawingsPart
+                imgp = dp.AddImagePart(ipt)
+                dp.CreateRelationshipToPart(imgp)
+                wsd = dp.WorksheetDrawing
+            End If
+
+            Using fs As New FileStream(sImagePath, FileMode.Open)
+                imgp.FeedData(fs)
+            End Using
+
+            Dim imageNumber As Integer = 1 'dp.ImageParts.Count(Of ImagePart)()
+            If imageNumber = 1 Then
+                Dim drawing As New Drawing()
+                drawing.Id = dp.GetIdOfPart(imgp)
+                sheetData.Append(drawing)
+            End If
+
+            Dim nvdp As New NonVisualDrawingProperties()
+            nvdp.Id = New UInt32Value(CUInt(1024 + imageNumber))
+            nvdp.Name = "Picture " & imageNumber.ToString()
+            nvdp.Description = ""
+            Dim picLocks As New DocumentFormat.OpenXml.Drawing.PictureLocks()
+            picLocks.NoChangeAspect = True
+            picLocks.NoChangeArrowheads = True
+            Dim nvpdp As New NonVisualPictureDrawingProperties()
+            nvpdp.PictureLocks = picLocks
+            Dim nvpp As New NonVisualPictureProperties()
+            nvpp.NonVisualDrawingProperties = nvdp
+            nvpp.NonVisualPictureDrawingProperties = nvpdp
+
+            Dim stretch As New DocumentFormat.OpenXml.Drawing.Stretch()
+            stretch.FillRectangle = New DocumentFormat.OpenXml.Drawing.FillRectangle()
+
+            Dim blipFill As New BlipFill()
+            Dim blip As New DocumentFormat.OpenXml.Drawing.Blip()
+            blip.Embed = dp.GetIdOfPart(imgp)
+            blip.CompressionState = DocumentFormat.OpenXml.Drawing.BlipCompressionValues.Print
+            blipFill.Blip = blip
+            blipFill.SourceRectangle = New DocumentFormat.OpenXml.Drawing.SourceRectangle()
+            blipFill.Append(stretch)
+
+            Dim t2d As New DocumentFormat.OpenXml.Drawing.Transform2D()
+            Dim offset As New DocumentFormat.OpenXml.Drawing.Offset()
+            offset.X = 0
+            offset.Y = 0
+            t2d.Offset = offset
+            Dim bm As New Bitmap(sImagePath)
+
+            Dim extents As New DocumentFormat.OpenXml.Drawing.Extents()
+
+            If width Is Nothing Then
+                extents.Cx = CLng(bm.Width) * CLng(Decimal.Truncate(CSng(914400) / bm.HorizontalResolution))
+            Else
+                extents.Cx = width
+            End If
+
+            If height Is Nothing Then
+                extents.Cy = CLng(bm.Height) * CLng(Decimal.Truncate(CSng(914400) / bm.VerticalResolution))
+            Else
+                extents.Cy = height
+            End If
+
+            bm.Dispose()
+            t2d.Extents = extents
+            Dim sp As New ShapeProperties()
+            sp.BlackWhiteMode = DocumentFormat.OpenXml.Drawing.BlackWhiteModeValues.Auto
+            sp.Transform2D = t2d
+            Dim prstGeom As New DocumentFormat.OpenXml.Drawing.PresetGeometry()
+            prstGeom.Preset = DocumentFormat.OpenXml.Drawing.ShapeTypeValues.Rectangle
+            prstGeom.AdjustValueList = New DocumentFormat.OpenXml.Drawing.AdjustValueList()
+            sp.Append(prstGeom)
+            sp.Append(New DocumentFormat.OpenXml.Drawing.NoFill())
+
+            Dim picture As New DocumentFormat.OpenXml.Drawing.Spreadsheet.Picture()
+            picture.NonVisualPictureProperties = nvpp
+            picture.BlipFill = blipFill
+            picture.ShapeProperties = sp
+
+            Dim pos As New Position()
+            pos.X = x
+            pos.Y = y
+            Dim ext As New Extent()
+            ext.Cx = extents.Cx
+            ext.Cy = extents.Cy
+            Dim anchor As New AbsoluteAnchor()
+            anchor.Position = pos
+            anchor.Extent = ext
+            anchor.Append(picture)
+            anchor.Append(New ClientData())
+            wsd.Append(anchor)
+            wsd.Save(dp)
+        Catch ex As Exception
+            ' or do something more interesting if you want
+            Throw ex
+        End Try
+    End Sub
+
+    Public Sub InsertImage(ByVal x As Long, ByVal y As Long, ByVal sImagePath As String)
+        InsertImage(x, y, Nothing, Nothing, sImagePath)
+    End Sub
+
+
+    'Public Sub WriteRandomValuesDOM(ByVal filename As String, ByVal numRows As Integer, ByVal numCols As Integer)
+    '    Using myDoc As SpreadsheetDocument = SpreadsheetDocument.Open(filename, True)
+    '        Dim workbookPart As WorkbookPart = myDoc.WorkbookPart
+    '        Dim worksheetPart As WorksheetPart = workbookPart.WorksheetParts.First()
+
+    '        Dim sheetData As SheetData = worksheetPart.Worksheet.Elements(Of SheetData)().First()
+
+    '        For row As Integer = 0 To numRows - 1
+    '            Dim r As New Row()
+    '            For col As Integer = 0 To numCols - 1
+    '                Dim c As New Cell()
+    '                'Dim f As New CellFormula()
+    '                'f.CalculateCell = True
+    '                'f.Text = "RAND()"
+    '                'c.Append(f)
+    '                Dim v As New CellValue()
+    '                v.Text = row * col
+    '                c.Append(v)
+    '                r.Append(c)
+    '            Next
+    '            sheetData.Append(r)
+    '        Next
+    '    End Using
+    'End Sub
+
+    'Public Sub CreateCell(ByVal filename As String, ByVal numRows As Integer, ByVal numCols As Integer)
+    '    Using myDoc As SpreadsheetDocument = SpreadsheetDocument.Open(filename, True)
+    '        Dim workbookPart As WorkbookPart = myDoc.WorkbookPart
+    '        Dim worksheetPart As WorksheetPart = workbookPart.WorksheetParts.First()
+
+    '        Dim sheetData As SheetData = worksheetPart.Worksheet.Elements(Of SheetData)().First()
+
+    '        For row As Integer = 0 To numRows - 1
+    '            Dim r As New Row()
+    '            For col As Integer = 0 To numCols - 1
+    '                Dim c As New Cell()
+    '                Dim v As New CellValue()
+    '                v.Text = row * col
+    '                c.Append(v)
+    '                r.Append(c)
+    '            Next
+    '            sheetData.Append(r)
+    '        Next
+    '    End Using
+    'End Sub
+
+End Class

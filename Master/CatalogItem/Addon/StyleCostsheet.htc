@@ -1,0 +1,864 @@
+<PUBLIC:COMPONENT >
+
+<PUBLIC:PROPERTY NAME="headingColor" PUT="putHeadingColor" />
+<PUBLIC:PROPERTY NAME="headingForeColor" PUT="putHeadingForeColor" />
+<PUBLIC:PROPERTY NAME="selectedColor" PUT="putSelectedColor" />
+<PUBLIC:PROPERTY NAME="selectedForeColor" PUT="putSelectedForeColor" />
+<PUBLIC:PROPERTY NAME="unselectedColor" PUT="putUnselectedColor" />
+<PUBLIC:PROPERTY NAME="unselectedForeColor" PUT="putUnselectedForeColor" />
+<PUBLIC:PROPERTY NAME="gridColor" PUT="putGridColor" />
+<PUBLIC:PROPERTY NAME="cursor" PUT="putCursor" />
+<PUBLIC:PROPERTY NAME="font" PUT="putFont" />
+
+<PUBLIC:PROPERTY NAME="cols" GET="getCols" />
+<PUBLIC:PROPERTY NAME="records" GET="getRecords" />
+<PUBLIC:PROPERTY NAME="headCount" GET="getHeadCount" />
+<PUBLIC:PROPERTY NAME="listIndex" GET="getListIndex" PUT="putListIndex" />
+<PUBLIC:PROPERTY NAME="itemData" GET="getItemData" PUT="putItemData" />
+<PUBLIC:PROPERTY NAME="ColFont" GET="getColFont" PUT="putColFont" />
+<PUBLIC:PROPERTY NAME="item" GET="getItem" />
+<PUBLIC:PROPERTY NAME="micols" GET="getcols" />
+
+<PUBLIC:PROPERTY NAME="heading" PUT="putHeading" />
+
+<PUBLIC:METHOD NAME="setHeading" />
+<PUBLIC:METHOD NAME="clear" />
+<PUBLIC:METHOD NAME="addItem" />
+<PUBLIC:METHOD NAME="addBreakItem" />
+<PUBLIC:METHOD NAME="removeItem" />
+<PUBLIC:METHOD NAME="editItem" />
+<PUBLIC:METHOD NAME="getFooterListIndex" />
+
+
+<PUBLIC:ATTACH EVENT="onload" FOR="window" HANDLER="initialize" />
+<PUBLIC:ATTACH EVENT="onkeydown" FOR="element" HANDLER="handleKeyDown" />
+
+<PUBLIC:EVENT NAME="onLoad" ID=objLoad />
+<PUBLIC:EVENT NAME="onSelect" ID=objSelect />
+<PUBLIC:EVENT NAME="onRowChange" ID=objRowChange />
+
+<SCRIPT LANGUAGE="javascript">
+
+	//------ Constants ------//
+
+	//-- Defaults --//
+	var DEFAULT_SELECTED_COLOR = "LightYellow";
+	var DEFAULT_SELECTED_FORECOLOR = "Black";
+	var DEFAULT_UNSELECTED_COLOR = "White";
+	var DEFAULT_UNSELECTED_FORECOLOR = "Black";
+	var DEFAULT_GRID_COLOR = "White";
+	var DEFAULT_HEADING_COLOR = "silver";
+	var DEFAULT_HEADING_FORECOLOR = "Black";
+	var DEFAULT_CURSOR = "pointer";
+	var DEFAULT_FONT = "Verdana,Arial";
+
+	//-- Keyboard Constants --//
+	var KEY_RETURN = 13;
+	var KEY_UP_ARROW = 38;
+	var KEY_DOWN_ARROW = 40;
+	var KEY_ESCAPE = 27;
+
+	//------ Member Variables ------//
+	
+	//-- Style Properties --//
+	var msHeadingColor;
+	var msHeadingForeColor;
+	var msSelectedColor;
+	var msSelectedForeColor;
+	var msUnselectedColor;
+	var msUnselectedForeColor;
+	var msGridColor;
+	var msCursor;
+	var msFont;	
+	
+	//-- Attributes --//
+	var miCols = 0;
+	var miRows = 0;
+	var miRecords = 0;
+	var miHeadCount = 0
+	var sShowStock = 0;
+	
+	var miListIndex = -1;
+	var maItemData = new Array();
+	var maColFont = new Array();
+	
+	//--------------- Properties --------------//
+	function putHeadingColor(s)
+	{
+		msHeadingColor = s;
+	}
+	
+	function putHeadingForeColor(s)
+	{
+		msHeadingForeColor = s;
+	}
+	
+	function putSelectedColor(s)
+	{
+		msSelectedColor = s;
+	}
+	
+	function putSelectedForeColor(s)
+	{
+		msSelectedForeColor = s;
+	}
+	
+	function putUnselectedColor(s)
+	{
+		msUnselectedColor = s;
+	}
+	
+	function putUnselectedForeColor(s)
+	{
+		msUnselectedForeColor = s;
+	}
+	
+	function putGridColor(s)
+	{
+		msGridColor = s;
+	}
+	
+	function putGridForeColor(s)
+	{
+		msGridForeColor = s;
+	}
+	
+	function putCursor(s)
+	{
+		msCursor = s;
+	}
+	
+	function putFont(s)
+	{
+		msFont = s;
+	}
+
+
+	function getCols()
+	{
+		return miCols;
+	}
+
+	function getRecords()
+	{
+		return miRecords;
+	}
+	
+	function getHeadCount()
+	{
+		return miHeadCount;
+	}
+	
+	function setHeading(sHeading, sQtyString, sSizeString, sAutoHide, jMode)
+	{
+		var objRow;
+		var objCell;
+		var aCells, qCells, szCells, szCellsDs, szCellsAll, bVar;
+		var i, j, str, arr, jTot=0, jHdRow;
+		
+		
+		// ----------- Initialize Vars ----------------------
+        aCells = sHeading.split("|");
+		qCells = sQtyString.split("|");
+		szCellsAll = sSizeString.split("~");
+		szCells = szCellsAll[0].split("|")
+		if(szCellsAll.length>1) szCellsDs = szCellsAll[1].split("|")
+		miCols = aCells.length + (szCells.length * qCells.length);			//set number cols = to cols in heading
+		if(szCells.length>1) jTot=1;
+		miHeadCount = ( (szCells.length<2 || qCells.length<2) ? 1 : 2);
+        // alert('Key: '+aCells.length + '\nAutoHide: '+sAutoHide + '\nSize: '+szCells.length + '\nQty: ' + qCells.length);
+		// --------------------------------------------------
+		
+		// ----------- Row 1 --------------------------------
+		objRow = element.rows[0];
+		if (objRow==undefined) objRow = element.insertRow();
+		clearRowCells(objRow);
+		
+		// Key Columns - Rate, Expiry, Stock Date with AutoHide Checkboxes
+		for (i=0; i<aCells.length; i++)
+		    {
+		        str = aCells[i];
+		        if(sAutoHide.substring(i,i+1) != '0') {
+		                str1 = strTrans(strTrans(strTrans(aCells[i],'<br>',''),'<br />',''),' ','').toLowerCase();
+		                str += "<br /><input type='checkbox' name='chk"+str1+"' id='chk"+str1+"' value='1' onclick='AutoHideField(this.checked, this, document.Form1.txtsz"+str1+", document.all.imgsz"+str1+")' " + (sAutoHide.substring(i,i+1) == '2' ? "checked" : "") + " " + ( jMode>0 ? "" : " disabled" ) + " />";
+		            }
+		        objCell = setHeadingCellFormat(objRow, str, miHeadCount, 1);
+		    }
+        
+        // Print Qty - If No Size break-up
+        if(szCells.length<2) {
+		    for (j=0; j<qCells.length; j++) {
+		            objCell = setHeadingCellFormat(objRow, qCells[j], 1, 1);
+		            if(j>0) objCell.style.borderLeft = 'none';
+		        }
+		        return;
+            }
+        
+		// Size Columns - with Qty as colspan
+		for (i=0; i<szCells.length+jTot; i++)
+		    {
+		        str='';
+		        if(i==szCells.length) str = 'Total';
+		            else if(i < szCellsDs.length) str = szCellsDs[i];
+		        if(str=='') str = 'Quantity';
+		        objCell = setHeadingCellFormat(objRow, str, 1, qCells.length);
+		    }
+		// if Single Qty, Row 2 is not required
+        if(qCells.length<2) return;
+
+		// ----------- Row 2 --------------------------------
+		objRow = element.rows[1];
+		if (objRow==undefined) objRow = element.insertRow();
+		miRows++;						//-- increment rows --//
+		miRecords++;
+		clearRowCells(objRow);
+
+		// Size * Qty Columns
+		for (i=0; i<szCells.length+jTot; i++)
+		    for (j=0; j<qCells.length; j++)
+		        {
+		            objCell = setHeadingCellFormat(objRow, qCells[j], 1, 1);
+		            if(j>0) objCell.style.borderLeft = 'none';
+		            objCell.style.borderTop = 'none';
+		        }
+
+		return objCell;
+	}
+
+
+	function setHeadingCellFormat(sRow, sHTML, sRowSpan, sColSpan)
+	    {
+	        var sCell;
+			sCell = sRow.insertCell();
+			sCell.rowSpan=sRowSpan;
+			sCell.colSpan=sColSpan;
+			sCell.innerHTML = sHTML;
+			sCell.style.backgroundColor = "#e2e2e2"; //msHeadingColor;
+			sCell.style.fontWeight = "bold";	
+			sCell.style.fontSize = "xx-small";	
+			sCell.style.color = msHeadingForeColor;
+			sCell.align = "center";
+		    return sCell;
+	    }
+
+function strTrans(strFull,searchFor,replaceWith)
+	{
+		var srchexp=new RegExp(searchFor,"g")
+		return strFull.replace(srchexp,replaceWith)
+	}			
+
+	function putHeading(sHeading)
+	{
+		var objRow;
+		var objCell;
+		var aCells;
+		var i;
+		
+		objRow = element.rows[0];
+		if (objRow==undefined)
+			objRow = element.insertRow();
+		clearRowCells(objRow);
+		
+		aCells = sHeading.split("|");
+		miCols = aCells.length;			//set number cols = to cols in heading
+		
+		for (i=0; i<aCells.length; i++)
+		{		
+			objCell = objRow.insertCell();
+			objCell.innerHTML = aCells[i];
+			objCell.style.backgroundColor = "#e2e2e2"; //msHeadingColor;
+			objCell.style.fontWeight = "bold";	
+			objCell.style.fontSize = "xx-small";	
+			objCell.style.color = msHeadingForeColor;
+			objCell.align = "center";
+		}
+		
+		return objCell;
+	}
+	function getmicols()
+	{
+	    return micols
+	}
+
+	function getListIndex()
+	{
+		return miListIndex;
+	}
+
+	function getFooterListIndex()
+		{
+		    for (i=miHeadCount; i<=miRows; i++)
+		        if(maItemData[i]=='##GRAND##') return i;
+	        return -1;
+	    }    
+        
+	
+	function putListIndex(iNewIndex)
+	{
+		var iCol;
+		var iRow;
+		var iNewRow;
+				
+		if (isNaN(iNewIndex) == false)
+		{
+			iNewRow = getRowIndexFromListIndex(iNewIndex);
+			
+			if (iNewRow >= 1 && iNewRow <= miRows)
+			{
+				if (miListIndex != -1)		//-- if item already selected clear highlight--//
+				{
+					iRow = getRowIndexFromListIndex(miListIndex);
+					if (iRow > -1)
+					{
+						for (iCol=0; iCol<miCols; iCol++)
+						{
+							element.rows(iRow).cells(iCol).style.backgroundColor = msUnselectedColor;
+							element.rows(iRow).cells(iCol).style.color = msUnselectedForeColor;
+						}
+					}
+				}
+								
+				for (iCol=0; iCol<miCols; iCol++)
+				{
+					element.rows(iNewRow).cells(iCol).style.backgroundColor = msSelectedColor;	
+					element.rows(iNewRow).cells(iCol).style.color = msSelectedForeColor;
+				}
+
+				miListIndex = iNewIndex;
+
+				//-- raise event --//
+				objEvent = createEventObject();
+				objEvent.result = miListIndex;
+				objEvent.itemData = maItemData[miListIndex];
+				
+				objRowChange.fire(objEvent);
+				
+				delete objEvent;
+				
+			}
+		}
+		/*else
+			alert("List index must be a number!");*/
+	}
+	
+	function getItemData(iListIndex)
+	{
+		return maItemData[iListIndex];
+	}
+
+	function putItemData(iListIndex, s)
+	{
+		maItemData[iListIndex] = s;
+	}
+
+	function getColFont(iListIndex)
+	{
+		return maColFont[iListIndex];
+	}
+
+	function putColFont(iListIndex, s)
+	{
+	var iCol;
+	for (iCol=0; iCol<miCols; iCol++)
+	{
+	maColFont[iCol]=msFont;
+	}
+	
+		maColFont[iListIndex] = s;
+	}
+
+	function getItem(iListIndex)
+	{
+		var iRow;
+		var iCol;
+		var sReturn="";
+		
+		iRow = getRowIndexFromListIndex(iListIndex);
+
+		for (iCol=0; iCol<miCols; iCol++)
+		{	
+			sReturn	+= element.rows(iRow).cells(iCol).innerHTML + "|"
+		}
+		return sReturn.substr(0, sReturn.length-1);
+	}
+
+	
+	function putItemData(iListIndex, s)
+	{
+		maItemData[iListIndex] = s;
+	}
+
+
+	//--------------- Event Functions ---------------//
+	function initialize()
+	{ 
+	    // initialize the properties
+
+	    if (msSelectedColor == null) 
+	         msSelectedColor = DEFAULT_SELECTED_COLOR;
+	    if (msSelectedForeColor == null) 
+	         msSelectedForeColor = DEFAULT_SELECTED_FORECOLOR;
+	    if (msUnselectedColor == null) 
+	         msUnselectedColor = DEFAULT_UNSELECTED_COLOR;
+	    if (msUnselectedForeColor == null) 
+	         msUnselectedForeColor = DEFAULT_UNSELECTED_FORECOLOR;
+	    if (msGridColor == null) 
+	         msGridColor = DEFAULT_GRID_COLOR;
+	    if (msHeadingColor == null) 
+	         msHeadingColor = DEFAULT_HEADING_COLOR;
+	    if (msHeadingForeColor == null) 
+	         msHeadingForeColor = DEFAULT_HEADING_FORECOLOR;
+
+	    if (msCursor == null) 
+	         msCursor = DEFAULT_CURSOR;
+	    if (msFont == null) 
+	         msFont = DEFAULT_FONT;
+		refresh();
+		
+		objEvent = createEventObject();				
+		objLoad.fire(objEvent);	
+		
+		//delete objEvent;	
+		
+	}
+
+	function handleKeyDown()
+	{
+		switch (event.keyCode)
+		{
+			case (KEY_UP_ARROW):
+			{
+				listIndex = (miListIndex-1);
+				break;
+			}
+			case (KEY_DOWN_ARROW):
+			{
+				listIndex = (miListIndex+1);
+				break;
+			}
+			case (KEY_RETURN):
+			{
+				rowSelect();
+				break;
+			}
+		}
+	}
+
+	function cellClick()
+	{
+//		var strIDs, strElementID;
+//		strElementID = event.srcElement.id;
+//		if(strElementID !='' && (strElementID == 'btnAddProc')) 
+//			{
+//				listIndex =  event.srcElement.parentElement.parentElement.id;
+//				return;
+//			}
+//		listIndex =  event.srcElement.parentElement.id;          //Number(event.srcElement.parentElement.id);	//-- cell traps event but row has id --//
+
+		if(event.srcElement.id != '')
+			listIndex =  event.srcElement.parentElement.parentElement.id          //Number(event.srcElement.parentElement.id);	//-- cell traps event but row has id --//
+		else
+			listIndex =  event.srcElement.parentElement.id          //Number(event.srcElement.parentElement.id);	//-- cell traps event but row has id --//
+	}
+	
+	function rowSelect()
+	{
+		//-- raise event --//
+		objEvent = createEventObject();
+		objEvent.result = miListIndex;
+		objEvent.itemData = maItemData[miListIndex];
+		objEvent.listindex = miListIndex;
+		objSelect.fire(objEvent);
+	
+		delete objEvent;
+	}
+	function callme()
+	{
+		var objRow;
+		var objCell;
+		var aCells;
+		var i;
+		var iListIndex;
+		var sText;
+		stext = "ashish|jain"
+		
+		iListIndex=1;
+		objRow = element.rows[iListIndex];
+		
+		clearRowCells(objRow);
+		
+		aCells = sText.split("|");
+		
+		miCols = aCells.length;			//set number cols = to cols in heading
+		
+		for (i=0; i<aCells.length; i++)
+		{		
+			objCell = objRow.insertCell();
+			objCell.innerHTML = aCells[i];
+			objCell.style.cursor = msCursor;
+			objCell.style.fontWeight = "lighter";	
+			objCell.style.color = msUnselectedForeColor;
+			objCell.attachEvent("onclick", cellClick);		//-- attach event to cell --//
+			objCell.attachEvent("ondblclick", rowSelect);	//-- attach event to cell --//
+		}
+		
+	}	
+	
+	function BuildCombo(sText, jSelectedID, jMode, jColumnNo, IsSet)
+	{
+	    var i, jComboString='';
+	    var aItemList, aElement;
+	    aItemList = sText.split("#%$");
+	    if(IsBlank(sText) || IsBlank(aItemList[0]) ) return "-";
+	    
+	    jComboString = "<select name='cboItemSizeID_" + (jColumnNo) + "_" + (miRows-1) + "' id='cboItemSizeID_" + (jColumnNo) + "_" + (miRows-1) + "' class='InputText questions' style='Width:50px' " + ( (jMode>0 && miRows > 1 && IsSet < 1) ? " onchange='SelectSizeCboValue(this.value, document.Form1.hdItemSizeID_" + (jColumnNo) + "_" + (miRows-1) + ")'" : " disabled " ) + ">"
+	    for(i=0;i<aItemList.length;i++)
+	        {
+	            aElement = aItemList[i].split("~");
+	            if(aElement.length>0)
+	                {
+        	            jComboString += "<option value='" + aElement[1] + "' " + ( (aElement[1] == jSelectedID) ? " selected " : "" ) + ">" + aElement[0] + "</option>";
+        	        }
+	        }
+	    jComboString += "</select>";
+	    return jComboString;
+	}
+	
+	//------------------- Methods ------------------//
+	function addItem(sText, sItemData, jMode, sDate, jIsColor, jIsExpiry, jTrxTypeID, jStatus, jShowStock, jAutoPhysical, jAutoAccept, sSizeString, sAutoHide)
+	    {
+		    var objRow;
+		    var objCell;
+		    var objValue, sEditable, sHide, sCssClass;
+		    var aCells, szCells, arr, jSzID;
+		    var i=0, kCnt=1, qCnt=1, jTot=0;
+		    var jRowTot0=0, jRowTot1=0, jRowTot2=0, jRowTot3=0, jRowTot4=0;
+		    var jQty0=0, jQty1=0, jQty2=0, jQty3=0, jQty4=0;
+
+		    aCells = sText.split("|");		//-- split multiple columns --// 
+		    szCells = sSizeString.split("~")[0].split("|");
+		    if(szCells.length>1) jTot=1;
+    		
+		    if(jTrxTypeID == 12 || jTrxTypeID == 36) kCnt+=2;                           // PO Item Details || Receipt from Vendor Challan Details
+		    if(jIsColor==1) kCnt++;                                 // Color
+		    if(jTrxTypeID == 11 || jTrxTypeID == 12 || jTrxTypeID == 81) kCnt++;       // Rate
+		    if(jIsExpiry==1) kCnt++;                                 // Expiry
+		    if(jTrxTypeID == 81) kCnt++;                           // Stock Date
+
+		    if(jShowStock==1) qCnt++;                              // Stock in-hand
+		    if(!jAutoPhysical && (jTrxTypeID == 11 || jTrxTypeID == 12 || jTrxTypeID == 31 || jTrxTypeID == 36 || jTrxTypeID == 46) ) qCnt++;       // Physical Qty
+		    if(!jAutoAccept && jTrxTypeID == 11) qCnt++;                          // Accepted & Rejected Qty
+		    if(jTrxTypeID == 86 && jStatus == 65) qCnt+=2;                          // Shortage & Excess Qty
+
+		    miCols = kCnt + ( (szCells.length+jTot) * qCnt);
+
+		    miRows++;						//-- increment rows --//
+		    miRecords++;					//-- increment records --//
+
+		    objRow = element.insertRow();
+		    objRow.setAttribute("id", miRecords);		//-- assign listindex --//
+    		
+		    maItemData[miRecords] = sItemData;			//-- store item data in array --//
+            sShowStock = jShowStock;
+
+            // alert('Key: ' + aCells.length + '\nAutoHide: ' + sAutoHide + '\nSize: ' + szCells.length);
+            
+		    // -- Sr No. -----------------------------
+            objValue = ( (sItemData == '##GRAND##') ? 'Total' : (miRows-miHeadCount+1) +'.')
+                +"<input type='hidden' name='hdrowid' id='hdrowid' value='"+sItemData+"' />";	
+            objCell = SetCellValue(objRow, objValue, "right", "1%", sItemData);
+
+            // -- PO Item Details OR Receipt from Vendor Challan Details ----
+            if(jTrxTypeID == 12 || jTrxTypeID == 36)
+                {
+                    sHide = (sItemData == '##GRAND##');
+                    arr = aCells[5].split('~');
+                    str = '';
+                    if(arr.length > 1 && arr[1] != '') {
+                        if(jTrxTypeID == 12) str = "onclick=javascript:CallForm('BPO','"+arr[1]+"','301015000')";
+                            else str = "onclick=javascript:CallForm('CHLNENT','"+arr[1]+"')";
+                        }
+
+                        objValue = "<input type=text name='txtszvendchallanno' id='txtszvendchallanno' value='" + ((arr.length > 2) ? arr[2] : "") + "' readOnly class='InputNoBorder questions' style='width:60px; background-color: transparent;" + (sHide ? "visibility:hidden;" : "") + "" + (str == '' ? "" : "cursor:pointer") + "' " + str + " />";	
+                    objValue += "<input type='hidden' name='txtszvendchallanid' id='txtszvendchallanid' value='"+((arr.length > 1) ? arr[1] : "")+"' />";	
+    		        objCell = SetCellValue(objRow, objValue, "center", "2%", sItemData);
+
+    		        objValue = "<input type=text name='txtszvendchallanrefno' id='txtszvendchallanrefno' value='" + ((arr.length > 4) ? arr[4] : "") + "' readOnly class='InputNoBorder questions' style='width:60px; background-color: transparent;" + (sHide ? "visibility:hidden;" : "") + "" + (str == '' ? "" : "cursor:pointer") + "' " + str + " />";
+    		        objCell = SetCellValue(objRow, objValue, "center", "2%", sItemData);
+	            }
+            
+            // -- Color ----------------------------------
+            if(jIsColor > 0)
+                {
+                    arr = aCells[1].split('~');
+                    sCssClass = ((arr[0] != '' && (arr.length < 2 || arr[1] == '') ) ? 'border-color: red;' : '');
+                    sHide = (sItemData == '##GRAND##') || (sAutoHide.substring(0,1) == "1" && miRows > miHeadCount);
+                    if(jTrxTypeID == 12 || jTrxTypeID == 31 || jTrxTypeID == 36 || jTrxTypeID == 46) sEditable = false;
+                        else sEditable = jMode > 0 && sItemData != '##GRAND##';
+                    objValue = "<input type=text name='txtszcolor' id='txtszcolor' value='"+((arr.length > 0) ? arr[0] : "")+"' " + (sEditable ? " onchange='ColorFed()' " : " readOnly " ) + " class='"+ (sEditable ? "InputBorder" : "InputNoBorder") +" questions' style='width:90px; background-color: transparent;" + (sHide ? "visibility:hidden;" : "") + sCssClass + "' />";	
+                    objValue += "<input type=hidden name='txtszcolorid' id='txtszcolorid' value='"+((arr.length > 1) ? arr[1] : "")+"' />";
+                    if (sEditable) objValue += "<img id='imgszcolor' name='imgszcolor' src='../sysImages/file.gif' alt='Select Color' style='CURSOR: pointer;" + (sHide ? "visibility:hidden;" : "") + "' onclick=OpenHelp('252','hdItemColorDs2','hdItemColorID2') />";
+    		        objCell = SetCellValue(objRow, objValue, "center", "2%", sItemData);
+	            }
+            
+            // -- Rate -----------------------------------
+            if(jTrxTypeID == 11 || jTrxTypeID == 12 || jTrxTypeID == 81)
+                {
+                    sHide = (sItemData == '##GRAND##') || (sAutoHide.substring(1,2) == "1" && miRows > miHeadCount);
+                    if(jTrxTypeID == 12) sEditable = false;
+                        else sEditable = jMode > 0 && sItemData != '##GRAND##';
+                    objValue = "<input type=text name='txtszrate' id='txtszrate' value='"+aCells[2]+"' " + (sEditable ? " maxlength=10 onblur='checkMoney(this,0)' " : " readOnly " ) + " class='"+ (sEditable ? "InputBorder" : "InputNoBorder") +" questions' style='width:70px; Text-Align: right; background-color: transparent;" + (sHide ? "visibility:hidden;" : "") + "' />";	
+    		        objCell = SetCellValue(objRow, objValue, "center", "2%", sItemData);
+	            }
+
+            // -- Expiry Date ----------------------------
+            if(jIsExpiry > 0)
+                {
+                    sHide = (sItemData == '##GRAND##') || (sAutoHide.substring(2,3) == "1" && miRows > miHeadCount);
+                    if(jTrxTypeID == 12 || jTrxTypeID == 31 || jTrxTypeID == 36 || jTrxTypeID == 46) sEditable = false;
+                        else sEditable = jMode > 0 && sItemData != '##GRAND##';
+                    objValue = "<input type=text name='txtszexpirydate' id='txtszexpirydate' value='"+aCells[3]+"' " + (sEditable ? " maxlength=10 onblur='checkDate(this," + sDate +", 0)' " : " readOnly " ) + " onchange='ComputeStockInHand()' class='"+ (sEditable ? "InputBorder" : "InputNoBorder") +" questions' style='width:90px; background-color: transparent;" + (sHide ? "visibility:hidden;" : "") + "' />";
+                    if (sEditable) objValue += "<img id='imgszexpirydate' name='imgszexpirydate' src='../sysImages/datetime.gif' style='CURSOR: pointer;" + (sHide ? "visibility:hidden;" : "") + "' onclick=ShowCalendar('D','hdItemExpiryDate','../Helps/') />";
+    		        objCell = SetCellValue(objRow, objValue, "center", "2%", sItemData);
+	            }
+
+            // -- Stock Date -----------------------------
+            if(jTrxTypeID == 81)
+                {
+                    sHide = (sItemData == '##GRAND##') || (sAutoHide.substring(3,4) == "1" && miRows > miHeadCount);
+                    sEditable = jMode > 0 && sItemData != '##GRAND##';
+                    objValue = "<input type=text name='txtszstockdate' id='txtszstockdate' value='"+aCells[4]+"' " + (sEditable ? " maxlength=10 onblur='checkDate(this," + sDate +", 0)' " : " readOnly " ) + " class='"+ (sEditable ? "InputBorder" : "InputNoBorder") +" questions' style='width:90px; background-color: transparent;" + (sHide ? "visibility:hidden;" : "") + "' />";
+                    if (sEditable) objValue += "<img id='imgszstockdate' name='imgszstockdate' src='../sysImages/datetime.gif' style='CURSOR: pointer;" + (sHide ? "visibility:hidden;" : "") + "' onclick=ShowCalendar('D','hdItemStockDate','../Helps/') />";
+    		        objCell = SetCellValue(objRow, objValue, "center", "2%", sItemData);
+	            }
+
+		    // Size * Qty Columns
+		    for (i=0; i<szCells.length+jTot; i++)
+		        {
+		            jSzID = '';
+		            if(i==szCells.length) jSzID = 'Total';
+		                else jSzID = szCells[i];
+        	        jSzID = jSzID.toLowerCase();
+        	        
+        	        str = ( (aCells.length > i+6) ? aCells[i+6] : '' );
+        	        arr = str.split('~');
+        	        if(i<szCells.length) {
+        	                    jQty0 = ((arr.length > 2) ? getNumeric(arr[2]) : 0);
+        	                    jQty1 = ((arr.length > 3) ? getNumeric(arr[3]) : 0);
+        	                    jQty2 = ((arr.length > 4) ? getNumeric(arr[4]) : 0);
+        	                    jQty3 = ((arr.length > 5) ? getNumeric(arr[5]) : 0);
+        	                    jQty4 = 0;
+
+        	                    jRowTot0 += jQty0;
+        	                    jRowTot1 += jQty1;
+        	                    jRowTot2 += jQty2;
+        	                    jRowTot3 += jQty3;
+        	                    jRowTot4 += jQty4;
+        	                }
+        	            else {
+        	                    jQty0 = jRowTot0;
+        	                    jQty1 = jRowTot1;
+        	                    jQty2 = jRowTot2;
+        	                    jQty3 = jRowTot3;
+        	                    jQty4 = jRowTot4;
+        	                }
+
+                    // -- Stock in-hand --------------------------
+                    if(jShowStock > 0)
+                        {
+                            sCssClass = "InputNoBorder questions "+ (i<szCells.length && sItemData != '##GRAND##' ? "" : "Bold") ;
+                            objValue = "<input type=text name='txtszstockinhand"+jSzID+"' id='txtszstockinhand"+jSzID+"' value='"+(jQty0 > 0 ? jQty0 : '')+"' readOnly class='"+sCssClass+"' style='width:60px; Text-Align: right; background-color: transparent' />";	
+    		                objCell = SetCellValue(objRow, objValue, "center", "2%", sItemData);
+	                    }
+
+                    // -- Qty ------------------------------------
+                    if(jTrxTypeID == 12 || jTrxTypeID == 31 || jTrxTypeID == 36 || jTrxTypeID == 46) sEditable = false;
+                        else sEditable = jMode > 0 && sItemData != '##GRAND##' && i<szCells.length;
+                    sCssClass = (sEditable ? "InputBorder" : "InputNoBorder") +" questions "+ (i<szCells.length && sItemData != '##GRAND##' ? "" : "Bold") ;
+                    objValue = "<input type=text name='txtszqty"+jSzID+"' id='txtszqty"+jSzID+"' value='"+(jQty1 > 0 ? jQty1 : '')+"' " + (sEditable ? " maxlength=10 onblur=CalcQty(this,'txtszqty','"+jSzID+"') " : " readOnly " ) + " class='"+sCssClass+"' style='width:70px; Text-Align: right; background-color: transparent' />"
+	                    +"<input type='hidden' name='hditemszrowid"+jSzID+"' id='hditemszrowid"+jSzID+"' value='"+((arr[0] != '') ? arr[0] : sItemData+jSzID)+"' />"
+                        +"<input type='hidden' name='txtszvendchallandtlid"+jSzID+"' id='txtszvendchallandtlid"+jSzID+"' value='"+((arr.length > 6) ? arr[6] : "")+"' />";	
+	                objCell = SetCellValue(objRow, objValue, "center", "2%", sItemData);
+    		        if(jShowStock > 0) objCell.style.borderLeft = '';
+
+                    // -- Physical -------------------------------
+                    if( ( !jAutoPhysical && (jTrxTypeID == 11 || jTrxTypeID == 12 || jTrxTypeID == 31 || jTrxTypeID == 36 || jTrxTypeID == 46) )  || (jTrxTypeID == 86 && jStatus == 65) )
+                        {
+                            if(jQty1 <= 0 && (jTrxTypeID == 12 || jTrxTypeID == 31 || jTrxTypeID == 36 || jTrxTypeID == 46) ) sEditable = false;
+                                else sEditable = jMode > 0 && sItemData != '##GRAND##' && i<szCells.length;
+                            sCssClass = (sEditable ? "InputBorder" : "InputNoBorder") +" questions "+ (i<szCells.length && sItemData != '##GRAND##' ? "" : "Bold") ;
+                            objValue = "<input type=text name='txtszphysicalqty"+jSzID+"' id='txtszphysicalqty"+jSzID+"' value='"+(jQty2 > 0 ? jQty2 : '')+"' " + (sEditable ? " maxlength=10 onblur=CalcQty(this,'txtszphysicalqty','"+jSzID+"') " : " readOnly " ) + " class='"+sCssClass+"' style='width:60px; Text-Align: right; background-color: transparent' />";	
+    		                objCell = SetCellValue(objRow, objValue, "center", "2%", sItemData);
+    		                objCell.style.borderLeft = '';
+	                    }
+
+                    // -- Accepted Qty ---------------------------
+                    if( (!jAutoAccept && jTrxTypeID == 11) || (jTrxTypeID == 86 && jStatus == 65) )
+                        {
+                            sEditable = jMode > 0 && sItemData != '##GRAND##' && i<szCells.length;
+                            sCssClass = (sEditable ? "InputBorder" : "InputNoBorder") +" questions "+ (i<szCells.length && sItemData != '##GRAND##' ? "" : "Bold") ;
+                            objValue = "<input type=text name='txtszacceptedqty"+jSzID+"' id='txtszacceptedqty"+jSzID+"' value='"+(jQty3 > 0 ? jQty3 : '')+"' " + (sEditable ? " maxlength=10 onblur=CalcQty(this,'txtszacceptedqty','"+jSzID+"') " : " readOnly " ) + " class='"+sCssClass+"' style='width:60px; Text-Align: right; background-color: transparent' />";	
+    		                objCell = SetCellValue(objRow, objValue, "center", "2%", sItemData);
+    		                objCell.style.borderLeft = '';
+	                    }
+	                
+		        }
+        }	    
+
+ function editItem(sText, sItemData, iListIndex)
+	{
+		var str;
+		var objRow;
+		var objCell;
+		var aCells;
+		var i, objValue;
+		
+		objRow = element.rows[iListIndex];
+		maItemData[iListIndex]=sItemData;
+		clearRowCells(objRow);
+		aCells = sText.split("|");
+		miCols = aCells.length;			//set number cols = to cols in heading
+		
+		for (i=0; i<miCols; i++)
+		{
+		    if(i==0) {
+                    objValue = ( (sItemData == '##GRAND##') ? 'Total' : (iListIndex-miHeadCount+1) +'.')
+                        +"<input type='hidden' name='hdrowid' id='hdrowid' value='"+sItemData+"' />";	
+		            objCell = SetCellValue(objRow, objValue, "right", "1%", sItemData);
+		        }	
+		    else {
+		            objCell= SetCellValue(objRow, aCells[i], "center", "2%", sItemData);
+		            str = aCells[i];
+    		        if( (sShowStock > 0 && str.indexOf('txtszqty') >= 0) || str.indexOf('txtszphysicalqty') >= 0 || str.indexOf('txtszacceptedqty') >= 0) 
+    		            objCell.style.borderLeft = '';
+		         }
+		}
+	}
+
+	function SetCellValue(objR, iHTML, iAlign, iWidth, sItemData, jTop)
+	    {
+		    objCell = objR.insertCell();
+
+		    if (maColFont[1] == null) objCell.style.fontFamily = msFont;
+            else objCell.style.fontFamily = maColFont[1];
+            objCell.innerHTML = iHTML;
+		    objCell.align = iAlign;
+		    objCell.width = iWidth;	
+			if(sItemData == '##GRAND##') {
+                        objCell.style.backgroundColor = "#e2e2e2"; //msHeadingColor;
+                        objCell.style.fontWeight = "bold";
+			            objCell.style.color = msHeadingForeColor;
+			        }
+			    else {
+		                objCell.style.color = msUnselectedForeColor;
+		                objCell.attachEvent("onclick", cellClick);		//-- attach event to cell --//
+		                objCell.attachEvent("ondblclick", rowSelect);	//-- attach event to cell --//
+			        }
+		    objCell.style.fontSize = "x-small";	
+		    if(!jTop) objCell.style.borderTop = 'none';
+		    return objCell;
+	    }
+
+function getNumeric( textValue )
+	{
+		var numValue;
+		numValue = parseFloat(textValue);
+		if(isNaN(numValue)) numValue = 0;
+		return numValue;
+	}
+	
+	function removeItem(iListIndex)
+	{
+		var iRow;
+		var i;
+		
+		iRow = getRowIndexFromListIndex(iListIndex);
+		if (iRow > -1)
+		{
+			element.deleteRow(iRow);
+			for (i=iRow; i<miRows; i++)
+			{				
+				if (element.rows(i).id.length > 0)	//-- shift all listindex and itemdata up for all items below --//
+				{					
+					element.rows(i).id--;
+					maItemData[Number(element.rows(i).id)] = maItemData[Number(element.rows(i).id)+1];
+				}
+			}
+			
+			miRows--;			//-- adjust rowcount --//
+			miRecords--;		//-- adjust recordcount --//
+			miListIndex = -1;	//-- unset current listindex --//
+		}
+
+		return iRow;					
+	}
+	
+	function addBreakItem()
+	{
+		var objRow;
+		var objCell;
+		var aCells;
+		var aIDs;
+		var i;
+		 
+		miRows++;
+		objRow = element.insertRow();
+				
+		objCell = objRow.insertCell();
+		objCell.innerHTML = "<HR>";
+		objCell.colSpan = miCols;
+		
+	}
+
+
+	
+	function clear()
+	{
+		while (element.rows.length > 1)		//-- clear all but the heading --//
+		{
+			element.deleteRow(1);
+		}
+		miRows = 0;			//-- reset member variables --//
+		miHeadCount = 0;
+		miRecords = 0;
+		miListIndex = -1;
+	}
+
+
+
+	//--------- Internal (private) Functions --------//
+	function getRowIndexFromListIndex(iListIndex)
+	{
+		var iRow = 0;
+
+		while (element.rows(iRow).id != iListIndex)
+		{					
+			iRow++;
+			if (iRow > miRows)
+			{
+				iRow = -1;
+				break;
+			}
+		}
+		return iRow;	
+	}
+
+	function clearRowCells(objRow)
+	{
+		var i;
+		while (objRow.cells.length > 0)		//clear all but the heading
+		{
+			objRow.deleteCell(0);
+		}		
+	}
+
+	function refresh()
+	{
+		element.insertRow();
+		element.style.backgroundColor = msGridColor;
+		element.style.fontFamily = msFont;
+	}
+	
+</SCRIPT>
+</PUBLIC:COMPONENT>
+	

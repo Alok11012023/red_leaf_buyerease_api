@@ -1,0 +1,247 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="POID" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPODt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="IIPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="ReciptDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recAddDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="SysDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Status" type="xs:int" minOccurs="0" />
+                <xs:element name="CustomerID" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerName" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorName" type="xs:string" minOccurs="0" />
+                <xs:element name="MRTeamID" type="xs:string" minOccurs="0" />
+                <xs:element name="MRTeam" type="xs:string" minOccurs="0" />
+                <xs:element name="LRTeamID" type="xs:string" minOccurs="0" />
+                <xs:element name="LRTeam" type="xs:string" minOccurs="0" />
+                <xs:element name="QRTeamID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRTeam" type="xs:string" minOccurs="0" />
+                <xs:element name="QPATeamID" type="xs:string" minOccurs="0" />
+                <xs:element name="QPATeam" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemHdrRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="SetItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="SetQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ItemSet" type="xs:string" minOccurs="0" />
+                <xs:element name="SetItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="UPCNo" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="DeliveryDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ConfirmDelDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ExFactory" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ExtendedDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="QtySet" type="xs:decimal" minOccurs="0" />
+                <xs:element name="StartDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="EndDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="TnARemarks" type="xs:string" minOccurs="0" />
+                <xs:element name="Column1" type="xs:string" minOccurs="0" />
+                <xs:element name="SetColorDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Column2" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemColorDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="TnAID" type="xs:string" minOccurs="0" />
+                <xs:element name="TnADescr" type="xs:string" minOccurs="0" />
+                <xs:element name="TnADays" type="xs:int" minOccurs="0" />
+                <xs:element name="POTnACount" type="xs:int" minOccurs="0" />
+                <xs:element name="TeamMode" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="PoItemDtlRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="TnAID" type="xs:string" minOccurs="0" />
+                <xs:element name="ActivityID" type="xs:string" minOccurs="0" />
+                <xs:element name="NotRqd" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="TnADescr" type="xs:string" minOccurs="0" />
+                <xs:element name="STDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="IsHoliday" type="xs:string" minOccurs="0" />
+                <xs:element name="EstimatedDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ActualDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="SubTeamID" type="xs:string" minOccurs="0" />
+                <xs:element name="recDirty" type="xs:int" minOccurs="0" />
+                <xs:element name="RemoveFlag" type="xs:int" minOccurs="0" />
+                <xs:element name="sysEstimated" type="xs:dateTime" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <pRowID>DEL0000177</pRowID>
+    <POID>DEL0000063</POID>
+    <BuyerPONo />
+    <IIPONo>DEL0000063</IIPONo>
+    <ReciptDate>2006-07-05T00:00:00+05:30</ReciptDate>
+    <recAddDt>2006-07-05T15:33:51.373+05:30</recAddDt>
+    <SysDt>2006-07-10T19:20:23.95+05:30</SysDt>
+    <Status>0</Status>
+    <CustomerID>DEL0000264</CustomerID>
+    <CustomerName>Delhi Cloth &amp; Associate</CustomerName>
+    <VendorID>DEL0000190</VendorID>
+    <VendorName>A. G Exports</VendorName>
+    <MRTeamID>DEL0000062</MRTeamID>
+    <MRTeam>Prafull Jain</MRTeam>
+    <LRTeamID>DEL0000024</LRTeamID>
+    <LRTeam>Bala Murali</LRTeam>
+    <QRTeamID>DEL0000040</QRTeamID>
+    <QRTeam>Somdutt Sharma</QRTeam>
+    <QPATeamID>DEL0000027</QPATeamID>
+    <QPATeam>Daljeet Singh</QPATeam>
+    <ItemHdrRowID>DEL0000097</ItemHdrRowID>
+    <SetItemID>DEL0000006</SetItemID>
+    <SetQty>75.0000</SetQty>
+    <ItemSet>1 BG1 (Yellow)</ItemSet>
+    <SetItemNo>BG00000001</SetItemNo>
+    <CustomerItemRef />
+    <VendorItemRef />
+    <UPCNo />
+    <CustomerItemDescr>Bag1</CustomerItemDescr>
+    <ConfirmDelDt>2006-07-28T00:00:00+05:30</ConfirmDelDt>
+    <ExFactory>2006-07-13T00:00:00+05:30</ExFactory>
+    <ItemNo>BG00000001</ItemNo>
+    <ItemDescr>Bag1</ItemDescr>
+    <ItemID>DEL0000006</ItemID>
+    <QtySet>1.0000</QtySet>
+    <StartDt>2006-07-05T00:00:00+05:30</StartDt>
+    <EndDt>2006-07-13T00:00:00+05:30</EndDt>
+    <TnARemarks />
+    <Column1>DEL0001586</Column1>
+    <SetColorDescr>Yellow</SetColorDescr>
+    <Column2>DEL0001586</Column2>
+    <ItemColorDescr>Yellow</ItemColorDescr>
+    <TnAID>DEL0000056</TnAID>
+    <TnADescr>Decorative  Fabric</TnADescr>
+    <TnADays>90</TnADays>
+    <POTnACount>8</POTnACount>
+    <TeamMode>00</TeamMode>
+  </Table0>
+  <Table1>
+    <PoItemDtlRowID>DEL0000177</PoItemDtlRowID>
+    <TnAID>DEL0000659</TnAID>
+    <ActivityID>SYS0000002</ActivityID>
+    <NotRqd>0</NotRqd>
+    <TnADescr>Mid-Line</TnADescr>
+    <STDescr>Somdutt Sharma</STDescr>
+    <IsHoliday xml:space="preserve">                                                  </IsHoliday>
+    <EstimatedDt>2006-07-05T00:00:00+05:30</EstimatedDt>
+    <SubTeamID>DEL0000040</SubTeamID>
+    <recDirty>0</recDirty>
+    <RemoveFlag>0</RemoveFlag>
+    <sysEstimated>2006-07-05T00:00:00+05:30</sysEstimated>
+  </Table1>
+  <Table1>
+    <PoItemDtlRowID>DEL0000177</PoItemDtlRowID>
+    <TnAID>DEL0000660</TnAID>
+    <ActivityID>DEL0001372</ActivityID>
+    <NotRqd>0</NotRqd>
+    <TnADescr>Raw Material </TnADescr>
+    <STDescr>Somdutt Sharma</STDescr>
+    <IsHoliday xml:space="preserve">                                                  </IsHoliday>
+    <EstimatedDt>2006-07-07T00:00:00+05:30</EstimatedDt>
+    <SubTeamID>DEL0000040</SubTeamID>
+    <recDirty>0</recDirty>
+    <RemoveFlag>0</RemoveFlag>
+    <sysEstimated>2006-07-07T00:00:00+05:30</sysEstimated>
+  </Table1>
+  <Table1>
+    <PoItemDtlRowID>DEL0000177</PoItemDtlRowID>
+    <TnAID>DEL0000661</TnAID>
+    <ActivityID>DEL0001447</ActivityID>
+    <NotRqd>0</NotRqd>
+    <TnADescr>Dyeing/Printing/Embroidery</TnADescr>
+    <STDescr>Somdutt Sharma</STDescr>
+    <IsHoliday xml:space="preserve">                                                  </IsHoliday>
+    <EstimatedDt>2006-07-09T00:00:00+05:30</EstimatedDt>
+    <SubTeamID>DEL0000040</SubTeamID>
+    <recDirty>0</recDirty>
+    <RemoveFlag>0</RemoveFlag>
+    <sysEstimated>2006-07-09T00:00:00+05:30</sysEstimated>
+  </Table1>
+  <Table1>
+    <PoItemDtlRowID>DEL0000177</PoItemDtlRowID>
+    <TnAID>DEL0000662</TnAID>
+    <ActivityID>DEL0001401</ActivityID>
+    <NotRqd>0</NotRqd>
+    <TnADescr>Pasting</TnADescr>
+    <STDescr>Somdutt Sharma</STDescr>
+    <IsHoliday xml:space="preserve">                                                  </IsHoliday>
+    <EstimatedDt>2006-07-11T00:00:00+05:30</EstimatedDt>
+    <SubTeamID>DEL0000040</SubTeamID>
+    <recDirty>0</recDirty>
+    <RemoveFlag>0</RemoveFlag>
+    <sysEstimated>2006-07-11T00:00:00+05:30</sysEstimated>
+  </Table1>
+  <Table1>
+    <PoItemDtlRowID>DEL0000177</PoItemDtlRowID>
+    <TnAID>DEL0000663</TnAID>
+    <ActivityID>DEL0001365</ActivityID>
+    <NotRqd>0</NotRqd>
+    <TnADescr>Finishing</TnADescr>
+    <STDescr>Somdutt Sharma</STDescr>
+    <IsHoliday xml:space="preserve">                                                  </IsHoliday>
+    <EstimatedDt>2006-07-11T00:00:00+05:30</EstimatedDt>
+    <SubTeamID>DEL0000040</SubTeamID>
+    <recDirty>0</recDirty>
+    <RemoveFlag>0</RemoveFlag>
+    <sysEstimated>2006-07-11T00:00:00+05:30</sysEstimated>
+  </Table1>
+  <Table1>
+    <PoItemDtlRowID>DEL0000177</PoItemDtlRowID>
+    <TnAID>DEL0000664</TnAID>
+    <ActivityID>SYS0000001</ActivityID>
+    <NotRqd>0</NotRqd>
+    <TnADescr>In-Line</TnADescr>
+    <STDescr>Somdutt Sharma</STDescr>
+    <IsHoliday xml:space="preserve">                                                  </IsHoliday>
+    <EstimatedDt>2006-07-11T00:00:00+05:30</EstimatedDt>
+    <SubTeamID>DEL0000040</SubTeamID>
+    <recDirty>0</recDirty>
+    <RemoveFlag>0</RemoveFlag>
+    <sysEstimated>2006-07-11T00:00:00+05:30</sysEstimated>
+  </Table1>
+  <Table1>
+    <PoItemDtlRowID>DEL0000177</PoItemDtlRowID>
+    <TnAID>DEL0000665</TnAID>
+    <ActivityID>DEL0001389</ActivityID>
+    <NotRqd>0</NotRqd>
+    <TnADescr>Packaging</TnADescr>
+    <STDescr>Somdutt Sharma</STDescr>
+    <IsHoliday xml:space="preserve">                                                  </IsHoliday>
+    <EstimatedDt>2006-07-11T00:00:00+05:30</EstimatedDt>
+    <SubTeamID>DEL0000040</SubTeamID>
+    <recDirty>0</recDirty>
+    <RemoveFlag>0</RemoveFlag>
+    <sysEstimated>2006-07-11T00:00:00+05:30</sysEstimated>
+  </Table1>
+  <Table1>
+    <PoItemDtlRowID>DEL0000177</PoItemDtlRowID>
+    <TnAID>DEL0000666</TnAID>
+    <ActivityID>SYS0000003</ActivityID>
+    <NotRqd>0</NotRqd>
+    <TnADescr>Final</TnADescr>
+    <STDescr>Somdutt Sharma</STDescr>
+    <IsHoliday xml:space="preserve">                                                  </IsHoliday>
+    <EstimatedDt>2006-07-13T00:00:00+05:30</EstimatedDt>
+    <SubTeamID>DEL0000040</SubTeamID>
+    <recDirty>0</recDirty>
+    <RemoveFlag>0</RemoveFlag>
+    <sysEstimated>2006-07-13T00:00:00+05:30</sysEstimated>
+  </Table1>
+</NewDataSet>

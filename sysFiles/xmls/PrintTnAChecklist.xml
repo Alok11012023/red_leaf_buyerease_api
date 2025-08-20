@@ -1,0 +1,1113 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="POID" type="xs:string" minOccurs="0" />
+                <xs:element name="POType" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPODt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="IIPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="ReciptDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="OrderType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="Status" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemStatus" type="xs:int" minOccurs="0" />
+                <xs:element name="CustomerID" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerName" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorName" type="xs:string" minOccurs="0" />
+                <xs:element name="intVendor" type="xs:int" minOccurs="0" />
+                <xs:element name="intCustomer" type="xs:int" minOccurs="0" />
+                <xs:element name="CompanyID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="MRTeam" type="xs:string" minOccurs="0" />
+                <xs:element name="QRID" type="xs:string" minOccurs="0" />
+                <xs:element name="LRID" type="xs:string" minOccurs="0" />
+                <xs:element name="QPAID" type="xs:string" minOccurs="0" />
+                <xs:element name="POItemHdrRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="SetItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="SetItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="SetColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="SetColorDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemSet" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="UPCNo" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeGroupID" type="xs:string" minOccurs="0" />
+                <xs:element name="DeliveryDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ConfirmDelDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ExFactory" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ExtendedDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="POItemDtlRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="EndDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="TnAID" type="xs:string" minOccurs="0" />
+                <xs:element name="TnADescr" type="xs:string" minOccurs="0" />
+                <xs:element name="QtySet" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ItemQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="SetQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="POItemDtlRowID1" type="xs:string" minOccurs="0" />
+                <xs:element name="ActivityType" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ActivityID" type="xs:string" minOccurs="0" />
+                <xs:element name="ActivityDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ProdQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="SubTeamID" type="xs:string" minOccurs="0" />
+                <xs:element name="StartEstimatedDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="EstimatedDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ActualDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="StartActualDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="intShowAnyDiscussed" type="xs:int" minOccurs="0" />
+                <xs:element name="intShowAnyDiscussedOn" type="xs:int" minOccurs="0" />
+                <xs:element name="intShowAnyDoneOn" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="CheckListID" type="xs:string" minOccurs="0" />
+                <xs:element name="SeqNo" type="xs:int" minOccurs="0" />
+                <xs:element name="CheckListDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PPMGroupID" type="xs:string" minOccurs="0" />
+                <xs:element name="PPMGroupDs" type="xs:string" minOccurs="0" />
+                <xs:element name="PPMGroupSeq" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ShowDiscussed" type="xs:int" minOccurs="0" />
+                <xs:element name="ShowDiscussedOn" type="xs:int" minOccurs="0" />
+                <xs:element name="ShowDoneOn" type="xs:int" minOccurs="0" />
+                <xs:element name="POTnACheckListRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="DiscussDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="DoneDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Remarks" type="xs:string" minOccurs="0" />
+                <xs:element name="recEnable" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="recDirty" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="BuyerPONoCaption" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPODateCaption" type="xs:string" minOccurs="0" />
+                <xs:element name="TemPoNoCaption" type="xs:string" minOccurs="0" />
+                <xs:element name="ReceiptDateCaption" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerItemRefCaption" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorItemRefCaption" type="xs:string" minOccurs="0" />
+                <xs:element name="DeliveryDateCaption" type="xs:string" minOccurs="0" />
+                <xs:element name="ConfirmDateCaption" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipmentTargetCaption" type="xs:string" minOccurs="0" />
+                <xs:element name="ExFactoryCaption" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <POID>BNG0003343</POID>
+    <POType>0</POType>
+    <BuyerPONo>111595</BuyerPONo>
+    <BuyerPODt>2013-09-26T10:24:52+05:30</BuyerPODt>
+    <IIPONo>BNG3343                                           </IIPONo>
+    <ReciptDate>2013-09-29T21:11:45.36+05:30</ReciptDate>
+    <OrderType>0</OrderType>
+    <Status>00</Status>
+    <ItemStatus>0</ItemStatus>
+    <CustomerID>SYS0100001</CustomerID>
+    <CustomerName>ORCHESTRA</CustomerName>
+    <VendorID>BNG0000195</VendorID>
+    <VendorName>MAISONCOUTU COMMINCL</VendorName>
+    <intVendor>1</intVendor>
+    <intCustomer>1</intCustomer>
+    <CompanyID xml:space="preserve">          </CompanyID>
+    <CompanyName />
+    <MRTeam>BNG0000011</MRTeam>
+    <QRID>SHA0000003</QRID>
+    <LRID>BNG0000003</LRID>
+    <QPAID>BNG0000004</QPAID>
+    <POItemHdrRowID>BNG0003355</POItemHdrRowID>
+    <SetItemID>BNG0003328</SetItemID>
+    <SetItemNo>2400000194</SetItemNo>
+    <SetColorID>BNG0000274</SetColorID>
+    <SetColorDescr>ROUGE/ORANGE</SetColorDescr>
+    <ItemSet />
+    <CustomerItemRef>GW240M\1</CustomerItemRef>
+    <CustomerItemDescr />
+    <VendorItemRef />
+    <UPCNo xml:space="preserve"> </UPCNo>
+    <SizeGroupID xml:space="preserve">          </SizeGroupID>
+    <DeliveryDt>2014-01-26T00:00:00+05:30</DeliveryDt>
+    <ConfirmDelDt>2014-01-26T00:00:00+05:30</ConfirmDelDt>
+    <ExFactory>2014-01-26T00:00:00+05:30</ExFactory>
+    <POItemDtlRowID>BNG0003355</POItemDtlRowID>
+    <EndDt>2014-01-25T00:00:00+05:30</EndDt>
+    <ItemID>BNG0003328</ItemID>
+    <ItemNo>2400000194</ItemNo>
+    <ItemDescr>SHORT DRESS WITH JUNGLE PRINT</ItemDescr>
+    <ColorID>BNG0000274</ColorID>
+    <ColorDescr>ROUGE/ORANGE</ColorDescr>
+    <TnAID xml:space="preserve">          </TnAID>
+    <TnADescr />
+    <QtySet>1.0000</QtySet>
+    <ItemQty>210.0000</ItemQty>
+    <SetQty>210.0000</SetQty>
+    <POItemDtlRowID1>BNG0066541</POItemDtlRowID1>
+    <ActivityType>0.0000</ActivityType>
+    <ActivityID>DEL1750963</ActivityID>
+    <ActivityDescr>PP MEETING / INITIAL INSPECTION</ActivityDescr>
+    <ProdQty>0.0000</ProdQty>
+    <SubTeamID>BNG0000011</SubTeamID>
+    <StartEstimatedDt>2013-12-25T00:00:00+05:30</StartEstimatedDt>
+    <EstimatedDt>2013-12-25T00:00:00+05:30</EstimatedDt>
+    <intShowAnyDiscussed>0</intShowAnyDiscussed>
+    <intShowAnyDiscussedOn>0</intShowAnyDiscussedOn>
+    <intShowAnyDoneOn>0</intShowAnyDoneOn>
+  </Table0>
+  <Table1>
+    <CheckListID>DEL0000003</CheckListID>
+    <SeqNo>57</SeqNo>
+    <CheckListDescr>Start Time</CheckListDescr>
+    <PPMGroupID>DEL1751261</PPMGroupID>
+    <PPMGroupDs>Time of Meeting</PPMGroupDs>
+    <PPMGroupSeq>5.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000054</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>DEL0000004</CheckListID>
+    <SeqNo>58</SeqNo>
+    <CheckListDescr>End Time</CheckListDescr>
+    <PPMGroupID>DEL1751261</PPMGroupID>
+    <PPMGroupDs>Time of Meeting</PPMGroupDs>
+    <PPMGroupSeq>5.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000055</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000122</CheckListID>
+    <SeqNo>1</SeqNo>
+    <CheckListDescr>Merchandiser Name</CheckListDescr>
+    <PPMGroupID>DEL1751249</PPMGroupID>
+    <PPMGroupDs>Meeting Attended By NT Representatives</PPMGroupDs>
+    <PPMGroupSeq>10.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000020</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks>RAMESH S
+SURESH
+MOHAN</Remarks>
+    <recEnable>0</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000123</CheckListID>
+    <SeqNo>2</SeqNo>
+    <CheckListDescr>Merchandising Manager / Prod  Coordinator</CheckListDescr>
+    <PPMGroupID>DEL1751249</PPMGroupID>
+    <PPMGroupDs>Meeting Attended By NT Representatives</PPMGroupDs>
+    <PPMGroupSeq>10.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID xml:space="preserve">          </POTnACheckListRowID>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000124</CheckListID>
+    <SeqNo>3</SeqNo>
+    <CheckListDescr>Q.A./Tech</CheckListDescr>
+    <PPMGroupID>DEL1751249</PPMGroupID>
+    <PPMGroupDs>Meeting Attended By NT Representatives</PPMGroupDs>
+    <PPMGroupSeq>10.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000022</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks>MANISH GUPTA</Remarks>
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000125</CheckListID>
+    <SeqNo>4</SeqNo>
+    <CheckListDescr>Q.A. Manager</CheckListDescr>
+    <PPMGroupID>DEL1751249</PPMGroupID>
+    <PPMGroupDs>Meeting Attended By NT Representatives</PPMGroupDs>
+    <PPMGroupSeq>10.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000023</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks>LALAN PANDEY</Remarks>
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000121</CheckListID>
+    <SeqNo>5</SeqNo>
+    <CheckListDescr>Meeting attended by NT Representatives</CheckListDescr>
+    <PPMGroupID>DEL1751249</PPMGroupID>
+    <PPMGroupDs>Meeting Attended By NT Representatives</PPMGroupDs>
+    <PPMGroupSeq>10.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000001</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks>Common coments of the Meeting attended by NT Representatives</Remarks>
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000127</CheckListID>
+    <SeqNo>6</SeqNo>
+    <CheckListDescr>Factory Merchandiser</CheckListDescr>
+    <PPMGroupID>DEL1751253</PPMGroupID>
+    <PPMGroupDs>Meeting Attended By Factory Representatives</PPMGroupDs>
+    <PPMGroupSeq>15.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000024</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks>RAJ KUMAR</Remarks>
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000128</CheckListID>
+    <SeqNo>7</SeqNo>
+    <CheckListDescr>Production Manager</CheckListDescr>
+    <PPMGroupID>DEL1751253</PPMGroupID>
+    <PPMGroupDs>Meeting Attended By Factory Representatives</PPMGroupDs>
+    <PPMGroupSeq>15.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000025</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks>SUNIL</Remarks>
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000129</CheckListID>
+    <SeqNo>8</SeqNo>
+    <CheckListDescr>Cutting  In charge</CheckListDescr>
+    <PPMGroupID>DEL1751253</PPMGroupID>
+    <PPMGroupDs>Meeting Attended By Factory Representatives</PPMGroupDs>
+    <PPMGroupSeq>15.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000026</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks>RAGHU</Remarks>
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000130</CheckListID>
+    <SeqNo>9</SeqNo>
+    <CheckListDescr>Line Supervisor</CheckListDescr>
+    <PPMGroupID>DEL1751253</PPMGroupID>
+    <PPMGroupDs>Meeting Attended By Factory Representatives</PPMGroupDs>
+    <PPMGroupSeq>15.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000027</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks>RAGHAV</Remarks>
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000131</CheckListID>
+    <SeqNo>10</SeqNo>
+    <CheckListDescr>Finishing/Packing Incharge</CheckListDescr>
+    <PPMGroupID>DEL1751253</PPMGroupID>
+    <PPMGroupDs>Meeting Attended By Factory Representatives</PPMGroupDs>
+    <PPMGroupSeq>15.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000028</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks>SUNIL SHARMA</Remarks>
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000126</CheckListID>
+    <SeqNo>11</SeqNo>
+    <CheckListDescr>Meeting attended by Ftry Representatives</CheckListDescr>
+    <PPMGroupID>DEL1751253</PPMGroupID>
+    <PPMGroupDs>Meeting Attended By Factory Representatives</PPMGroupDs>
+    <PPMGroupSeq>15.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000002</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks>Common coments of the Meeting attended by Ftry Representatives</Remarks>
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000133</CheckListID>
+    <SeqNo>12</SeqNo>
+    <CheckListDescr>1)    Factory has latest/most updated Technical Package(style, construction &amp; trim details)</CheckListDescr>
+    <PPMGroupID>DEL1751244</PPMGroupID>
+    <PPMGroupDs>Tech Pack / Approval Detail</PPMGroupDs>
+    <PPMGroupSeq>20.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000029</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000134</CheckListID>
+    <SeqNo>13</SeqNo>
+    <CheckListDescr>2)    Purchase Order, Cut Ticket</CheckListDescr>
+    <PPMGroupID>DEL1751244</PPMGroupID>
+    <PPMGroupDs>Tech Pack / Approval Detail</PPMGroupDs>
+    <PPMGroupSeq>20.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000030</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000135</CheckListID>
+    <SeqNo>14</SeqNo>
+    <CheckListDescr>3)    Buyers P.P.S. Approval comments</CheckListDescr>
+    <PPMGroupID>DEL1751244</PPMGroupID>
+    <PPMGroupDs>Tech Pack / Approval Detail</PPMGroupDs>
+    <PPMGroupSeq>20.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000031</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000136</CheckListID>
+    <SeqNo>15</SeqNo>
+    <CheckListDescr>4)    Approved  P.P Sample counter</CheckListDescr>
+    <PPMGroupID>DEL1751244</PPMGroupID>
+    <PPMGroupDs>Tech Pack / Approval Detail</PPMGroupDs>
+    <PPMGroupSeq>20.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000032</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000137</CheckListID>
+    <SeqNo>16</SeqNo>
+    <CheckListDescr>5)    Buyer Pattern received, if any</CheckListDescr>
+    <PPMGroupID>DEL1751244</PPMGroupID>
+    <PPMGroupDs>Tech Pack / Approval Detail</PPMGroupDs>
+    <PPMGroupSeq>20.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000033</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000138</CheckListID>
+    <SeqNo>17</SeqNo>
+    <CheckListDescr>6)    Approved Fabric Quality Color &amp; Hand feel swatches</CheckListDescr>
+    <PPMGroupID>DEL1751244</PPMGroupID>
+    <PPMGroupDs>Tech Pack / Approval Detail</PPMGroupDs>
+    <PPMGroupSeq>20.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000034</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000139</CheckListID>
+    <SeqNo>18</SeqNo>
+    <CheckListDescr>7)    Wash Standard for Bulk</CheckListDescr>
+    <PPMGroupID>DEL1751244</PPMGroupID>
+    <PPMGroupDs>Tech Pack / Approval Detail</PPMGroupDs>
+    <PPMGroupSeq>20.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000035</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000140</CheckListID>
+    <SeqNo>19</SeqNo>
+    <CheckListDescr>8)    Shade band, Total Lots</CheckListDescr>
+    <PPMGroupID>DEL1751244</PPMGroupID>
+    <PPMGroupDs>Tech Pack / Approval Detail</PPMGroupDs>
+    <PPMGroupSeq>20.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000036</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000141</CheckListID>
+    <SeqNo>20</SeqNo>
+    <CheckListDescr>9 )  EMBROIDERY Artwork &amp; Layout/Design (if applicable)</CheckListDescr>
+    <PPMGroupID>DEL1751244</PPMGroupID>
+    <PPMGroupDs>Tech Pack / Approval Detail</PPMGroupDs>
+    <PPMGroupSeq>20.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000037</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000142</CheckListID>
+    <SeqNo>21</SeqNo>
+    <CheckListDescr>10)   PRINTING Artwork &amp; Standard (if applicable)</CheckListDescr>
+    <PPMGroupID>DEL1751244</PPMGroupID>
+    <PPMGroupDs>Tech Pack / Approval Detail</PPMGroupDs>
+    <PPMGroupSeq>20.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000038</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000143</CheckListID>
+    <SeqNo>22</SeqNo>
+    <CheckListDescr>11)  Lining Qlty, color, hand feel (if applicable)</CheckListDescr>
+    <PPMGroupID>DEL1751244</PPMGroupID>
+    <PPMGroupDs>Tech Pack / Approval Detail</PPMGroupDs>
+    <PPMGroupSeq>20.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000039</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000132</CheckListID>
+    <SeqNo>23</SeqNo>
+    <CheckListDescr>Tech Pack/Approval Details Comments</CheckListDescr>
+    <PPMGroupID>DEL1751244</PPMGroupID>
+    <PPMGroupDs>Tech Pack / Approval Detail</PPMGroupDs>
+    <PPMGroupSeq>20.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000003</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks>These are the comment of the Tech Pack/Approval Details Comments</Remarks>
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000145</CheckListID>
+    <SeqNo>24</SeqNo>
+    <CheckListDescr>1) Approved MAIN LABEL</CheckListDescr>
+    <PPMGroupID>DEL1751251</PPMGroupID>
+    <PPMGroupDs>TRIMS</PPMGroupDs>
+    <PPMGroupSeq>25.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000040</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000146</CheckListID>
+    <SeqNo>25</SeqNo>
+    <CheckListDescr>2) Approved SIZE/CONTENT LABEL</CheckListDescr>
+    <PPMGroupID>DEL1751251</PPMGroupID>
+    <PPMGroupDs>TRIMS</PPMGroupDs>
+    <PPMGroupSeq>25.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000041</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000147</CheckListID>
+    <SeqNo>26</SeqNo>
+    <CheckListDescr>3) Approved CARE LABEL</CheckListDescr>
+    <PPMGroupID>DEL1751251</PPMGroupID>
+    <PPMGroupDs>TRIMS</PPMGroupDs>
+    <PPMGroupSeq>25.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000042</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000148</CheckListID>
+    <SeqNo>27</SeqNo>
+    <CheckListDescr>4)  Approved SPECIAL LABEL (if any)</CheckListDescr>
+    <PPMGroupID>DEL1751251</PPMGroupID>
+    <PPMGroupDs>TRIMS</PPMGroupDs>
+    <PPMGroupSeq>25.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000043</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000149</CheckListID>
+    <SeqNo>28</SeqNo>
+    <CheckListDescr>5)  Approved STITCHING THREAD</CheckListDescr>
+    <PPMGroupID>DEL1751251</PPMGroupID>
+    <PPMGroupDs>TRIMS</PPMGroupDs>
+    <PPMGroupSeq>25.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000044</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000150</CheckListID>
+    <SeqNo>29</SeqNo>
+    <CheckListDescr>6) Approved EMBROIDERY THREAD</CheckListDescr>
+    <PPMGroupID>DEL1751251</PPMGroupID>
+    <PPMGroupDs>TRIMS</PPMGroupDs>
+    <PPMGroupSeq>25.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000045</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000151</CheckListID>
+    <SeqNo>30</SeqNo>
+    <CheckListDescr>7)  Approved BUTTONS (As per requirement)</CheckListDescr>
+    <PPMGroupID>DEL1751251</PPMGroupID>
+    <PPMGroupDs>TRIMS</PPMGroupDs>
+    <PPMGroupSeq>25.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000046</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000152</CheckListID>
+    <SeqNo>31</SeqNo>
+    <CheckListDescr>8)  Approved ZIPPER</CheckListDescr>
+    <PPMGroupID>DEL1751251</PPMGroupID>
+    <PPMGroupDs>TRIMS</PPMGroupDs>
+    <PPMGroupSeq>25.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000047</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000153</CheckListID>
+    <SeqNo>32</SeqNo>
+    <CheckListDescr>9) Approved INTER LINING</CheckListDescr>
+    <PPMGroupID>DEL1751251</PPMGroupID>
+    <PPMGroupDs>TRIMS</PPMGroupDs>
+    <PPMGroupSeq>25.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000048</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000154</CheckListID>
+    <SeqNo>33</SeqNo>
+    <CheckListDescr>9.1) Non-woven non fusible / Non-woven fusible</CheckListDescr>
+    <PPMGroupID>DEL1751251</PPMGroupID>
+    <PPMGroupDs>TRIMS</PPMGroupDs>
+    <PPMGroupSeq>25.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000049</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000155</CheckListID>
+    <SeqNo>34</SeqNo>
+    <CheckListDescr>9.2) Woven non fusible/Woven fusible</CheckListDescr>
+    <PPMGroupID>DEL1751251</PPMGroupID>
+    <PPMGroupDs>TRIMS</PPMGroupDs>
+    <PPMGroupSeq>25.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000050</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000156</CheckListID>
+    <SeqNo>35</SeqNo>
+    <CheckListDescr>10)  Tape or Binding, if any</CheckListDescr>
+    <PPMGroupID>DEL1751251</PPMGroupID>
+    <PPMGroupDs>TRIMS</PPMGroupDs>
+    <PPMGroupSeq>25.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000051</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000157</CheckListID>
+    <SeqNo>36</SeqNo>
+    <CheckListDescr>11) Lot Sticker</CheckListDescr>
+    <PPMGroupID>DEL1751251</PPMGroupID>
+    <PPMGroupDs>TRIMS</PPMGroupDs>
+    <PPMGroupSeq>25.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000052</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000158</CheckListID>
+    <SeqNo>37</SeqNo>
+    <CheckListDescr>12) Hanger</CheckListDescr>
+    <PPMGroupID>DEL1751251</PPMGroupID>
+    <PPMGroupDs>TRIMS</PPMGroupDs>
+    <PPMGroupSeq>25.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000053</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000159</CheckListID>
+    <SeqNo>38</SeqNo>
+    <CheckListDescr>13) Poly bag</CheckListDescr>
+    <PPMGroupID>DEL1751251</PPMGroupID>
+    <PPMGroupDs>TRIMS</PPMGroupDs>
+    <PPMGroupSeq>25.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000004</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000160</CheckListID>
+    <SeqNo>39</SeqNo>
+    <CheckListDescr>14) PRX Ticket</CheckListDescr>
+    <PPMGroupID>DEL1751251</PPMGroupID>
+    <PPMGroupDs>TRIMS</PPMGroupDs>
+    <PPMGroupSeq>25.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000005</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000161</CheckListID>
+    <SeqNo>40</SeqNo>
+    <CheckListDescr>15) Main Hangtag</CheckListDescr>
+    <PPMGroupID>DEL1751251</PPMGroupID>
+    <PPMGroupDs>TRIMS</PPMGroupDs>
+    <PPMGroupSeq>25.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000006</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000162</CheckListID>
+    <SeqNo>41</SeqNo>
+    <CheckListDescr>16) Disclaimer/Special Hangtag, if any</CheckListDescr>
+    <PPMGroupID>DEL1751251</PPMGroupID>
+    <PPMGroupDs>TRIMS</PPMGroupDs>
+    <PPMGroupSeq>25.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000007</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000144</CheckListID>
+    <SeqNo>42</SeqNo>
+    <CheckListDescr>Trims Comments</CheckListDescr>
+    <PPMGroupID>DEL1751251</PPMGroupID>
+    <PPMGroupDs>TRIMS</PPMGroupDs>
+    <PPMGroupSeq>25.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000008</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks>These are the comments of the Trim</Remarks>
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>DEL0000005</CheckListID>
+    <SeqNo>43</SeqNo>
+    <CheckListDescr>Checked YES  / NO</CheckListDescr>
+    <PPMGroupID>DEL1751254</PPMGroupID>
+    <PPMGroupDs>Local Size Set</PPMGroupDs>
+    <PPMGroupSeq>30.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID xml:space="preserve">          </POTnACheckListRowID>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>DEL0000006</CheckListID>
+    <SeqNo>44</SeqNo>
+    <CheckListDescr>Approved YES / NO</CheckListDescr>
+    <PPMGroupID>DEL1751254</PPMGroupID>
+    <PPMGroupDs>Local Size Set</PPMGroupDs>
+    <PPMGroupSeq>30.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID xml:space="preserve">          </POTnACheckListRowID>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>DEL0000007</CheckListID>
+    <SeqNo>45</SeqNo>
+    <CheckListDescr>Approved with Comments YES / NO</CheckListDescr>
+    <PPMGroupID>DEL1751254</PPMGroupID>
+    <PPMGroupDs>Local Size Set</PPMGroupDs>
+    <PPMGroupSeq>30.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID xml:space="preserve">          </POTnACheckListRowID>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000164</CheckListID>
+    <SeqNo>46</SeqNo>
+    <CheckListDescr>1) Special  Comments</CheckListDescr>
+    <PPMGroupID>DEL1751254</PPMGroupID>
+    <PPMGroupDs>Local Size Set</PPMGroupDs>
+    <PPMGroupSeq>30.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000010</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000165</CheckListID>
+    <SeqNo>47</SeqNo>
+    <CheckListDescr>2) Size set OK from the buyer</CheckListDescr>
+    <PPMGroupID>DEL1751254</PPMGroupID>
+    <PPMGroupDs>Local Size Set</PPMGroupDs>
+    <PPMGroupSeq>30.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000011</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000166</CheckListID>
+    <SeqNo>48</SeqNo>
+    <CheckListDescr>3) Need to submit on line</CheckListDescr>
+    <PPMGroupID>DEL1751254</PPMGroupID>
+    <PPMGroupDs>Local Size Set</PPMGroupDs>
+    <PPMGroupSeq>30.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000012</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000167</CheckListID>
+    <SeqNo>49</SeqNo>
+    <CheckListDescr>4) NEED TO SUBMIT CCS</CheckListDescr>
+    <PPMGroupID>DEL1751254</PPMGroupID>
+    <PPMGroupDs>Local Size Set</PPMGroupDs>
+    <PPMGroupSeq>30.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000013</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks />
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000163</CheckListID>
+    <SeqNo>50</SeqNo>
+    <CheckListDescr>Local Size Set Comment</CheckListDescr>
+    <PPMGroupID>DEL1751254</PPMGroupID>
+    <PPMGroupDs>Local Size Set</PPMGroupDs>
+    <PPMGroupSeq>30.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000009</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks>Local Size Set Comment</Remarks>
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000168</CheckListID>
+    <SeqNo>51</SeqNo>
+    <CheckListDescr>Bulk Fabric Quality Comments</CheckListDescr>
+    <PPMGroupID>DEL1751255</PPMGroupID>
+    <PPMGroupDs>Bulk Fabric Quality</PPMGroupDs>
+    <PPMGroupSeq>35.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000014</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks>This is the comment of the Bulk Fabric Quality Comments</Remarks>
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000169</CheckListID>
+    <SeqNo>52</SeqNo>
+    <CheckListDescr>Cutting Details Comments</CheckListDescr>
+    <PPMGroupID>DEL1751256</PPMGroupID>
+    <PPMGroupDs>Cutting Details</PPMGroupDs>
+    <PPMGroupSeq>40.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000015</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks>This is the comment of the Cutting Details Comments</Remarks>
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000170</CheckListID>
+    <SeqNo>53</SeqNo>
+    <CheckListDescr>Special Machinery reqd, if any Comments</CheckListDescr>
+    <PPMGroupID>DEL1751257</PPMGroupID>
+    <PPMGroupDs>Special Machinery Reqd, If Any</PPMGroupDs>
+    <PPMGroupSeq>45.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000016</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks>This is the comment of the Special Machinery reqd, if any Comments</Remarks>
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>BNG0000171</CheckListID>
+    <SeqNo>54</SeqNo>
+    <CheckListDescr>Sewing Comments</CheckListDescr>
+    <PPMGroupID>DEL1751258</PPMGroupID>
+    <PPMGroupDs>Sewing Comments</PPMGroupDs>
+    <PPMGroupSeq>50.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000017</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks>This is the comment of the Sewing, This is the comment of the Sewing</Remarks>
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>DEL0000001</CheckListID>
+    <SeqNo>55</SeqNo>
+    <CheckListDescr>Label Placement Sketch Comments</CheckListDescr>
+    <PPMGroupID>DEL1751259</PPMGroupID>
+    <PPMGroupDs>Label Placement Sketch</PPMGroupDs>
+    <PPMGroupSeq>55.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000018</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks>This is the comment of the Label Placement Sketch Comments</Remarks>
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table1>
+    <CheckListID>DEL0000002</CheckListID>
+    <SeqNo>56</SeqNo>
+    <CheckListDescr>Wet-Processing Specifications Comments</CheckListDescr>
+    <PPMGroupID>DEL1751260</PPMGroupID>
+    <PPMGroupDs>Wet-Processing Specifications</PPMGroupDs>
+    <PPMGroupSeq>60.0000</PPMGroupSeq>
+    <ShowDiscussed>0</ShowDiscussed>
+    <ShowDiscussedOn>0</ShowDiscussedOn>
+    <ShowDoneOn>0</ShowDoneOn>
+    <POTnACheckListRowID>DEL0000019</POTnACheckListRowID>
+    <DoneDt>2013-10-11T00:00:00+05:30</DoneDt>
+    <Remarks>This is the comment of the Wet-Processing</Remarks>
+    <recEnable>1</recEnable>
+    <recDirty>0</recDirty>
+  </Table1>
+  <Table2>
+    <BuyerPONoCaption>Buyer PO No.</BuyerPONoCaption>
+    <BuyerPODateCaption>Buyer PO Date</BuyerPODateCaption>
+    <TemPoNoCaption>Temp PO No.</TemPoNoCaption>
+    <ReceiptDateCaption>Receipt Date</ReceiptDateCaption>
+    <CustomerItemRefCaption>Customer Ref No.</CustomerItemRefCaption>
+    <VendorItemRefCaption>Vendor Ref No.</VendorItemRefCaption>
+    <DeliveryDateCaption>Delivery Date</DeliveryDateCaption>
+    <ConfirmDateCaption>Conf. Delivery</ConfirmDateCaption>
+    <ShipmentTargetCaption>Shipment Target</ShipmentTargetCaption>
+    <ExFactoryCaption>Ex-Factory</ExFactoryCaption>
+  </Table2>
+</NewDataSet>

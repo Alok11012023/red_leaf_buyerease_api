@@ -1,0 +1,92 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="POtype" type="xs:int" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvNo" type="xs:string" minOccurs="0" />
+                <xs:element name="InvDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Currency" type="xs:string" minOccurs="0" />
+                <xs:element name="PaymentTerms" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipModeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="vInvoiceValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="VesselDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="awbNo" type="xs:string" minOccurs="0" />
+                <xs:element name="AwbDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="HAWBNo" type="xs:string" minOccurs="0" />
+                <xs:element name="LCNo" type="xs:string" minOccurs="0" />
+                <xs:element name="BillType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="BillDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="BillNumber" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="BillNumberCaption1" type="xs:string" minOccurs="0" />
+                <xs:element name="BillNumberCaption2" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsignerName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsignerAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsigneeName" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsigneeAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerName" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankName" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerBankName" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerBankAddress" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <POtype>26</POtype>
+    <pRowID>DEL0001390</pRowID>
+    <InvNo>Crys01</InvNo>
+    <InvDt>2009-07-04T00:00:00+05:30</InvDt>
+    <Currency>¥</Currency>
+    <PaymentTerms>DA 120</PaymentTerms>
+    <ShipModeDescr>Sea</ShipModeDescr>
+    <vInvoiceValue>17259.0400</vInvoiceValue>
+    <VesselDescr>CrysVessel</VesselDescr>
+    <awbNo>crys01</awbNo>
+    <AwbDate>2009-08-26T00:00:00+05:30</AwbDate>
+    <HAWBNo />
+    <LCNo />
+    <BillType>1</BillType>
+    <BillDate>2009-08-31T00:00:00+05:30</BillDate>
+    <BillNumber>1</BillNumber>
+    <BillNumberCaption1>SECOND</BillNumberCaption1>
+    <BillNumberCaption2>FIRST</BillNumberCaption2>
+    <ConsignerName>FSL Technologies</ConsignerName>
+    <Company_CIN></Company_CIN>
+    <ConsignerAddress>B-22, Sector IV
+Noida - 201301
+Uttar Predesh - India
+Phone: 0120 - 4250811 / 0120 - 4250812 / 0120 - 4250222
+Fax: 0120 - 4250811 / 0120 - 4250812 / 0120 - 42502220120 - 4250818</ConsignerAddress>
+    <ConsigneeName>Atul Enterpries</ConsigneeName>
+    <ConsigneeAddress>29-C Ramnagar,
+New Delhi-55
+New Delhi - 1100055
+Delhi - India
+Phone: +91-23681507 / 23528621
+Fax: +91-23681507 / 2352862123561256</ConsigneeAddress>
+    <BuyerName>Atul Enterpries</BuyerName>
+    <BuyerAddress>29-C Ramnagar,
+New Delhi-55
+New Delhi - 1100055
+Delhi - India</BuyerAddress>
+    <VendorBankName>HDFC</VendorBankName>
+    <VendorBankAddress>29-C RAMANGAR,
+STREET NO. 1 , NEW DELHI - 1100055 , DELHI - INDIA</VendorBankAddress>
+    <CustomerBankName>Citibank</CustomerBankName>
+    <CustomerBankAddress>United States Of America
+Phone: +1
+Fax: +1</CustomerBankAddress>
+  </Table0>
+</NewDataSet>

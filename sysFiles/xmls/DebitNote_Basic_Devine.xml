@@ -1,0 +1,998 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="CST" type="xs:string" minOccurs="0" />
+                <xs:element name="PAN" type="xs:string" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="DNNo" type="xs:string" minOccurs="0" />
+                <xs:element name="DNRefNo" type="xs:string" minOccurs="0" />
+                <xs:element name="DNDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="DNDueDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="DNAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="DNRemarks" type="xs:string" minOccurs="0" />
+                <xs:element name="AutoCompute" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="AssociateTypeID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssociateTypeName" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoName" type="xs:string" minOccurs="0" />
+                <xs:element name="DepartmentID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoContactID" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyID" type="xs:string" minOccurs="0" />
+                <xs:element name="Address" type="xs:string" minOccurs="0" />
+                <xs:element name="City" type="xs:string" minOccurs="0" />
+                <xs:element name="Zip" type="xs:string" minOccurs="0" />
+                <xs:element name="State" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryName" type="xs:string" minOccurs="0" />
+                <xs:element name="ZoneID" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoGSTIN" type="xs:string" minOccurs="0" />
+                <xs:element name="ReceivedTD" type="xs:decimal" minOccurs="0" />
+                <xs:element name="recAddDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recUserName" type="xs:string" minOccurs="0" />
+                <xs:element name="Status" type="xs:short" minOccurs="0" />
+                <xs:element name="CurrencyDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCity" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyZip" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyState" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyFax" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="Coumpnay_GSTIN" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPAN" type="xs:string" minOccurs="0" />
+                <xs:element name="CompnayHSNCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BankID" type="xs:string" minOccurs="0" />
+                <xs:element name="TaxAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="NetAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="BankName" type="xs:string" minOccurs="0" />
+                <xs:element name="BankAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCity" type="xs:string" minOccurs="0" />
+                <xs:element name="BankZip" type="xs:string" minOccurs="0" />
+                <xs:element name="BankState" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BankPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="BankPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="BankPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="BankFax" type="xs:string" minOccurs="0" />
+                <xs:element name="BankEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="BankWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="BankAccountNo" type="xs:string" minOccurs="0" />
+                <xs:element name="BankSwiftCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BankTelexNo" type="xs:string" minOccurs="0" />
+                <xs:element name="DepartmentID1" type="xs:string" minOccurs="0" />
+                <xs:element name="DepartmentName" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoContactID1" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoContactName" type="xs:string" minOccurs="0" />
+                <xs:element name="recAddDt1" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recDt1" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recUserName1" type="xs:string" minOccurs="0" />
+                <xs:element name="Status1" type="xs:short" minOccurs="0" />
+                <xs:element name="Commission_Page" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PaymentDetails" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="IsSelected" type="xs:int" minOccurs="0" />
+                <xs:element name="ItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="InvCommission" type="xs:decimal" minOccurs="0" />
+                <xs:element name="recDirty" type="xs:int" minOccurs="0" />
+                <xs:element name="AssoID2" type="xs:string" minOccurs="0" />
+                <xs:element name="PartyName" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrConv" type="xs:decimal" minOccurs="0" />
+                <xs:element name="InvAmount" type="xs:double" minOccurs="0" />
+                <xs:element name="CommissionAmount" type="xs:double" minOccurs="0" />
+                <xs:element name="RecdTD" type="xs:decimal" minOccurs="0" />
+                <xs:element name="CalcDNAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="DNAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="InvHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvNo" type="xs:string" minOccurs="0" />
+                <xs:element name="InvDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="Price" type="xs:double" minOccurs="0" />
+                <xs:element name="ShippedQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="LR" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyID" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="POItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="PriceTerms" type="xs:string" minOccurs="0" />
+                <xs:element name="vDiscount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="vGoodsValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="VGoodsValueINR" type="xs:decimal" minOccurs="0" />
+                <xs:element name="vFOBValueINR" type="xs:decimal" minOccurs="0" />
+                <xs:element name="vFOBValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="InvValueForCommissionNote" type="xs:short" minOccurs="0" />
+                <xs:element name="ConRateINR" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TotalDiscountINR" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Address" type="xs:string" minOccurs="0" />
+                <xs:element name="City" type="xs:string" minOccurs="0" />
+                <xs:element name="Zip" type="xs:string" minOccurs="0" />
+                <xs:element name="State" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table3">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="MainDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="LocID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvoiceHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="TaxHeadID" type="xs:string" minOccurs="0" />
+                <xs:element name="SeqNo" type="xs:int" minOccurs="0" />
+                <xs:element name="TaxFormulaType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="recDirty" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="recAddUser" type="xs:string" minOccurs="0" />
+                <xs:element name="recAddDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recUser" type="xs:string" minOccurs="0" />
+                <xs:element name="recDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ediDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="TaxFormulaValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TaxCalculateValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="recEnable" type="xs:unsignedByte" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table4">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="chrVal1" type="xs:string" minOccurs="0" />
+                <xs:element name="IMAGE_" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="imageName" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <CST />
+    <PAN />
+    <pRowID>GN10001305</pRowID>
+    <DNNo>DD-20-AA-C</DNNo>
+    <DNRefNo />
+    <DNDt>2019-02-28T00:00:00+05:30</DNDt>
+    <DNDueDt>2019-02-28T00:00:00+05:30</DNDueDt>
+    <DNAmount>193967.7200</DNAmount>
+    <DNRemarks />
+    <AutoCompute>1</AutoCompute>
+    <AssociateTypeID>02</AssociateTypeID>
+    <AssociateTypeName>Vendor</AssociateTypeName>
+    <AssoID>GN10000081</AssoID>
+    <AssoName>AAN APPARELS AND ACCESSORIES</AssoName>
+    <DepartmentID xml:space="preserve">          </DepartmentID>
+    <AssoContactID xml:space="preserve">          </AssoContactID>
+    <CurrencyID>DEL0000497</CurrencyID>
+    <Address>B-25. PHASE II, NOIDA</Address>
+    <City>NOIDA</City>
+    <Zip>201301</Zip>
+    <State>UTTAR PRADESH</State>
+    <CountryID>DEL0001056</CountryID>
+    <CountryName>India</CountryName>
+    <ZoneID xml:space="preserve">          </ZoneID>
+    <CountryCode>+91</CountryCode>
+    <CityCode />
+    <AssoGSTIN />
+    <ReceivedTD>0.0000</ReceivedTD>
+    <recAddDt>2019-04-25T17:35:15.223+05:30</recAddDt>
+    <recDt>2019-04-25T17:35:15.223+05:30</recDt>
+    <recUserName>divine</recUserName>
+    <Status>0</Status>
+    <CurrencyDescr> Rs. </CurrencyDescr>
+    <CompanyID>DEL0000001</CompanyID>
+    <CompanyName>Divine Design</CompanyName>
+    <Company_CIN />
+    <CompanyAddress>Plot No-885, Udyog Vihar Phase-5,</CompanyAddress>
+    <CompanyCity>Gurgaon</CompanyCity>
+    <CompanyZip>122016</CompanyZip>
+    <CompanyState>Haryana</CompanyState>
+    <CompanyCountryID>DEL0001056</CompanyCountryID>
+    <CompanyCountryDescr>India</CompanyCountryDescr>
+    <CompanyCountryCode>+91</CompanyCountryCode>
+    <CompanyCityCode />
+    <CompanyPhoneNo1>0124-4765885</CompanyPhoneNo1>
+    <CompanyPhoneNo2 />
+    <CompanyPhoneNo3 />
+    <CompanyFax />
+    <CompanyEmail>varun@divinesourcing.com</CompanyEmail>
+    <CompanyWebURL>www.divinesourcing.com</CompanyWebURL>
+    <Coumpnay_GSTIN>06AANFD6023F1ZN</Coumpnay_GSTIN>
+    <CompanyPAN>AANFD6023F</CompanyPAN>
+    <CompnayHSNCode>123456789</CompnayHSNCode>
+    <BankID xml:space="preserve">          </BankID>
+    <TaxAmount>0.00</TaxAmount>
+    <NetAmount>193967.72</NetAmount>
+    <BankName />
+    <BankAddress />
+    <BankCity />
+    <BankZip />
+    <BankState />
+    <BankCountryID xml:space="preserve">          </BankCountryID>
+    <BankCountryDescr />
+    <BankCountryCode />
+    <BankCityCode />
+    <BankPhoneNo1 />
+    <BankPhoneNo2 />
+    <BankPhoneNo3 />
+    <BankFax />
+    <BankEmail />
+    <BankWebURL />
+    <BankAccountNo />
+    <BankSwiftCode />
+    <BankTelexNo />
+    <DepartmentID1 xml:space="preserve">          </DepartmentID1>
+    <DepartmentName />
+    <AssoContactID1 xml:space="preserve">          </AssoContactID1>
+    <AssoContactName />
+    <recAddDt1>2019-04-25T17:35:14.223+05:30</recAddDt1>
+    <recDt1>2019-04-25T17:35:14.223+05:30</recDt1>
+    <recUserName1>divine</recUserName1>
+    <Status1>0</Status1>
+    <PaymentDetails />
+  </Table0>
+  <Table1>
+    <pRowID>GN10006744</pRowID>
+    <IsSelected>1</IsSelected>
+    <ItemDescr>W19B7007</ItemDescr>
+    <InvCommission>7.0000</InvCommission>
+    <recDirty>0</recDirty>
+    <AssoID2>GN10000091</AssoID2>
+    <PartyName>Decofurn</PartyName>
+    <CurrConv>70.4000</CurrConv>
+    <InvAmount>26119.5</InvAmount>
+    <CommissionAmount>1724.0850000000003</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>121375.9400</CalcDNAmount>
+    <DNAmount>121375.9400</DNAmount>
+    <InvHdrID>GN10005673</InvHdrID>
+    <InvNo>E/64/18-19</InvNo>
+    <InvDt>2019-01-16T00:00:00+05:30</InvDt>
+    <ItemID>W19B7007</ItemID>
+    <Price>5.95</Price>
+    <ShippedQty>240.0000</ShippedQty>
+    <LR>Anil Tripathi</LR>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>US $</CurrencyDescr>
+    <POItemHdrID>1078838</POItemHdrID>
+    <PriceTerms />
+    <vDiscount>0.0000</vDiscount>
+    <vGoodsValue>26119.5000</vGoodsValue>
+    <VGoodsValueINR>1838812.8000</VGoodsValueINR>
+    <vFOBValueINR>1838812.8000</vFOBValueINR>
+    <vFOBValue>26119.5000</vFOBValue>
+    <InvValueForCommissionNote>0</InvValueForCommissionNote>
+    <ConRateINR>70.4000</ConRateINR>
+    <TotalDiscountINR>0.0000</TotalDiscountINR>
+  </Table1>
+  <Table1>
+    <pRowID>GN10006744</pRowID>
+    <IsSelected>1</IsSelected>
+    <ItemDescr>W19B7007</ItemDescr>
+    <InvCommission>7.0000</InvCommission>
+    <recDirty>0</recDirty>
+    <AssoID2>GN10000091</AssoID2>
+    <PartyName>Decofurn</PartyName>
+    <CurrConv>70.4000</CurrConv>
+    <InvAmount>26119.5</InvAmount>
+    <CommissionAmount>1724.0850000000003</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>121375.9400</CalcDNAmount>
+    <DNAmount>121375.9400</DNAmount>
+    <InvHdrID>GN10005673</InvHdrID>
+    <InvNo>E/64/18-19</InvNo>
+    <InvDt>2019-01-16T00:00:00+05:30</InvDt>
+    <ItemID>W19B7007</ItemID>
+    <Price>5.95</Price>
+    <ShippedQty>240.0000</ShippedQty>
+    <LR>Anil Tripathi</LR>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>US $</CurrencyDescr>
+    <POItemHdrID>1078838</POItemHdrID>
+    <PriceTerms />
+    <vDiscount>0</vDiscount>
+    <vGoodsValue>26119.5000</vGoodsValue>
+    <VGoodsValueINR>1838812.8000</VGoodsValueINR>
+    <vFOBValueINR>1838812.8000</vFOBValueINR>
+    <vFOBValue>26119.5000</vFOBValue>
+    <InvValueForCommissionNote>0</InvValueForCommissionNote>
+    <ConRateINR>70.4000</ConRateINR>
+    <TotalDiscountINR>0.0000</TotalDiscountINR>
+  </Table1>
+  <Table1>
+    <pRowID>GN10006744</pRowID>
+    <IsSelected>1</IsSelected>
+    <ItemDescr>W19B7037</ItemDescr>
+    <InvCommission>7.0000</InvCommission>
+    <recDirty>0</recDirty>
+    <AssoID2>GN10000091</AssoID2>
+    <PartyName>Decofurn</PartyName>
+    <CurrConv>70.4000</CurrConv>
+    <InvAmount>26119.5</InvAmount>
+    <CommissionAmount>1724.0850000000003</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>121375.9400</CalcDNAmount>
+    <DNAmount>121375.9400</DNAmount>
+    <InvHdrID>GN10005673</InvHdrID>
+    <InvNo>E/64/18-19</InvNo>
+    <InvDt>2019-01-16T00:00:00+05:30</InvDt>
+    <ItemID>W19B7037</ItemID>
+    <Price>4.35</Price>
+    <ShippedQty>250.0000</ShippedQty>
+    <LR>Anil Tripathi</LR>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>US $</CurrencyDescr>
+    <POItemHdrID>1078439</POItemHdrID>
+    <PriceTerms />
+    <vDiscount>0</vDiscount>
+    <vGoodsValue>26119.5000</vGoodsValue>
+    <VGoodsValueINR>1838812.8000</VGoodsValueINR>
+    <vFOBValueINR>1838812.8000</vFOBValueINR>
+    <vFOBValue>26119.5000</vFOBValue>
+    <InvValueForCommissionNote>0</InvValueForCommissionNote>
+    <ConRateINR>70.4000</ConRateINR>
+    <TotalDiscountINR>0.0000</TotalDiscountINR>
+  </Table1>
+  <Table1>
+    <pRowID>GN10006744</pRowID>
+    <IsSelected>1</IsSelected>
+    <ItemDescr>W19B7037</ItemDescr>
+    <InvCommission>7.0000</InvCommission>
+    <recDirty>0</recDirty>
+    <AssoID2>GN10000091</AssoID2>
+    <PartyName>Decofurn</PartyName>
+    <CurrConv>70.4000</CurrConv>
+    <InvAmount>26119.5</InvAmount>
+    <CommissionAmount>1724.0850000000003</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>121375.9400</CalcDNAmount>
+    <DNAmount>121375.9400</DNAmount>
+    <InvHdrID>GN10005673</InvHdrID>
+    <InvNo>E/64/18-19</InvNo>
+    <InvDt>2019-01-16T00:00:00+05:30</InvDt>
+    <ItemID>W19B7037</ItemID>
+    <Price>4.35</Price>
+    <ShippedQty>250.0000</ShippedQty>
+    <LR>Anil Tripathi</LR>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>US $</CurrencyDescr>
+    <POItemHdrID>1078439</POItemHdrID>
+    <PriceTerms />
+    <vDiscount>0</vDiscount>
+    <vGoodsValue>26119.5000</vGoodsValue>
+    <VGoodsValueINR>1838812.8000</VGoodsValueINR>
+    <vFOBValueINR>1838812.8000</vFOBValueINR>
+    <vFOBValue>26119.5000</vFOBValue>
+    <InvValueForCommissionNote>0</InvValueForCommissionNote>
+    <ConRateINR>70.4000</ConRateINR>
+    <TotalDiscountINR>0.0000</TotalDiscountINR>
+  </Table1>
+  <Table1>
+    <pRowID>GN10006744</pRowID>
+    <IsSelected>1</IsSelected>
+    <ItemDescr>W19B7020</ItemDescr>
+    <InvCommission>7.0000</InvCommission>
+    <recDirty>0</recDirty>
+    <AssoID2>GN10000091</AssoID2>
+    <PartyName>Decofurn</PartyName>
+    <CurrConv>70.4000</CurrConv>
+    <InvAmount>26119.5</InvAmount>
+    <CommissionAmount>1724.0850000000003</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>121375.9400</CalcDNAmount>
+    <DNAmount>121375.9400</DNAmount>
+    <InvHdrID>GN10005673</InvHdrID>
+    <InvNo>E/64/18-19</InvNo>
+    <InvDt>2019-01-16T00:00:00+05:30</InvDt>
+    <ItemID>W19B7020</ItemID>
+    <Price>2.85</Price>
+    <ShippedQty>1055.0000</ShippedQty>
+    <LR>Anil Tripathi</LR>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>US $</CurrencyDescr>
+    <POItemHdrID>1081146</POItemHdrID>
+    <PriceTerms />
+    <vDiscount>0</vDiscount>
+    <vGoodsValue>26119.5000</vGoodsValue>
+    <VGoodsValueINR>1838812.8000</VGoodsValueINR>
+    <vFOBValueINR>1838812.8000</vFOBValueINR>
+    <vFOBValue>26119.5000</vFOBValue>
+    <InvValueForCommissionNote>0</InvValueForCommissionNote>
+    <ConRateINR>70.4000</ConRateINR>
+    <TotalDiscountINR>0.0000</TotalDiscountINR>
+  </Table1>
+  <Table1>
+    <pRowID>GN10006744</pRowID>
+    <IsSelected>1</IsSelected>
+    <ItemDescr>W19B7020</ItemDescr>
+    <InvCommission>7.0000</InvCommission>
+    <recDirty>0</recDirty>
+    <AssoID2>GN10000091</AssoID2>
+    <PartyName>Decofurn</PartyName>
+    <CurrConv>70.4000</CurrConv>
+    <InvAmount>26119.5</InvAmount>
+    <CommissionAmount>1724.0850000000003</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>121375.9400</CalcDNAmount>
+    <DNAmount>121375.9400</DNAmount>
+    <InvHdrID>GN10005673</InvHdrID>
+    <InvNo>E/64/18-19</InvNo>
+    <InvDt>2019-01-16T00:00:00+05:30</InvDt>
+    <ItemID>W19B7020</ItemID>
+    <Price>2.85</Price>
+    <ShippedQty>1055.0000</ShippedQty>
+    <LR>Anil Tripathi</LR>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>US $</CurrencyDescr>
+    <POItemHdrID>1081146</POItemHdrID>
+    <PriceTerms />
+    <vDiscount>0</vDiscount>
+    <vGoodsValue>26119.5000</vGoodsValue>
+    <VGoodsValueINR>1838812.8000</VGoodsValueINR>
+    <vFOBValueINR>1838812.8000</vFOBValueINR>
+    <vFOBValue>26119.5000</vFOBValue>
+    <InvValueForCommissionNote>0</InvValueForCommissionNote>
+    <ConRateINR>70.4000</ConRateINR>
+    <TotalDiscountINR>0.0000</TotalDiscountINR>
+  </Table1>
+  <Table1>
+    <pRowID>GN10006744</pRowID>
+    <IsSelected>1</IsSelected>
+    <ItemDescr>W19B7009</ItemDescr>
+    <InvCommission>5.0000</InvCommission>
+    <recDirty>0</recDirty>
+    <AssoID2>GN10000091</AssoID2>
+    <PartyName>Decofurn</PartyName>
+    <CurrConv>70.4000</CurrConv>
+    <InvAmount>26119.5</InvAmount>
+    <CommissionAmount>1724.0850000000003</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>121375.9400</CalcDNAmount>
+    <DNAmount>121375.9400</DNAmount>
+    <InvHdrID>GN10005673</InvHdrID>
+    <InvNo>E/64/18-19</InvNo>
+    <InvDt>2019-01-16T00:00:00+05:30</InvDt>
+    <ItemID>W19B7009</ItemID>
+    <Price>3.3</Price>
+    <ShippedQty>790.0000</ShippedQty>
+    <LR>Anil Tripathi</LR>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>US $</CurrencyDescr>
+    <POItemHdrID>1078870</POItemHdrID>
+    <PriceTerms />
+    <vDiscount>0</vDiscount>
+    <vGoodsValue>26119.5000</vGoodsValue>
+    <VGoodsValueINR>1838812.8000</VGoodsValueINR>
+    <vFOBValueINR>1838812.8000</vFOBValueINR>
+    <vFOBValue>26119.5000</vFOBValue>
+    <InvValueForCommissionNote>0</InvValueForCommissionNote>
+    <ConRateINR>70.4000</ConRateINR>
+    <TotalDiscountINR>0.0000</TotalDiscountINR>
+  </Table1>
+  <Table1>
+    <pRowID>GN10006744</pRowID>
+    <IsSelected>1</IsSelected>
+    <ItemDescr>W19B7009</ItemDescr>
+    <InvCommission>5.0000</InvCommission>
+    <recDirty>0</recDirty>
+    <AssoID2>GN10000091</AssoID2>
+    <PartyName>Decofurn</PartyName>
+    <CurrConv>70.4000</CurrConv>
+    <InvAmount>26119.5</InvAmount>
+    <CommissionAmount>1724.0850000000003</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>121375.9400</CalcDNAmount>
+    <DNAmount>121375.9400</DNAmount>
+    <InvHdrID>GN10005673</InvHdrID>
+    <InvNo>E/64/18-19</InvNo>
+    <InvDt>2019-01-16T00:00:00+05:30</InvDt>
+    <ItemID>W19B7009</ItemID>
+    <Price>3.3</Price>
+    <ShippedQty>790.0000</ShippedQty>
+    <LR>Anil Tripathi</LR>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>US $</CurrencyDescr>
+    <POItemHdrID>1078870</POItemHdrID>
+    <PriceTerms />
+    <vDiscount>0</vDiscount>
+    <vGoodsValue>26119.5000</vGoodsValue>
+    <VGoodsValueINR>1838812.8000</VGoodsValueINR>
+    <vFOBValueINR>1838812.8000</vFOBValueINR>
+    <vFOBValue>26119.5000</vFOBValue>
+    <InvValueForCommissionNote>0</InvValueForCommissionNote>
+    <ConRateINR>70.4000</ConRateINR>
+    <TotalDiscountINR>0.0000</TotalDiscountINR>
+  </Table1>
+  <Table1>
+    <pRowID>GN10006744</pRowID>
+    <IsSelected>1</IsSelected>
+    <ItemDescr>W19B7008</ItemDescr>
+    <InvCommission>7.0000</InvCommission>
+    <recDirty>0</recDirty>
+    <AssoID2>GN10000091</AssoID2>
+    <PartyName>Decofurn</PartyName>
+    <CurrConv>70.4000</CurrConv>
+    <InvAmount>26119.5</InvAmount>
+    <CommissionAmount>1724.0850000000003</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>121375.9400</CalcDNAmount>
+    <DNAmount>121375.9400</DNAmount>
+    <InvHdrID>GN10005673</InvHdrID>
+    <InvNo>E/64/18-19</InvNo>
+    <InvDt>2019-01-16T00:00:00+05:30</InvDt>
+    <ItemID>W19B7008</ItemID>
+    <Price>3.5</Price>
+    <ShippedQty>250.0000</ShippedQty>
+    <LR>Anil Tripathi</LR>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>US $</CurrencyDescr>
+    <POItemHdrID>1078436</POItemHdrID>
+    <PriceTerms />
+    <vDiscount>0</vDiscount>
+    <vGoodsValue>26119.5000</vGoodsValue>
+    <VGoodsValueINR>1838812.8000</VGoodsValueINR>
+    <vFOBValueINR>1838812.8000</vFOBValueINR>
+    <vFOBValue>26119.5000</vFOBValue>
+    <InvValueForCommissionNote>0</InvValueForCommissionNote>
+    <ConRateINR>70.4000</ConRateINR>
+    <TotalDiscountINR>0.0000</TotalDiscountINR>
+  </Table1>
+  <Table1>
+    <pRowID>GN10006744</pRowID>
+    <IsSelected>1</IsSelected>
+    <ItemDescr>W19B7008</ItemDescr>
+    <InvCommission>7.0000</InvCommission>
+    <recDirty>0</recDirty>
+    <AssoID2>GN10000091</AssoID2>
+    <PartyName>Decofurn</PartyName>
+    <CurrConv>70.4000</CurrConv>
+    <InvAmount>26119.5</InvAmount>
+    <CommissionAmount>1724.0850000000003</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>121375.9400</CalcDNAmount>
+    <DNAmount>121375.9400</DNAmount>
+    <InvHdrID>GN10005673</InvHdrID>
+    <InvNo>E/64/18-19</InvNo>
+    <InvDt>2019-01-16T00:00:00+05:30</InvDt>
+    <ItemID>W19B7008</ItemID>
+    <Price>3.5</Price>
+    <ShippedQty>250.0000</ShippedQty>
+    <LR>Anil Tripathi</LR>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>US $</CurrencyDescr>
+    <POItemHdrID>1078436</POItemHdrID>
+    <PriceTerms />
+    <vDiscount>0</vDiscount>
+    <vGoodsValue>26119.5000</vGoodsValue>
+    <VGoodsValueINR>1838812.8000</VGoodsValueINR>
+    <vFOBValueINR>1838812.8000</vFOBValueINR>
+    <vFOBValue>26119.5000</vFOBValue>
+    <InvValueForCommissionNote>0</InvValueForCommissionNote>
+    <ConRateINR>70.4000</ConRateINR>
+    <TotalDiscountINR>0.0000</TotalDiscountINR>
+  </Table1>
+  <Table1>
+    <pRowID>GN10006744</pRowID>
+    <IsSelected>1</IsSelected>
+    <ItemDescr>W19B7038</ItemDescr>
+    <InvCommission>7.0000</InvCommission>
+    <recDirty>0</recDirty>
+    <AssoID2>GN10000091</AssoID2>
+    <PartyName>Decofurn</PartyName>
+    <CurrConv>70.4000</CurrConv>
+    <InvAmount>26119.5</InvAmount>
+    <CommissionAmount>1724.0850000000003</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>121375.9400</CalcDNAmount>
+    <DNAmount>121375.9400</DNAmount>
+    <InvHdrID>GN10005673</InvHdrID>
+    <InvNo>E/64/18-19</InvNo>
+    <InvDt>2019-01-16T00:00:00+05:30</InvDt>
+    <ItemID>W19B7038</ItemID>
+    <Price>3.5</Price>
+    <ShippedQty>256.0000</ShippedQty>
+    <LR>Anil Tripathi</LR>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>US $</CurrencyDescr>
+    <POItemHdrID>1078438</POItemHdrID>
+    <PriceTerms />
+    <vDiscount>0</vDiscount>
+    <vGoodsValue>26119.5000</vGoodsValue>
+    <VGoodsValueINR>1838812.8000</VGoodsValueINR>
+    <vFOBValueINR>1838812.8000</vFOBValueINR>
+    <vFOBValue>26119.5000</vFOBValue>
+    <InvValueForCommissionNote>0</InvValueForCommissionNote>
+    <ConRateINR>70.4000</ConRateINR>
+    <TotalDiscountINR>0.0000</TotalDiscountINR>
+  </Table1>
+  <Table1>
+    <pRowID>GN10006744</pRowID>
+    <IsSelected>1</IsSelected>
+    <ItemDescr>W19B7038</ItemDescr>
+    <InvCommission>7.0000</InvCommission>
+    <recDirty>0</recDirty>
+    <AssoID2>GN10000091</AssoID2>
+    <PartyName>Decofurn</PartyName>
+    <CurrConv>70.4000</CurrConv>
+    <InvAmount>26119.5</InvAmount>
+    <CommissionAmount>1724.0850000000003</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>121375.9400</CalcDNAmount>
+    <DNAmount>121375.9400</DNAmount>
+    <InvHdrID>GN10005673</InvHdrID>
+    <InvNo>E/64/18-19</InvNo>
+    <InvDt>2019-01-16T00:00:00+05:30</InvDt>
+    <ItemID>W19B7038</ItemID>
+    <Price>3.5</Price>
+    <ShippedQty>256.0000</ShippedQty>
+    <LR>Anil Tripathi</LR>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>US $</CurrencyDescr>
+    <POItemHdrID>1078438</POItemHdrID>
+    <PriceTerms />
+    <vDiscount>0</vDiscount>
+    <vGoodsValue>26119.5000</vGoodsValue>
+    <VGoodsValueINR>1838812.8000</VGoodsValueINR>
+    <vFOBValueINR>1838812.8000</vFOBValueINR>
+    <vFOBValue>26119.5000</vFOBValue>
+    <InvValueForCommissionNote>0</InvValueForCommissionNote>
+    <ConRateINR>70.4000</ConRateINR>
+    <TotalDiscountINR>0.0000</TotalDiscountINR>
+  </Table1>
+  <Table1>
+    <pRowID>GN10006744</pRowID>
+    <IsSelected>1</IsSelected>
+    <ItemDescr>W19B7038</ItemDescr>
+    <InvCommission>7.0000</InvCommission>
+    <recDirty>0</recDirty>
+    <AssoID2>GN10000091</AssoID2>
+    <PartyName>Decofurn</PartyName>
+    <CurrConv>70.4000</CurrConv>
+    <InvAmount>26119.5</InvAmount>
+    <CommissionAmount>1724.0850000000003</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>121375.9400</CalcDNAmount>
+    <DNAmount>121375.9400</DNAmount>
+    <InvHdrID>GN10005673</InvHdrID>
+    <InvNo>E/64/18-19</InvNo>
+    <InvDt>2019-01-16T00:00:00+05:30</InvDt>
+    <ItemID>W19B7038</ItemID>
+    <Price>3.5</Price>
+    <ShippedQty>256.0000</ShippedQty>
+    <LR>Anil Tripathi</LR>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>US $</CurrencyDescr>
+    <POItemHdrID>1078839</POItemHdrID>
+    <PriceTerms />
+    <vDiscount>0</vDiscount>
+    <vGoodsValue>26119.5000</vGoodsValue>
+    <VGoodsValueINR>1838812.8000</VGoodsValueINR>
+    <vFOBValueINR>1838812.8000</vFOBValueINR>
+    <vFOBValue>26119.5000</vFOBValue>
+    <InvValueForCommissionNote>0</InvValueForCommissionNote>
+    <ConRateINR>70.4000</ConRateINR>
+    <TotalDiscountINR>0.0000</TotalDiscountINR>
+  </Table1>
+  <Table1>
+    <pRowID>GN10006744</pRowID>
+    <IsSelected>1</IsSelected>
+    <ItemDescr>W19B7038</ItemDescr>
+    <InvCommission>7.0000</InvCommission>
+    <recDirty>0</recDirty>
+    <AssoID2>GN10000091</AssoID2>
+    <PartyName>Decofurn</PartyName>
+    <CurrConv>70.4000</CurrConv>
+    <InvAmount>26119.5</InvAmount>
+    <CommissionAmount>1724.0850000000003</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>121375.9400</CalcDNAmount>
+    <DNAmount>121375.9400</DNAmount>
+    <InvHdrID>GN10005673</InvHdrID>
+    <InvNo>E/64/18-19</InvNo>
+    <InvDt>2019-01-16T00:00:00+05:30</InvDt>
+    <ItemID>W19B7038</ItemID>
+    <Price>3.5</Price>
+    <ShippedQty>256.0000</ShippedQty>
+    <LR>Anil Tripathi</LR>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>US $</CurrencyDescr>
+    <POItemHdrID>1078839</POItemHdrID>
+    <PriceTerms />
+    <vDiscount>0</vDiscount>
+    <vGoodsValue>26119.5000</vGoodsValue>
+    <VGoodsValueINR>1838812.8000</VGoodsValueINR>
+    <vFOBValueINR>1838812.8000</vFOBValueINR>
+    <vFOBValue>26119.5000</vFOBValue>
+    <InvValueForCommissionNote>0</InvValueForCommissionNote>
+    <ConRateINR>70.4000</ConRateINR>
+    <TotalDiscountINR>0.0000</TotalDiscountINR>
+  </Table1>
+  <Table1>
+    <pRowID>GN10006744</pRowID>
+    <IsSelected>1</IsSelected>
+    <ItemDescr>W19SK7275</ItemDescr>
+    <InvCommission>7.0000</InvCommission>
+    <recDirty>0</recDirty>
+    <AssoID2>GN10000091</AssoID2>
+    <PartyName>Decofurn</PartyName>
+    <CurrConv>70.4000</CurrConv>
+    <InvAmount>26119.5</InvAmount>
+    <CommissionAmount>1724.0850000000003</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>121375.9400</CalcDNAmount>
+    <DNAmount>121375.9400</DNAmount>
+    <InvHdrID>GN10005673</InvHdrID>
+    <InvNo>E/64/18-19</InvNo>
+    <InvDt>2019-01-16T00:00:00+05:30</InvDt>
+    <ItemID>W19SK7275</ItemID>
+    <Price>4.5</Price>
+    <ShippedQty>1006.0000</ShippedQty>
+    <LR>Anil Tripathi</LR>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>US $</CurrencyDescr>
+    <POItemHdrID>1078882</POItemHdrID>
+    <PriceTerms />
+    <vDiscount>0</vDiscount>
+    <vGoodsValue>26119.5000</vGoodsValue>
+    <VGoodsValueINR>1838812.8000</VGoodsValueINR>
+    <vFOBValueINR>1838812.8000</vFOBValueINR>
+    <vFOBValue>26119.5000</vFOBValue>
+    <InvValueForCommissionNote>0</InvValueForCommissionNote>
+    <ConRateINR>70.4000</ConRateINR>
+    <TotalDiscountINR>0.0000</TotalDiscountINR>
+  </Table1>
+  <Table1>
+    <pRowID>GN10006745</pRowID>
+    <IsSelected>1</IsSelected>
+    <ItemDescr>W19SK7286</ItemDescr>
+    <InvCommission>7.0000</InvCommission>
+    <recDirty>0</recDirty>
+    <AssoID2>GN10000091</AssoID2>
+    <PartyName>Decofurn</PartyName>
+    <CurrConv>70.3000</CurrConv>
+    <InvAmount>16850.55</InvAmount>
+    <CommissionAmount>1032.5984999999998</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>72591.7800</CalcDNAmount>
+    <DNAmount>72591.7800</DNAmount>
+    <InvHdrID>GN10005660</InvHdrID>
+    <InvNo>E/67/18-19</InvNo>
+    <InvDt>2019-02-05T00:00:00+05:30</InvDt>
+    <ItemID>W19SK7286</ItemID>
+    <Price>5.2</Price>
+    <ShippedQty>877.0000</ShippedQty>
+    <LR>Anil Tripathi</LR>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>US $</CurrencyDescr>
+    <POItemHdrID>1078874</POItemHdrID>
+    <PriceTerms />
+    <vDiscount>0.0000</vDiscount>
+    <vGoodsValue>16850.5500</vGoodsValue>
+    <VGoodsValueINR>1184593.6650</VGoodsValueINR>
+    <vFOBValueINR>1184593.6650</vFOBValueINR>
+    <vFOBValue>16850.5500</vFOBValue>
+    <InvValueForCommissionNote>0</InvValueForCommissionNote>
+    <ConRateINR>70.3000</ConRateINR>
+    <TotalDiscountINR>0.0000</TotalDiscountINR>
+  </Table1>
+  <Table1>
+    <pRowID>GN10006745</pRowID>
+    <IsSelected>1</IsSelected>
+    <ItemDescr>W19SK1910</ItemDescr>
+    <InvCommission>5.0000</InvCommission>
+    <recDirty>0</recDirty>
+    <AssoID2>GN10000091</AssoID2>
+    <PartyName>Decofurn</PartyName>
+    <CurrConv>70.3000</CurrConv>
+    <InvAmount>16850.55</InvAmount>
+    <CommissionAmount>1032.5984999999998</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>72591.7800</CalcDNAmount>
+    <DNAmount>72591.7800</DNAmount>
+    <InvHdrID>GN10005660</InvHdrID>
+    <InvNo>E/67/18-19</InvNo>
+    <InvDt>2019-02-05T00:00:00+05:30</InvDt>
+    <ItemID>W19SK1910</ItemID>
+    <Price>4.65</Price>
+    <ShippedQty>790.0000</ShippedQty>
+    <LR>Anil Tripathi</LR>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>US $</CurrencyDescr>
+    <POItemHdrID>1078872</POItemHdrID>
+    <PriceTerms />
+    <vDiscount>0</vDiscount>
+    <vGoodsValue>16850.5500</vGoodsValue>
+    <VGoodsValueINR>1184593.6650</VGoodsValueINR>
+    <vFOBValueINR>1184593.6650</vFOBValueINR>
+    <vFOBValue>16850.5500</vFOBValue>
+    <InvValueForCommissionNote>0</InvValueForCommissionNote>
+    <ConRateINR>70.3000</ConRateINR>
+    <TotalDiscountINR>0.0000</TotalDiscountINR>
+  </Table1>
+  <Table1>
+    <pRowID>GN10006745</pRowID>
+    <IsSelected>1</IsSelected>
+    <ItemDescr>W19SK1910</ItemDescr>
+    <InvCommission>5.0000</InvCommission>
+    <recDirty>0</recDirty>
+    <AssoID2>GN10000091</AssoID2>
+    <PartyName>Decofurn</PartyName>
+    <CurrConv>70.3000</CurrConv>
+    <InvAmount>16850.55</InvAmount>
+    <CommissionAmount>1032.5984999999998</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>72591.7800</CalcDNAmount>
+    <DNAmount>72591.7800</DNAmount>
+    <InvHdrID>GN10005660</InvHdrID>
+    <InvNo>E/67/18-19</InvNo>
+    <InvDt>2019-02-05T00:00:00+05:30</InvDt>
+    <ItemID>W19SK1910</ItemID>
+    <Price>4.65</Price>
+    <ShippedQty>790.0000</ShippedQty>
+    <LR>Anil Tripathi</LR>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>US $</CurrencyDescr>
+    <POItemHdrID>1078872</POItemHdrID>
+    <PriceTerms />
+    <vDiscount>0</vDiscount>
+    <vGoodsValue>16850.5500</vGoodsValue>
+    <VGoodsValueINR>1184593.6650</VGoodsValueINR>
+    <vFOBValueINR>1184593.6650</vFOBValueINR>
+    <vFOBValue>16850.5500</vFOBValue>
+    <InvValueForCommissionNote>0</InvValueForCommissionNote>
+    <ConRateINR>70.3000</ConRateINR>
+    <TotalDiscountINR>0.0000</TotalDiscountINR>
+  </Table1>
+  <Table1>
+    <pRowID>GN10006745</pRowID>
+    <IsSelected>1</IsSelected>
+    <ItemDescr>W19B7035</ItemDescr>
+    <InvCommission>7.0000</InvCommission>
+    <recDirty>0</recDirty>
+    <AssoID2>GN10000091</AssoID2>
+    <PartyName>Decofurn</PartyName>
+    <CurrConv>70.3000</CurrConv>
+    <InvAmount>16850.55</InvAmount>
+    <CommissionAmount>1032.5984999999998</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>72591.7800</CalcDNAmount>
+    <DNAmount>72591.7800</DNAmount>
+    <InvHdrID>GN10005660</InvHdrID>
+    <InvNo>E/67/18-19</InvNo>
+    <InvDt>2019-02-05T00:00:00+05:30</InvDt>
+    <ItemID>W19B7035</ItemID>
+    <Price>3.7</Price>
+    <ShippedQty>250.0000</ShippedQty>
+    <LR>Anil Tripathi</LR>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>US $</CurrencyDescr>
+    <POItemHdrID>1078437</POItemHdrID>
+    <PriceTerms />
+    <vDiscount>0</vDiscount>
+    <vGoodsValue>16850.5500</vGoodsValue>
+    <VGoodsValueINR>1184593.6650</VGoodsValueINR>
+    <vFOBValueINR>1184593.6650</vFOBValueINR>
+    <vFOBValue>16850.5500</vFOBValue>
+    <InvValueForCommissionNote>0</InvValueForCommissionNote>
+    <ConRateINR>70.3000</ConRateINR>
+    <TotalDiscountINR>0.0000</TotalDiscountINR>
+  </Table1>
+  <Table1>
+    <pRowID>GN10006745</pRowID>
+    <IsSelected>1</IsSelected>
+    <ItemDescr>W19B7035</ItemDescr>
+    <InvCommission>7.0000</InvCommission>
+    <recDirty>0</recDirty>
+    <AssoID2>GN10000091</AssoID2>
+    <PartyName>Decofurn</PartyName>
+    <CurrConv>70.3000</CurrConv>
+    <InvAmount>16850.55</InvAmount>
+    <CommissionAmount>1032.5984999999998</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>72591.7800</CalcDNAmount>
+    <DNAmount>72591.7800</DNAmount>
+    <InvHdrID>GN10005660</InvHdrID>
+    <InvNo>E/67/18-19</InvNo>
+    <InvDt>2019-02-05T00:00:00+05:30</InvDt>
+    <ItemID>W19B7035</ItemID>
+    <Price>3.7</Price>
+    <ShippedQty>212.0000</ShippedQty>
+    <LR>Anil Tripathi</LR>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>US $</CurrencyDescr>
+    <POItemHdrID>1078437</POItemHdrID>
+    <PriceTerms />
+    <vDiscount>0</vDiscount>
+    <vGoodsValue>16850.5500</vGoodsValue>
+    <VGoodsValueINR>1184593.6650</VGoodsValueINR>
+    <vFOBValueINR>1184593.6650</vFOBValueINR>
+    <vFOBValue>16850.5500</vFOBValue>
+    <InvValueForCommissionNote>0</InvValueForCommissionNote>
+    <ConRateINR>70.3000</ConRateINR>
+    <TotalDiscountINR>0.0000</TotalDiscountINR>
+  </Table1>
+  <Table1>
+    <pRowID>GN10006745</pRowID>
+    <IsSelected>1</IsSelected>
+    <ItemDescr>W19B1810</ItemDescr>
+    <InvCommission>7.0000</InvCommission>
+    <recDirty>0</recDirty>
+    <AssoID2>GN10000091</AssoID2>
+    <PartyName>Decofurn</PartyName>
+    <CurrConv>70.3000</CurrConv>
+    <InvAmount>16850.55</InvAmount>
+    <CommissionAmount>1032.5984999999998</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>72591.7800</CalcDNAmount>
+    <DNAmount>72591.7800</DNAmount>
+    <InvHdrID>GN10005660</InvHdrID>
+    <InvNo>E/67/18-19</InvNo>
+    <InvDt>2019-02-05T00:00:00+05:30</InvDt>
+    <ItemID>W19B1810</ItemID>
+    <Price>3.25</Price>
+    <ShippedQty>995.0000</ShippedQty>
+    <LR>Anil Tripathi</LR>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>US $</CurrencyDescr>
+    <POItemHdrID>1078880</POItemHdrID>
+    <PriceTerms />
+    <vDiscount>0</vDiscount>
+    <vGoodsValue>16850.5500</vGoodsValue>
+    <VGoodsValueINR>1184593.6650</VGoodsValueINR>
+    <vFOBValueINR>1184593.6650</vFOBValueINR>
+    <vFOBValue>16850.5500</vFOBValue>
+    <InvValueForCommissionNote>0</InvValueForCommissionNote>
+    <ConRateINR>70.3000</ConRateINR>
+    <TotalDiscountINR>0.0000</TotalDiscountINR>
+  </Table1>
+  <Table2>
+    <CompanyName>Divine Sourcing</CompanyName>
+    <Address>Plot No-885, Udyog Vihar Phase-5,</Address>
+    <City>Gurgaon</City>
+    <Zip>122016</Zip>
+    <State>Haryana</State>
+  </Table2>
+  <Table4>
+    <chrVal1>Terms &amp; Conditions:-
+:- Note : PLEASE MAKE CHEQUE/DD FAVOURING : "DIVINE DESIGN" PAYABLE AT NEW DELHI
+:- Commission as agreed by and between the parties and shall be payable at the time of final Inspection of goods.
+:- We can accept 07 days post dated cheque from the date of Commission Bill in INR. 
+:- We do not accept outstation cheque
+:- Exchange rate as applicable on the date of invoice as per website www.cbec.gov.in 
+:- All disputes are subject to Delhi jurisdiction only.</chrVal1>
+    <IMAGE_>/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCABDAJADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3+iiigAoqrd6lZWGPtV1FEW+6rNyfoOpqifFGlKu5pZwv942suPz21apzeqQ7M2KKqWWp2OpIWsruG4A+95bglfqO341bqWmnZiOY8TS6s2saVZ6ZJMqzRzvKIpUiJ2+Xg7mRv7x4wM59qzp/GGpx3slnbQWksxna3RHZt8G2ZIw82B0YPuGAO3XkjrrvULeyeJJvNLy52LHEzk4xn7oOByKnEkWSQ6ZztPI6+n1os7XA4vxNq9xZa01vLrb6cE0szwrEqETT7iMBWUl+g+Uc81A3iTXLRJby4Rn3StZraiMYS4eGJohwM43l0JJ/iHpXYpqtjI8iibmI4bKMO+3gkc88cVIb61VVYzIFZBID6rjOf0NPll2HZnDnWPEVnrXlC5kvYbGSb7TD5ChriNIbbO3AHzAySOAOvK+mK+geIr7UNVsvturhVkhtHWN7mOAyb4lY4jMe5sk9iPTjFegSX9tFKInkw5OMBSfT0HuPzpzXMC3IgYnzNu77pwB7noKVmFmcfrGtXll4wWFdRZofNt0SziKrIN5wfkZcyqc8srfJg8cHOZJ4g1VdKins9XmutUls55L6zEKH7Gyxk5ChcqVcBAGzuz3PNd/Bf2d0VMUqs27auQQc4zxntgHn2pVv7IzCNZk3uMj34z1+lHLLsFmcXqev6jqWs+XoN211ZNNBGhtpUUM3k3DuokKsM/LET+A4zVWz8QXc1ov9r6/Npmy0eSNhEnmNMJZFaNsp87xgRqVUDcSSAQRXepqNiYt63ESxgnknAGOvX60+W7tIuZp4Vw+MswGGAz/KjlYrHDTeItdt7+a5WSSaztDdtcW4txvaJWjAZeM7k3Ftvcbh1xVaLxNfCCG4vNTuVug1p5NpEsSmeN44y0m1gDJuZnUhT8uOMEHPpXFJgEgkDI6H0pALXPXusLcsY4J5Y7UZ3S28ZkllA4bYADhR0L+vA9a0NUd5DBYRMVe6Yh2HVYh98j35AH+9Rf2kMUMVxE32aW2AWJkXPy9NmO4PAA9cVrDlTTY0ZyXcFktw1jaxyOFEhlRSzSIwOx88lxng1JPfXscsyQyxBjMPmcFwEEWWwuf7wx+NWoNJjeOM3QLBR8sWflXPPOPvH9PQVb/s+yKbfskG0dB5YqnON9h3Rz8stlqN5Z29/prLeuibrqEbGilKbsBh83AH6jNX7e6vNKuYrLUpDcW8p2QXxAB3dkkA4DHsw4PTAOMvl046fN9tsI9+xdr255JX/YJ5B9uh9utXmW21XTsECW2uI/zB/kf5USkna2wNobc6fFd3ltcS8+QGCr2ydvP4bf1qnaaFHbXUc7TeaYs7QYwPXBPq3J5qbR5pWt5LW5cvc2khhkc9XGAVb8VIP1zWjWblKPu3FdrQzI9KkV1L3W8RuzRgJjG5wxB556Y7Un9jr5Rj83jccZTouMBfoATWpRR7SQXZk/2TMk2+K5UqGJVJEJwPlwMhgTjb3qW5017m6Mn2jZGy7WVU+YjBGM5xjnPINaNU9Su7mztlltrJrtt4DIrYKr3boScegBNNSk2HMzGsL6PUtWu7WK+H9paewVkeDarLgjcBu5GSec8EdOmbn9hYiKLcHJ4JxwR5e3OM4yDyD+FcHpj3ct74k1CC5063uYdTM0BllfOREm5MEA7WBwcjrzjIFdzGdc1DTFYtZQ/aIc42yBk3D6ggjNdFaLg9HpoHMyVtNvrgD7XdwPg4KpAVBXjjknrz+dU5tB1MLILfUk3SB4y0iHKISCuMH7wAwc8HFXPC0l5L4Y09tQuDcXgi2zSldpZwSDx65Fa9YOcoSa7BzMZChjgjjLFiqhSxGM4HWn0UVkIxlkQ+KbySRgFtrGMZJ4AdnLH/AMcX8qsag6i8tPMBMMSyTtjuVAA47/eJ+oFUNTsYbvW2tLjIiv7QKGB53RPnj3w5/I1Pd28Om2lk5G61tv3MpbHETDaSfodpPtk1s0tP6/rUotRaojI3mwyRSK20x5Dkcgfwkj+IVUfxFEEYpaT5Cbh5m1BnAIHXI4YdquR6TZJg7Gdg24NJIzHPbkn2H5Uv9k2n2yO58sho4/KVM/IBz2+hP51KdO4aGZ/wkE9wWSztkLkKV3sTjIHLADgHIwc84PpQbi/TTbn+zbfNwJUdYX4wHCsR7ck9a3jtRSThVUcnoAKo6TmaOe9IwLqUyJxg7AAq/mBn8aalHdILor20jp4iZHCq9xYpI4Ax8ysR/wCzAfhWxWJbg3HjG9nH3LW0jtzx/GxLn9Nn51t0qm69BMKKKKzEFQ3V1BY2slzdSrFDGMu7dAKmqlqOnrqUUcMkjLErh3Ver46D88H8KcbX12BDobO0spbq4QBDdSiWVmPBfaqA+3CirKOsiK6MGVhlWByCKxW0B3VVkuRIqFXAZDyw2AZ59E/Wrem6Z/ZkbQxODEQOOeCFAz+OCatqNr31HZEtrf6fOTHaXNu+HZSsbg/NySOO/U1crA/sKaNCVmGxQAIY84IGcjJOQCD93OBzioLTw/d21xDqEci/a0DDy5ZXK7CuAh5PQ8/hVckHtIdkdNRRRWJJn6vZSXlqj2zBbu3kE1uxOBuH8J9mBKn2NSWV9Bqdj5yjAOUlikHMbD7yMPUVcrLvdKdp3vNPlW3u3AEm5d0c4HQOv/sw5HuOKtNNWYyjaXlzbXMttaQmezRsRrJKAVHGArenPyg9R0PGK0v7Tk3bRpd8W6fdTH57sVzg00W8ccE1nPZKg2NuU3cWzGAEYHK7RnG4DGTViN45pcXGoWxjRiAI5GLEHzOduPvZZeOelbShF6oqyZav7tp0ZboBYckfZUIYvgZy7Z+5jkgc/XpVW08T3EMktteW7SSlA1sF2hpHP/LPAJGOeG6FQT2JM1ok5jXybdrmdSAH8prWBcYIODyT16A5yR0rSsNJNvN9ru5hcXm3arBNqQr/AHY1/hHTnkn17UNwirNBoS6VYvY2ZWZxJcyuZp3HRnbrj2HAHsBV6iiudtt3ZAUUUUgMjxLqraPoc1zDg3TlYbddhfMrnavyjlgCckDnANYth44SWwi+0W5N2qxJMufL/etP5BG1uR83zYPOCK654o5ChkjVijbkLDO04xkehwT+dV5NL06a4W4lsLV5kfesjQqWDccg4zngc+woA5PRPGeoXd1bLfWUAgufITzIZf8AVySRs2MEcj5euRjPfmtLxVquo2L2iabNGu9JZZQqpJKVUDBVGZQygn5sHPTHWttNNsY0KR2VsiltxVYlAzzz068n8zSXWmaffQxw3djbXEUZyiSxK6r24BHHFAHJRePvlkKW63apskaQSCFfLbygCgbluZM4OCB7kZmHjxvKy2mBJJQr2yG4yZVLSD+FSQf3ZOADwe2DjZ1LwxpeqzwS3MR/dNv2IdqscqckevyryMHAx0q9LpenzxiOaxtpEGMK8KkDBJHb1J/M0AcjB4/lmjmnXT43iMX2qJTcBCIRbxStuJBBb96AAOD6jGauJ43y0bPpjpDdTPb2TGUbp5FcLtIx8hOS3JPCNnpW++i6VIoWTTbNgNuA0CnG0YXt2HA9KJtJtJ7y0uHQ5tZHljReE8xgQXI7tgtz/tGgC9RRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAH//2Q==</IMAGE_>
+    <imageName>DebitNote_DigitalSign.jpg</imageName>
+  </Table4>
+</NewDataSet>

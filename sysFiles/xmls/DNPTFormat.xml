@@ -1,0 +1,255 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="DNNo" type="xs:string" minOccurs="0" />
+                <xs:element name="DNDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="DisplayName" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCity" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyZip" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyState" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyFax" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="DisplayName1" type="xs:string" minOccurs="0" />
+                <xs:element name="Department" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyM" type="xs:string" minOccurs="0" />
+                <xs:element name="Currency" type="xs:string" minOccurs="0" />
+                <xs:element name="TotalGBP" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoType" type="xs:string" minOccurs="0" />
+                <xs:element name="InvNo" type="xs:string" minOccurs="0" />
+                <xs:element name="InvHdrID1" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="vInvoiceValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="IIPoNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemSet" type="xs:string" minOccurs="0" />
+                <xs:element name="ShippedQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Price" type="xs:decimal" minOccurs="0" />
+                <xs:element name="DNAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="vInvoiceValue1" type="xs:decimal" minOccurs="0" />
+                <xs:element name="DisplayName" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="InvNo" type="xs:string" minOccurs="0" />
+                <xs:element name="DNAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="vInvoiceValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="DisplayName" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <DNNo>CN/121/0910</DNNo>
+    <DNDt>2009-09-15T00:00:00+05:30</DNDt>
+    <DisplayName>A.M.Glass International [Head Off ]</DisplayName>
+    <CompanyAddress>Opp. Rasna Talkies
+Bari Ka Nagla
+Bye Pass Road
+Firozabad - 283203
+Uttar Pradesh - India
+Phone: +91-5612-281074 / 280341
+Fax: 281074</CompanyAddress>
+    <CompanyCity>Firozabad</CompanyCity>
+    <CompanyZip>283203</CompanyZip>
+    <CompanyState>Uttar Pradesh</CompanyState>
+    <CompanyCountryDescr>India</CompanyCountryDescr>
+    <CompanyCountryCode>+91</CompanyCountryCode>
+    <CompanyCityCode>5612</CompanyCityCode>
+    <CompanyPhoneNo1>281074</CompanyPhoneNo1>
+    <CompanyPhoneNo2>280341</CompanyPhoneNo2>
+    <CompanyPhoneNo3 />
+    <CompanyFax>281074</CompanyFax>
+    <CompanyEmail />
+    <CompanyWebURL />
+    <DisplayName1>Prem</DisplayName1>
+    <Department />
+    <CurrencyM>Euro</CurrencyM>
+    <Currency>€</Currency>
+    <TotalGBP>13285.77</TotalGBP>
+  </Table0>
+  <Table1>
+    <pRowID>DEL0000006</pRowID>
+    <InvHdrID>DEL0001374</InvHdrID>
+    <AssoType>01</AssoType>
+    <InvNo>fsla12</InvNo>
+    <InvHdrID1>DEL0001374</InvHdrID1>
+    <BuyerPONo>FslA12</BuyerPONo>
+    <vInvoiceValue>3687648.0000</vInvoiceValue>
+    <IIPoNo>DEL0005675                                        </IIPoNo>
+    <ItemSet>1 CN3</ItemSet>
+    <ShippedQty>100.0000</ShippedQty>
+    <Price>45.0000</Price>
+    <DNAmount>1814.3200</DNAmount>
+    <vInvoiceValue1>3687648.0000</vInvoiceValue1>
+    <DisplayName>ELECTRONICS LIMITED</DisplayName>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0000006</pRowID>
+    <InvHdrID>DEL0001374</InvHdrID>
+    <AssoType>01</AssoType>
+    <InvNo>fsla12</InvNo>
+    <InvHdrID1>DEL0001374</InvHdrID1>
+    <BuyerPONo>FslA12</BuyerPONo>
+    <vInvoiceValue>3687648.0000</vInvoiceValue>
+    <IIPoNo>DEL0005675                                        </IIPoNo>
+    <ItemSet>1 TH1</ItemSet>
+    <ShippedQty>1076.0000</ShippedQty>
+    <Price>3423.0000</Price>
+    <DNAmount>1814.3200</DNAmount>
+    <vInvoiceValue1>3687648.0000</vInvoiceValue1>
+    <DisplayName>ELECTRONICS LIMITED</DisplayName>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0000011</pRowID>
+    <InvHdrID>DEL0001357</InvHdrID>
+    <AssoType>01</AssoType>
+    <InvNo>fsla06</InvNo>
+    <InvHdrID1>DEL0001357</InvHdrID1>
+    <BuyerPONo>TheFox</BuyerPONo>
+    <vInvoiceValue>50000.0000</vInvoiceValue>
+    <IIPoNo>DEL0005648                                        </IIPoNo>
+    <ItemSet>1 CN8</ItemSet>
+    <ShippedQty>1000.0000</ShippedQty>
+    <Price>50.0000</Price>
+    <DNAmount>2680.0000</DNAmount>
+    <vInvoiceValue1>50000.0000</vInvoiceValue1>
+    <DisplayName>ELECTRONICS LIMITED</DisplayName>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0000012</pRowID>
+    <InvHdrID>DEL0001359</InvHdrID>
+    <AssoType>01</AssoType>
+    <InvNo>NTas01</InvNo>
+    <InvHdrID1>DEL0001359</InvHdrID1>
+    <BuyerPONo>NTAS01</BuyerPONo>
+    <vInvoiceValue>2300.0000</vInvoiceValue>
+    <IIPoNo>DEL0005650                                        </IIPoNo>
+    <ItemSet>1 CN2</ItemSet>
+    <ShippedQty>100.0000</ShippedQty>
+    <Price>23.0000</Price>
+    <DNAmount>32.2000</DNAmount>
+    <vInvoiceValue1>2300.0000</vInvoiceValue1>
+    <DisplayName>ELECTRONICS LIMITED</DisplayName>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0000013</pRowID>
+    <InvHdrID>DEL0001362</InvHdrID>
+    <AssoType>01</AssoType>
+    <InvNo>PR02</InvNo>
+    <InvHdrID1>DEL0001362</InvHdrID1>
+    <BuyerPONo>PR01</BuyerPONo>
+    <vInvoiceValue>98400.0000</vInvoiceValue>
+    <IIPoNo>DEL0005652                                        </IIPoNo>
+    <ItemSet>1 CN6</ItemSet>
+    <ShippedQty>800.0000</ShippedQty>
+    <Price>123.0000</Price>
+    <DNAmount>7675.2000</DNAmount>
+    <vInvoiceValue1>98400.0000</vInvoiceValue1>
+    <DisplayName>ELECTRONICS LIMITED</DisplayName>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0000019</pRowID>
+    <InvHdrID>DEL0001377</InvHdrID>
+    <AssoType>01</AssoType>
+    <InvNo>db1</InvNo>
+    <InvHdrID1>DEL0001377</InvHdrID1>
+    <BuyerPONo>DB2</BuyerPONo>
+    <vInvoiceValue>21201.0000</vInvoiceValue>
+    <IIPoNo>DEL0005679                                        </IIPoNo>
+    <ItemSet>1 CN2</ItemSet>
+    <ShippedQty>100.0000</ShippedQty>
+    <Price>12.0000</Price>
+    <DNAmount>1084.0500</DNAmount>
+    <vInvoiceValue1>21201.0000</vInvoiceValue1>
+    <DisplayName>ELECTRONICS LIMITED</DisplayName>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0000019</pRowID>
+    <InvHdrID>DEL0001377</InvHdrID>
+    <AssoType>01</AssoType>
+    <InvNo>db1</InvNo>
+    <InvHdrID1>DEL0001377</InvHdrID1>
+    <BuyerPONo>DB1</BuyerPONo>
+    <vInvoiceValue>21201.0000</vInvoiceValue>
+    <IIPoNo>DEL0005678                                        </IIPoNo>
+    <ItemSet>1 CN1</ItemSet>
+    <ShippedQty>100.0000</ShippedQty>
+    <Price>200.0000</Price>
+    <DNAmount>1084.0500</DNAmount>
+    <vInvoiceValue1>21201.0000</vInvoiceValue1>
+    <DisplayName>ELECTRONICS LIMITED</DisplayName>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0000019</pRowID>
+    <InvHdrID>DEL0001377</InvHdrID>
+    <AssoType>01</AssoType>
+    <InvNo>db1</InvNo>
+    <InvHdrID1>DEL0001377</InvHdrID1>
+    <BuyerPONo>JJ123</BuyerPONo>
+    <vInvoiceValue>21201.0000</vInvoiceValue>
+    <IIPoNo>DEL0005661                                        </IIPoNo>
+    <ItemSet>1 CN3</ItemSet>
+    <ShippedQty>1.0000</ShippedQty>
+    <Price>1.0000</Price>
+    <DNAmount>1084.0500</DNAmount>
+    <vInvoiceValue1>21201.0000</vInvoiceValue1>
+    <DisplayName>ELECTRONICS LIMITED</DisplayName>
+  </Table1>
+  <Table2>
+    <InvNo>db1</InvNo>
+    <DNAmount>1084.0500</DNAmount>
+    <vInvoiceValue>21201.0000</vInvoiceValue>
+    <DisplayName>ELECTRONICS LIMITED</DisplayName>
+  </Table2>
+  <Table2>
+    <InvNo>fsla06</InvNo>
+    <DNAmount>2680.0000</DNAmount>
+    <vInvoiceValue>50000.0000</vInvoiceValue>
+    <DisplayName>ELECTRONICS LIMITED</DisplayName>
+  </Table2>
+  <Table2>
+    <InvNo>fsla12</InvNo>
+    <DNAmount>1814.3200</DNAmount>
+    <vInvoiceValue>3687648.0000</vInvoiceValue>
+    <DisplayName>ELECTRONICS LIMITED</DisplayName>
+  </Table2>
+  <Table2>
+    <InvNo>NTas01</InvNo>
+    <DNAmount>32.2000</DNAmount>
+    <vInvoiceValue>2300.0000</vInvoiceValue>
+    <DisplayName>ELECTRONICS LIMITED</DisplayName>
+  </Table2>
+  <Table2>
+    <InvNo>PR02</InvNo>
+    <DNAmount>7675.2000</DNAmount>
+    <vInvoiceValue>98400.0000</vInvoiceValue>
+    <DisplayName>ELECTRONICS LIMITED</DisplayName>
+  </Table2>
+</NewDataSet>

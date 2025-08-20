@@ -1,0 +1,324 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="POtype" type="xs:int" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvNo" type="xs:string" minOccurs="0" />
+                <xs:element name="InvDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Currency" type="xs:string" minOccurs="0" />
+                <xs:element name="PaymentTerms" type="xs:string" minOccurs="0" />
+                <xs:element name="PriceTerm" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipModeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PreCarrigeBy" type="xs:string" minOccurs="0" />
+                <xs:element name="PlaceReceipt" type="xs:string" minOccurs="0" />
+                <xs:element name="FinalDestinaton" type="xs:string" minOccurs="0" />
+                <xs:element name="PortofLoading" type="xs:string" minOccurs="0" />
+                <xs:element name="PortLoading" type="xs:string" minOccurs="0" />
+                <xs:element name="PortofDischarge" type="xs:string" minOccurs="0" />
+                <xs:element name="PortDischarge" type="xs:string" minOccurs="0" />
+                <xs:element name="VesselDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="DeliveryAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="OrderNo" type="xs:string" minOccurs="0" />
+                <xs:element name="TotalQuantity" type="xs:double" minOccurs="0" />
+                <xs:element name="BoxDimnUnit" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="TotaNetWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TotalGrossWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TotalCBM" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TotalNoCarton" type="xs:int" minOccurs="0" />
+                <xs:element name="CartonSeries" type="xs:string" minOccurs="0" />
+                <xs:element name="CartonSeriesPrefix" type="xs:string" minOccurs="0" />
+                <xs:element name="CartonSeriesSuffix" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsignerName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsignerAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsigneeName" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsigneeAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerName" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="NotifyPartyName" type="xs:string" minOccurs="0" />
+                <xs:element name="NotifyPartyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankName" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderName" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerBankName" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerBankAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="TIN" type="xs:string" minOccurs="0" />
+                <xs:element name="ExporterRef" type="xs:string" minOccurs="0" />
+                <xs:element name="OtherRef" type="xs:string" minOccurs="0" />
+                <xs:element name="OtherRef1" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryOfOrigin" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryOfFinalDestination" type="xs:string" minOccurs="0" />
+                <xs:element name="TermsOfDeliveryAndPayment" type="xs:string" minOccurs="0" />
+                <xs:element name="Footer" type="xs:string" minOccurs="0" />
+                <xs:element name="ShowSetDetails" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="ShowItemDim" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="ShowBarcode" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="ItemDesc" type="xs:string" minOccurs="0" />
+                <xs:element name="ToPayDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Rpttype" type="xs:int" minOccurs="0" />
+                <xs:element name="ICApprovedByDesignation" type="xs:string" minOccurs="0" />
+                <xs:element name="UnitDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="POItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvSzRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvPackDtlRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvPackHdrRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="ShippedQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Price" type="xs:decimal" minOccurs="0" />
+                <xs:element name="NetValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemSet" type="xs:string" minOccurs="0" />
+                <xs:element name="BarCodeCaption" type="xs:string" minOccurs="0" />
+                <xs:element name="UPCNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="StyleNo" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="StyleDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ProductName" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="UnitDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="StyleDescWithUPC" type="xs:string" minOccurs="0" />
+                <xs:element name="IsSet" type="xs:decimal" minOccurs="0" />
+                <xs:element name="QtyPerCarton" type="xs:decimal" minOccurs="0" />
+                <xs:element name="SeqNo" type="xs:int" minOccurs="0" />
+                <xs:element name="CarDemLength" type="xs:decimal" minOccurs="0" />
+                <xs:element name="CarDemWidth" type="xs:decimal" minOccurs="0" />
+                <xs:element name="CarDemHeight" type="xs:decimal" minOccurs="0" />
+                <xs:element name="NoOfCarton" type="xs:int" minOccurs="0" />
+                <xs:element name="PerCartonSeries1" type="xs:string" minOccurs="0" />
+                <xs:element name="PerCartonSeries2" type="xs:string" minOccurs="0" />
+                <xs:element name="CBMPerCarton" type="xs:decimal" minOccurs="0" />
+                <xs:element name="GrossWtPerCarton" type="xs:decimal" minOccurs="0" />
+                <xs:element name="NetWtPerCarton" type="xs:decimal" minOccurs="0" />
+                <xs:element name="CartonDimension" type="xs:string" minOccurs="0" />
+                <xs:element name="CommodityDs" type="xs:string" minOccurs="0" />
+                <xs:element name="TotalQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="SizeDescr1" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDesc" type="xs:string" minOccurs="0" />
+                <xs:element name="POID" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPODate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="CustomerCode" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDimension" type="xs:string" minOccurs="0" />
+                <xs:element name="IUnit" type="xs:string" minOccurs="0" />
+                <xs:element name="PriceTerm" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderName" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderCity" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderZip" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderState" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderFax" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="IntroCode2" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="POItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvSzRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="SetSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ProductName" type="xs:string" minOccurs="0" />
+                <xs:element name="IsColor" type="xs:decimal" minOccurs="0" />
+                <xs:element name="IsSize" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ColorDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="QtySet" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ShippedQty" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table3">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="TotalQty" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table4">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="CategoryDs" type="xs:string" minOccurs="0" />
+                <xs:element name="CategoryWt" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <POtype>21</POtype>
+    <pRowID>DEL0000001</pRowID>
+    <InvNo>Test123</InvNo>
+    <InvDt>2014-07-18T00:00:00+05:30</InvDt>
+    <Currency>US $</Currency>
+    <PaymentTerms>DA 120</PaymentTerms>
+    <PriceTerm />
+    <ShipModeDescr>Sea</ShipModeDescr>
+    <PreCarrigeBy />
+    <PlaceReceipt />
+    <FinalDestinaton>New York</FinalDestinaton>
+    <PortofLoading>DEL0001893</PortofLoading>
+    <PortLoading>JNPT</PortLoading>
+    <PortofDischarge>DEL0001895</PortofDischarge>
+    <PortDischarge>New York</PortDischarge>
+    <VesselDescr />
+    <DeliveryAddress />
+    <OrderNo xml:space="preserve">                                                  </OrderNo>
+    <TotalQuantity>540</TotalQuantity>
+    <BoxDimnUnit>0</BoxDimnUnit>
+    <TotaNetWt>12.0000</TotaNetWt>
+    <TotalGrossWt>15.0000</TotalGrossWt>
+    <TotalCBM>0.0010</TotalCBM>
+    <TotalNoCarton>1</TotalNoCarton>
+    <CartonSeries />
+    <CartonSeriesPrefix />
+    <CartonSeriesSuffix />
+    <ConsignerName>AC Brothers</ConsignerName>
+    <Company_CIN />
+    <ConsignerAddress>Lakhri Fazalpur, NH-24,Moradabad, Moradabad - 244001
+U.P. - India
+Email: info@acbros.com</ConsignerAddress>
+    <ConsigneeName>M/S EUROMARKET DESIGN INC,</ConsigneeName>
+    <ConsigneeAddress>M/S EUROMARKET DESIGN INC., 1250 TECHNY ROAD, NORTHBROOK, IL 60062, U.S.A.
+United States Of America</ConsigneeAddress>
+    <BuyerName>[Same as Consignee]</BuyerName>
+    <BuyerAddress />
+    <NotifyPartyName>EXPEDITORS</NotifyPartyName>
+    <NotifyPartyAddress>India</NotifyPartyAddress>
+    <VendorBankName />
+    <ForwarderName>EXPEDITORS</ForwarderName>
+    <ForwarderAddress />
+    <CustomerBankName />
+    <TIN />
+    <ExporterRef />
+    <OtherRef />
+    <OtherRef1>IEC : 2993001221</OtherRef1>
+    <BuyerPONo>951-3006959               Dated: 19-May-2014</BuyerPONo>
+    <CountryOfOrigin>India</CountryOfOrigin>
+    <CountryOfFinalDestination>United States Of America</CountryOfFinalDestination>
+    <TermsOfDeliveryAndPayment>Ship by: Sea
+Payment Terms: DA 120Price Term: 
+Notify Party: EXPEDITORS
+India</TermsOfDeliveryAndPayment>
+    <Footer>TOTAL CARTONS : - 1 
+MARKED AS : - 1 To 1
+TOTAL Net Weight: 12 Kgs
+TOTAL Gross Weight: 15 Kgs</Footer>
+    <ShowSetDetails>0</ShowSetDetails>
+    <ShowItemDim>0</ShowItemDim>
+    <ShowBarcode>0</ShowBarcode>
+    <ItemDesc>CORRUGATED CARTON CONTAININGAS HANDICRAFTS OF IRON ARTWARES
+</ItemDesc>
+    <ToPayDescr />
+    <Rpttype>0</Rpttype>
+    <ICApprovedByDesignation>Accounts Executive</ICApprovedByDesignation>
+    <UnitDescr>PCs</UnitDescr>
+  </Table0>
+  <Table1>
+    <pRowID>DEL0000001</pRowID>
+    <POItemHdrID>DEL0000001</POItemHdrID>
+    <InvSzRowID xml:space="preserve">          </InvSzRowID>
+    <InvPackDtlRowID>DEL0000001</InvPackDtlRowID>
+    <InvPackHdrRowID>DEL0000001</InvPackHdrRowID>
+    <ShippedQty>540.0000</ShippedQty>
+    <Price>42.0000</Price>
+    <NetValue>22680.0000</NetValue>
+    <ItemID>DEL0000007</ItemID>
+    <ItemSet>1 FT1</ItemSet>
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <ItemNo>FT00000001</ItemNo>
+    <CustomerItemRef>AC-250002</CustomerItemRef>
+    <VendorItemRef />
+    <StyleNo>AC-250002</StyleNo>
+    <SizeDescr />
+    <StyleDescr>ANTIQUE BRASS FIRE PLACE TOOL</StyleDescr>
+    <ProductName>FIRE TOOLS</ProductName>
+    <ColorDescr />
+    <UnitDescr>PCs</UnitDescr>
+    <StyleDescWithUPC>ANTIQUE BRASS FIRE PLACE TOOL</StyleDescWithUPC>
+    <IsSet>1.0000</IsSet>
+    <QtyPerCarton>540.0000</QtyPerCarton>
+    <SeqNo>1</SeqNo>
+    <CarDemLength>10.0000</CarDemLength>
+    <CarDemWidth>10.0000</CarDemWidth>
+    <CarDemHeight>10.0000</CarDemHeight>
+    <NoOfCarton>1</NoOfCarton>
+    <PerCartonSeries1 />
+    <PerCartonSeries2 />
+    <CBMPerCarton>0.0010</CBMPerCarton>
+    <GrossWtPerCarton>15.0000</GrossWtPerCarton>
+    <NetWtPerCarton>12.0000</NetWtPerCarton>
+    <CartonDimension>10cmsx10cmsx10cms</CartonDimension>
+    <CommodityDs> METAL 2.500 STONE 0.750</CommodityDs>
+    <TotalQty>540.0000</TotalQty>
+    <SizeDescr1 />
+    <ItemDesc>ANTIQUE BRASS FIRE PLACE TOOL</ItemDesc>
+    <POID>DEL0000001</POID>
+    <BuyerPONo>951-3006959</BuyerPONo>
+    <BuyerPODate>2014-05-19T00:00:00+05:30</BuyerPODate>
+    <CustomerCode />
+    <ItemDimension />
+    <IUnit />
+    <PriceTerm />
+    <ForwarderName>EXPEDITORS</ForwarderName>
+    <ForwarderAddress />
+    <ForwarderCity />
+    <ForwarderZip />
+    <ForwarderState />
+    <ForwarderCountryID>DEL0001056</ForwarderCountryID>
+    <ForwarderCountryDescr>India</ForwarderCountryDescr>
+    <ForwarderCountryCode>+91</ForwarderCountryCode>
+    <ForwarderCityCode />
+    <ForwarderPhoneNo1 />
+    <ForwarderPhoneNo2 />
+    <ForwarderPhoneNo3 />
+    <ForwarderFax />
+    <ForwarderEmail />
+    <ForwarderWebURL />
+    <IntroCode2>259821</IntroCode2>
+  </Table1>
+  <Table3>
+    <TotalQty>540.0000</TotalQty>
+  </Table3>
+  <Table4>
+    <CategoryDs>METAL</CategoryDs>
+    <CategoryWt>1350.000</CategoryWt>
+  </Table4>
+  <Table4>
+    <CategoryDs>STONE</CategoryDs>
+    <CategoryWt>405.000</CategoryWt>
+  </Table4>
+</NewDataSet>

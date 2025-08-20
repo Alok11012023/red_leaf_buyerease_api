@@ -1,0 +1,989 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="PIHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="PINo" type="xs:string" minOccurs="0" />
+                <xs:element name="PIDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ConsignerName" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsignerAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsigneeName" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsigneeAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerName" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="BankName" type="xs:string" minOccurs="0" />
+                <xs:element name="BankAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="PlaceofReceipt" type="xs:string" minOccurs="0" />
+                <xs:element name="FinalDestination" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryOfOrigin" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryOfFinalDestination" type="xs:string" minOccurs="0" />
+                <xs:element name="TermsOfDeliveryAndPayment" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrentAcNo" type="xs:string" minOccurs="0" />
+                <xs:element name="DelieveryDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="StyleNameHeader" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorName" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCity" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorZip" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorState" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorFax" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorFullAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCity" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyZip" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyState" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyFax" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyFullAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerID" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerName" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerCity" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerZip" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerState" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerFax" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerFullAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="BillTo" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToName" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToCity" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToZip" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToState" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToFax" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToFullAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipTo" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToName" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToCity" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToZip" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToState" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToFax" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToFullAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankName" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankCity" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankZip" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankState" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankFax" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="AccountNumber" type="xs:string" minOccurs="0" />
+                <xs:element name="SwiftCode" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankFullAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="Telex" type="xs:string" minOccurs="0" />
+                <xs:element name="PaymentTerms" type="xs:string" minOccurs="0" />
+                <xs:element name="DiscountPage" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PriceTerm" type="xs:string" minOccurs="0" />
+                <xs:element name="Currency" type="xs:string" minOccurs="0" />
+                <xs:element name="ShippedBy" type="xs:string" minOccurs="0" />
+                <xs:element name="Destination" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipmentTerms" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipTerms" type="xs:string" minOccurs="0" />
+                <xs:element name="PortofLoading" type="xs:string" minOccurs="0" />
+                <xs:element name="PortofDischarge" type="xs:string" minOccurs="0" />
+                <xs:element name="DateHeader" type="xs:string" minOccurs="0" />
+                <xs:element name="HasPO" type="xs:int" minOccurs="0" />
+                <xs:element name="HasOrderNo" type="xs:int" minOccurs="0" />
+                <xs:element name="HasDivision" type="xs:int" minOccurs="0" />
+                <xs:element name="HasBuyer" type="xs:int" minOccurs="0" />
+                <xs:element name="DefaultCurrency" type="xs:string" minOccurs="0" />
+                <xs:element name="TotalAmount" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="PIHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="OrderSheetNo" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPODt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="SetItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="SetItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemBriefDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemSet" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="StyleDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Theme" type="xs:string" minOccurs="0" />
+                <xs:element name="SetColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="DeptID" type="xs:string" minOccurs="0" />
+                <xs:element name="Department" type="xs:string" minOccurs="0" />
+                <xs:element name="Buyer" type="xs:string" minOccurs="0" />
+                <xs:element name="Qty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Unit" type="xs:string" minOccurs="0" />
+                <xs:element name="Price" type="xs:decimal" minOccurs="0" />
+                <xs:element name="UnitLessDiscount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Total" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ShipmentDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="DeliveryDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ConfirmDelDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="LatestDelDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ShipmentTarget" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ExFactory" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="POETD" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Composition" type="xs:string" minOccurs="0" />
+                <xs:element name="Grp" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <PIHdrID>DEL0000003</PIHdrID>
+    <PINo>1234567890</PINo>
+    <PIDate>2014-05-20T00:00:00+05:30</PIDate>
+    <ConsignerName>CHRISTY APPARELS</ConsignerName>
+    <ConsignerAddress>INDIA</ConsignerAddress>
+    <ConsigneeName>ORCHESTRA KAZIBAO SA</ConsigneeName>
+    <ConsigneeAddress>7/3, KVD TOWERS, OLD MADRAS ROAD, BANGALORE -38
+BANGALORE - 560002
+KARNATAKA - INDIA</ConsigneeAddress>
+    <BuyerName>[Same as Consignee]</BuyerName>
+    <BuyerAddress />
+    <BankName>ICICI BANK</BankName>
+    <BankAddress>SECTOR - IV, NEAR RAJNIGANDHA CHOWCK,, NOIDA - 123003, UP - INDIA</BankAddress>
+    <PlaceofReceipt />
+    <FinalDestination>Marseille</FinalDestination>
+    <CountryOfOrigin>INDIA</CountryOfOrigin>
+    <CountryOfFinalDestination>INDIA</CountryOfFinalDestination>
+    <TermsOfDeliveryAndPayment />
+    <CurrentAcNo>004601049586</CurrentAcNo>
+    <StyleNameHeader>nom appel</StyleNameHeader>
+    <VendorID>BNG0000196</VendorID>
+    <VendorName>CHRISTY APPARELS</VendorName>
+    <VendorAddress />
+    <VendorCity />
+    <VendorZip />
+    <VendorState />
+    <VendorCountryID>DEL0001056</VendorCountryID>
+    <VendorCountryDescr>India</VendorCountryDescr>
+    <VendorCountryCode>+91</VendorCountryCode>
+    <VendorCityCode />
+    <VendorPhoneNo1 />
+    <VendorPhoneNo2 />
+    <VendorPhoneNo3 />
+    <VendorFax />
+    <VendorEmail />
+    <VendorWebURL />
+    <VendorFullAddress />
+    <CompanyID xml:space="preserve">          </CompanyID>
+    <CompanyName />
+    <Company_CIN />
+    <CompanyAddress />
+    <CompanyCity />
+    <CompanyZip />
+    <CompanyState />
+    <CompanyCountryID xml:space="preserve">          </CompanyCountryID>
+    <CompanyCountryDescr />
+    <CompanyCountryCode />
+    <CompanyCityCode />
+    <CompanyPhoneNo1 />
+    <CompanyPhoneNo2 />
+    <CompanyPhoneNo3 />
+    <CompanyFax />
+    <CompanyEmail />
+    <CompanyWebURL />
+    <CompanyFullAddress />
+    <CustomerID>SYS0100001</CustomerID>
+    <CustomerName>ORCHESTRA KAZIBAO SA</CustomerName>
+    <CustomerAddress>7/3, KVD Towers, Old madras road, bangalore -38</CustomerAddress>
+    <CustomerCity>Bangalore</CustomerCity>
+    <CustomerZip>560002</CustomerZip>
+    <CustomerState>Karnataka</CustomerState>
+    <CustomerCountryID>DEL0001056</CustomerCountryID>
+    <CustomerCountryDescr>India</CustomerCountryDescr>
+    <CustomerCountryCode>+91</CustomerCountryCode>
+    <CustomerCityCode>21</CustomerCityCode>
+    <CustomerPhoneNo1>21522502</CustomerPhoneNo1>
+    <CustomerPhoneNo2 />
+    <CustomerPhoneNo3 />
+    <CustomerFax />
+    <CustomerEmail />
+    <CustomerWebURL />
+    <CustomerFullAddress />
+    <BillTo xml:space="preserve">          </BillTo>
+    <BillToName />
+    <BillToAddress />
+    <BillToCity />
+    <BillToZip />
+    <BillToState />
+    <BillToCountryID xml:space="preserve">          </BillToCountryID>
+    <BillToCountryDescr />
+    <BillToCountryCode />
+    <BillToCityCode />
+    <BillToPhoneNo1 />
+    <BillToPhoneNo2 />
+    <BillToPhoneNo3 />
+    <BillToFax />
+    <BillToEmail />
+    <BillToWebURL />
+    <BillToFullAddress />
+    <ShipTo xml:space="preserve">          </ShipTo>
+    <ShipToName />
+    <ShipToAddress />
+    <ShipToCity />
+    <ShipToZip />
+    <ShipToState />
+    <ShipToCountryID xml:space="preserve">          </ShipToCountryID>
+    <ShipToCountryDescr />
+    <ShipToCountryCode />
+    <ShipToCityCode />
+    <ShipToPhoneNo1 />
+    <ShipToPhoneNo2 />
+    <ShipToPhoneNo3 />
+    <ShipToFax />
+    <ShipToEmail />
+    <ShipToWebURL />
+    <ShipToFullAddress />
+    <VendorBankID>DEL0000005</VendorBankID>
+    <VendorBankName>ICICI BANK</VendorBankName>
+    <VendorBankAddress>Sector - IV,
+Near Rajnigandha Chowck,</VendorBankAddress>
+    <VendorBankCity>Noida</VendorBankCity>
+    <VendorBankZip>123003</VendorBankZip>
+    <VendorBankState>up</VendorBankState>
+    <VendorBankCountryID>DEL0001056</VendorBankCountryID>
+    <VendorBankCountryDescr>India</VendorBankCountryDescr>
+    <VendorBankCountryCode>+91</VendorBankCountryCode>
+    <VendorBankCityCode>120</VendorBankCityCode>
+    <VendorBankPhoneNo1>45848594</VendorBankPhoneNo1>
+    <VendorBankPhoneNo2>4525423</VendorBankPhoneNo2>
+    <VendorBankPhoneNo3 />
+    <VendorBankFax>35453534534</VendorBankFax>
+    <VendorBankEmail>customercare@icicibank.com</VendorBankEmail>
+    <VendorBankWebURL />
+    <AccountNumber>004601049586</AccountNumber>
+    <SwiftCode>ICICI99988765</SwiftCode>
+    <VendorBankFullAddress />
+    <Telex>45345345</Telex>
+    <PaymentTerms>DA 60days 1% Discount</PaymentTerms>
+    <DiscountPage>1.0000</DiscountPage>
+    <PriceTerm>FOB Local</PriceTerm>
+    <Currency>US Dollar(US $)</Currency>
+    <ShippedBy>Sea</ShippedBy>
+    <Destination>Marseille</Destination>
+    <ShipmentTerms>BNG0000442</ShipmentTerms>
+    <ShipTerms>FOB Bangalore</ShipTerms>
+    <PortofLoading>Tuticorin</PortofLoading>
+    <PortofDischarge>Marseille</PortofDischarge>
+    <DateHeader>Delivery Date</DateHeader>
+    <HasPO>0</HasPO>
+    <HasOrderNo>0</HasOrderNo>
+    <HasDivision>0</HasDivision>
+    <HasBuyer>0</HasBuyer>
+    <DefaultCurrency>DEL0000497</DefaultCurrency>
+    <TotalAmount>136732.266</TotalAmount>
+  </Table0>
+  <Table1>
+    <PIHdrID>DEL0000003</PIHdrID>
+    <BuyerPONo>123399 Rev. 1</BuyerPONo>
+    <OrderSheetNo>6810</OrderSheetNo>
+    <BuyerPODt>2014-01-08T16:18:57+05:30</BuyerPODt>
+    <SetItemID>BNG0003332</SetItemID>
+    <SetItemNo>0200000271</SetItemNo>
+    <ItemBriefDescr>BASKETMLBBAH</ItemBriefDescr>
+    <ItemDescr>POLO ML PIQUE</ItemDescr>
+    <ItemSet />
+    <CustomerItemRef>HL0209\4</CustomerItemRef>
+    <ItemRef>HL0209\4</ItemRef>
+    <StyleDescr>POLO ML PIQUE</StyleDescr>
+    <Theme>SUPER MAGIC PRICE LAYETTE</Theme>
+    <SetColorID>DEL1750118</SetColorID>
+    <ColorDescr>BLEU</ColorDescr>
+    <DeptID>BNG0000005</DeptID>
+    <Department>Baby girl &amp; boys</Department>
+    <Buyer>BERLINGUE ANGELIQUE</Buyer>
+    <Qty>2749.0000</Qty>
+    <Unit />
+    <Price>1.6500</Price>
+    <UnitLessDiscount>1.63350000</UnitLessDiscount>
+    <Total>4490.491500000000</Total>
+    <ShipmentDate>2014-05-30T00:00:00+05:30</ShipmentDate>
+    <DeliveryDt>2014-05-30T00:00:00+05:30</DeliveryDt>
+    <ConfirmDelDt>2014-05-07T00:00:00+05:30</ConfirmDelDt>
+    <LatestDelDt>2014-05-04T00:00:00+05:30</LatestDelDt>
+    <ShipmentTarget>2014-05-04T00:00:00+05:30</ShipmentTarget>
+    <ExFactory>2014-05-03T00:00:00+05:30</ExFactory>
+    <POETD>2014-05-04T00:00:00+05:30</POETD>
+    <Composition>100 % COTON</Composition>
+    <Grp />
+  </Table1>
+  <Table1>
+    <PIHdrID>DEL0000003</PIHdrID>
+    <BuyerPONo>123400 Rev. 1</BuyerPONo>
+    <OrderSheetNo>6810</OrderSheetNo>
+    <BuyerPODt>2014-01-08T16:18:58+05:30</BuyerPODt>
+    <SetItemID>BNG0003332</SetItemID>
+    <SetItemNo>0200000271</SetItemNo>
+    <ItemBriefDescr>BASKETMLBBAH</ItemBriefDescr>
+    <ItemDescr>POLO ML PIQUE</ItemDescr>
+    <ItemSet />
+    <CustomerItemRef>HL0209\4</CustomerItemRef>
+    <ItemRef>HL0209\4</ItemRef>
+    <StyleDescr>POLO ML PIQUE</StyleDescr>
+    <Theme>SUPER MAGIC PRICE LAYETTE</Theme>
+    <SetColorID>DEL1750118</SetColorID>
+    <ColorDescr>BLEU</ColorDescr>
+    <DeptID>BNG0000005</DeptID>
+    <Department>Baby girl &amp; boys</Department>
+    <Buyer>BERLINGUE ANGELIQUE</Buyer>
+    <Qty>700.0000</Qty>
+    <Unit />
+    <Price>1.6500</Price>
+    <UnitLessDiscount>1.63350000</UnitLessDiscount>
+    <Total>1143.450000000000</Total>
+    <ShipmentDate>2014-05-30T00:00:00+05:30</ShipmentDate>
+    <DeliveryDt>2014-05-30T00:00:00+05:30</DeliveryDt>
+    <ConfirmDelDt>2014-05-07T00:00:00+05:30</ConfirmDelDt>
+    <LatestDelDt>2014-05-04T00:00:00+05:30</LatestDelDt>
+    <ShipmentTarget>2014-05-04T00:00:00+05:30</ShipmentTarget>
+    <ExFactory>2014-05-03T00:00:00+05:30</ExFactory>
+    <POETD>2014-05-04T00:00:00+05:30</POETD>
+    <Composition>100 % COTON</Composition>
+    <Grp />
+  </Table1>
+  <Table1>
+    <PIHdrID>DEL0000003</PIHdrID>
+    <BuyerPONo>123401 Rev. 1</BuyerPONo>
+    <OrderSheetNo>6810</OrderSheetNo>
+    <BuyerPODt>2014-01-08T16:18:59+05:30</BuyerPODt>
+    <SetItemID>BNG0003332</SetItemID>
+    <SetItemNo>0200000271</SetItemNo>
+    <ItemBriefDescr>BASKETMLBBAH</ItemBriefDescr>
+    <ItemDescr>POLO ML PIQUE</ItemDescr>
+    <ItemSet />
+    <CustomerItemRef>HL0209\4</CustomerItemRef>
+    <ItemRef>HL0209\4</ItemRef>
+    <StyleDescr>POLO ML PIQUE</StyleDescr>
+    <Theme>SUPER MAGIC PRICE LAYETTE</Theme>
+    <SetColorID>DEL1750118</SetColorID>
+    <ColorDescr>BLEU</ColorDescr>
+    <DeptID>BNG0000005</DeptID>
+    <Department>Baby girl &amp; boys</Department>
+    <Buyer>BERLINGUE ANGELIQUE</Buyer>
+    <Qty>2051.0000</Qty>
+    <Unit />
+    <Price>1.6500</Price>
+    <UnitLessDiscount>1.63350000</UnitLessDiscount>
+    <Total>3350.308500000000</Total>
+    <ShipmentDate>2014-06-20T00:00:00+05:30</ShipmentDate>
+    <DeliveryDt>2014-06-20T00:00:00+05:30</DeliveryDt>
+    <ConfirmDelDt>2014-05-28T00:00:00+05:30</ConfirmDelDt>
+    <LatestDelDt>2014-05-25T00:00:00+05:30</LatestDelDt>
+    <ShipmentTarget>2014-05-25T00:00:00+05:30</ShipmentTarget>
+    <ExFactory>2014-05-24T00:00:00+05:30</ExFactory>
+    <POETD>2014-05-25T00:00:00+05:30</POETD>
+    <Composition>100 % COTON</Composition>
+    <Grp />
+  </Table1>
+  <Table1>
+    <PIHdrID>DEL0000003</PIHdrID>
+    <BuyerPONo>123957 Rev. 1</BuyerPONo>
+    <OrderSheetNo>6810</OrderSheetNo>
+    <BuyerPODt>2014-01-10T14:35:30+05:30</BuyerPODt>
+    <SetItemID>BNG0003331</SetItemID>
+    <SetItemNo>0200000270</SetItemNo>
+    <ItemBriefDescr>BASKETMLAH</ItemBriefDescr>
+    <ItemDescr>POLO ML PIQUE</ItemDescr>
+    <ItemSet />
+    <CustomerItemRef>HG020F\1</CustomerItemRef>
+    <ItemRef>HG020F\1</ItemRef>
+    <StyleDescr>POLO ML PIQUE</StyleDescr>
+    <Theme>SUPER MAGIC PRICE GARCON</Theme>
+    <SetColorID>DEL1750118</SetColorID>
+    <ColorDescr>BLEU</ColorDescr>
+    <DeptID>BNG0000006</DeptID>
+    <Department>Boys except Baby</Department>
+    <Buyer>GUILLOTIN DELPHINE</Buyer>
+    <Qty>15324.0000</Qty>
+    <Unit />
+    <Price>1.8500</Price>
+    <UnitLessDiscount>1.83150000</UnitLessDiscount>
+    <Total>28065.906000000000</Total>
+    <ShipmentDate>2014-05-23T00:00:00+05:30</ShipmentDate>
+    <DeliveryDt>2014-05-23T00:00:00+05:30</DeliveryDt>
+    <ConfirmDelDt>2014-04-30T00:00:00+05:30</ConfirmDelDt>
+    <LatestDelDt>2014-04-27T00:00:00+05:30</LatestDelDt>
+    <ShipmentTarget>2014-04-27T00:00:00+05:30</ShipmentTarget>
+    <ExFactory>2014-04-26T00:00:00+05:30</ExFactory>
+    <POETD>2014-04-27T00:00:00+05:30</POETD>
+    <Composition>100 % COTON</Composition>
+    <Grp />
+  </Table1>
+  <Table1>
+    <PIHdrID>DEL0000003</PIHdrID>
+    <BuyerPONo>123967 Rev. 1</BuyerPONo>
+    <OrderSheetNo>6810</OrderSheetNo>
+    <BuyerPODt>2014-01-10T15:07:17+05:30</BuyerPODt>
+    <SetItemID>BNG0003331</SetItemID>
+    <SetItemNo>0200000270</SetItemNo>
+    <ItemBriefDescr>BASKETMLAH</ItemBriefDescr>
+    <ItemDescr>POLO ML PIQUE</ItemDescr>
+    <ItemSet />
+    <CustomerItemRef>HG020F\3</CustomerItemRef>
+    <ItemRef>HG020F\3</ItemRef>
+    <StyleDescr>POLO ML PIQUE</StyleDescr>
+    <Theme>SUPER MAGIC PRICE GARCON</Theme>
+    <SetColorID>DEL1750167</SetColorID>
+    <ColorDescr>VERT</ColorDescr>
+    <DeptID>BNG0000006</DeptID>
+    <Department>Boys except Baby</Department>
+    <Buyer>GUILLOTIN DELPHINE</Buyer>
+    <Qty>13596.0000</Qty>
+    <Unit />
+    <Price>1.8500</Price>
+    <UnitLessDiscount>1.83150000</UnitLessDiscount>
+    <Total>24901.074000000000</Total>
+    <ShipmentDate>2014-05-23T00:00:00+05:30</ShipmentDate>
+    <DeliveryDt>2014-05-23T00:00:00+05:30</DeliveryDt>
+    <ConfirmDelDt>2014-04-30T00:00:00+05:30</ConfirmDelDt>
+    <LatestDelDt>2014-04-27T00:00:00+05:30</LatestDelDt>
+    <ShipmentTarget>2014-04-27T00:00:00+05:30</ShipmentTarget>
+    <ExFactory>2014-04-26T00:00:00+05:30</ExFactory>
+    <POETD>2014-04-27T00:00:00+05:30</POETD>
+    <Composition>100 % COTON</Composition>
+    <Grp />
+  </Table1>
+  <Table1>
+    <PIHdrID>DEL0000003</PIHdrID>
+    <BuyerPONo>123968 Rev. 1</BuyerPONo>
+    <OrderSheetNo>6810</OrderSheetNo>
+    <BuyerPODt>2014-01-10T15:07:17+05:30</BuyerPODt>
+    <SetItemID>BNG0003331</SetItemID>
+    <SetItemNo>0200000270</SetItemNo>
+    <ItemBriefDescr>BASKETMLAH</ItemBriefDescr>
+    <ItemDescr>POLO ML PIQUE</ItemDescr>
+    <ItemSet />
+    <CustomerItemRef>HG020F\3</CustomerItemRef>
+    <ItemRef>HG020F\3</ItemRef>
+    <StyleDescr>POLO ML PIQUE</StyleDescr>
+    <Theme>SUPER MAGIC PRICE GARCON</Theme>
+    <SetColorID>DEL1750167</SetColorID>
+    <ColorDescr>VERT</ColorDescr>
+    <DeptID>BNG0000006</DeptID>
+    <Department>Boys except Baby</Department>
+    <Buyer>GUILLOTIN DELPHINE</Buyer>
+    <Qty>1000.0000</Qty>
+    <Unit />
+    <Price>1.8500</Price>
+    <UnitLessDiscount>1.83150000</UnitLessDiscount>
+    <Total>1831.500000000000</Total>
+    <ShipmentDate>2014-05-30T00:00:00+05:30</ShipmentDate>
+    <DeliveryDt>2014-05-30T00:00:00+05:30</DeliveryDt>
+    <ConfirmDelDt>2014-05-07T00:00:00+05:30</ConfirmDelDt>
+    <LatestDelDt>2014-05-04T00:00:00+05:30</LatestDelDt>
+    <ShipmentTarget>2014-05-04T00:00:00+05:30</ShipmentTarget>
+    <ExFactory>2014-05-03T00:00:00+05:30</ExFactory>
+    <POETD>2014-05-04T00:00:00+05:30</POETD>
+    <Composition>100 % COTON</Composition>
+    <Grp />
+  </Table1>
+  <Table1>
+    <PIHdrID>DEL0000003</PIHdrID>
+    <BuyerPONo>123969 Rev. 1</BuyerPONo>
+    <OrderSheetNo>6810</OrderSheetNo>
+    <BuyerPODt>2014-01-10T15:07:18+05:30</BuyerPODt>
+    <SetItemID>BNG0003331</SetItemID>
+    <SetItemNo>0200000270</SetItemNo>
+    <ItemBriefDescr>BASKETMLAH</ItemBriefDescr>
+    <ItemDescr>POLO ML PIQUE</ItemDescr>
+    <ItemSet />
+    <CustomerItemRef>HG020F\3</CustomerItemRef>
+    <ItemRef>HG020F\3</ItemRef>
+    <StyleDescr>POLO ML PIQUE</StyleDescr>
+    <Theme>SUPER MAGIC PRICE GARCON</Theme>
+    <SetColorID>DEL1750167</SetColorID>
+    <ColorDescr>VERT</ColorDescr>
+    <DeptID>BNG0000006</DeptID>
+    <Department>Boys except Baby</Department>
+    <Buyer>GUILLOTIN DELPHINE</Buyer>
+    <Qty>1000.0000</Qty>
+    <Unit />
+    <Price>1.8500</Price>
+    <UnitLessDiscount>1.83150000</UnitLessDiscount>
+    <Total>1831.500000000000</Total>
+    <ShipmentDate>2014-06-27T00:00:00+05:30</ShipmentDate>
+    <DeliveryDt>2014-06-27T00:00:00+05:30</DeliveryDt>
+    <ConfirmDelDt>2014-06-04T00:00:00+05:30</ConfirmDelDt>
+    <LatestDelDt>2014-06-01T00:00:00+05:30</LatestDelDt>
+    <ShipmentTarget>2014-06-01T00:00:00+05:30</ShipmentTarget>
+    <ExFactory>2014-05-31T00:00:00+05:30</ExFactory>
+    <POETD>2014-06-01T00:00:00+05:30</POETD>
+    <Composition>100 % COTON</Composition>
+    <Grp />
+  </Table1>
+  <Table1>
+    <PIHdrID>DEL0000003</PIHdrID>
+    <BuyerPONo>123970 Rev. 1</BuyerPONo>
+    <OrderSheetNo>6810</OrderSheetNo>
+    <BuyerPODt>2014-01-10T15:08:58+05:30</BuyerPODt>
+    <SetItemID>BNG0003331</SetItemID>
+    <SetItemNo>0200000270</SetItemNo>
+    <ItemBriefDescr>BASKETMLAH</ItemBriefDescr>
+    <ItemDescr>POLO ML PIQUE</ItemDescr>
+    <ItemSet />
+    <CustomerItemRef>HG020F\4</CustomerItemRef>
+    <ItemRef>HG020F\4</ItemRef>
+    <StyleDescr>POLO ML PIQUE</StyleDescr>
+    <Theme>SUPER MAGIC PRICE GARCON</Theme>
+    <SetColorID>DEL1750159</SetColorID>
+    <ColorDescr>ROUGE</ColorDescr>
+    <DeptID>BNG0000006</DeptID>
+    <Department>Boys except Baby</Department>
+    <Buyer>GUILLOTIN DELPHINE</Buyer>
+    <Qty>14568.0000</Qty>
+    <Unit />
+    <Price>1.8500</Price>
+    <UnitLessDiscount>1.83150000</UnitLessDiscount>
+    <Total>26681.292000000000</Total>
+    <ShipmentDate>2014-05-23T00:00:00+05:30</ShipmentDate>
+    <DeliveryDt>2014-05-23T00:00:00+05:30</DeliveryDt>
+    <ConfirmDelDt>2014-04-30T00:00:00+05:30</ConfirmDelDt>
+    <LatestDelDt>2014-04-27T00:00:00+05:30</LatestDelDt>
+    <ShipmentTarget>2014-04-27T00:00:00+05:30</ShipmentTarget>
+    <ExFactory>2014-04-26T00:00:00+05:30</ExFactory>
+    <POETD>2014-04-27T00:00:00+05:30</POETD>
+    <Composition>100 % COTON</Composition>
+    <Grp />
+  </Table1>
+  <Table1>
+    <PIHdrID>DEL0000003</PIHdrID>
+    <BuyerPONo>123971 Rev. 1</BuyerPONo>
+    <OrderSheetNo>6810</OrderSheetNo>
+    <BuyerPODt>2014-01-10T15:08:59+05:30</BuyerPODt>
+    <SetItemID>BNG0003331</SetItemID>
+    <SetItemNo>0200000270</SetItemNo>
+    <ItemBriefDescr>BASKETMLAH</ItemBriefDescr>
+    <ItemDescr>POLO ML PIQUE</ItemDescr>
+    <ItemSet />
+    <CustomerItemRef>HG020F\4</CustomerItemRef>
+    <ItemRef>HG020F\4</ItemRef>
+    <StyleDescr>POLO ML PIQUE</StyleDescr>
+    <Theme>SUPER MAGIC PRICE GARCON</Theme>
+    <SetColorID>DEL1750159</SetColorID>
+    <ColorDescr>ROUGE</ColorDescr>
+    <DeptID>BNG0000006</DeptID>
+    <Department>Boys except Baby</Department>
+    <Buyer>GUILLOTIN DELPHINE</Buyer>
+    <Qty>1252.0000</Qty>
+    <Unit />
+    <Price>1.8500</Price>
+    <UnitLessDiscount>1.83150000</UnitLessDiscount>
+    <Total>2293.038000000000</Total>
+    <ShipmentDate>2014-05-30T00:00:00+05:30</ShipmentDate>
+    <DeliveryDt>2014-05-30T00:00:00+05:30</DeliveryDt>
+    <ConfirmDelDt>2014-05-07T00:00:00+05:30</ConfirmDelDt>
+    <LatestDelDt>2014-05-04T00:00:00+05:30</LatestDelDt>
+    <ShipmentTarget>2014-05-04T00:00:00+05:30</ShipmentTarget>
+    <ExFactory>2014-05-03T00:00:00+05:30</ExFactory>
+    <POETD>2014-05-04T00:00:00+05:30</POETD>
+    <Composition>100 % COTON</Composition>
+    <Grp />
+  </Table1>
+  <Table1>
+    <PIHdrID>DEL0000003</PIHdrID>
+    <BuyerPONo>123972 Rev. 1</BuyerPONo>
+    <OrderSheetNo>6810</OrderSheetNo>
+    <BuyerPODt>2014-01-10T15:08:59+05:30</BuyerPODt>
+    <SetItemID>BNG0003331</SetItemID>
+    <SetItemNo>0200000270</SetItemNo>
+    <ItemBriefDescr>BASKETMLAH</ItemBriefDescr>
+    <ItemDescr>POLO ML PIQUE</ItemDescr>
+    <ItemSet />
+    <CustomerItemRef>HG020F\4</CustomerItemRef>
+    <ItemRef>HG020F\4</ItemRef>
+    <StyleDescr>POLO ML PIQUE</StyleDescr>
+    <Theme>SUPER MAGIC PRICE GARCON</Theme>
+    <SetColorID>DEL1750159</SetColorID>
+    <ColorDescr>ROUGE</ColorDescr>
+    <DeptID>BNG0000006</DeptID>
+    <Department>Boys except Baby</Department>
+    <Buyer>GUILLOTIN DELPHINE</Buyer>
+    <Qty>624.0000</Qty>
+    <Unit />
+    <Price>1.8500</Price>
+    <UnitLessDiscount>1.83150000</UnitLessDiscount>
+    <Total>1142.856000000000</Total>
+    <ShipmentDate>2014-06-27T00:00:00+05:30</ShipmentDate>
+    <DeliveryDt>2014-06-27T00:00:00+05:30</DeliveryDt>
+    <ConfirmDelDt>2014-06-04T00:00:00+05:30</ConfirmDelDt>
+    <LatestDelDt>2014-06-01T00:00:00+05:30</LatestDelDt>
+    <ShipmentTarget>2014-06-01T00:00:00+05:30</ShipmentTarget>
+    <ExFactory>2014-05-31T00:00:00+05:30</ExFactory>
+    <POETD>2014-06-01T00:00:00+05:30</POETD>
+    <Composition>100 % COTON</Composition>
+    <Grp />
+  </Table1>
+  <Table1>
+    <PIHdrID>DEL0000003</PIHdrID>
+    <BuyerPONo>123974 Rev. 1</BuyerPONo>
+    <OrderSheetNo>6810</OrderSheetNo>
+    <BuyerPODt>2014-01-10T15:15:28+05:30</BuyerPODt>
+    <SetItemID>BNG0003331</SetItemID>
+    <SetItemNo>0200000270</SetItemNo>
+    <ItemBriefDescr>BASKETMLAH</ItemBriefDescr>
+    <ItemDescr>POLO ML PIQUE</ItemDescr>
+    <ItemSet />
+    <CustomerItemRef>HG020F\5</CustomerItemRef>
+    <ItemRef>HG020F\5</ItemRef>
+    <StyleDescr>POLO ML PIQUE</StyleDescr>
+    <Theme>SUPER MAGIC PRICE GARCON</Theme>
+    <SetColorID>DEL1750112</SetColorID>
+    <ColorDescr>BLANC</ColorDescr>
+    <DeptID>BNG0000006</DeptID>
+    <Department>Boys except Baby</Department>
+    <Buyer>GUILLOTIN DELPHINE</Buyer>
+    <Qty>13440.0000</Qty>
+    <Unit />
+    <Price>1.8500</Price>
+    <UnitLessDiscount>1.83150000</UnitLessDiscount>
+    <Total>24615.360000000000</Total>
+    <ShipmentDate>2014-05-23T00:00:00+05:30</ShipmentDate>
+    <DeliveryDt>2014-05-23T00:00:00+05:30</DeliveryDt>
+    <ConfirmDelDt>2014-04-30T00:00:00+05:30</ConfirmDelDt>
+    <LatestDelDt>2014-04-27T00:00:00+05:30</LatestDelDt>
+    <ShipmentTarget>2014-04-27T00:00:00+05:30</ShipmentTarget>
+    <ExFactory>2014-04-26T00:00:00+05:30</ExFactory>
+    <POETD>2014-04-27T00:00:00+05:30</POETD>
+    <Composition>100 % COTON</Composition>
+    <Grp />
+  </Table1>
+  <Table1>
+    <PIHdrID>DEL0000003</PIHdrID>
+    <BuyerPONo>123975 Rev. 1</BuyerPONo>
+    <OrderSheetNo>6810</OrderSheetNo>
+    <BuyerPODt>2014-01-10T15:15:28+05:30</BuyerPODt>
+    <SetItemID>BNG0003331</SetItemID>
+    <SetItemNo>0200000270</SetItemNo>
+    <ItemBriefDescr>BASKETMLAH</ItemBriefDescr>
+    <ItemDescr>POLO ML PIQUE</ItemDescr>
+    <ItemSet />
+    <CustomerItemRef>HG020F\5</CustomerItemRef>
+    <ItemRef>HG020F\5</ItemRef>
+    <StyleDescr>POLO ML PIQUE</StyleDescr>
+    <Theme>SUPER MAGIC PRICE GARCON</Theme>
+    <SetColorID>DEL1750112</SetColorID>
+    <ColorDescr>BLANC</ColorDescr>
+    <DeptID>BNG0000006</DeptID>
+    <Department>Boys except Baby</Department>
+    <Buyer>GUILLOTIN DELPHINE</Buyer>
+    <Qty>994.0000</Qty>
+    <Unit />
+    <Price>1.8500</Price>
+    <UnitLessDiscount>1.83150000</UnitLessDiscount>
+    <Total>1820.511000000000</Total>
+    <ShipmentDate>2014-05-30T00:00:00+05:30</ShipmentDate>
+    <DeliveryDt>2014-05-30T00:00:00+05:30</DeliveryDt>
+    <ConfirmDelDt>2014-05-07T00:00:00+05:30</ConfirmDelDt>
+    <LatestDelDt>2014-05-04T00:00:00+05:30</LatestDelDt>
+    <ShipmentTarget>2014-05-04T00:00:00+05:30</ShipmentTarget>
+    <ExFactory>2014-05-03T00:00:00+05:30</ExFactory>
+    <POETD>2014-05-04T00:00:00+05:30</POETD>
+    <Composition>100 % COTON</Composition>
+    <Grp />
+  </Table1>
+  <Table1>
+    <PIHdrID>DEL0000003</PIHdrID>
+    <BuyerPONo>123976 Rev. 1</BuyerPONo>
+    <OrderSheetNo>6810</OrderSheetNo>
+    <BuyerPODt>2014-01-10T15:15:29+05:30</BuyerPODt>
+    <SetItemID>BNG0003331</SetItemID>
+    <SetItemNo>0200000270</SetItemNo>
+    <ItemBriefDescr>BASKETMLAH</ItemBriefDescr>
+    <ItemDescr>POLO ML PIQUE</ItemDescr>
+    <ItemSet />
+    <CustomerItemRef>HG020F\5</CustomerItemRef>
+    <ItemRef>HG020F\5</ItemRef>
+    <StyleDescr>POLO ML PIQUE</StyleDescr>
+    <Theme>SUPER MAGIC PRICE GARCON</Theme>
+    <SetColorID>DEL1750112</SetColorID>
+    <ColorDescr>BLANC</ColorDescr>
+    <DeptID>BNG0000006</DeptID>
+    <Department>Boys except Baby</Department>
+    <Buyer>GUILLOTIN DELPHINE</Buyer>
+    <Qty>1248.0000</Qty>
+    <Unit />
+    <Price>1.8500</Price>
+    <UnitLessDiscount>1.83150000</UnitLessDiscount>
+    <Total>2285.712000000000</Total>
+    <ShipmentDate>2014-06-27T00:00:00+05:30</ShipmentDate>
+    <DeliveryDt>2014-06-27T00:00:00+05:30</DeliveryDt>
+    <ConfirmDelDt>2014-06-04T00:00:00+05:30</ConfirmDelDt>
+    <LatestDelDt>2014-06-01T00:00:00+05:30</LatestDelDt>
+    <ShipmentTarget>2014-06-01T00:00:00+05:30</ShipmentTarget>
+    <ExFactory>2014-05-31T00:00:00+05:30</ExFactory>
+    <POETD>2014-06-01T00:00:00+05:30</POETD>
+    <Composition>100 % COTON</Composition>
+    <Grp />
+  </Table1>
+  <Table1>
+    <PIHdrID>DEL0000003</PIHdrID>
+    <BuyerPONo>123977 Rev. 1</BuyerPONo>
+    <OrderSheetNo>6810</OrderSheetNo>
+    <BuyerPODt>2014-01-10T15:15:29+05:30</BuyerPODt>
+    <SetItemID>BNG0003331</SetItemID>
+    <SetItemNo>0200000270</SetItemNo>
+    <ItemBriefDescr>BASKETMLAH</ItemBriefDescr>
+    <ItemDescr>POLO ML PIQUE</ItemDescr>
+    <ItemSet />
+    <CustomerItemRef>HG020F\5</CustomerItemRef>
+    <ItemRef>HG020F\5</ItemRef>
+    <StyleDescr>POLO ML PIQUE</StyleDescr>
+    <Theme>SUPER MAGIC PRICE GARCON</Theme>
+    <SetColorID>DEL1750112</SetColorID>
+    <ColorDescr>BLANC</ColorDescr>
+    <DeptID>BNG0000006</DeptID>
+    <Department>Boys except Baby</Department>
+    <Buyer>GUILLOTIN DELPHINE</Buyer>
+    <Qty>1000.0000</Qty>
+    <Unit />
+    <Price>1.8500</Price>
+    <UnitLessDiscount>1.83150000</UnitLessDiscount>
+    <Total>1831.500000000000</Total>
+    <ShipmentDate>2014-06-27T00:00:00+05:30</ShipmentDate>
+    <DeliveryDt>2014-06-27T00:00:00+05:30</DeliveryDt>
+    <ConfirmDelDt>2014-06-04T00:00:00+05:30</ConfirmDelDt>
+    <LatestDelDt>2014-06-01T00:00:00+05:30</LatestDelDt>
+    <ShipmentTarget>2014-06-01T00:00:00+05:30</ShipmentTarget>
+    <ExFactory>2014-05-31T00:00:00+05:30</ExFactory>
+    <POETD>2014-06-01T00:00:00+05:30</POETD>
+    <Composition>100 % COTON</Composition>
+    <Grp />
+  </Table1>
+  <Table1>
+    <PIHdrID>DEL0000003</PIHdrID>
+    <BuyerPONo>124261 Rev. 2</BuyerPONo>
+    <OrderSheetNo>6833</OrderSheetNo>
+    <BuyerPODt>2014-01-13T13:47:04+05:30</BuyerPODt>
+    <SetItemID>BNG0003434</SetItemID>
+    <SetItemNo>0200000277</SetItemNo>
+    <ItemBriefDescr>IMRAH</ItemBriefDescr>
+    <ItemDescr>POLO ML</ItemDescr>
+    <ItemSet />
+    <CustomerItemRef>HF0202\2</CustomerItemRef>
+    <ItemRef>HF0202\2</ItemRef>
+    <StyleDescr>POLO ML</StyleDescr>
+    <Theme>E.SAISON FILLE HIVER T1</Theme>
+    <SetColorID>DEL1750155</SetColorID>
+    <ColorDescr>ROSE CLAIR</ColorDescr>
+    <DeptID>BNG0000007</DeptID>
+    <Department>Girls except Baby</Department>
+    <Buyer>RIBES CORINNE</Buyer>
+    <Qty>574.0000</Qty>
+    <Unit />
+    <Price>2.1000</Price>
+    <UnitLessDiscount>2.07900000</UnitLessDiscount>
+    <Total>1193.346000000000</Total>
+    <ShipmentDate>2014-06-13T00:00:00+05:30</ShipmentDate>
+    <DeliveryDt>2014-06-13T00:00:00+05:30</DeliveryDt>
+    <ConfirmDelDt>2014-05-21T00:00:00+05:30</ConfirmDelDt>
+    <LatestDelDt>2014-05-18T00:00:00+05:30</LatestDelDt>
+    <ShipmentTarget>2014-05-18T00:00:00+05:30</ShipmentTarget>
+    <ExFactory>2014-05-17T00:00:00+05:30</ExFactory>
+    <POETD>2014-05-18T00:00:00+05:30</POETD>
+    <Composition>100 % COTON</Composition>
+    <Grp />
+  </Table1>
+  <Table1>
+    <PIHdrID>DEL0000003</PIHdrID>
+    <BuyerPONo>124262 Rev. 2</BuyerPONo>
+    <OrderSheetNo>6833</OrderSheetNo>
+    <BuyerPODt>2014-01-13T13:47:05+05:30</BuyerPODt>
+    <SetItemID>BNG0003434</SetItemID>
+    <SetItemNo>0200000277</SetItemNo>
+    <ItemBriefDescr>IMRAH</ItemBriefDescr>
+    <ItemDescr>POLO ML</ItemDescr>
+    <ItemSet />
+    <CustomerItemRef>HF0202\2</CustomerItemRef>
+    <ItemRef>HF0202\2</ItemRef>
+    <StyleDescr>POLO ML</StyleDescr>
+    <Theme>E.SAISON FILLE HIVER T1</Theme>
+    <SetColorID>DEL1750155</SetColorID>
+    <ColorDescr>ROSE CLAIR</ColorDescr>
+    <DeptID>BNG0000007</DeptID>
+    <Department>Girls except Baby</Department>
+    <Buyer>RIBES CORINNE</Buyer>
+    <Qty>1900.0000</Qty>
+    <Unit />
+    <Price>2.1000</Price>
+    <UnitLessDiscount>2.07900000</UnitLessDiscount>
+    <Total>3950.100000000000</Total>
+    <ShipmentDate>2014-06-20T00:00:00+05:30</ShipmentDate>
+    <DeliveryDt>2014-06-20T00:00:00+05:30</DeliveryDt>
+    <ConfirmDelDt>2014-05-28T00:00:00+05:30</ConfirmDelDt>
+    <LatestDelDt>2014-05-25T00:00:00+05:30</LatestDelDt>
+    <ShipmentTarget>2014-05-25T00:00:00+05:30</ShipmentTarget>
+    <ExFactory>2014-05-24T00:00:00+05:30</ExFactory>
+    <POETD>2014-05-25T00:00:00+05:30</POETD>
+    <Composition>100 % COTON</Composition>
+    <Grp />
+  </Table1>
+  <Table1>
+    <PIHdrID>DEL0000003</PIHdrID>
+    <BuyerPONo>124263 Rev. 2</BuyerPONo>
+    <OrderSheetNo>6833</OrderSheetNo>
+    <BuyerPODt>2014-01-13T00:00:00+05:30</BuyerPODt>
+    <SetItemID>BNG0003434</SetItemID>
+    <SetItemNo>0200000277</SetItemNo>
+    <ItemBriefDescr>IMRAH</ItemBriefDescr>
+    <ItemDescr>POLO ML</ItemDescr>
+    <ItemSet />
+    <CustomerItemRef>HF0202\1</CustomerItemRef>
+    <ItemRef>HF0202\1</ItemRef>
+    <StyleDescr>POLO ML</StyleDescr>
+    <Theme>E.SAISON FILLE HIVER T1</Theme>
+    <SetColorID>DEL1750112</SetColorID>
+    <ColorDescr>BLANC</ColorDescr>
+    <DeptID>BNG0000007</DeptID>
+    <Department>Girls except Baby</Department>
+    <Buyer>RIBES CORINNE</Buyer>
+    <Qty>574.0000</Qty>
+    <Unit />
+    <Price>2.1000</Price>
+    <UnitLessDiscount>2.07900000</UnitLessDiscount>
+    <Total>1193.346000000000</Total>
+    <ShipmentDate>2014-06-13T00:00:00+05:30</ShipmentDate>
+    <DeliveryDt>2014-06-13T00:00:00+05:30</DeliveryDt>
+    <ConfirmDelDt>2014-05-21T00:00:00+05:30</ConfirmDelDt>
+    <LatestDelDt>2014-05-18T00:00:00+05:30</LatestDelDt>
+    <ShipmentTarget>2014-05-18T00:00:00+05:30</ShipmentTarget>
+    <ExFactory>2014-05-17T00:00:00+05:30</ExFactory>
+    <POETD>2014-05-18T00:00:00+05:30</POETD>
+    <Composition>100 % COTON</Composition>
+    <Grp />
+  </Table1>
+  <Table1>
+    <PIHdrID>DEL0000003</PIHdrID>
+    <BuyerPONo>124264 Rev. 2</BuyerPONo>
+    <OrderSheetNo>6833</OrderSheetNo>
+    <BuyerPODt>2014-01-13T13:47:13+05:30</BuyerPODt>
+    <SetItemID>BNG0003434</SetItemID>
+    <SetItemNo>0200000277</SetItemNo>
+    <ItemBriefDescr>IMRAH</ItemBriefDescr>
+    <ItemDescr>POLO ML</ItemDescr>
+    <ItemSet />
+    <CustomerItemRef>HF0202\1</CustomerItemRef>
+    <ItemRef>HF0202\1</ItemRef>
+    <StyleDescr>POLO ML</StyleDescr>
+    <Theme>E.SAISON FILLE HIVER T1</Theme>
+    <SetColorID>DEL1750112</SetColorID>
+    <ColorDescr>BLANC</ColorDescr>
+    <DeptID>BNG0000007</DeptID>
+    <Department>Girls except Baby</Department>
+    <Buyer>RIBES CORINNE</Buyer>
+    <Qty>1400.0000</Qty>
+    <Unit />
+    <Price>2.1000</Price>
+    <UnitLessDiscount>2.07900000</UnitLessDiscount>
+    <Total>2910.600000000000</Total>
+    <ShipmentDate>2014-06-20T00:00:00+05:30</ShipmentDate>
+    <DeliveryDt>2014-06-20T00:00:00+05:30</DeliveryDt>
+    <ConfirmDelDt>2014-05-28T00:00:00+05:30</ConfirmDelDt>
+    <LatestDelDt>2014-05-25T00:00:00+05:30</LatestDelDt>
+    <ShipmentTarget>2014-05-25T00:00:00+05:30</ShipmentTarget>
+    <ExFactory>2014-05-24T00:00:00+05:30</ExFactory>
+    <POETD>2014-05-25T00:00:00+05:30</POETD>
+    <Composition>100 % COTON</Composition>
+    <Grp />
+  </Table1>
+  <Table1>
+    <PIHdrID>DEL0000003</PIHdrID>
+    <BuyerPONo>130153 Rev. 1</BuyerPONo>
+    <OrderSheetNo>7308</OrderSheetNo>
+    <BuyerPODt>2014-02-07T15:30:33+05:30</BuyerPODt>
+    <SetItemID>BNG0002773</SetItemID>
+    <SetItemNo>4100000098</SetItemNo>
+    <ItemBriefDescr>VELVAAH</ItemBriefDescr>
+    <ItemDescr>ENS.D'INTERIEUR JERSEY ML</ItemDescr>
+    <ItemSet />
+    <CustomerItemRef>HJ4100\1</CustomerItemRef>
+    <ItemRef>HJ4100\1</ItemRef>
+    <StyleDescr>ENS.D'INTERIEUR JERSEY ML</StyleDescr>
+    <Theme>LES PYJAMAS GARCON(PYGA)</Theme>
+    <SetColorID>DEL1750164</SetColorID>
+    <ColorDescr>TURQUOISE</ColorDescr>
+    <DeptID>BNG0000006</DeptID>
+    <Department>Boys except Baby</Department>
+    <Buyer>GUILLOTIN DELPHINE</Buyer>
+    <Qty>250.0000</Qty>
+    <Unit />
+    <Price>4.8500</Price>
+    <UnitLessDiscount>4.80150000</UnitLessDiscount>
+    <Total>1200.375000000000</Total>
+    <ShipmentDate>2014-04-22T00:00:00+05:30</ShipmentDate>
+    <DeliveryDt>2014-04-22T00:00:00+05:30</DeliveryDt>
+    <ConfirmDelDt>2014-04-02T00:00:00+05:30</ConfirmDelDt>
+    <LatestDelDt>2014-03-30T00:00:00+05:30</LatestDelDt>
+    <ShipmentTarget>2014-03-30T00:00:00+05:30</ShipmentTarget>
+    <ExFactory>2014-03-29T00:00:00+05:30</ExFactory>
+    <POETD>2014-03-30T00:00:00+05:30</POETD>
+    <Composition>100 % COTON</Composition>
+    <Grp />
+  </Table1>
+</NewDataSet>

@@ -1,0 +1,651 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="recAddDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="StatusDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ReqNo" type="xs:string" minOccurs="0" />
+                <xs:element name="recDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recUserName" type="xs:string" minOccurs="0" />
+                <xs:element name="Remarks" type="xs:string" minOccurs="0" />
+                <xs:element name="Status" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="ReqDate" type="xs:dateTime" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="SrNo" type="xs:long" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Qty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Material" type="xs:string" minOccurs="0" />
+                <xs:element name="Size" type="xs:string" minOccurs="0" />
+                <xs:element name="Color" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="IsSelected" type="xs:int" minOccurs="0" />
+                <xs:element name="RecDirty" type="xs:int" minOccurs="0" />
+                <xs:element name="Type" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="POID" type="xs:string" minOccurs="0" />
+                <xs:element name="Qty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="IsSelected" type="xs:int" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="RequisitionDtlID" type="xs:string" minOccurs="0" />
+                <xs:element name="recDirty" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <pRowID>DEL0000006</pRowID>
+    <recAddDt>2018-10-08T10:50:37.613+05:30</recAddDt>
+    <StatusDescr>Approved</StatusDescr>
+    <ReqNo>DEL6</ReqNo>
+    <recDt>2018-10-08T17:15:05.64+05:30</recDt>
+    <recUserName>Administrator</recUserName>
+    <Remarks>test BuyerEaseV2 Vendor RequisitionEntry</Remarks>
+    <Status>70</Status>
+    <ReqDate>2018-10-07T00:00:00+05:30</ReqDate>
+  </Table0>
+  <Table1>
+    <SrNo>1</SrNo>
+    <pRowID>DEL0000021</pRowID>
+    <ItemDescr>Fine wire Kitchen Baskets</ItemDescr>
+    <Qty>-10.0000</Qty>
+    <Material>abc</Material>
+    <Size>2*4</Size>
+    <Color>@#sd</Color>
+    <ItemID>BNG0000001</ItemID>
+    <IsSelected>1</IsSelected>
+    <RecDirty>1</RecDirty>
+    <Type>I</Type>
+  </Table1>
+  <Table1>
+    <SrNo>2</SrNo>
+    <pRowID>DEL0000022</pRowID>
+    <ItemDescr>Fine wire Kitchen Baskets</ItemDescr>
+    <Qty>-10.0000</Qty>
+    <Material>abc</Material>
+    <Size>2*4</Size>
+    <Color>@#sd</Color>
+    <ItemID>BNG0000001</ItemID>
+    <IsSelected>1</IsSelected>
+    <RecDirty>1</RecDirty>
+    <Type>I</Type>
+  </Table1>
+  <Table1>
+    <SrNo>3</SrNo>
+    <pRowID>DEL0000023</pRowID>
+    <ItemDescr>2.76 X 6 Holiday Metallic Poinsettia</ItemDescr>
+    <Qty>1.0000</Qty>
+    <Material>!@df12</Material>
+    <Size />
+    <Color />
+    <ItemID>DEL0000017</ItemID>
+    <IsSelected>1</IsSelected>
+    <RecDirty>1</RecDirty>
+    <Type>I</Type>
+  </Table1>
+  <Table1>
+    <SrNo>4</SrNo>
+    <pRowID>DEL0000024</pRowID>
+    <ItemDescr>Brc bngl th/ wrp orange/ multi</ItemDescr>
+    <Qty>27.0000</Qty>
+    <Material />
+    <Size>!@df12</Size>
+    <Color />
+    <ItemID>DEL0000033</ItemID>
+    <IsSelected>1</IsSelected>
+    <RecDirty>1</RecDirty>
+    <Type>I</Type>
+  </Table1>
+  <Table1>
+    <SrNo>5</SrNo>
+    <pRowID>DEL0000025</pRowID>
+    <ItemDescr>Holiday's Poinsettia- 2.76 x 4"</ItemDescr>
+    <Qty>95.0000</Qty>
+    <Material />
+    <Size />
+    <Color>!@df12</Color>
+    <ItemID>DEL0000008</ItemID>
+    <IsSelected>1</IsSelected>
+    <RecDirty>1</RecDirty>
+    <Type>I</Type>
+  </Table1>
+  <Table1>
+    <SrNo>6</SrNo>
+    <pRowID>DEL0000026</pRowID>
+    <ItemDescr>2.76 X 4 Holiday Metallic Premium Snowcapped Pine</ItemDescr>
+    <Qty>1000000000.0000</Qty>
+    <Material>!@df12</Material>
+    <Size>!@df12</Size>
+    <Color />
+    <ItemID>DEL0000014</ItemID>
+    <IsSelected>1</IsSelected>
+    <RecDirty>1</RecDirty>
+    <Type>I</Type>
+  </Table1>
+  <Table1>
+    <SrNo>7</SrNo>
+    <pRowID>DEL0000027</pRowID>
+    <ItemDescr>2.76 X 4 Holiday Metallic Premium Spiced Gingerbread</ItemDescr>
+    <Qty>9552362250.0000</Qty>
+    <Material>!@df12</Material>
+    <Size />
+    <Color>!@df12</Color>
+    <ItemID>DEL0000015</ItemID>
+    <IsSelected>1</IsSelected>
+    <RecDirty>1</RecDirty>
+    <Type>I</Type>
+  </Table1>
+  <Table1>
+    <SrNo>8</SrNo>
+    <pRowID>DEL0000028</pRowID>
+    <ItemDescr>2.76 X 4 Holiday Metallic Premium Spiced Gingerbread</ItemDescr>
+    <Qty>9552362250.0000</Qty>
+    <Material />
+    <Size>!@df12</Size>
+    <Color>!@df12</Color>
+    <ItemID>DEL0000015</ItemID>
+    <IsSelected>1</IsSelected>
+    <RecDirty>1</RecDirty>
+    <Type>I</Type>
+  </Table1>
+  <Table1>
+    <SrNo>9</SrNo>
+    <pRowID>DEL0000029</pRowID>
+    <ItemDescr>er fabric bead rust</ItemDescr>
+    <Qty>9.0000</Qty>
+    <Material />
+    <Size />
+    <Color />
+    <ItemID>DEL0000037</ItemID>
+    <IsSelected>1</IsSelected>
+    <RecDirty>1</RecDirty>
+    <Type>I</Type>
+  </Table1>
+  <Table1>
+    <SrNo>10</SrNo>
+    <pRowID>DEL0000030</pRowID>
+    <ItemDescr>er bd ball drp brnz w/ wood</ItemDescr>
+    <Qty>0.0000</Qty>
+    <Material />
+    <Size />
+    <Color />
+    <ItemID>DEL0000038</ItemID>
+    <IsSelected>1</IsSelected>
+    <RecDirty>1</RecDirty>
+    <Type>I</Type>
+  </Table1>
+  <Table1>
+    <SrNo>11</SrNo>
+    <pRowID>DEL0000031</pRowID>
+    <ItemDescr>LG. HINGED BUCKETWOOD BUCKET</ItemDescr>
+    <Qty>0.0000</Qty>
+    <Material>sd-45</Material>
+    <Size>sd-45</Size>
+    <Color>sd-45</Color>
+    <ItemID>DEL0004138</ItemID>
+    <IsSelected>1</IsSelected>
+    <RecDirty>1</RecDirty>
+    <Type>I</Type>
+  </Table1>
+  <Table1>
+    <SrNo>12</SrNo>
+    <pRowID>DEL0000032</pRowID>
+    <ItemDescr>Fine wire Kitchen Baskets</ItemDescr>
+    <Qty>0.0000</Qty>
+    <Material>!@#$%^&amp;*()</Material>
+    <Size>!@#$%^&amp;*()</Size>
+    <Color>!@#$%^&amp;*()</Color>
+    <ItemID>DEL0010761</ItemID>
+    <IsSelected>1</IsSelected>
+    <RecDirty>1</RecDirty>
+    <Type>I</Type>
+  </Table1>
+  <Table1>
+    <SrNo>13</SrNo>
+    <pRowID>DEL0000033</pRowID>
+    <ItemDescr>Fine wire tiered hanging baskets for kitchen</ItemDescr>
+    <Qty>0.0000</Qty>
+    <Material>ascby  #67</Material>
+    <Size>@12__</Size>
+    <Color>--------------------------</Color>
+    <ItemID>DEL0010762</ItemID>
+    <IsSelected>1</IsSelected>
+    <RecDirty>1</RecDirty>
+    <Type>I</Type>
+  </Table1>
+  <Table1>
+    <SrNo>14</SrNo>
+    <pRowID>DEL0000034</pRowID>
+    <ItemDescr>qwertyuio</ItemDescr>
+    <Qty>0.0250</Qty>
+    <Material>0.025</Material>
+    <Size>0.2500</Size>
+    <Color>0.025AA@</Color>
+    <ItemID>DEL0010873</ItemID>
+    <IsSelected>1</IsSelected>
+    <RecDirty>1</RecDirty>
+    <Type>I</Type>
+  </Table1>
+  <Table1>
+    <SrNo>15</SrNo>
+    <pRowID>DEL0000035</pRowID>
+    <ItemDescr>123456789</ItemDescr>
+    <Qty>2.2230</Qty>
+    <Material>h @ 8 -j 6</Material>
+    <Size>h @ 8 -j 6</Size>
+    <Color>55 sg *7 ^</Color>
+    <ItemID>PBH0000004</ItemID>
+    <IsSelected>1</IsSelected>
+    <RecDirty>1</RecDirty>
+    <Type>I</Type>
+  </Table1>
+  <Table1>
+    <SrNo>16</SrNo>
+    <pRowID>DEL0000036</pRowID>
+    <ItemDescr>Tyerr</ItemDescr>
+    <Qty>0.0000</Qty>
+    <Material>test</Material>
+    <Size>2*8xy</Size>
+    <Color>ffgghfgh</Color>
+    <ItemID>DEL0007239</ItemID>
+    <IsSelected>1</IsSelected>
+    <RecDirty>1</RecDirty>
+    <Type>I</Type>
+  </Table1>
+  <Table1>
+    <SrNo>17</SrNo>
+    <pRowID>DEL0000037</pRowID>
+    <ItemDescr>Tyerr</ItemDescr>
+    <Qty>0.0000</Qty>
+    <Material>test@123</Material>
+    <Size>sdd</Size>
+    <Color>#1236548</Color>
+    <ItemID>DEL0007239</ItemID>
+    <IsSelected>1</IsSelected>
+    <RecDirty>1</RecDirty>
+    <Type>I</Type>
+  </Table1>
+  <Table1>
+    <SrNo>18</SrNo>
+    <pRowID>DEL0000038</pRowID>
+    <ItemDescr>Tetris storage Pockets</ItemDescr>
+    <Qty>0.0000</Qty>
+    <Material>T@e#S%t^&amp;</Material>
+    <Size>54@j lk</Size>
+    <Color>f@5&amp;*(</Color>
+    <ItemID>DEL0010779</ItemID>
+    <IsSelected>1</IsSelected>
+    <RecDirty>1</RecDirty>
+    <Type>I</Type>
+  </Table1>
+  <Table1>
+    <SrNo>19</SrNo>
+    <pRowID>DEL0000039</pRowID>
+    <ItemDescr>Ship Salt &amp; Pepper Set (71859)</ItemDescr>
+    <Qty>0.0000</Qty>
+    <Material>@Tj7854$(</Material>
+    <Size>_vbd12#+</Size>
+    <Color>1@3$5^7*9)=+f4</Color>
+    <ItemID>DEL0000797</ItemID>
+    <IsSelected>1</IsSelected>
+    <RecDirty>1</RecDirty>
+    <Type>I</Type>
+  </Table1>
+  <Table1>
+    <SrNo>20</SrNo>
+    <pRowID>DEL0000042</pRowID>
+    <ItemDescr>hello</ItemDescr>
+    <Qty>0.0000</Qty>
+    <Material />
+    <Size />
+    <Color />
+    <ItemID>BNG0000002</ItemID>
+    <IsSelected>1</IsSelected>
+    <RecDirty>1</RecDirty>
+    <Type>I</Type>
+  </Table1>
+  <Table2>
+    <pRowID>DEL0000010</pRowID>
+    <POID>DEL0005999</POID>
+    <Qty>100.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>_test1111</BuyerPONo>
+    <RequisitionDtlID>DEL0000021</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000011</pRowID>
+    <POID>DEL0005999</POID>
+    <Qty>100.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>_test1111</BuyerPONo>
+    <RequisitionDtlID>DEL0000022</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000012</pRowID>
+    <POID>DEL0001579</POID>
+    <Qty>7.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>0010506</BuyerPONo>
+    <RequisitionDtlID>DEL0000029</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000013</pRowID>
+    <POID>DEL0005999</POID>
+    <Qty>100.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>_test1111</BuyerPONo>
+    <RequisitionDtlID>DEL0000030</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000014</pRowID>
+    <POID>DEL0001579</POID>
+    <Qty>9.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>0010506</BuyerPONo>
+    <RequisitionDtlID>DEL0000031</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000015</pRowID>
+    <POID>DEL0001579</POID>
+    <Qty>9.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>0010506</BuyerPONo>
+    <RequisitionDtlID>DEL0000031</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000016</pRowID>
+    <POID>DEL0001579</POID>
+    <Qty>9.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>0010506</BuyerPONo>
+    <RequisitionDtlID>DEL0000031</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000017</pRowID>
+    <POID>DEL0001579</POID>
+    <Qty>7.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>0010506</BuyerPONo>
+    <RequisitionDtlID>DEL0000032</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000018</pRowID>
+    <POID>DEL0001579</POID>
+    <Qty>7.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>0010506</BuyerPONo>
+    <RequisitionDtlID>DEL0000032</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000019</pRowID>
+    <POID>DEL0001579</POID>
+    <Qty>7.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>0010506</BuyerPONo>
+    <RequisitionDtlID>DEL0000032</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000020</pRowID>
+    <POID>DEL0001579</POID>
+    <Qty>7.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>0010506</BuyerPONo>
+    <RequisitionDtlID>DEL0000032</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000021</pRowID>
+    <POID>DEL0001579</POID>
+    <Qty>7.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>0010506</BuyerPONo>
+    <RequisitionDtlID>DEL0000032</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000022</pRowID>
+    <POID>DEL0001579</POID>
+    <Qty>7.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>0010506</BuyerPONo>
+    <RequisitionDtlID>DEL0000032</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000023</pRowID>
+    <POID>DEL0001579</POID>
+    <Qty>7.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>0010506</BuyerPONo>
+    <RequisitionDtlID>DEL0000032</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000024</pRowID>
+    <POID>DEL0001579</POID>
+    <Qty>7.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>0010506</BuyerPONo>
+    <RequisitionDtlID>DEL0000032</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000025</pRowID>
+    <POID>DEL0001579</POID>
+    <Qty>7.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>0010506</BuyerPONo>
+    <RequisitionDtlID>DEL0000032</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000026</pRowID>
+    <POID>DEL0001579</POID>
+    <Qty>7.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>0010506</BuyerPONo>
+    <RequisitionDtlID>DEL0000032</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000027</pRowID>
+    <POID>DEL0001579</POID>
+    <Qty>7.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>0010506</BuyerPONo>
+    <RequisitionDtlID>DEL0000032</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000028</pRowID>
+    <POID>DEL0001579</POID>
+    <Qty>7.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>0010506</BuyerPONo>
+    <RequisitionDtlID>DEL0000032</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000029</pRowID>
+    <POID>DEL0001579</POID>
+    <Qty>7.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>0010506</BuyerPONo>
+    <RequisitionDtlID>DEL0000032</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000030</pRowID>
+    <POID>DEL0001579</POID>
+    <Qty>7.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>0010506</BuyerPONo>
+    <RequisitionDtlID>DEL0000032</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000031</pRowID>
+    <POID>DEL0001579</POID>
+    <Qty>7.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>0010506</BuyerPONo>
+    <RequisitionDtlID>DEL0000033</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000032</pRowID>
+    <POID>DEL0001579</POID>
+    <Qty>7.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>0010506</BuyerPONo>
+    <RequisitionDtlID>DEL0000033</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000033</pRowID>
+    <POID>DEL0005999</POID>
+    <Qty>100.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>_test1111</BuyerPONo>
+    <RequisitionDtlID>DEL0000042</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000034</pRowID>
+    <POID>DEL0001579</POID>
+    <Qty>9.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>0010506</BuyerPONo>
+    <RequisitionDtlID>DEL0000035</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000035</pRowID>
+    <POID>DEL0001579</POID>
+    <Qty>8.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>0010506</BuyerPONo>
+    <RequisitionDtlID>DEL0000035</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000036</pRowID>
+    <POID>DEL0006083</POID>
+    <Qty>100.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>_TnAGeneration</BuyerPONo>
+    <RequisitionDtlID>DEL0000035</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000037</pRowID>
+    <POID>DEL0001538</POID>
+    <Qty>3.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>11188A</BuyerPONo>
+    <RequisitionDtlID>DEL0000035</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000038</pRowID>
+    <POID>DEL0001579</POID>
+    <Qty>9.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>0010506</BuyerPONo>
+    <RequisitionDtlID>DEL0000035</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000039</pRowID>
+    <POID>DEL0001579</POID>
+    <Qty>8.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>0010506</BuyerPONo>
+    <RequisitionDtlID>DEL0000035</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000040</pRowID>
+    <POID>DEL0006083</POID>
+    <Qty>100.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>_TnAGeneration</BuyerPONo>
+    <RequisitionDtlID>DEL0000035</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000041</pRowID>
+    <POID>DEL0001538</POID>
+    <Qty>3.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>11188A</BuyerPONo>
+    <RequisitionDtlID>DEL0000035</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000042</pRowID>
+    <POID>DEL0005237</POID>
+    <Qty>1.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>11322 - Haynes #9</BuyerPONo>
+    <RequisitionDtlID>DEL0000036</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000043</pRowID>
+    <POID>DEL0005237</POID>
+    <Qty>1.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>11322 - Haynes #9</BuyerPONo>
+    <RequisitionDtlID>DEL0000036</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000044</pRowID>
+    <POID>DEL0005237</POID>
+    <Qty>1.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>11322 - Haynes #9</BuyerPONo>
+    <RequisitionDtlID>DEL0000037</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+  <Table2>
+    <pRowID>DEL0000045</pRowID>
+    <POID>DEL0006724</POID>
+    <Qty>5.0000</Qty>
+    <IsSelected>1</IsSelected>
+    <BuyerPONo>111111</BuyerPONo>
+    <RequisitionDtlID>DEL0000038</RequisitionDtlID>
+    <recDirty>0</recDirty>
+  </Table2>
+</NewDataSet>

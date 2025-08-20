@@ -1,0 +1,270 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="HeaderID" type="xs:string" minOccurs="0" />
+                <xs:element name="DNNo" type="xs:string" minOccurs="0" />
+                <xs:element name="DNDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="DNDueDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="DNAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="DNRemarks" type="xs:string" minOccurs="0" />
+                <xs:element name="AutoCompute" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="AssociateTypeID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssociateTypeName" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoName" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoAddress1" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoCity" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoZip" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoState" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoFax" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress1" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCity" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyZip" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyState" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyFax" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="BankID" type="xs:string" minOccurs="0" />
+                <xs:element name="BankAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="BankName" type="xs:string" minOccurs="0" />
+                <xs:element name="BankAddress1" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCity" type="xs:string" minOccurs="0" />
+                <xs:element name="BankZip" type="xs:string" minOccurs="0" />
+                <xs:element name="BankState" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BankPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="BankPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="BankPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="BankFax" type="xs:string" minOccurs="0" />
+                <xs:element name="BankEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="BankWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="BankAccountNo" type="xs:string" minOccurs="0" />
+                <xs:element name="BankSwiftCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BankTelexNo" type="xs:string" minOccurs="0" />
+                <xs:element name="DepartmentID" type="xs:string" minOccurs="0" />
+                <xs:element name="DepartmentName" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoContactID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoContactName" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyID" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyName" type="xs:string" minOccurs="0" />
+                <xs:element name="recAddDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recUserName" type="xs:string" minOccurs="0" />
+                <xs:element name="Status" type="xs:short" minOccurs="0" />
+                <xs:element name="PaymentDetails" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="InvNo" type="xs:string" minOccurs="0" />
+                <xs:element name="DNAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="AWBNo" type="xs:string" minOccurs="0" />
+                <xs:element name="vInvoiceValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="AssociateTypeID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssociateTypeName" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoID2" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoName2" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyID" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipTo" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToName" type="xs:string" minOccurs="0" />
+                <xs:element name="ContainerNo" type="xs:string" minOccurs="0" />
+                <xs:element name="PONoDetails" type="xs:string" minOccurs="0" />
+                <xs:element name="DepartmentName" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <HeaderID>DEL0000006</HeaderID>
+    <DNNo>CN/121/0910</DNNo>
+    <DNDt>2009-09-15T00:00:00+05:30</DNDt>
+    <DNDueDt>2009-10-31T00:00:00+05:30</DNDueDt>
+    <DNAmount>13285.7700</DNAmount>
+    <DNRemarks />
+    <AutoCompute>1</AutoCompute>
+    <AssociateTypeID>02</AssociateTypeID>
+    <AssociateTypeName>Vendor</AssociateTypeName>
+    <AssoID>DEL0000495</AssoID>
+    <AssoAddress>Firozabad - 283203, Uttar Pradesh - India</AssoAddress>
+    <AssoName>A.M.Glass International</AssoName>
+    <AssoAddress1>Opp. Rasna Talkies
+Bari Ka Nagla
+Bye Pass Road</AssoAddress1>
+    <AssoCity>Firozabad</AssoCity>
+    <AssoZip>283203</AssoZip>
+    <AssoState>Uttar Pradesh</AssoState>
+    <AssoCountryID>DEL0001056</AssoCountryID>
+    <AssoCountryDescr>India</AssoCountryDescr>
+    <AssoCountryCode>+91</AssoCountryCode>
+    <AssoCityCode>5612</AssoCityCode>
+    <AssoPhoneNo1>281074</AssoPhoneNo1>
+    <AssoPhoneNo2>280341</AssoPhoneNo2>
+    <AssoPhoneNo3 />
+    <AssoFax>281074</AssoFax>
+    <AssoEmail />
+    <AssoWebURL />
+    <CompanyID xml:space="preserve">          </CompanyID>
+    <CompanyAddress />
+    <CompanyName />
+    <CompanyAddress1 />
+    <CompanyCity />
+    <CompanyZip />
+    <CompanyState />
+    <CompanyCountryID xml:space="preserve">          </CompanyCountryID>
+    <CompanyCountryDescr />
+    <CompanyCountryCode />
+    <CompanyCityCode />
+    <CompanyPhoneNo1 />
+    <CompanyPhoneNo2 />
+    <CompanyPhoneNo3 />
+    <CompanyFax />
+    <CompanyEmail />
+    <CompanyWebURL />
+    <BankID xml:space="preserve">          </BankID>
+    <BankAddress />
+    <BankName />
+    <BankAddress1 />
+    <BankCity />
+    <BankZip />
+    <BankState />
+    <BankCountryID xml:space="preserve">          </BankCountryID>
+    <BankCountryDescr />
+    <BankCountryCode />
+    <BankCityCode />
+    <BankPhoneNo1 />
+    <BankPhoneNo2 />
+    <BankPhoneNo3 />
+    <BankFax />
+    <BankEmail />
+    <BankWebURL />
+    <BankAccountNo />
+    <BankSwiftCode />
+    <BankTelexNo />
+    <DepartmentID xml:space="preserve">          </DepartmentID>
+    <DepartmentName />
+    <AssoContactID>DEL0001379</AssoContactID>
+    <AssoContactName>Mahesh Kumar Gupta</AssoContactName>
+    <CurrencyID>DEL0000042</CurrencyID>
+    <CurrencyName>€</CurrencyName>
+    <recAddDt>2008-12-19T14:35:49.717+05:30</recAddDt>
+    <recDt>2011-04-14T12:56:48.53+05:30</recDt>
+    <recUserName>Administrator</recUserName>
+    <Status>0</Status>
+    <PaymentDetails>KINDLY REMIT THIS AMOUNT TO OUR ACCOUNT No. __________ WITH THE __________________________________________________, ____________________ BRANCH, IN FAVOR OF "____________________" SWIFT CODE No. "__________" TELEX No. ____________________" </PaymentDetails>
+  </Table0>
+  <Table1>
+    <InvNo>fsla12</InvNo>
+    <DNAmount>1814.3200</DNAmount>
+    <AWBNo>fsla123</AWBNo>
+    <vInvoiceValue>3687648.0000</vInvoiceValue>
+    <AssociateTypeID>02</AssociateTypeID>
+    <AssociateTypeName>Vendor</AssociateTypeName>
+    <AssoID2>DEL0000104</AssoID2>
+    <AssoName2>ELECTRONICS LIMITED</AssoName2>
+    <CurrencyID>DEL0000041</CurrencyID>
+    <CurrencyDescr>¥</CurrencyDescr>
+    <ShipTo xml:space="preserve">          </ShipTo>
+    <ShipToName />
+    <ContainerNo>asd</ContainerNo>
+    <PONoDetails>FslA12</PONoDetails>
+  </Table1>
+  <Table1>
+    <InvNo>fsla06</InvNo>
+    <DNAmount>2680.0000</DNAmount>
+    <AWBNo>fsla08</AWBNo>
+    <vInvoiceValue>50000.0000</vInvoiceValue>
+    <AssociateTypeID>02</AssociateTypeID>
+    <AssociateTypeName>Vendor</AssociateTypeName>
+    <AssoID2>DEL0000104</AssoID2>
+    <AssoName2>ELECTRONICS LIMITED</AssoName2>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>US $</CurrencyDescr>
+    <ShipTo xml:space="preserve">          </ShipTo>
+    <ShipToName />
+    <ContainerNo>FSL10</ContainerNo>
+    <PONoDetails>TheFox</PONoDetails>
+  </Table1>
+  <Table1>
+    <InvNo>NTas01</InvNo>
+    <DNAmount>32.2000</DNAmount>
+    <AWBNo>ASnt1</AWBNo>
+    <vInvoiceValue>2300.0000</vInvoiceValue>
+    <AssociateTypeID>02</AssociateTypeID>
+    <AssociateTypeName>Vendor</AssociateTypeName>
+    <AssoID2>DEL0000104</AssoID2>
+    <AssoName2>ELECTRONICS LIMITED</AssoName2>
+    <CurrencyID>DEL0000497</CurrencyID>
+    <CurrencyDescr>Rs.</CurrencyDescr>
+    <ShipTo>DEL0000141</ShipTo>
+    <ShipToName>P.M. ELECTRONICS LIMITED</ShipToName>
+    <ContainerNo>asd12</ContainerNo>
+    <PONoDetails>NTAS01</PONoDetails>
+  </Table1>
+  <Table1>
+    <InvNo>PR02</InvNo>
+    <DNAmount>7675.2000</DNAmount>
+    <AWBNo>PR01</AWBNo>
+    <vInvoiceValue>98400.0000</vInvoiceValue>
+    <AssociateTypeID>02</AssociateTypeID>
+    <AssociateTypeName>Vendor</AssociateTypeName>
+    <AssoID2>DEL0000104</AssoID2>
+    <AssoName2>ELECTRONICS LIMITED</AssoName2>
+    <CurrencyID>DEL0000009</CurrencyID>
+    <CurrencyDescr>£</CurrencyDescr>
+    <ShipTo xml:space="preserve">          </ShipTo>
+    <ShipToName />
+    <ContainerNo>Pr01</ContainerNo>
+    <PONoDetails>PR01</PONoDetails>
+  </Table1>
+  <Table1>
+    <InvNo>db1</InvNo>
+    <DNAmount>1084.0500</DNAmount>
+    <AWBNo>ASnt1</AWBNo>
+    <vInvoiceValue>21201.0000</vInvoiceValue>
+    <AssociateTypeID>02</AssociateTypeID>
+    <AssociateTypeName>Vendor</AssociateTypeName>
+    <AssoID2>DEL0000104</AssoID2>
+    <AssoName2>ELECTRONICS LIMITED</AssoName2>
+    <CurrencyID>DEL0000040</CurrencyID>
+    <CurrencyDescr>FF</CurrencyDescr>
+    <ShipTo xml:space="preserve">          </ShipTo>
+    <ShipToName />
+    <ContainerNo>asd12</ContainerNo>
+    <PONoDetails>DB1, DB2, JJ123</PONoDetails>
+  </Table1>
+</NewDataSet>

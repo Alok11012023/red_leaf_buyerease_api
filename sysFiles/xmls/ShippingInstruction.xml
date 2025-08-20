@@ -1,0 +1,449 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="POtype" type="xs:int" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvNo" type="xs:string" minOccurs="0" />
+                <xs:element name="InvDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Currency" type="xs:string" minOccurs="0" />
+                <xs:element name="PaymentTerms" type="xs:string" minOccurs="0" />
+                <xs:element name="PriceTerm" type="xs:string" minOccurs="0" />
+                <xs:element name="LCNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipModeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PreCarrigeBy" type="xs:string" minOccurs="0" />
+                <xs:element name="PlaceReceipt" type="xs:string" minOccurs="0" />
+                <xs:element name="FinalDestinaton" type="xs:string" minOccurs="0" />
+                <xs:element name="PortofLoading" type="xs:string" minOccurs="0" />
+                <xs:element name="PortLoading" type="xs:string" minOccurs="0" />
+                <xs:element name="PortofDischarge" type="xs:string" minOccurs="0" />
+                <xs:element name="PortDischarge" type="xs:string" minOccurs="0" />
+                <xs:element name="TotaNetWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TotalGrossWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TotalCBM" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TotalNoCarton" type="xs:int" minOccurs="0" />
+                <xs:element name="CartonSeries" type="xs:string" minOccurs="0" />
+                <xs:element name="VesselDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDesc" type="xs:string" minOccurs="0" />
+                <xs:element name="PrintRemarks" type="xs:string" minOccurs="0" />
+                <xs:element name="Notify1" type="xs:string" minOccurs="0" />
+                <xs:element name="Notify2" type="xs:string" minOccurs="0" />
+                <xs:element name="ToPayDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsigneedTo" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="NotifyFlag" type="xs:int" minOccurs="0" />
+                <xs:element name="ConsignerName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsignerAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsigneeName" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsigneeAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerName" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="NotifyPartyName" type="xs:string" minOccurs="0" />
+                <xs:element name="NotifyPartyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankName" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerBankName" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerBankAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="Netvalue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ExporterRef" type="xs:string" minOccurs="0" />
+                <xs:element name="OtherRef" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryOfOrigin" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryOfFinalDestination" type="xs:string" minOccurs="0" />
+                <xs:element name="TermsOfDeliveryAndPayment" type="xs:string" minOccurs="0" />
+                <xs:element name="CartonRunningNo" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="POItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="recType" type="xs:int" minOccurs="0" />
+                <xs:element name="recNumber" type="xs:int" minOccurs="0" />
+                <xs:element name="ShippedQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Price" type="xs:decimal" minOccurs="0" />
+                <xs:element name="NetValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemSet" type="xs:string" minOccurs="0" />
+                <xs:element name="BarCodeCaption" type="xs:string" minOccurs="0" />
+                <xs:element name="UPCNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="StyleNo" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="StyleDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ProductName" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="UnitDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="IsSet" type="xs:decimal" minOccurs="0" />
+                <xs:element name="POID" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerCode" type="xs:string" minOccurs="0" />
+                <xs:element name="PriceTerm" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <POtype>26</POtype>
+    <pRowID>DEL0001390</pRowID>
+    <InvNo>Crys01</InvNo>
+    <InvDt>2009-07-04T00:00:00+05:30</InvDt>
+    <Currency>¥</Currency>
+    <PaymentTerms>DA 120</PaymentTerms>
+    <PriceTerm>FOB India</PriceTerm>
+    <LCNo />
+    <ShipModeDescr>Sea</ShipModeDescr>
+    <PreCarrigeBy>Truck</PreCarrigeBy>
+    <PlaceReceipt>Delhi</PlaceReceipt>
+    <FinalDestinaton>Mumbai</FinalDestinaton>
+    <PortofLoading>DEL0001874</PortofLoading>
+    <PortLoading>CHICAGO</PortLoading>
+    <PortofDischarge>DEL0001834</PortofDischarge>
+    <PortDischarge>Hong Kong</PortDischarge>
+    <TotaNetWt>29.0000</TotaNetWt>
+    <TotalGrossWt>31.2500</TotalGrossWt>
+    <TotalCBM>0.4220</TotalCBM>
+    <TotalNoCarton>6</TotalNoCarton>
+    <CartonSeries />
+    <VesselDescr>CrysVessel</VesselDescr>
+    <ItemDesc>Aprons, Candles, Dress, Hangings, New Product, Benches
+100</ItemDesc>
+    <PrintRemarks>asdasdzxczxczxczxc</PrintRemarks>
+    <Notify1>20</Notify1>
+    <Notify2>30</Notify2>
+    <ToPayDescr />
+    <ConsigneedTo>0</ConsigneedTo>
+    <NotifyFlag>1</NotifyFlag>
+    <ConsignerName>FSL Technologies</ConsignerName>
+    <Company_CIN></Company_CIN>
+    <ConsignerAddress>B-22, Sector IV
+Noida - 201301
+Uttar Predesh - India
+Phone: 0120 - 4250811 / 0120 - 4250812 / 0120 - 4250222
+Fax: 0120 - 4250811 / 0120 - 4250812 / 0120 - 42502220120 - 4250818</ConsignerAddress>
+    <ConsigneeName>Atul Enterpries</ConsigneeName>
+    <ConsigneeAddress>29-C Ramnagar,
+New Delhi-55
+New Delhi - 1100055
+Delhi - India
+Phone: +91-23681507 / 23528621
+Fax: +91-23681507 / 2352862123561256</ConsigneeAddress>
+    <BuyerName>Atul Enterpries</BuyerName>
+    <BuyerAddress>29-C Ramnagar,
+New Delhi-55
+New Delhi - 1100055
+Delhi - India
+Phone: +91-23681507 / 23528621
+Fax: +91-23681507 / 2352862123561256</BuyerAddress>
+    <NotifyPartyName>Atul Enterpries</NotifyPartyName>
+    <NotifyPartyAddress>29-C Ramnagar,
+New Delhi-55
+New Delhi - 1100055
+Delhi - India
+Phone: +91-23681507 / 23528621
+Fax: +91-23681507 / 2352862123561256</NotifyPartyAddress>
+    <VendorBankName>HDFC</VendorBankName>
+    <VendorBankAddress>29-C Ramangar,
+Street No. 1
+New Delhi - 1100055
+Delhi - India
+Phone: +91
+Fax: +91</VendorBankAddress>
+    <CustomerBankName>Citibank</CustomerBankName>
+    <CustomerBankAddress>United States Of America
+Phone: +1
+Fax: +1</CustomerBankAddress>
+    <Netvalue>14248.18</Netvalue>
+    <ExporterRef />
+    <OtherRef />
+    <BuyerPONo>LocalSales03, LocalSales04</BuyerPONo>
+    <CountryOfOrigin>India</CountryOfOrigin>
+    <CountryOfFinalDestination>India</CountryOfFinalDestination>
+    <TermsOfDeliveryAndPayment>Ship by: Sea
+Payment Terms: DA 120
+Price Term: FOB India</TermsOfDeliveryAndPayment>
+    <CartonRunningNo>Crys/1/09 To Crys/6/09</CartonRunningNo>
+  </Table0>
+  <Table1>
+    <pRowID>DEL0003424</pRowID>
+    <POItemHdrID>DEL0022765</POItemHdrID>
+    <recType>0</recType>
+    <recNumber>0</recNumber>
+    <ShippedQty>96.0000</ShippedQty>
+    <Price>10.1000</Price>
+    <NetValue>969.6000</NetValue>
+    <ItemID>DEL0007166</ItemID>
+    <ItemSet>DS15</ItemSet>
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <ItemNo>DS00000015</ItemNo>
+    <CustomerItemRef>DS23</CustomerItemRef>
+    <VendorItemRef />
+    <StyleNo />
+    <SizeDescr />
+    <StyleDescr>Sales Order Item 02</StyleDescr>
+    <ProductName>Dinning Set</ProductName>
+    <ColorDescr>Tin plated</ColorDescr>
+    <UnitDescr>Pc</UnitDescr>
+    <IsSet>101.0000</IsSet>
+    <POID>DEL0005723</POID>
+    <BuyerPONo>LocalSales03</BuyerPONo>
+    <CustomerCode />
+    <PriceTerm>FOB India</PriceTerm>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0003415</pRowID>
+    <POItemHdrID>DEL0022766</POItemHdrID>
+    <recType>0</recType>
+    <recNumber>0</recNumber>
+    <ShippedQty>98.0000</ShippedQty>
+    <Price>2.5000</Price>
+    <NetValue>245.0000</NetValue>
+    <ItemID>DEL0001676</ItemID>
+    <ItemSet>1 BN6</ItemSet>
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <ItemNo>BN00000006</ItemNo>
+    <CustomerItemRef>1234</CustomerItemRef>
+    <VendorItemRef />
+    <StyleNo />
+    <SizeDescr />
+    <StyleDescr>IRON BENCH (3270)</StyleDescr>
+    <ProductName>Benches</ProductName>
+    <ColorDescr />
+    <UnitDescr>Pc</UnitDescr>
+    <IsSet>1.0000</IsSet>
+    <POID>DEL0005723</POID>
+    <BuyerPONo>LocalSales03</BuyerPONo>
+    <CustomerCode />
+    <PriceTerm>FOB India</PriceTerm>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0003416</pRowID>
+    <POItemHdrID>DEL0022767</POItemHdrID>
+    <recType>0</recType>
+    <recNumber>0</recNumber>
+    <ShippedQty>156.0000</ShippedQty>
+    <Price>12.2300</Price>
+    <NetValue>1907.8800</NetValue>
+    <ItemID>DEL0007166</ItemID>
+    <ItemSet>DS15</ItemSet>
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <ItemNo>DS00000015</ItemNo>
+    <CustomerItemRef>DS23</CustomerItemRef>
+    <VendorItemRef />
+    <StyleNo />
+    <SizeDescr />
+    <StyleDescr>Sales Order Item 02</StyleDescr>
+    <ProductName>Dinning Set</ProductName>
+    <ColorDescr>Antique Brass</ColorDescr>
+    <UnitDescr>Gms</UnitDescr>
+    <IsSet>101.0000</IsSet>
+    <POID>DEL0005724</POID>
+    <BuyerPONo>LocalSales04</BuyerPONo>
+    <CustomerCode />
+    <PriceTerm>FOB India</PriceTerm>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0003417</pRowID>
+    <POItemHdrID>DEL0022768</POItemHdrID>
+    <recType>0</recType>
+    <recNumber>0</recNumber>
+    <ShippedQty>90.0000</ShippedQty>
+    <Price>90.0000</Price>
+    <NetValue>8100.0000</NetValue>
+    <ItemID xml:space="preserve">          </ItemID>
+    <ItemSet>Set of 1 AP23 + 1 CN5</ItemSet>
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <ItemNo />
+    <CustomerItemRef>1234</CustomerItemRef>
+    <VendorItemRef />
+    <StyleNo />
+    <SizeDescr />
+    <StyleDescr>Tango Red Bistro Apron</StyleDescr>
+    <ProductName />
+    <ColorDescr />
+    <UnitDescr>Mt</UnitDescr>
+    <IsSet>2.0000</IsSet>
+    <POID>DEL0005724</POID>
+    <BuyerPONo>LocalSales04</BuyerPONo>
+    <CustomerCode />
+    <PriceTerm>FOB India</PriceTerm>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0003418</pRowID>
+    <POItemHdrID>DEL0022769</POItemHdrID>
+    <recType>0</recType>
+    <recNumber>0</recNumber>
+    <ShippedQty>190.0000</ShippedQty>
+    <Price>12.2300</Price>
+    <NetValue>2323.7000</NetValue>
+    <ItemID>DEL0007166</ItemID>
+    <ItemSet>DS15</ItemSet>
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <ItemNo>DS00000015</ItemNo>
+    <CustomerItemRef>DS23</CustomerItemRef>
+    <VendorItemRef />
+    <StyleNo />
+    <SizeDescr />
+    <StyleDescr>Sales Order Item 02</StyleDescr>
+    <ProductName>Dinning Set</ProductName>
+    <ColorDescr>Colored</ColorDescr>
+    <UnitDescr>Gms</UnitDescr>
+    <IsSet>101.0000</IsSet>
+    <POID>DEL0005724</POID>
+    <BuyerPONo>LocalSales04</BuyerPONo>
+    <CustomerCode />
+    <PriceTerm>FOB India</PriceTerm>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0003419</pRowID>
+    <POItemHdrID>DEL0022770</POItemHdrID>
+    <recType>0</recType>
+    <recNumber>0</recNumber>
+    <ShippedQty>702.0000</ShippedQty>
+    <Price>1.0000</Price>
+    <NetValue>702.0000</NetValue>
+    <ItemID xml:space="preserve">          </ItemID>
+    <ItemSet>Set of 1 CN2 + 4 DR166 (Black) + 6 NP101 (Gold plated) + 7 CN4</ItemSet>
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <ItemNo />
+    <CustomerItemRef />
+    <VendorItemRef />
+    <StyleNo />
+    <SizeDescr />
+    <StyleDescr>Holiday Snowcapped- 2.76x4"</StyleDescr>
+    <ProductName />
+    <ColorDescr />
+    <UnitDescr>Pc</UnitDescr>
+    <IsSet>18.0000</IsSet>
+    <POID>DEL0005724</POID>
+    <BuyerPONo>LocalSales04</BuyerPONo>
+    <CustomerCode />
+    <PriceTerm>FOB India</PriceTerm>
+  </Table1>
+  <Table1>
+    <pRowID xml:space="preserve">          </pRowID>
+    <POItemHdrID xml:space="preserve">          </POItemHdrID>
+    <recType>1</recType>
+    <recNumber>1</recNumber>
+    <ShippedQty>0.0000</ShippedQty>
+    <Price>0.0000</Price>
+    <NetValue>198.0600</NetValue>
+    <ItemID xml:space="preserve">          </ItemID>
+    <ItemSet />
+    <BarCodeCaption />
+    <UPCNo />
+    <ItemNo xml:space="preserve">          </ItemNo>
+    <CustomerItemRef />
+    <VendorItemRef />
+    <StyleNo />
+    <SizeDescr />
+    <StyleDescr>CST with Form C</StyleDescr>
+    <ProductName />
+    <ColorDescr />
+    <UnitDescr />
+    <IsSet>0.0000</IsSet>
+    <POID xml:space="preserve">          </POID>
+    <BuyerPONo />
+    <CustomerCode />
+    <PriceTerm />
+  </Table1>
+  <Table1>
+    <pRowID xml:space="preserve">          </pRowID>
+    <POItemHdrID xml:space="preserve">          </POItemHdrID>
+    <recType>1</recType>
+    <recNumber>2</recNumber>
+    <ShippedQty>0.0000</ShippedQty>
+    <Price>0.0000</Price>
+    <NetValue>1200.0000</NetValue>
+    <ItemID xml:space="preserve">          </ItemID>
+    <ItemSet />
+    <BarCodeCaption />
+    <UPCNo />
+    <ItemNo xml:space="preserve">          </ItemNo>
+    <CustomerItemRef />
+    <VendorItemRef />
+    <StyleNo />
+    <SizeDescr />
+    <StyleDescr>Packing</StyleDescr>
+    <ProductName />
+    <ColorDescr />
+    <UnitDescr />
+    <IsSet>0.0000</IsSet>
+    <POID xml:space="preserve">          </POID>
+    <BuyerPONo />
+    <CustomerCode />
+    <PriceTerm />
+  </Table1>
+  <Table1>
+    <pRowID xml:space="preserve">          </pRowID>
+    <POItemHdrID xml:space="preserve">          </POItemHdrID>
+    <recType>1</recType>
+    <recNumber>3</recNumber>
+    <ShippedQty>0.0000</ShippedQty>
+    <Price>0.0000</Price>
+    <NetValue>1568.4600</NetValue>
+    <ItemID xml:space="preserve">          </ItemID>
+    <ItemSet />
+    <BarCodeCaption />
+    <UPCNo />
+    <ItemNo xml:space="preserve">          </ItemNo>
+    <CustomerItemRef />
+    <VendorItemRef />
+    <StyleNo />
+    <SizeDescr />
+    <StyleDescr>Misc</StyleDescr>
+    <ProductName />
+    <ColorDescr />
+    <UnitDescr />
+    <IsSet>0.0000</IsSet>
+    <POID xml:space="preserve">          </POID>
+    <BuyerPONo />
+    <CustomerCode />
+    <PriceTerm />
+  </Table1>
+  <Table1>
+    <pRowID xml:space="preserve">          </pRowID>
+    <POItemHdrID xml:space="preserve">          </POItemHdrID>
+    <recType>1</recType>
+    <recNumber>4</recNumber>
+    <ShippedQty>0.0000</ShippedQty>
+    <Price>0.0000</Price>
+    <NetValue>5.9400</NetValue>
+    <ItemID xml:space="preserve">          </ItemID>
+    <ItemSet />
+    <BarCodeCaption />
+    <UPCNo />
+    <ItemNo xml:space="preserve">          </ItemNo>
+    <CustomerItemRef />
+    <VendorItemRef />
+    <StyleNo />
+    <SizeDescr />
+    <StyleDescr>Cess</StyleDescr>
+    <ProductName />
+    <ColorDescr />
+    <UnitDescr />
+    <IsSet>0.0000</IsSet>
+    <POID xml:space="preserve">          </POID>
+    <BuyerPONo />
+    <CustomerCode />
+    <PriceTerm />
+  </Table1>
+</NewDataSet>

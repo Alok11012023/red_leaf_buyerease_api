@@ -1,0 +1,274 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="InspectionNo" type="xs:string" minOccurs="0" />
+                <xs:element name="InspectionDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Customer" type="xs:string" minOccurs="0" />
+                <xs:element name="StatusDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Status" type="xs:string" minOccurs="0" />
+                <xs:element name="Inspector" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorName" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyImage" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="FinalCompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorContact" type="xs:string" minOccurs="0" />
+                <xs:element name="IsVendorAcceptance" type="xs:int" minOccurs="0" />
+                <xs:element name="VendorAcceptanceOn" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="FactoryName" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorDescrDtl" type="xs:string" minOccurs="0" />
+                <xs:element name="FabricDs" type="xs:string" minOccurs="0" />
+                <xs:element name="FabricAddOnInfo" type="xs:string" minOccurs="0" />
+                <xs:element name="OrderQty" type="xs:string" minOccurs="0" />
+                <xs:element name="AvailableQty" type="xs:string" minOccurs="0" />
+                <xs:element name="AcceptedQty" type="xs:string" minOccurs="0" />
+                <xs:element name="BalanceExpectedBy" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="FabricInspection_Remark" type="xs:string" minOccurs="0" />
+                <xs:element name="FabricInspection_InspectionResult" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="CategoryID" type="xs:string" minOccurs="0" />
+                <xs:element name="Level1" type="xs:string" minOccurs="0" />
+                <xs:element name="Level2" type="xs:string" minOccurs="0" />
+                <xs:element name="Level3" type="xs:string" minOccurs="0" />
+                <xs:element name="Level4" type="xs:string" minOccurs="0" />
+                <xs:element name="Level5" type="xs:string" minOccurs="0" />
+                <xs:element name="Level6" type="xs:string" minOccurs="0" />
+                <xs:element name="Level7" type="xs:string" minOccurs="0" />
+                <xs:element name="Level8" type="xs:string" minOccurs="0" />
+                <xs:element name="Level9" type="xs:string" minOccurs="0" />
+                <xs:element name="Level10" type="xs:string" minOccurs="0" />
+                <xs:element name="FieldType" type="xs:string" minOccurs="0" />
+                <xs:element name="ShowTotal" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table3">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="DefectType" type="xs:string" minOccurs="0" />
+                <xs:element name="PointObserved" type="xs:string" minOccurs="0" />
+                <xs:element name="PointPerRoll" type="xs:int" minOccurs="0" />
+                <xs:element name="chrVal01" type="xs:string" minOccurs="0" />
+                <xs:element name="chrVal02" type="xs:string" minOccurs="0" />
+                <xs:element name="chrVal03" type="xs:string" minOccurs="0" />
+                <xs:element name="chrVal04" type="xs:string" minOccurs="0" />
+                <xs:element name="chrVal05" type="xs:string" minOccurs="0" />
+                <xs:element name="chrVal06" type="xs:string" minOccurs="0" />
+                <xs:element name="chrVal07" type="xs:string" minOccurs="0" />
+                <xs:element name="chrVal08" type="xs:string" minOccurs="0" />
+                <xs:element name="chrVal09" type="xs:string" minOccurs="0" />
+                <xs:element name="chrVal10" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table4">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="ImageName" type="xs:string" minOccurs="0" />
+                <xs:element name="ImgTitle" type="xs:string" minOccurs="0" />
+                <xs:element name="DigitalImage" type="xs:base64Binary" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <pRowID>DEL0098282</pRowID>
+    <InspectionNo>DEL98282</InspectionNo>
+    <InspectionDt>2016-04-07T00:00:00+05:30</InspectionDt>
+    <Customer>Christmas Tree Shops</Customer>
+    <StatusDescr>Making a Plan</StatusDescr>
+    <Status>0 </Status>
+    <Inspector>Dilip Soundararajan</Inspector>
+    <VendorName>Palm Fibre (India) Pvt. Ltd.</VendorName>
+    <CompanyName>Imtiara Consultants Pvt Ltd</CompanyName>
+    <Company_CIN />
+    <CompanyImage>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</CompanyImage>
+    <FinalCompanyAddress />
+    <VendorContact />
+    <IsVendorAcceptance>0</IsVendorAcceptance>
+    <FactoryName>Palm Fibre (India) Pvt. Ltd.</FactoryName>
+  </Table0>
+  <Table1>
+    <QRPOItemHdrID>DEL0547626</QRPOItemHdrID>
+    <CustomerItemRef />
+    <ColorDescrDtl />
+    <FabricDs />
+    <FabricAddOnInfo />
+    <OrderQty />
+    <AvailableQty />
+    <AcceptedQty />
+    <FabricInspection_Remark />
+    <FabricInspection_InspectionResult>Pass</FabricInspection_InspectionResult>
+  </Table1>
+  <Table1>
+    <QRPOItemHdrID>DEL0547627</QRPOItemHdrID>
+    <CustomerItemRef />
+    <ColorDescrDtl />
+    <FabricDs />
+    <FabricAddOnInfo />
+    <OrderQty />
+    <AvailableQty />
+    <AcceptedQty />
+    <FabricInspection_Remark />
+    <FabricInspection_InspectionResult>Pass</FabricInspection_InspectionResult>
+  </Table1>
+  <Table1>
+    <QRPOItemHdrID>DEL0547628</QRPOItemHdrID>
+    <CustomerItemRef />
+    <ColorDescrDtl />
+    <FabricDs />
+    <FabricAddOnInfo />
+    <OrderQty />
+    <AvailableQty />
+    <AcceptedQty />
+    <FabricInspection_Remark />
+    <FabricInspection_InspectionResult>Pass</FabricInspection_InspectionResult>
+  </Table1>
+  <Table1>
+    <QRPOItemHdrID>DEL0547629</QRPOItemHdrID>
+    <CustomerItemRef />
+    <ColorDescrDtl />
+    <FabricDs />
+    <FabricAddOnInfo />
+    <OrderQty />
+    <AvailableQty />
+    <AcceptedQty />
+    <FabricInspection_Remark />
+    <FabricInspection_InspectionResult>Pass</FabricInspection_InspectionResult>
+  </Table1>
+  <Table1>
+    <QRPOItemHdrID>DEL0547630</QRPOItemHdrID>
+    <CustomerItemRef />
+    <ColorDescrDtl />
+    <FabricDs />
+    <FabricAddOnInfo />
+    <OrderQty />
+    <AvailableQty />
+    <AcceptedQty />
+    <FabricInspection_Remark />
+    <FabricInspection_InspectionResult>Pass</FabricInspection_InspectionResult>
+  </Table1>
+  <Table1>
+    <QRPOItemHdrID>DEL0547631</QRPOItemHdrID>
+    <CustomerItemRef />
+    <ColorDescrDtl />
+    <FabricDs />
+    <FabricAddOnInfo />
+    <OrderQty />
+    <AvailableQty />
+    <AcceptedQty />
+    <FabricInspection_Remark />
+    <FabricInspection_InspectionResult>Pass</FabricInspection_InspectionResult>
+  </Table1>
+  <Table1>
+    <QRPOItemHdrID>DEL0547632</QRPOItemHdrID>
+    <CustomerItemRef />
+    <ColorDescrDtl />
+    <FabricDs />
+    <FabricAddOnInfo />
+    <OrderQty />
+    <AvailableQty />
+    <AcceptedQty />
+    <FabricInspection_Remark />
+    <FabricInspection_InspectionResult>Pass</FabricInspection_InspectionResult>
+  </Table1>
+  <Table1>
+    <QRPOItemHdrID>DEL0547633</QRPOItemHdrID>
+    <CustomerItemRef />
+    <ColorDescrDtl />
+    <FabricDs />
+    <FabricAddOnInfo />
+    <OrderQty />
+    <AvailableQty />
+    <AcceptedQty />
+    <FabricInspection_Remark />
+    <FabricInspection_InspectionResult>Pass</FabricInspection_InspectionResult>
+  </Table1>
+  <Table1>
+    <QRPOItemHdrID>DEL0547634</QRPOItemHdrID>
+    <CustomerItemRef />
+    <ColorDescrDtl />
+    <FabricDs />
+    <FabricAddOnInfo />
+    <OrderQty />
+    <AvailableQty />
+    <AcceptedQty />
+    <FabricInspection_Remark />
+    <FabricInspection_InspectionResult>Pass</FabricInspection_InspectionResult>
+  </Table1>
+  <Table1>
+    <QRPOItemHdrID>DEL0547635</QRPOItemHdrID>
+    <CustomerItemRef />
+    <ColorDescrDtl />
+    <FabricDs />
+    <FabricAddOnInfo />
+    <OrderQty />
+    <AvailableQty />
+    <AcceptedQty />
+    <FabricInspection_Remark />
+    <FabricInspection_InspectionResult>Pass</FabricInspection_InspectionResult>
+  </Table1>
+  <Table1>
+    <QRPOItemHdrID>DEL0547636</QRPOItemHdrID>
+    <CustomerItemRef />
+    <ColorDescrDtl />
+    <FabricDs />
+    <FabricAddOnInfo />
+    <OrderQty />
+    <AvailableQty />
+    <AcceptedQty />
+    <FabricInspection_Remark />
+    <FabricInspection_InspectionResult>Pass</FabricInspection_InspectionResult>
+  </Table1>
+  <Table1>
+    <QRPOItemHdrID>DEL0547637</QRPOItemHdrID>
+    <CustomerItemRef />
+    <ColorDescrDtl />
+    <FabricDs />
+    <FabricAddOnInfo />
+    <OrderQty />
+    <AvailableQty />
+    <AcceptedQty />
+    <FabricInspection_Remark />
+    <FabricInspection_InspectionResult>Pass</FabricInspection_InspectionResult>
+  </Table1>
+  <Table1>
+    <QRPOItemHdrID>DEL0547638</QRPOItemHdrID>
+    <CustomerItemRef />
+    <ColorDescrDtl />
+    <FabricDs />
+    <FabricAddOnInfo />
+    <OrderQty />
+    <AvailableQty />
+    <AcceptedQty />
+    <FabricInspection_Remark />
+    <FabricInspection_InspectionResult>Pass</FabricInspection_InspectionResult>
+  </Table1>
+</NewDataSet>

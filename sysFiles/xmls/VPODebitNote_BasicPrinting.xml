@@ -1,0 +1,213 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="DnNO" type="xs:string" minOccurs="0" />
+                <xs:element name="DnDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="RefNo" type="xs:string" minOccurs="0" />
+                <xs:element name="RefDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="DnRemarks" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoName" type="xs:string" minOccurs="0" />
+                <xs:element name="DNAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Status" type="xs:short" minOccurs="0" />
+                <xs:element name="CompanyID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCity" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyZip" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyState" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyFax" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="FinYearID" type="xs:string" minOccurs="0" />
+                <xs:element name="OrderType" type="xs:string" minOccurs="0" />
+                <xs:element name="InvoiceNO" type="xs:string" minOccurs="0" />
+                <xs:element name="InvID" type="xs:string" minOccurs="0" />
+                <xs:element name="recUserName" type="xs:string" minOccurs="0" />
+                <xs:element name="recAddDt" type="xs:dateTime" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="VpoHdrId" type="xs:string" minOccurs="0" />
+                <xs:element name="PONO" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Color" type="xs:string" minOccurs="0" />
+                <xs:element name="Size" type="xs:string" minOccurs="0" />
+                <xs:element name="Qty" type="xs:int" minOccurs="0" />
+                <xs:element name="Rate" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Amount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ReceiVedTD" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Address" type="xs:string" minOccurs="0" />
+                <xs:element name="City" type="xs:string" minOccurs="0" />
+                <xs:element name="Zip" type="xs:string" minOccurs="0" />
+                <xs:element name="State" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <pRowID>DEL0000005</pRowID>
+    <DnNO>FSL5</DnNO>
+    <DnDt>2015-03-27T00:00:00+05:30</DnDt>
+    <RefNo />
+    <RefDt>2015-03-27T00:00:00+05:30</RefDt>
+    <DnRemarks />
+    <AssoID>DEL0001132</AssoID>
+    <AssoName>Processor_New</AssoName>
+    <DNAmount>2860.0000</DNAmount>
+    <Status>0</Status>
+    <CompanyID>DEL0000762</CompanyID>
+    <CompanyName>Frontline Securities Ltd.</CompanyName>
+    <Company_CIN>Frontline001</Company_CIN>
+    <CompanyAddress>B-22, SECTOR - 4</CompanyAddress>
+    <CompanyCity>Noida</CompanyCity>
+    <CompanyZip>1100055</CompanyZip>
+    <CompanyState>UP</CompanyState>
+    <CompanyCountryID>DEL0001056</CompanyCountryID>
+    <CompanyCountryDescr>India</CompanyCountryDescr>
+    <CompanyCountryCode>+91</CompanyCountryCode>
+    <CompanyCityCode>120</CompanyCityCode>
+    <CompanyPhoneNo1>1234567890</CompanyPhoneNo1>
+    <CompanyPhoneNo2>40789545</CompanyPhoneNo2>
+    <CompanyPhoneNo3>1234567892</CompanyPhoneNo3>
+    <CompanyFax>40783549</CompanyFax>
+    <CompanyEmail>buyerease@buyerease.com</CompanyEmail>
+    <CompanyWebURL />
+    <FinYearID>DEL0000009</FinYearID>
+    <OrderType>Process Order</OrderType>
+    <InvoiceNO>fsltest01TESTagain</InvoiceNO>
+    <InvID>DEL0000016</InvID>
+    <recUserName>Administrator</recUserName>
+    <recAddDt>2015-03-27T11:04:02.367+05:30</recAddDt>
+  </Table0>
+  <Table1>
+    <pRowID>DEL0000020</pRowID>
+    <VpoHdrId>DEL0000020</VpoHdrId>
+    <PONO>FSL-12</PONO>
+    <ItemID>DEL0000210</ItemID>
+    <ItemDescr>ADSA</ItemDescr>
+    <Color />
+    <Size />
+    <Qty>10</Qty>
+    <Rate>10.0000</Rate>
+    <Amount>100.0000</Amount>
+    <ReceiVedTD>100.0000</ReceiVedTD>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0000019</pRowID>
+    <VpoHdrId>DEL0000020</VpoHdrId>
+    <PONO>FSL-12</PONO>
+    <ItemID>DEL0000203</ItemID>
+    <ItemDescr>Bead</ItemDescr>
+    <Color />
+    <Size />
+    <Qty>10</Qty>
+    <Rate>10.0000</Rate>
+    <Amount>100.0000</Amount>
+    <ReceiVedTD>100.0000</ReceiVedTD>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0000023</pRowID>
+    <VpoHdrId>DEL0000021</VpoHdrId>
+    <PONO>FSL-13</PONO>
+    <ItemID>DEL0000095</ItemID>
+    <ItemDescr>Aluminium Wire</ItemDescr>
+    <Color />
+    <Size />
+    <Qty>33</Qty>
+    <Rate>10.0000</Rate>
+    <Amount>330.0000</Amount>
+    <ReceiVedTD>330.0000</ReceiVedTD>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0000024</pRowID>
+    <VpoHdrId>DEL0000021</VpoHdrId>
+    <PONO>FSL-13</PONO>
+    <ItemID>DEL0000203</ItemID>
+    <ItemDescr>Bead</ItemDescr>
+    <Color />
+    <Size />
+    <Qty>15</Qty>
+    <Rate>10.0000</Rate>
+    <Amount>150.0000</Amount>
+    <ReceiVedTD>150.0000</ReceiVedTD>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0000022</pRowID>
+    <VpoHdrId>DEL0000021</VpoHdrId>
+    <PONO>FSL-13</PONO>
+    <ItemID>DEL0000066</ItemID>
+    <ItemDescr>Plastic Bead</ItemDescr>
+    <Color />
+    <Size />
+    <Qty>33</Qty>
+    <Rate>10.0000</Rate>
+    <Amount>330.0000</Amount>
+    <ReceiVedTD>330.0000</ReceiVedTD>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0000021</pRowID>
+    <VpoHdrId>DEL0000021</VpoHdrId>
+    <PONO>FSL-13</PONO>
+    <ItemID>DEL0000058</ItemID>
+    <ItemDescr>Wax</ItemDescr>
+    <Color />
+    <Size />
+    <Qty>22</Qty>
+    <Rate>10.0000</Rate>
+    <Amount>220.0000</Amount>
+    <ReceiVedTD>220.0000</ReceiVedTD>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0000025</pRowID>
+    <VpoHdrId>DEL0000021</VpoHdrId>
+    <PONO>FSL-13</PONO>
+    <ItemID>DEL0000207</ItemID>
+    <ItemDescr>Yarn</ItemDescr>
+    <Color />
+    <Size />
+    <Qty>15</Qty>
+    <Rate>10.0000</Rate>
+    <Amount>150.0000</Amount>
+    <ReceiVedTD>150.0000</ReceiVedTD>
+  </Table1>
+  <Table2>
+    <CompanyName>FSL Software Technologies Ltd.</CompanyName>
+    <Address>B-22,Sector IV,
+Near HDFC Bank,
+Near Rajni Gandha Chowk</Address>
+    <City>Noida</City>
+    <Zip>1100055</Zip>
+    <State>Uttar Pradesh</State>
+  </Table2>
+</NewDataSet>

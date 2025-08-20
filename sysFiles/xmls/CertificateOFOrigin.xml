@@ -1,0 +1,113 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="POtype" type="xs:int" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvNo" type="xs:string" minOccurs="0" />
+                <xs:element name="InvDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Currency" type="xs:string" minOccurs="0" />
+                <xs:element name="PaymentTerms" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipModeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PreCarrigeBy" type="xs:string" minOccurs="0" />
+                <xs:element name="PlaceReceipt" type="xs:string" minOccurs="0" />
+                <xs:element name="FinalDestinaton" type="xs:string" minOccurs="0" />
+                <xs:element name="PortofLoading" type="xs:string" minOccurs="0" />
+                <xs:element name="PortLoading" type="xs:string" minOccurs="0" />
+                <xs:element name="PortofDischarge" type="xs:string" minOccurs="0" />
+                <xs:element name="PortDischarge" type="xs:string" minOccurs="0" />
+                <xs:element name="TotaNetWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TotalGrossWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TotalCBM" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TotalNoCarton" type="xs:int" minOccurs="0" />
+                <xs:element name="CartonSeries" type="xs:string" minOccurs="0" />
+                <xs:element name="VesselDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDesc" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsignerName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsignerAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsignerCity" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsigneeName" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsigneeAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="TotalQuantity" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PrePrinted" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="GSPItemType" type="xs:string" minOccurs="0" />
+                <xs:element name="ICApprovedBy" type="xs:string" minOccurs="0" />
+                <xs:element name="MeansOfTransport" type="xs:string" minOccurs="0" />
+                <xs:element name="SignatoryDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ExporterRef" type="xs:string" minOccurs="0" />
+                <xs:element name="OtherRef" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryOfOrigin" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryOfFinalDestination" type="xs:string" minOccurs="0" />
+                <xs:element name="CartonRunningNo" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="TotalQuantity" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <POtype>21</POtype>
+    <pRowID>DEL0001455</pRowID>
+    <InvNo>123333</InvNo>
+    <InvDt>2010-08-30T00:00:00+05:30</InvDt>
+    <Currency>US$</Currency>
+    <PaymentTerms>Document Against Acceptance 120</PaymentTerms>
+    <ShipModeDescr>Sea</ShipModeDescr>
+    <PreCarrigeBy />
+    <PlaceReceipt />
+    <FinalDestinaton>Cochin</FinalDestinaton>
+    <PortofLoading>DEL0001872</PortofLoading>
+    <PortLoading>CANADA</PortLoading>
+    <PortofDischarge>DEL0001801</PortofDischarge>
+    <PortDischarge>Cochin</PortDischarge>
+    <TotaNetWt>12.0000</TotaNetWt>
+    <TotalGrossWt>12.0000</TotalGrossWt>
+    <TotalCBM>0.0000</TotalCBM>
+    <TotalNoCarton>1</TotalNoCarton>
+    <CartonSeries />
+    <VesselDescr />
+    <ItemDesc>Aprons, 100% acrylic, 100% PU</ItemDesc>
+    <ConsignerName>Frontline Securities Ltd.</ConsignerName>
+    <Company_CIN>Frontline001</Company_CIN>
+    <ConsignerAddress>B-22, SECTOR - 4, Noida - 1100055, UP - India</ConsignerAddress>
+    <ConsignerCity>Noida</ConsignerCity>
+    <ConsigneeName>Electronics Grouper</ConsigneeName>
+    <ConsigneeAddress>R. P. Electronics,
+B-7/2, Okhla Industrial Area,
+PH - II,Oakland - 94607-4312California - United States Of AmericaPhone: +1-510-8937300 / 8939317Fax: 8933681/8324061/8937300/8936418</ConsigneeAddress>
+    <TotalQuantity>0.0000</TotalQuantity>
+    <PrePrinted>0</PrePrinted>
+    <GSPItemType>GOODS WHOLLY OBTAINED IN INDIA "P"</GSPItemType>
+    <ICApprovedBy>Mohit Yadav</ICApprovedBy>
+    <MeansOfTransport />
+    <SignatoryDate>2014-07-04T00:00:00+05:30</SignatoryDate>
+    <ExporterRef />
+    <OtherRef />
+    <BuyerPONo />
+    <CountryOfOrigin>India</CountryOfOrigin>
+    <CountryOfFinalDestination>United States Of America</CountryOfFinalDestination>
+    <CartonRunningNo>1 to1</CartonRunningNo>
+    <CompanyName />
+    <CompanyAddress />
+  </Table0>
+  <Table1>
+    <TotalQuantity>29.0000</TotalQuantity>
+  </Table1>
+</NewDataSet>

@@ -1,0 +1,132 @@
+<table cellspacing='0' cellpadding='2' border='0' width='100%'>
+<tr>
+<td width='2%' align=center valign=middle class='silver BorderLeftSilver BorderBottom BorderTopSilver BorderRightWhite questext2 Bold'>Sr.</td>
+<td colspan='4' width='25%' align=center valign=middle class='silver BorderTopSilver BorderBottom BorderRightWhite questext2 Bold'>
+Customer, Product</td>
+<td align=center valign=middle class='silver BorderTopSilver BorderRightWhite BorderBottom questext2 Bold'>Product Offer Count</td>
+<td align=center valign=middle class='silver BorderTopSilver BorderRightSilver BorderBottom questext2 Bold'>Customer PO Count</td>
+</tr>
+<tr class='yellow'>
+<td width='2%' align='left' valign='top' class='BorderLeftSilver BorderRight BorderTop questext2 Bold'>&nbsp;</td>
+<td width='2%' align='left' valign='top' class='BorderTop questext2 Bold'>&nbsp;&nbsp;&nbsp;</td>
+<td colspan='3' align='left' valign='top' class='BorderRight BorderTop questext2 Bold'>000 - New Customer</td>
+<td align='left' valign='top' class=' BorderRight BorderTop questext2 Bold'>&nbsp;</td>
+<td align='left' valign='top' class=' BorderRightSilver BorderTop questext2 Bold'>&nbsp;</td>
+</tr>
+<tr>
+<td width='2%' align='left' valign='top' class='BorderLeftSilver BorderRight BorderTop questext2'>&nbsp;1</td>
+<td colspan='2' width='4%' align='left' valign='top' class='BorderTop questext2'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td colspan='2' align='left' valign='top' class='BorderRight BorderTop questext2'>Aprons</td>
+<td align='center' valign='top' class='BorderRight BorderTop questext2'>1&nbsp;</td>
+<td align='middle' valign='top' class='BorderRightSilver BorderTop questext2'>-&nbsp;</td>
+</tr>
+<tr class='yellow'>
+<td width='2%' align='left' valign='top' class='BorderLeftSilver BorderRight BorderTop questext2 Bold'>&nbsp;</td>
+<td width='2%' align='left' valign='top' class='BorderTop questext2 Bold'>&nbsp;&nbsp;&nbsp;</td>
+<td colspan='3' align='left' valign='top' class='BorderRight BorderTop questext2 Bold'>1 - VEGOTEX</td>
+<td align='left' valign='top' class=' BorderRight BorderTop questext2 Bold'>&nbsp;</td>
+<td align='left' valign='top' class=' BorderRightSilver BorderTop questext2 Bold'>&nbsp;</td>
+</tr>
+<tr>
+<td width='2%' align='left' valign='top' class='BorderLeftSilver BorderRight BorderTop questext2'>&nbsp;2</td>
+<td colspan='2' width='4%' align='left' valign='top' class='BorderTop questext2'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td colspan='2' align='left' valign='top' class='BorderRight BorderTop questext2'>[Product not Specified]</td>
+<td align='center' valign='top' class='BorderRight BorderTop questext2'>-&nbsp;</td>
+<td align='middle' valign='top' class='BorderRightSilver BorderTop questext2'>1&nbsp;</td>
+</tr>
+<tr>
+<td width='2%' align='left' valign='top' class='BorderLeftSilver BorderRight BorderTop questext2'>&nbsp;3</td>
+<td colspan='2' width='4%' align='left' valign='top' class='BorderTop questext2'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td colspan='2' align='left' valign='top' class='BorderRight BorderTop questext2'>Aprons</td>
+<td align='center' valign='top' class='BorderRight BorderTop questext2'>-&nbsp;</td>
+<td align='middle' valign='top' class='BorderRightSilver BorderTop questext2'>4&nbsp;</td>
+</tr>
+<tr class='yellow'>
+<td width='2%' align='left' valign='top' class='BorderLeftSilver BorderRight BorderTop questext2 Bold'>&nbsp;</td>
+<td width='2%' align='left' valign='top' class='BorderTop questext2 Bold'>&nbsp;&nbsp;&nbsp;</td>
+<td colspan='3' align='left' valign='top' class='BorderRight BorderTop questext2 Bold'>Biological India Pvt</td>
+<td align='left' valign='top' class=' BorderRight BorderTop questext2 Bold'>&nbsp;</td>
+<td align='left' valign='top' class=' BorderRightSilver BorderTop questext2 Bold'>&nbsp;</td>
+</tr>
+<tr>
+<td width='2%' align='left' valign='top' class='BorderLeftSilver BorderRight BorderTop questext2'>&nbsp;4</td>
+<td colspan='2' width='4%' align='left' valign='top' class='BorderTop questext2'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td colspan='2' align='left' valign='top' class='BorderRight BorderTop questext2'>[Product not Specified]</td>
+<td align='center' valign='top' class='BorderRight BorderTop questext2'>-&nbsp;</td>
+<td align='middle' valign='top' class='BorderRightSilver BorderTop questext2'>1&nbsp;</td>
+</tr>
+<tr>
+<td width='2%' align='left' valign='top' class='BorderLeftSilver BorderRight BorderTop questext2'>&nbsp;5</td>
+<td colspan='2' width='4%' align='left' valign='top' class='BorderTop questext2'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td colspan='2' align='left' valign='top' class='BorderRight BorderTop questext2'>Aprons</td>
+<td align='center' valign='top' class='BorderRight BorderTop questext2'>-&nbsp;</td>
+<td align='middle' valign='top' class='BorderRightSilver BorderTop questext2'>1&nbsp;</td>
+</tr>
+<tr class='yellow'>
+<td width='2%' align='left' valign='top' class='BorderLeftSilver BorderRight BorderTop questext2 Bold'>&nbsp;</td>
+<td width='2%' align='left' valign='top' class='BorderTop questext2 Bold'>&nbsp;&nbsp;&nbsp;</td>
+<td colspan='3' align='left' valign='top' class='BorderRight BorderTop questext2 Bold'>Electronics Grouper</td>
+<td align='left' valign='top' class=' BorderRight BorderTop questext2 Bold'>&nbsp;</td>
+<td align='left' valign='top' class=' BorderRightSilver BorderTop questext2 Bold'>&nbsp;</td>
+</tr>
+<tr>
+<td width='2%' align='left' valign='top' class='BorderLeftSilver BorderRight BorderTop questext2'>&nbsp;6</td>
+<td colspan='2' width='4%' align='left' valign='top' class='BorderTop questext2'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td colspan='2' align='left' valign='top' class='BorderRight BorderTop questext2'>[Product not Specified]</td>
+<td align='center' valign='top' class='BorderRight BorderTop questext2'>-&nbsp;</td>
+<td align='middle' valign='top' class='BorderRightSilver BorderTop questext2'>4&nbsp;</td>
+</tr>
+<tr>
+<td width='2%' align='left' valign='top' class='BorderLeftSilver BorderRight BorderTop questext2'>&nbsp;7</td>
+<td colspan='2' width='4%' align='left' valign='top' class='BorderTop questext2'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td colspan='2' align='left' valign='top' class='BorderRight BorderTop questext2'>Aprons</td>
+<td align='center' valign='top' class='BorderRight BorderTop questext2'>-&nbsp;</td>
+<td align='middle' valign='top' class='BorderRightSilver BorderTop questext2'>1&nbsp;</td>
+</tr>
+<tr class='yellow'>
+<td width='2%' align='left' valign='top' class='BorderLeftSilver BorderRight BorderTop questext2 Bold'>&nbsp;</td>
+<td width='2%' align='left' valign='top' class='BorderTop questext2 Bold'>&nbsp;&nbsp;&nbsp;</td>
+<td colspan='3' align='left' valign='top' class='BorderRight BorderTop questext2 Bold'>ELECTRONICS LIMITED</td>
+<td align='left' valign='top' class=' BorderRight BorderTop questext2 Bold'>&nbsp;</td>
+<td align='left' valign='top' class=' BorderRightSilver BorderTop questext2 Bold'>&nbsp;</td>
+</tr>
+<tr>
+<td width='2%' align='left' valign='top' class='BorderLeftSilver BorderRight BorderTop questext2'>&nbsp;8</td>
+<td colspan='2' width='4%' align='left' valign='top' class='BorderTop questext2'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td colspan='2' align='left' valign='top' class='BorderRight BorderTop questext2'>Aprons</td>
+<td align='center' valign='top' class='BorderRight BorderTop questext2'>-&nbsp;</td>
+<td align='middle' valign='top' class='BorderRightSilver BorderTop questext2'>1&nbsp;</td>
+</tr>
+<tr class='yellow'>
+<td width='2%' align='left' valign='top' class='BorderLeftSilver BorderRight BorderTop questext2 Bold'>&nbsp;</td>
+<td width='2%' align='left' valign='top' class='BorderTop questext2 Bold'>&nbsp;&nbsp;&nbsp;</td>
+<td colspan='3' align='left' valign='top' class='BorderRight BorderTop questext2 Bold'>K</td>
+<td align='left' valign='top' class=' BorderRight BorderTop questext2 Bold'>&nbsp;</td>
+<td align='left' valign='top' class=' BorderRightSilver BorderTop questext2 Bold'>&nbsp;</td>
+</tr>
+<tr>
+<td width='2%' align='left' valign='top' class='BorderLeftSilver BorderRight BorderTop questext2'>&nbsp;9</td>
+<td colspan='2' width='4%' align='left' valign='top' class='BorderTop questext2'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td colspan='2' align='left' valign='top' class='BorderRight BorderTop questext2'>Aprons</td>
+<td align='center' valign='top' class='BorderRight BorderTop questext2'>-&nbsp;</td>
+<td align='middle' valign='top' class='BorderRightSilver BorderTop questext2'>1&nbsp;</td>
+</tr>
+<tr class='yellow'>
+<td width='2%' align='left' valign='top' class='BorderLeftSilver BorderRight BorderTop questext2 Bold'>&nbsp;</td>
+<td width='2%' align='left' valign='top' class='BorderTop questext2 Bold'>&nbsp;&nbsp;&nbsp;</td>
+<td colspan='3' align='left' valign='top' class='BorderRight BorderTop questext2 Bold'>VEGOTEX INTERNATIONAL</td>
+<td align='left' valign='top' class=' BorderRight BorderTop questext2 Bold'>&nbsp;</td>
+<td align='left' valign='top' class=' BorderRightSilver BorderTop questext2 Bold'>&nbsp;</td>
+</tr>
+<tr>
+<td width='2%' align='left' valign='top' class='BorderLeftSilver BorderRight BorderTop questext2'>&nbsp;10</td>
+<td colspan='2' width='4%' align='left' valign='top' class='BorderTop questext2'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td colspan='2' align='left' valign='top' class='BorderRight BorderTop questext2'>[Product not Specified]</td>
+<td align='center' valign='top' class='BorderRight BorderTop questext2'>-&nbsp;</td>
+<td align='middle' valign='top' class='BorderRightSilver BorderTop questext2'>1&nbsp;</td>
+</tr>
+<tr class='BorderTopSilver'>
+<td colspan='7' class='BorderTopSilver'>&nbsp;</td>
+</tr>
+</table><br /><br /><br />
+

@@ -1,0 +1,71 @@
+<html><title>Size Group Listing</title><HEAD>
+<style>
+BODY {
+BACKGROUND-COLOR: white;
+FONT-FAMILY: Verdana, Helvetica, sans-serif;
+FONT-SIZE: 11px;
+FONT-WEIGHT: normal;
+LETTER-SPACING: normal;
+TEXT-TRANSFORM: none;
+WORD-SPACING) : normal;
+}
+TD {
+font-size: x-small; 
+font-family: Verdana, Arial; 
+text-decoration: none; 
+}
+ .GroupHead {
+background-color:#26966c;
+color:white;
+font-family: Verdana, Arial, Helvetica, sans-serif;
+font-size: 11px;
+font-weight: bold;
+}
+.questions {
+color:#333333;
+text-decoration:none;
+font-size:11px;
+}
+ .silver {
+background-color:#e2e2e2;
+}
+ .Bold {
+font-weight:bold;
+}
+.XXSmall {
+font-size:xx-small;
+}
+.BorderLeftWhite {
+border-left: white 1px solid;
+}
+.BorderLeft {
+border-left: #e2e2e2 1px solid;
+}
+.BorderRightWhite {
+border-right: white 1px solid;
+}
+.BorderRight {
+border-right: #e2e2e2 1px solid;
+}
+.BorderTop {
+border-Top: #e2e2e2 1px solid;
+}
+.BorderBottom {
+border-Bottom: #e2e2e2 1px solid;
+}
+</style>
+</head><body style='margin-left:0;margin-right:0;margin-top:0;margin-bottom:0'>
+<table cellSpacing='0' cellPadding='1' border='0' width='100%'>
+<tr class='GroupHead' height='22'>
+<td colspan='2' valign='bottom' align='left' nowrap>&nbsp;Size Group Listing&nbsp;</td>
+</table>
+<table cellSpacing='0' cellPadding='1' border='0'>
+<tr>
+<td colspan='2' valign='bottom' align='Left' class='questext2'> As on Oct/28/2014 11:12 AM &nbsp;</td>
+</tr>
+</table>
+<table cellSpacing='0' cellPadding='1' border='0' width='100%'><tr class='silver' align=center valign=middle><td align='center' valign='middle' class='questext2 Bold XXSmall  BorderTop BorderBottom BorderRightWhite'>Size Group</td><td align='center' valign='middle' class='questext2 Bold XXSmall  BorderTop BorderBottom BorderRightWhite'>Modified by</td><td align='center' valign='middle' class='questext2 Bold XXSmall  BorderTop BorderBottom BorderRightWhite'>Created on</td><td align='center' valign='middle' class='questext2 Bold XXSmall  BorderTop BorderBottom BorderRight'>Modified on</td></tr>
+<tr><td valign=top align='left' class='questext2 BorderRight BorderBottom'>16 - 20</a>&nbsp;</td><td valign=top align='left' class='questext2 BorderRight BorderBottom'>Administrator</a>&nbsp;</td><td valign=top align='left' class='questext2 BorderRight BorderBottom'>24-May-2014</a>&nbsp;</td><td valign=top align='left' class='questext2 BorderRight BorderBottom'>24-May-2014</a>&nbsp;</td><input type='hidden' name='hdRowLoop' id='hdRowLoop' /></tr>
+</table>
+
+</body></html>

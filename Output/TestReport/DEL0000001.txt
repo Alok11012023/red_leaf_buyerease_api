@@ -1,0 +1,7 @@
+Select Gen.IsPrivilege, Gen.GenLevel, Gen.GenID, gd.GenTypeDescr, 
+Gen.GenDescr, Gen.SubDescr, Gen.MainID  
+from GenDefExploded Gen  
+Inner join GenDef gd on  gd.GenID = Gen.GenID  
+Inner join UserRight Ur on  Ur.ExtraParam = Gen.GenID+'|'            And Ur.OptionID= '301085000' and Ur.UserID= 'DEL0000002' 
+where Gen.GenTypeID = '05'  And Gen.IsPrivilege >= 0  
+order by gd.genid, gd.GenTypeDescr, Gen.GenDescr, Gen.GenID, Gen.MainID, Gen.SubDescr 

@@ -1,0 +1,129 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="ChallanNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ChallanDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ItemDesc" type="xs:string" minOccurs="0" />
+                <xs:element name="TotalNoCarton" type="xs:int" minOccurs="0" />
+                <xs:element name="PortofLoading" type="xs:string" minOccurs="0" />
+                <xs:element name="DeliverAt" type="xs:string" minOccurs="0" />
+                <xs:element name="PortofDischarge" type="xs:string" minOccurs="0" />
+                <xs:element name="InvNo" type="xs:string" minOccurs="0" />
+                <xs:element name="InvDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="InvoiceValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="CurrencyID" type="xs:string" minOccurs="0" />
+                <xs:element name="Currency" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyAbbr" type="xs:string" minOccurs="0" />
+                <xs:element name="TIN" type="xs:string" minOccurs="0" />
+                <xs:element name="CST" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCity" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyZip" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyState" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyFax" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyFullAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderName" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderFullAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="TransportName" type="xs:string" minOccurs="0" />
+                <xs:element name="GRRRNo" type="xs:string" minOccurs="0" />
+                <xs:element name="GRRRDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="TruckNo" type="xs:string" minOccurs="0" />
+                <xs:element name="TotalCBM" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TotalGrossWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ICApprovedBy" type="xs:string" minOccurs="0" />
+                <xs:element name="ICApprovedByDesignation" type="xs:string" minOccurs="0" />
+                <xs:element name="DeliveryAt" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="ForwarderID" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderName" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderCity" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderZip" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderState" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderFax" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderFullAddress" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <ChallanNo />
+    <ChallanDt>2013-03-05T00:00:00+05:30</ChallanDt>
+    <ItemDesc>Buckets, Non Christmas decorative accessories-Soft
+</ItemDesc>
+    <TotalNoCarton>103</TotalNoCarton>
+    <PortofLoading>JNPT</PortofLoading>
+    <DeliverAt>MUMBAI</DeliverAt>
+    <PortofDischarge>Felixtowe</PortofDischarge>
+    <InvNo>RF/GLTC/3836/2013</InvNo>
+    <InvDt>2013-03-05T00:00:00+05:30</InvDt>
+    <InvoiceValue>9886.0000</InvoiceValue>
+    <CurrencyID>DEL0000009</CurrencyID>
+    <Currency>Sterling Pound</Currency>
+    <CurrencyAbbr>£</CurrencyAbbr>
+    <TIN>TIN-89000800</TIN>
+    <CST>CST-89000877</CST>
+    <CompanyName>FSL Software Technologies Ltd.</CompanyName>
+    <Company_CIN>999883736763</Company_CIN>
+    <CompanyAddress>B-22, Sector 4, NEAR HDFC BANK, RAJNI GNADHA CHOWCK</CompanyAddress>
+    <CompanyCity>Noida</CompanyCity>
+    <CompanyZip>201301</CompanyZip>
+    <CompanyState />
+    <CompanyCountryID>DEL0001056</CompanyCountryID>
+    <CompanyCountryDescr>India</CompanyCountryDescr>
+    <CompanyCountryCode />
+    <CompanyCityCode />
+    <CompanyPhoneNo1>42692100</CompanyPhoneNo1>
+    <CompanyPhoneNo2>29248101</CompanyPhoneNo2>
+    <CompanyPhoneNo3>29248102</CompanyPhoneNo3>
+    <CompanyFax>29248107 &amp; 29248104</CompanyFax>
+    <CompanyEmail>support@fsltech.in</CompanyEmail>
+    <CompanyWebURL>fsltechnologies.com</CompanyWebURL>
+    <CompanyFullAddress>B-22, Sector 4, NEAR HDFC BANK, RAJNI GNADHA CHOWCKNoida - 201301IndiaPhone: 42692100 / 29248101 / 29248102Fax: 29248107 &amp; 29248104Email: support@fsltech.in</CompanyFullAddress>
+    <ForwarderName />
+    <ForwarderFullAddress />
+    <TransportName>NEW ROAD LINE BOMBAY</TransportName>
+    <GRRRNo />
+    <GRRRDate>2014-08-19T00:00:00+05:30</GRRRDate>
+    <TruckNo />
+    <TotalCBM>0.8240</TotalCBM>
+    <TotalGrossWt>0.0000</TotalGrossWt>
+    <ICApprovedBy>GAURAV CHANDRA</ICApprovedBy>
+    <ICApprovedByDesignation>PARTNER</ICApprovedByDesignation>
+    <DeliveryAt>KOLKATA</DeliveryAt>
+  </Table0>
+</NewDataSet>

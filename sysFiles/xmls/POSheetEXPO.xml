@@ -1,0 +1,290 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="POType" type="xs:int" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="PINo" type="xs:string" minOccurs="0" />
+                <xs:element name="PIDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPODt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="PaymentTerms" type="xs:string" minOccurs="0" />
+                <xs:element name="PriceTerm" type="xs:string" minOccurs="0" />
+                <xs:element name="Currency" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsignerName" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsignerAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsigneeName" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsigneeAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerName" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorName" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerName" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="BankName" type="xs:string" minOccurs="0" />
+                <xs:element name="BankAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderName" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankName" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankCity" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankZip" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankState" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankFax" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="AccountNumber" type="xs:string" minOccurs="0" />
+                <xs:element name="SwiftCode" type="xs:string" minOccurs="0" />
+                <xs:element name="ExporterRef" type="xs:string" minOccurs="0" />
+                <xs:element name="OtherRef" type="xs:string" minOccurs="0" />
+                <xs:element name="ShippedBy" type="xs:string" minOccurs="0" />
+                <xs:element name="PlaceofReceipt" type="xs:string" minOccurs="0" />
+                <xs:element name="Vessel" type="xs:string" minOccurs="0" />
+                <xs:element name="PortOfLoading" type="xs:string" minOccurs="0" />
+                <xs:element name="PortOfDischarge" type="xs:string" minOccurs="0" />
+                <xs:element name="FinalDestination" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryOfOrigin" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryOfFinalDestination" type="xs:string" minOccurs="0" />
+                <xs:element name="TermsOfDeliveryAndPayment" type="xs:string" minOccurs="0" />
+                <xs:element name="SwiftCode1" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrentAcNo" type="xs:string" minOccurs="0" />
+                <xs:element name="DelieveryDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Caption" type="xs:string" minOccurs="0" />
+                <xs:element name="ShowSetDetails" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="CertificateOrOriginReq" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="ShowShipTo" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="POTnc" type="xs:string" minOccurs="0" />
+                <xs:element name="PoRemarks" type="xs:string" minOccurs="0" />
+                <xs:element name="PoRemarks1" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="POID" type="xs:string" minOccurs="0" />
+                <xs:element name="Qty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Price" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ItemAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemSet" type="xs:string" minOccurs="0" />
+                <xs:element name="BarCodeCaption" type="xs:string" minOccurs="0" />
+                <xs:element name="UPCNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="StyleNo" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="StyleDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ProductName" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="UnitDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="IsSet" type="xs:decimal" minOccurs="0" />
+                <xs:element name="InnerPackQty" type="xs:int" minOccurs="0" />
+                <xs:element name="MAsterPackQty" type="xs:int" minOccurs="0" />
+                <xs:element name="ItemDimension" type="xs:string" minOccurs="0" />
+                <xs:element name="DeliveryDt" type="xs:dateTime" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="POItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="QtySet" type="xs:decimal" minOccurs="0" />
+                <xs:element name="OrderQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="TnAID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ProductID" type="xs:string" minOccurs="0" />
+                <xs:element name="IsColor" type="xs:decimal" minOccurs="0" />
+                <xs:element name="IsSize" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="DefaultSizeID" type="xs:string" minOccurs="0" />
+                <xs:element name="QCQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="StartDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="EndDt" type="xs:dateTime" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <POType>1</POType>
+    <pRowID>NOI0000002</pRowID>
+    <PINo>EDIPL/PO/B1</PINo>
+    <PIDt>2023-04-20T00:00:00+05:30</PIDt>
+    <BuyerPONo>DJPL/S0/23-24/1</BuyerPONo>
+    <BuyerPODt>2023-04-19T00:00:00+05:30</BuyerPODt>
+    <PaymentTerms>90 DAYS</PaymentTerms>
+    <PriceTerm>Delivered at Place</PriceTerm>
+    <Currency>INR(Rs.)</Currency>
+    <ConsignerName>Dileep Jewel Private Limited</ConsignerName>
+    <ConsignerAddress>Near RIICO Industrial Area, Behind Dileep Potteries
+PVT. LTD ,Tehsil- Sanganer,Jaipur,Raj 303007GSTIN/UIN: 08AAICD4760H1ZIState Name: RajasthanEmail: rishabh@dileep.in</ConsignerAddress>
+    <ConsigneeName>EXPO DIGITAL INDIA PRIVATE LIMITED</ConsigneeName>
+    <ConsigneeAddress>Plot No. 25-27, Knowledge Park-II,
+District - Gautam Budha Nagar,
+Greater Noida, Uttar Pradesh - 201306GSTIN/UIN: 09AAGCE3712J1ZMState Name: Uttar PradeshEmail: kamal.garg@expobazaar.com</ConsigneeAddress>
+    <CustomerName />
+    <CustomerAddress />
+    <VendorName />
+    <VendorAddress />
+    <CompanyName />
+    <Company_CIN />
+    <CompanyAddress />
+    <BuyerName>EXPO DIGITAL INDIA PRIVATE LIMITED</BuyerName>
+    <BuyerAddress>Plot No. 25-27, Knowledge Park-II,
+District - Gautam Budha Nagar,
+Greater Noida, Uttar Pradesh - 201306GSTIN/UIN: 09AAGCE3712J1ZMState Name: Uttar PradeshEmail: kamal.garg@expobazaar.com</BuyerAddress>
+    <BankName />
+    <BankAddress>State Name: </BankAddress>
+    <ForwarderName />
+    <ForwarderAddress>State Name: </ForwarderAddress>
+    <VendorBankID xml:space="preserve">          </VendorBankID>
+    <VendorBankName />
+    <VendorBankAddress />
+    <VendorBankCity />
+    <VendorBankZip />
+    <VendorBankState />
+    <VendorBankCountryID xml:space="preserve">          </VendorBankCountryID>
+    <VendorBankCountryDescr />
+    <VendorBankCountryCode />
+    <VendorBankCityCode />
+    <VendorBankPhoneNo1 />
+    <VendorBankPhoneNo2 />
+    <VendorBankPhoneNo3 />
+    <VendorBankFax />
+    <VendorBankEmail />
+    <VendorBankWebURL />
+    <AccountNumber />
+    <SwiftCode />
+    <ExporterRef>09</ExporterRef>
+    <OtherRef>09</OtherRef>
+    <ShippedBy>Road</ShippedBy>
+    <PlaceofReceipt />
+    <Vessel />
+    <PortOfLoading />
+    <PortOfDischarge />
+    <FinalDestination>NW</FinalDestination>
+    <CountryOfOrigin>India</CountryOfOrigin>
+    <CountryOfFinalDestination>India</CountryOfFinalDestination>
+    <TermsOfDeliveryAndPayment>Payment Terms: 90 DAYS
+Price Term: Delivered at Place
+</TermsOfDeliveryAndPayment>
+    <SwiftCode1 />
+    <CurrentAcNo />
+    <DelieveryDate>2023-05-25T00:00:00+05:30</DelieveryDate>
+    <Caption>Customer Purchase Order</Caption>
+    <ShowSetDetails>0</ShowSetDetails>
+    <CertificateOrOriginReq>0</CertificateOrOriginReq>
+    <ShowShipTo>0</ShowShipTo>
+    <POTnc>* TNC
+ * IF ABOVE COPIES ARE NOT CONFIRMED WITHIN 48HRS.VENDOR WILL BE RESPONSIBLE FOR DELAYS AND OTHER CIRCUMTANCES.
+ * VOLUME DETAILS AND DELIVERY DATES FOR PRODUCTION SAMPLE APPROVAL SHOULD BE PROVIDED WITHIN ONE WEEK FROM THE DATE OF ORDER ISSUED.
+ * ALL ITEMS NEEDS TO BE PACKAGED SAFELY AND SHOULD PASS DROP TEST. 
+ * PACKAGING MATERIAL INCLUDING TAGS ETC WHEREEVER REQUIRED ARE INCLUDED IN THE COST IF NOT PLEASE CONFIRM WITHIN 48 HRS.
+ * DISCUSSIONS RELATED TO EXTENSIONS AND APPROVALS ON PRODUCTION SAMPLES ARE COMPLETELY AT BUYERS DISCREATION.CANCELLATION AT VENDORS END AFTER ORDER ACCEPTANCE IS NOT ALLOWED. 
+ * DELAY IN ORDERS FROM COMMITTED DATE CAN RESULT IN SHIPPING OF GOODS AT VENDORS EXPENSE.
+</POTnc>
+    <PoRemarks />
+    <PoRemarks1 />
+  </Table0>
+  <Table1>
+    <pRowID>NOI0000001</pRowID>
+    <POID>NOI0000002</POID>
+    <Qty>20.0000</Qty>
+    <Price>480.0000</Price>
+    <ItemAmount>9600.0000</ItemAmount>
+    <ItemID>NOI0000001</ItemID>
+    <ItemSet>1 NP1</ItemSet>
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo>71171990</UPCNo>
+    <ItemNo>NP00000001</ItemNo>
+    <CustomerItemRef>2057NJL</CustomerItemRef>
+    <VendorItemRef />
+    <StyleNo>2057NJL</StyleNo>
+    <SizeDescr />
+    <StyleDescr>Era Necklace - </StyleDescr>
+    <ProductName>Necklaces, Pendants &amp; Brooches</ProductName>
+    <ColorDescr />
+    <UnitDescr>Pcs</UnitDescr>
+    <IsSet>1.0000</IsSet>
+    <InnerPackQty>0</InnerPackQty>
+    <MAsterPackQty>0</MAsterPackQty>
+    <ItemDimension />
+    <DeliveryDt>2023-05-25T00:00:00+05:30</DeliveryDt>
+  </Table1>
+  <Table1>
+    <pRowID>NOI0000002</pRowID>
+    <POID>NOI0000002</POID>
+    <Qty>20.0000</Qty>
+    <Price>533.0000</Price>
+    <ItemAmount>10660.0000</ItemAmount>
+    <ItemID>NOI0000002</ItemID>
+    <ItemSet>1 E_1</ItemSet>
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <ItemNo>E_00000001</ItemNo>
+    <CustomerItemRef>3087NJL</CustomerItemRef>
+    <VendorItemRef />
+    <StyleNo>3087NJL</StyleNo>
+    <SizeDescr />
+    <StyleDescr>Era Stud earrings - </StyleDescr>
+    <ProductName>Earring</ProductName>
+    <ColorDescr />
+    <UnitDescr>Pcs</UnitDescr>
+    <IsSet>1.0000</IsSet>
+    <InnerPackQty>0</InnerPackQty>
+    <MAsterPackQty>0</MAsterPackQty>
+    <ItemDimension />
+    <DeliveryDt>2023-05-25T00:00:00+05:30</DeliveryDt>
+  </Table1>
+  <Table1>
+    <pRowID>NOI0000003</pRowID>
+    <POID>NOI0000002</POID>
+    <Qty>20.0000</Qty>
+    <Price>590.0000</Price>
+    <ItemAmount>11800.0000</ItemAmount>
+    <ItemID>NOI0000003</ItemID>
+    <ItemSet>1 E_2</ItemSet>
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <ItemNo>E_00000002</ItemNo>
+    <CustomerItemRef>3085NJL</CustomerItemRef>
+    <VendorItemRef />
+    <StyleNo>3085NJL</StyleNo>
+    <SizeDescr />
+    <StyleDescr>Era Stud Large earrings - </StyleDescr>
+    <ProductName>Earring</ProductName>
+    <ColorDescr />
+    <UnitDescr>Pcs</UnitDescr>
+    <IsSet>1.0000</IsSet>
+    <InnerPackQty>0</InnerPackQty>
+    <MAsterPackQty>0</MAsterPackQty>
+    <ItemDimension />
+    <DeliveryDt>2023-05-25T00:00:00+05:30</DeliveryDt>
+  </Table1>
+</NewDataSet>

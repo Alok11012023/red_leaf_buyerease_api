@@ -1,0 +1,566 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="POtype" type="xs:int" minOccurs="0" />
+                <xs:element name="PrintType" type="xs:int" minOccurs="0" />
+                <xs:element name="POID" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPODt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="OrderType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="IIPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="Cbm" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ReviseRemark" type="xs:string" minOccurs="0" />
+                <xs:element name="RevDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="CompanyID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorID" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerID" type="xs:string" minOccurs="0" />
+                <xs:element name="NotifyID1" type="xs:string" minOccurs="0" />
+                <xs:element name="BillTo" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipTo" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderID" type="xs:string" minOccurs="0" />
+                <xs:element name="PaymentID" type="xs:string" minOccurs="0" />
+                <xs:element name="PaymentTerms" type="xs:string" minOccurs="0" />
+                <xs:element name="VPaymentID" type="xs:string" minOccurs="0" />
+                <xs:element name="VPaymentTerms" type="xs:string" minOccurs="0" />
+                <xs:element name="PriceTermID" type="xs:string" minOccurs="0" />
+                <xs:element name="PriceTerms" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipmentTerms" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipTerms" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyID" type="xs:string" minOccurs="0" />
+                <xs:element name="Currency" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCurrencyID" type="xs:string" minOccurs="0" />
+                <xs:element name="Currency1" type="xs:string" minOccurs="0" />
+                <xs:element name="MRTeamID" type="xs:string" minOccurs="0" />
+                <xs:element name="MRTeamDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipModeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PortOfDischarge" type="xs:string" minOccurs="0" />
+                <xs:element name="FinalDestination" type="xs:string" minOccurs="0" />
+                <xs:element name="Caption" type="xs:string" minOccurs="0" />
+                <xs:element name="ShowSetDetails" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="Delivery_Date" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ConfirmDelivery_Date" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ExFactory_Date" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ReciptDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="BuyerID" type="xs:string" minOccurs="0" />
+                <xs:element name="MerchID" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerName" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorContactPerson" type="xs:string" minOccurs="0" />
+                <xs:element name="POTnC" type="xs:string" minOccurs="0" />
+                <xs:element name="PORemarks" type="xs:string" minOccurs="0" />
+                <xs:element name="TotalAmount" type="xs:double" minOccurs="0" />
+                <xs:element name="PIApprovedByDesignation" type="xs:string" minOccurs="0" />
+                <xs:element name="Partshipment" type="xs:string" minOccurs="0" />
+                <xs:element name="Transhipment" type="xs:string" minOccurs="0" />
+                <xs:element name="Tolerance" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsignerName" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsignerAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsigneeName" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsigneeAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerName" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorName" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorACNo" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerName1" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderName" type="xs:string" minOccurs="0" />
+                <xs:element name="ForwarderAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryOfOrigin" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryOfFinalDestination" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankName" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorSwiftID" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerBankName" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerBankAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerSwiftID" type="xs:string" minOccurs="0" />
+                <xs:element name="NotifyPartyName" type="xs:string" minOccurs="0" />
+                <xs:element name="NotifyPartyAddress" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="POID" type="xs:string" minOccurs="0" />
+                <xs:element name="PONo" type="xs:string" minOccurs="0" />
+                <xs:element name="POItemDtlID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemSet" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="BarCodeCaption" type="xs:string" minOccurs="0" />
+                <xs:element name="UPCNo" type="xs:string" minOccurs="0" />
+                <xs:element name="Qty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="UnitID" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="UnitDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Price" type="xs:decimal" minOccurs="0" />
+                <xs:element name="VendorPrice" type="xs:decimal" minOccurs="0" />
+                <xs:element name="VendorDeliveryDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ShipTargetDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="IsSet" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ShipModeID" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipModeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="FinalDestination" type="xs:string" minOccurs="0" />
+                <xs:element name="PortofLoading" type="xs:string" minOccurs="0" />
+                <xs:element name="PortofDischarge" type="xs:string" minOccurs="0" />
+                <xs:element name="MSize" type="xs:string" minOccurs="0" />
+                <xs:element name="MCbm" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ISize" type="xs:string" minOccurs="0" />
+                <xs:element name="ICBM" type="xs:decimal" minOccurs="0" />
+                <xs:element name="IPSize" type="xs:string" minOccurs="0" />
+                <xs:element name="IPCBM" type="xs:decimal" minOccurs="0" />
+                <xs:element name="innerPackQty" type="xs:int" minOccurs="0" />
+                <xs:element name="masterPackQty" type="xs:int" minOccurs="0" />
+                <xs:element name="TotalCBM" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Product" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemImageName" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemImage" type="xs:base64Binary" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="POItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="QtySet" type="xs:decimal" minOccurs="0" />
+                <xs:element name="OrderQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="TnAID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ProductID" type="xs:string" minOccurs="0" />
+                <xs:element name="IsColor" type="xs:decimal" minOccurs="0" />
+                <xs:element name="IsSize" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="DefaultSizeID" type="xs:string" minOccurs="0" />
+                <xs:element name="QCQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="StartDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="EndDt" type="xs:dateTime" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <POtype>76</POtype>
+    <PrintType>0</PrintType>
+    <POID>BAN0000214</POID>
+    <BuyerPONo>ASI-7-17/ABOL</BuyerPONo>
+    <BuyerPODt>2017-02-28T00:00:00+05:30</BuyerPODt>
+    <OrderType>0</OrderType>
+    <IIPONo>BAN214                                            </IIPONo>
+    <Cbm>0.0000</Cbm>
+    <ReviseRemark>DUE TO SHIPMENT DATE EXTENSION</ReviseRemark>
+    <RevDate>2017-03-27T00:00:00+05:30</RevDate>
+    <CompanyID>BAN0000001</CompanyID>
+    <VendorID>BAN0000005</VendorID>
+    <CustomerID>BAN0000001</CustomerID>
+    <NotifyID1 xml:space="preserve">          </NotifyID1>
+    <BillTo xml:space="preserve">          </BillTo>
+    <ShipTo xml:space="preserve">          </ShipTo>
+    <ForwarderID xml:space="preserve">          </ForwarderID>
+    <PaymentID>BAN0000561</PaymentID>
+    <PaymentTerms>100% AT SIGHT LETTER OF CREDIT</PaymentTerms>
+    <VPaymentID xml:space="preserve">          </VPaymentID>
+    <VPaymentTerms />
+    <PriceTermID>BAN0000051</PriceTermID>
+    <PriceTerms>FOB</PriceTerms>
+    <ShipmentTerms>BAN0000560</ShipmentTerms>
+    <ShipTerms>FOB BANGLADESH</ShipTerms>
+    <CurrencyID xml:space="preserve">          </CurrencyID>
+    <Currency />
+    <VendorCurrencyID xml:space="preserve">          </VendorCurrencyID>
+    <Currency1 />
+    <MRTeamID>BAN0000001</MRTeamID>
+    <MRTeamDescr>Tutul</MRTeamDescr>
+    <ShipModeDescr>Sea</ShipModeDescr>
+    <PortOfDischarge>LONG BEACH</PortOfDischarge>
+    <FinalDestination>LONG BEACH</FinalDestination>
+    <Caption>WICKUM HAPUTHANTHRIE</Caption>
+    <ShowSetDetails>0</ShowSetDetails>
+    <Delivery_Date>2017-05-25T00:00:00+05:30</Delivery_Date>
+    <ConfirmDelivery_Date>2017-05-25T00:00:00+05:30</ConfirmDelivery_Date>
+    <ExFactory_Date>2017-05-15T00:00:00+05:30</ExFactory_Date>
+    <ReciptDate>2017-02-28T00:00:00+05:30</ReciptDate>
+    <BuyerID xml:space="preserve">          </BuyerID>
+    <MerchID xml:space="preserve">          </MerchID>
+    <BuyerName />
+    <VendorContactPerson />
+    <POTnC />
+    <PORemarks />
+    <TotalAmount>98113.680000000008</TotalAmount>
+    <PIApprovedByDesignation>GENERAL MANAGER</PIApprovedByDesignation>
+    <Partshipment>Allowed</Partshipment>
+    <Transhipment>Allowed</Transhipment>
+    <Tolerance>3% +/- QTY ACCEPTABLE</Tolerance>
+    <ConsignerName />
+    <ConsignerAddress />
+    <ConsigneeName>INTERNATIONAL DIRECT GROUP INC.</ConsigneeName>
+    <ConsigneeAddress>525  7TH AVENUE, SUITE 208, 2ND FLOORNY - 10018NEW YORK - USA</ConsigneeAddress>
+    <CustomerName />
+    <CustomerAddress />
+    <VendorName>A &amp; B OUTWEAR LTD.</VendorName>
+    <VendorAddress>PLOT NO. 29-30,
+SECTOR - 04, CEPZ,
+SOUTH HALISHAHARCHITTAGONG - 4223BANGLADESH</VendorAddress>
+    <VendorACNo>1599202981666001</VendorACNo>
+    <CompanyName>APPAREL SOURCING INTERNATIONAL INC.</CompanyName>
+    <CompanyAddress>SUITE 101,604 ORANGE WALK CRESCENT,MISSISSAUGA - L5R OA3ONTARIO - CANADA</CompanyAddress>
+    <Company_CIN />
+    <BuyerName1>[Same as Consignee]</BuyerName1>
+    <BuyerAddress />
+    <ForwarderName />
+    <ForwarderAddress />
+    <CountryOfOrigin />
+    <CountryOfFinalDestination>USA</CountryOfFinalDestination>
+    <VendorBankName>BRAC BANK LTD.</VendorBankName>
+    <VendorBankAddress>HEAD OFFICE, 
+ANIK TOWER (4TH FL), 
+220 B, TEJGAON LINK ROAD,DHAKA - 1208BANGLADESH
+SWIFT # BRACBDDH</VendorBankAddress>
+    <VendorSwiftID />
+    <CustomerBankName>BANK  LEUMI</CustomerBankName>
+    <CustomerBankAddress>579 FIFTH AVENUE, 6TH FLOOR,NY - 10017NEW YORK - USA</CustomerBankAddress>
+    <CustomerSwiftID />
+    <NotifyPartyName />
+    <NotifyPartyAddress>Same As Consignee</NotifyPartyAddress>
+  </Table0>
+  <Table1>
+    <POID>BAN0000214</POID>
+    <PONo>35253A</PONo>
+    <POItemDtlID>BAN0000332</POItemDtlID>
+    <VendorItemRef />
+    <ItemNo>2-74428R1</ItemNo>
+    <ItemCode>2-74428R1</ItemCode>
+    <CustomerItemDescr>LADIES 98% CTN 2% SPANDEX STRETCH TWILL UTILITY PANT</CustomerItemDescr>
+    <ItemDescr>LADIES 98% CTN 2% SPANDEX STRETCH TWILL KNIT WAIST PANT</ItemDescr>
+    <ColorDescr>DEEP LICHEN</ColorDescr>
+    <ItemSet>1 KW1 (DEEP LICHEN)</ItemSet>
+    <CustomerItemRef />
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <Qty>2112.0000</Qty>
+    <UnitID>DEL0001900</UnitID>
+    <SizeDescr />
+    <UnitDescr>pcs</UnitDescr>
+    <Price>7.2100</Price>
+    <VendorPrice>0.0000</VendorPrice>
+    <VendorDeliveryDt>2017-05-25T00:00:00+05:30</VendorDeliveryDt>
+    <ShipTargetDt>2017-05-15T00:00:00+05:30</ShipTargetDt>
+    <IsSet>1.0000</IsSet>
+    <ShipModeID>DEL0001218</ShipModeID>
+    <ShipModeDescr>Sea</ShipModeDescr>
+    <FinalDestination>LONG BEACH</FinalDestination>
+    <PortofLoading>CHITTAGONG</PortofLoading>
+    <PortofDischarge>LONG BEACH</PortofDischarge>
+    <MSize />
+    <MCbm>0.0000</MCbm>
+    <ISize />
+    <ICBM>0.0000</ICBM>
+    <IPSize />
+    <IPCBM>0.0000</IPCBM>
+    <innerPackQty>0</innerPackQty>
+    <masterPackQty>0</masterPackQty>
+    <TotalCBM>0.0000</TotalCBM>
+    <Product>KNIT WAIST UTILITY PANT</Product>
+    <ItemImageName />
+  </Table1>
+  <Table1>
+    <POID>BAN0000214</POID>
+    <PONo>35253A</PONo>
+    <POItemDtlID>BAN0000333</POItemDtlID>
+    <VendorItemRef />
+    <ItemNo>2-74428R1</ItemNo>
+    <ItemCode>2-74428R1</ItemCode>
+    <CustomerItemDescr>LADIES 98% CTN 2% SPANDEX STRETCH TWILL UTILITY PANT</CustomerItemDescr>
+    <ItemDescr>LADIES 98% CTN 2% SPANDEX STRETCH TWILL KNIT WAIST PANT</ItemDescr>
+    <ColorDescr>GRAPHITE GREY</ColorDescr>
+    <ItemSet>1 KW1 (GRAPHITE GREY)</ItemSet>
+    <CustomerItemRef />
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <Qty>2112.0000</Qty>
+    <UnitID>DEL0001900</UnitID>
+    <SizeDescr />
+    <UnitDescr>pcs</UnitDescr>
+    <Price>7.2100</Price>
+    <VendorPrice>0.0000</VendorPrice>
+    <VendorDeliveryDt>2017-05-25T00:00:00+05:30</VendorDeliveryDt>
+    <ShipTargetDt>2017-05-15T00:00:00+05:30</ShipTargetDt>
+    <IsSet>1.0000</IsSet>
+    <ShipModeID>DEL0001218</ShipModeID>
+    <ShipModeDescr>Sea</ShipModeDescr>
+    <FinalDestination>LONG BEACH</FinalDestination>
+    <PortofLoading>CHITTAGONG</PortofLoading>
+    <PortofDischarge>LONG BEACH</PortofDischarge>
+    <MSize />
+    <MCbm>0.0000</MCbm>
+    <ISize />
+    <ICBM>0.0000</ICBM>
+    <IPSize />
+    <IPCBM>0.0000</IPCBM>
+    <innerPackQty>0</innerPackQty>
+    <masterPackQty>0</masterPackQty>
+    <TotalCBM>0.0000</TotalCBM>
+    <Product>KNIT WAIST UTILITY PANT</Product>
+    <ItemImageName />
+  </Table1>
+  <Table1>
+    <POID>BAN0000214</POID>
+    <PONo>35253A</PONo>
+    <POItemDtlID>BAN0000334</POItemDtlID>
+    <VendorItemRef />
+    <ItemNo>2-74428R1</ItemNo>
+    <ItemCode>2-74428R1</ItemCode>
+    <CustomerItemDescr>LADIES 98% CTN 2% SPANDEX STRETCH TWILL UTILITY PANT</CustomerItemDescr>
+    <ItemDescr>LADIES 98% CTN 2% SPANDEX STRETCH TWILL KNIT WAIST PANT</ItemDescr>
+    <ColorDescr>FALCON</ColorDescr>
+    <ItemSet>1 KW1 (FALCON)</ItemSet>
+    <CustomerItemRef />
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <Qty>2076.0000</Qty>
+    <UnitID>DEL0001900</UnitID>
+    <SizeDescr />
+    <UnitDescr>pcs</UnitDescr>
+    <Price>7.2100</Price>
+    <VendorPrice>0.0000</VendorPrice>
+    <VendorDeliveryDt>2017-05-25T00:00:00+05:30</VendorDeliveryDt>
+    <ShipTargetDt>2017-05-15T00:00:00+05:30</ShipTargetDt>
+    <IsSet>1.0000</IsSet>
+    <ShipModeID>DEL0001218</ShipModeID>
+    <ShipModeDescr>Sea</ShipModeDescr>
+    <FinalDestination>LONG BEACH</FinalDestination>
+    <PortofLoading>CHITTAGONG</PortofLoading>
+    <PortofDischarge>LONG BEACH</PortofDischarge>
+    <MSize />
+    <MCbm>0.0000</MCbm>
+    <ISize />
+    <ICBM>0.0000</ICBM>
+    <IPSize />
+    <IPCBM>0.0000</IPCBM>
+    <innerPackQty>0</innerPackQty>
+    <masterPackQty>0</masterPackQty>
+    <TotalCBM>0.0000</TotalCBM>
+    <Product>KNIT WAIST UTILITY PANT</Product>
+    <ItemImageName />
+  </Table1>
+  <Table1>
+    <POID>BAN0000214</POID>
+    <PONo>35253A</PONo>
+    <POItemDtlID>BAN0000335</POItemDtlID>
+    <VendorItemRef />
+    <ItemNo>2-74428R1</ItemNo>
+    <ItemCode>2-74428R1</ItemCode>
+    <CustomerItemDescr>LADIES 98% CTN 2% SPANDEX STRETCH TWILL UTILITY PANT</CustomerItemDescr>
+    <ItemDescr>LADIES 98% CTN 2% SPANDEX STRETCH TWILL KNIT WAIST PANT</ItemDescr>
+    <ColorDescr>TANNIN</ColorDescr>
+    <ItemSet>1 KW1 (TANNIN)</ItemSet>
+    <CustomerItemRef />
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <Qty>2076.0000</Qty>
+    <UnitID>DEL0001900</UnitID>
+    <SizeDescr />
+    <UnitDescr>pcs</UnitDescr>
+    <Price>7.2100</Price>
+    <VendorPrice>0.0000</VendorPrice>
+    <VendorDeliveryDt>2017-05-25T00:00:00+05:30</VendorDeliveryDt>
+    <ShipTargetDt>2017-05-15T00:00:00+05:30</ShipTargetDt>
+    <IsSet>1.0000</IsSet>
+    <ShipModeID>DEL0001218</ShipModeID>
+    <ShipModeDescr>Sea</ShipModeDescr>
+    <FinalDestination>LONG BEACH</FinalDestination>
+    <PortofLoading>CHITTAGONG</PortofLoading>
+    <PortofDischarge>LONG BEACH</PortofDischarge>
+    <MSize />
+    <MCbm>0.0000</MCbm>
+    <ISize />
+    <ICBM>0.0000</ICBM>
+    <IPSize />
+    <IPCBM>0.0000</IPCBM>
+    <innerPackQty>0</innerPackQty>
+    <masterPackQty>0</masterPackQty>
+    <TotalCBM>0.0000</TotalCBM>
+    <Product>KNIT WAIST UTILITY PANT</Product>
+    <ItemImageName />
+  </Table1>
+  <Table1>
+    <POID>BAN0000214</POID>
+    <PONo>35253B</PONo>
+    <POItemDtlID>BAN0000336</POItemDtlID>
+    <VendorItemRef />
+    <ItemNo>2-74428R1</ItemNo>
+    <ItemCode>2-74428R1</ItemCode>
+    <CustomerItemDescr>LADIES 98% CTN 2% SPANDEX STRETCH TWILL UTILITY PANT</CustomerItemDescr>
+    <ItemDescr>LADIES 98% CTN 2% SPANDEX STRETCH TWILL KNIT WAIST PANT</ItemDescr>
+    <ColorDescr>DEEP LICHEN</ColorDescr>
+    <ItemSet>1 KW1 (DEEP LICHEN)</ItemSet>
+    <CustomerItemRef />
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <Qty>1416.0000</Qty>
+    <UnitID>DEL0001900</UnitID>
+    <SizeDescr />
+    <UnitDescr>pcs</UnitDescr>
+    <Price>7.2100</Price>
+    <VendorPrice>0.0000</VendorPrice>
+    <VendorDeliveryDt>2017-07-25T00:00:00+05:30</VendorDeliveryDt>
+    <ShipTargetDt>2017-07-15T00:00:00+05:30</ShipTargetDt>
+    <IsSet>1.0000</IsSet>
+    <ShipModeID>DEL0001218</ShipModeID>
+    <ShipModeDescr>Sea</ShipModeDescr>
+    <FinalDestination>LONG BEACH</FinalDestination>
+    <PortofLoading>CHITTAGONG</PortofLoading>
+    <PortofDischarge>LONG BEACH</PortofDischarge>
+    <MSize />
+    <MCbm>0.0000</MCbm>
+    <ISize />
+    <ICBM>0.0000</ICBM>
+    <IPSize />
+    <IPCBM>0.0000</IPCBM>
+    <innerPackQty>0</innerPackQty>
+    <masterPackQty>0</masterPackQty>
+    <TotalCBM>0.0000</TotalCBM>
+    <Product>KNIT WAIST UTILITY PANT</Product>
+    <ItemImageName />
+  </Table1>
+  <Table1>
+    <POID>BAN0000214</POID>
+    <PONo>35253B</PONo>
+    <POItemDtlID>BAN0000337</POItemDtlID>
+    <VendorItemRef />
+    <ItemNo>2-74428R1</ItemNo>
+    <ItemCode>2-74428R1</ItemCode>
+    <CustomerItemDescr>LADIES 98% CTN 2% SPANDEX STRETCH TWILL UTILITY PANT</CustomerItemDescr>
+    <ItemDescr>LADIES 98% CTN 2% SPANDEX STRETCH TWILL KNIT WAIST PANT</ItemDescr>
+    <ColorDescr>GRAPHITE GREY</ColorDescr>
+    <ItemSet>1 KW1 (GRAPHITE GREY)</ItemSet>
+    <CustomerItemRef />
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <Qty>1536.0000</Qty>
+    <UnitID>DEL0001900</UnitID>
+    <SizeDescr />
+    <UnitDescr>pcs</UnitDescr>
+    <Price>7.2100</Price>
+    <VendorPrice>0.0000</VendorPrice>
+    <VendorDeliveryDt>2017-07-25T00:00:00+05:30</VendorDeliveryDt>
+    <ShipTargetDt>2017-07-15T00:00:00+05:30</ShipTargetDt>
+    <IsSet>1.0000</IsSet>
+    <ShipModeID>DEL0001218</ShipModeID>
+    <ShipModeDescr>Sea</ShipModeDescr>
+    <FinalDestination>LONG BEACH</FinalDestination>
+    <PortofLoading>CHITTAGONG</PortofLoading>
+    <PortofDischarge>LONG BEACH</PortofDischarge>
+    <MSize />
+    <MCbm>0.0000</MCbm>
+    <ISize />
+    <ICBM>0.0000</ICBM>
+    <IPSize />
+    <IPCBM>0.0000</IPCBM>
+    <innerPackQty>0</innerPackQty>
+    <masterPackQty>0</masterPackQty>
+    <TotalCBM>0.0000</TotalCBM>
+    <Product>KNIT WAIST UTILITY PANT</Product>
+    <ItemImageName />
+  </Table1>
+  <Table1>
+    <POID>BAN0000214</POID>
+    <PONo>35253B</PONo>
+    <POItemDtlID>BAN0000338</POItemDtlID>
+    <VendorItemRef />
+    <ItemNo>2-74428R1</ItemNo>
+    <ItemCode>2-74428R1</ItemCode>
+    <CustomerItemDescr>LADIES 98% CTN 2% SPANDEX STRETCH TWILL UTILITY PANT</CustomerItemDescr>
+    <ItemDescr>LADIES 98% CTN 2% SPANDEX STRETCH TWILL KNIT WAIST PANT</ItemDescr>
+    <ColorDescr>FALCON</ColorDescr>
+    <ItemSet>1 KW1 (FALCON)</ItemSet>
+    <CustomerItemRef />
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <Qty>1140.0000</Qty>
+    <UnitID>DEL0001900</UnitID>
+    <SizeDescr />
+    <UnitDescr>pcs</UnitDescr>
+    <Price>7.2100</Price>
+    <VendorPrice>0.0000</VendorPrice>
+    <VendorDeliveryDt>2017-07-25T00:00:00+05:30</VendorDeliveryDt>
+    <ShipTargetDt>2017-07-15T00:00:00+05:30</ShipTargetDt>
+    <IsSet>1.0000</IsSet>
+    <ShipModeID>DEL0001218</ShipModeID>
+    <ShipModeDescr>Sea</ShipModeDescr>
+    <FinalDestination>LONG BEACH</FinalDestination>
+    <PortofLoading>CHITTAGONG</PortofLoading>
+    <PortofDischarge>LONG BEACH</PortofDischarge>
+    <MSize />
+    <MCbm>0.0000</MCbm>
+    <ISize />
+    <ICBM>0.0000</ICBM>
+    <IPSize />
+    <IPCBM>0.0000</IPCBM>
+    <innerPackQty>0</innerPackQty>
+    <masterPackQty>0</masterPackQty>
+    <TotalCBM>0.0000</TotalCBM>
+    <Product>KNIT WAIST UTILITY PANT</Product>
+    <ItemImageName />
+  </Table1>
+  <Table1>
+    <POID>BAN0000214</POID>
+    <PONo>35253B</PONo>
+    <POItemDtlID>BAN0000339</POItemDtlID>
+    <VendorItemRef />
+    <ItemNo>2-74428R1</ItemNo>
+    <ItemCode>2-74428R1</ItemCode>
+    <CustomerItemDescr>LADIES 98% CTN 2% SPANDEX STRETCH TWILL UTILITY PANT</CustomerItemDescr>
+    <ItemDescr>LADIES 98% CTN 2% SPANDEX STRETCH TWILL KNIT WAIST PANT</ItemDescr>
+    <ColorDescr>TANNIN</ColorDescr>
+    <ItemSet>1 KW1 (TANNIN)</ItemSet>
+    <CustomerItemRef />
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <Qty>1140.0000</Qty>
+    <UnitID>DEL0001900</UnitID>
+    <SizeDescr />
+    <UnitDescr>pcs</UnitDescr>
+    <Price>7.2100</Price>
+    <VendorPrice>0.0000</VendorPrice>
+    <VendorDeliveryDt>2017-07-25T00:00:00+05:30</VendorDeliveryDt>
+    <ShipTargetDt>2017-07-15T00:00:00+05:30</ShipTargetDt>
+    <IsSet>1.0000</IsSet>
+    <ShipModeID>DEL0001218</ShipModeID>
+    <ShipModeDescr>Sea</ShipModeDescr>
+    <FinalDestination>LONG BEACH</FinalDestination>
+    <PortofLoading>CHITTAGONG</PortofLoading>
+    <PortofDischarge>LONG BEACH</PortofDischarge>
+    <MSize />
+    <MCbm>0.0000</MCbm>
+    <ISize />
+    <ICBM>0.0000</ICBM>
+    <IPSize />
+    <IPCBM>0.0000</IPCBM>
+    <innerPackQty>0</innerPackQty>
+    <masterPackQty>0</masterPackQty>
+    <TotalCBM>0.0000</TotalCBM>
+    <Product>KNIT WAIST UTILITY PANT</Product>
+    <ItemImageName />
+  </Table1>
+</NewDataSet>

@@ -1,0 +1,347 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="InspectionDate" type="xs:string" minOccurs="0" />
+                <xs:element name="Remarks" type="xs:string" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ICSeqNo" type="xs:int" minOccurs="0" />
+                <xs:element name="ICSeqNo1" type="xs:int" minOccurs="0" />
+                <xs:element name="InvoiceYear" type="xs:string" minOccurs="0" />
+                <xs:element name="Status" type="xs:string" minOccurs="0" />
+                <xs:element name="LRID" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerID" type="xs:string" minOccurs="0" />
+                <xs:element name="Customer" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerCity" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerZip" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerState" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerFax" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="ICFormat" type="xs:short" minOccurs="0" />
+                <xs:element name="ICNumber" type="xs:short" minOccurs="0" />
+                <xs:element name="CompanyID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCity" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyZip" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyState" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyFax" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorID" type="xs:string" minOccurs="0" />
+                <xs:element name="Vendor" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCity" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorZip" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorState" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorFax" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvoiceValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="GoodsValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Deduction" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Currency" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyCaption" type="xs:string" minOccurs="0" />
+                <xs:element name="LoginUserName" type="xs:string" minOccurs="0" />
+                <xs:element name="Designation" type="xs:string" minOccurs="0" />
+                <xs:element name="LRName" type="xs:string" minOccurs="0" />
+                <xs:element name="Zone" type="xs:string" minOccurs="0" />
+                <xs:element name="DepartureDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="DepartureMonth" type="xs:int" minOccurs="0" />
+                <xs:element name="DepartureDay" type="xs:int" minOccurs="0" />
+                <xs:element name="DepartureYear" type="xs:int" minOccurs="0" />
+                <xs:element name="VesselName" type="xs:string" minOccurs="0" />
+                <xs:element name="ICInspectionDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ICInspectionDay" type="xs:int" minOccurs="0" />
+                <xs:element name="ICDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ICText" type="xs:string" minOccurs="0" />
+                <xs:element name="ICDay" type="xs:int" minOccurs="0" />
+                <xs:element name="ICName" type="xs:string" minOccurs="0" />
+                <xs:element name="ICDesignation" type="xs:string" minOccurs="0" />
+                <xs:element name="PONo" type="xs:string" minOccurs="0" />
+                <xs:element name="ArticleNo" type="xs:string" minOccurs="0" />
+                <xs:element name="Mainstring" type="xs:string" minOccurs="0" />
+                <xs:element name="LCNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ICApprovedBy" type="xs:string" minOccurs="0" />
+                <xs:element name="ICApprovedByDesignation" type="xs:string" minOccurs="0" />
+                <xs:element name="AWBNo" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerInformation" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorInformation" type="xs:string" minOccurs="0" />
+                <xs:element name="AddtionalDiscountPrintingEffect" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="AddtionalDiscountPrintingCaption" type="xs:string" minOccurs="0" />
+                <xs:element name="AddtionalDiscountPrintingValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ForwarderName" type="xs:string" minOccurs="0" />
+                <xs:element name="DeliveryAddress" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="POItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="Price" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ShippedQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="ArticleNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="PoNo" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="CompanyAbbrv" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyImage" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="imageName" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <InspectionDate />
+    <Remarks />
+    <pRowID>DEL0001872</pRowID>
+    <InvNo>HI/EXP/14/10-11</InvNo>
+    <ICSeqNo>1</ICSeqNo>
+    <ICSeqNo1>0</ICSeqNo1>
+    <InvoiceYear>10</InvoiceYear>
+    <Status>20</Status>
+    <LRID>DEL0000002</LRID>
+    <CustomerID>DEL0000150</CustomerID>
+    <Customer>Haband Company Inc</Customer>
+    <CustomerAddress>110 Bauer Drive
+Oakland</CustomerAddress>
+    <CustomerCity>New Jersey</CustomerCity>
+    <CustomerZip>07436</CustomerZip>
+    <CustomerState />
+    <CustomerCountryID>DEL0000043</CustomerCountryID>
+    <CustomerCountryDescr />
+    <CustomerCountryCode>+1</CustomerCountryCode>
+    <CustomerCityCode />
+    <CustomerPhoneNo1 />
+    <CustomerPhoneNo2 />
+    <CustomerPhoneNo3 />
+    <CustomerFax />
+    <CustomerEmail />
+    <CustomerWebURL />
+    <ICFormat>3</ICFormat>
+    <ICNumber>1</ICNumber>
+    <CompanyID>DEL0000084</CompanyID>
+    <CompanyName>Vogueserv International Pvt. Ltd</CompanyName>
+    <Company_CIN></Company_CIN>
+    <CompanyAddress>A-42, Sector 6</CompanyAddress>
+    <CompanyCity>Noida</CompanyCity>
+    <CompanyZip>201301</CompanyZip>
+    <CompanyState>Uttar Pradesh</CompanyState>
+    <CompanyCountryID>DEL0001056</CompanyCountryID>
+    <CompanyCountryDescr>India</CompanyCountryDescr>
+    <CompanyCountryCode />
+    <CompanyCityCode />
+    <CompanyPhoneNo1>0120 - 4508900</CompanyPhoneNo1>
+    <CompanyPhoneNo2>0120 - 4508901</CompanyPhoneNo2>
+    <CompanyPhoneNo3>0120 - 4508903</CompanyPhoneNo3>
+    <CompanyFax>0120 - 4508902</CompanyFax>
+    <CompanyEmail>neelu.mann@vogueserv.com</CompanyEmail>
+    <CompanyWebURL>www.vogueserv.com</CompanyWebURL>
+    <VendorID>DEL0000174</VendorID>
+    <Vendor>Hanco International</Vendor>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <InvoiceValue>19218.6992</InvoiceValue>
+    <GoodsValue>19218.6992</GoodsValue>
+    <Deduction>0.0000</Deduction>
+    <Currency>US $</Currency>
+    <CurrencyCaption>US Dollar</CurrencyCaption>
+    <LoginUserName>Administrator</LoginUserName>
+    <Designation>Administrator</Designation>
+    <LRName>Geogy Thomas</LRName>
+    <Zone />
+    <VesselName />
+    <ICInspectionDate>2010-10-30T00:00:00+05:30</ICInspectionDate>
+    <ICInspectionDay>30</ICInspectionDay>
+    <ICDate>2010-11-29T00:00:00+05:30</ICDate>
+    <ICText>The Merchadise has been randomly examined and the goods examined conform to the order terms,conditions and instructions of : 
+ 
+#$Haband Company Inc$#
+ 
+This inspection certificate does not free the manufacture from his responsibilities in rescpect of the ordered merchandise as per above given purchase orders ; which continue until ultimate acceptance of the goods by : #$Haband Company Inc$#</ICText>
+    <ICDay>29</ICDay>
+    <ICName>Kapil Sharma</ICName>
+    <ICDesignation>Shipping Executive</ICDesignation>
+    <PONo>4804001, 4799401, 4798301</PONo>
+    <ArticleNo />
+    <Mainstring />
+    <LCNo>T/T</LCNo>
+    <ICApprovedBy />
+    <ICApprovedByDesignation>Accounts Executive</ICApprovedByDesignation>
+    <AWBNo />
+    <CustomerInformation>110 Bauer Drive
+Oakland
+New Jersey - 07436</CustomerInformation>
+    <AddtionalDiscountPrintingEffect>0</AddtionalDiscountPrintingEffect>
+    <AddtionalDiscountPrintingCaption />
+    <AddtionalDiscountPrintingValue>0.0000</AddtionalDiscountPrintingValue>
+    <ForwarderName />
+    <DeliveryAddress />
+  </Table0>
+  <Table1>
+    <POItemHdrID>DEL0003765</POItemHdrID>
+    <Price>12.4000</Price>
+    <ShippedQty>216.0000</ShippedQty>
+    <ItemRef>T-6264-04</ItemRef>
+    <ArticleNo />
+    <ItemCode>LT00000025</ItemCode>
+    <BuyerPONo>4804001</BuyerPONo>
+    <PoNo>DEL0002663</PoNo>
+  </Table1>
+  <Table1>
+    <POItemHdrID>DEL0003765</POItemHdrID>
+    <Price>14.1000</Price>
+    <ShippedQty>78.0000</ShippedQty>
+    <ItemRef>T-6264-04</ItemRef>
+    <ArticleNo />
+    <ItemCode>LT00000025</ItemCode>
+    <BuyerPONo>4804001</BuyerPONo>
+    <PoNo>DEL0002663</PoNo>
+  </Table1>
+  <Table1>
+    <POItemHdrID>DEL0003768</POItemHdrID>
+    <Price>13.9500</Price>
+    <ShippedQty>152.0000</ShippedQty>
+    <ItemRef>TO17</ItemRef>
+    <ArticleNo />
+    <ItemCode>CA00000094</ItemCode>
+    <BuyerPONo>4799401</BuyerPONo>
+    <PoNo>DEL0002664</PoNo>
+  </Table1>
+  <Table1>
+    <POItemHdrID>DEL0003768</POItemHdrID>
+    <Price>15.9000</Price>
+    <ShippedQty>54.0000</ShippedQty>
+    <ItemRef>TO17</ItemRef>
+    <ArticleNo />
+    <ItemCode>CA00000094</ItemCode>
+    <BuyerPONo>4799401</BuyerPONo>
+    <PoNo>DEL0002664</PoNo>
+  </Table1>
+  <Table1>
+    <POItemHdrID>DEL0004673</POItemHdrID>
+    <Price>0.0000</Price>
+    <ShippedQty>0.0000</ShippedQty>
+    <ItemRef>TO17</ItemRef>
+    <ArticleNo />
+    <ItemCode>CA00000094</ItemCode>
+    <BuyerPONo>4799401</BuyerPONo>
+    <PoNo>DEL0002664</PoNo>
+  </Table1>
+  <Table1>
+    <POItemHdrID>DEL0004774</POItemHdrID>
+    <Price>13.9500</Price>
+    <ShippedQty>212.0000</ShippedQty>
+    <ItemRef>W3N cardigan</ItemRef>
+    <ArticleNo />
+    <ItemCode>HB00000001</ItemCode>
+    <BuyerPONo>4799401</BuyerPONo>
+    <PoNo>DEL0002664</PoNo>
+  </Table1>
+  <Table1>
+    <POItemHdrID>DEL0004774</POItemHdrID>
+    <Price>15.9000</Price>
+    <ShippedQty>78.0000</ShippedQty>
+    <ItemRef>W3N cardigan</ItemRef>
+    <ArticleNo />
+    <ItemCode>HB00000001</ItemCode>
+    <BuyerPONo>4799401</BuyerPONo>
+    <PoNo>DEL0002664</PoNo>
+  </Table1>
+  <Table1>
+    <POItemHdrID>DEL0003805</POItemHdrID>
+    <Price>12.9500</Price>
+    <ShippedQty>206.0000</ShippedQty>
+    <ItemRef>AW08-63</ItemRef>
+    <ArticleNo />
+    <ItemCode>CA00000095</ItemCode>
+    <BuyerPONo>4798301</BuyerPONo>
+    <PoNo>DEL0002666</PoNo>
+  </Table1>
+  <Table1>
+    <POItemHdrID>DEL0003805</POItemHdrID>
+    <Price>13.9500</Price>
+    <ShippedQty>104.0000</ShippedQty>
+    <ItemRef>AW08-63</ItemRef>
+    <ArticleNo />
+    <ItemCode>CA00000095</ItemCode>
+    <BuyerPONo>4798301</BuyerPONo>
+    <PoNo>DEL0002666</PoNo>
+  </Table1>
+  <Table1>
+    <POItemHdrID>DEL0003806</POItemHdrID>
+    <Price>12.9500</Price>
+    <ShippedQty>207.0000</ShippedQty>
+    <ItemRef>AW08-63</ItemRef>
+    <ArticleNo />
+    <ItemCode>CA00000095</ItemCode>
+    <BuyerPONo>4798301</BuyerPONo>
+    <PoNo>DEL0002666</PoNo>
+  </Table1>
+  <Table1>
+    <POItemHdrID>DEL0003806</POItemHdrID>
+    <Price>13.9500</Price>
+    <ShippedQty>105.0000</ShippedQty>
+    <ItemRef>AW08-63</ItemRef>
+    <ArticleNo />
+    <ItemCode>CA00000095</ItemCode>
+    <BuyerPONo>4798301</BuyerPONo>
+    <PoNo>DEL0002666</PoNo>
+  </Table1>
+  <Table1>
+    <POItemHdrID>DEL0004674</POItemHdrID>
+    <Price>0.0000</Price>
+    <ShippedQty>0.0000</ShippedQty>
+    <ItemRef>AW08-63</ItemRef>
+    <ArticleNo />
+    <ItemCode>CA00000095</ItemCode>
+    <BuyerPONo>4798301</BuyerPONo>
+    <PoNo>DEL0002666</PoNo>
+  </Table1>
+  <Table2>
+    <CompanyAbbrv />
+    <CompanyImage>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</CompanyImage>
+    <imageName>BuyerEaseLogo.gif</imageName>
+  </Table2>
+</NewDataSet>

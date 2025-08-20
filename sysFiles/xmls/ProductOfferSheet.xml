@@ -1,0 +1,253 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="OfferNo" type="xs:string" minOccurs="0" />
+                <xs:element name="OfferSrNo" type="xs:int" minOccurs="0" />
+                <xs:element name="OfferName" type="xs:string" minOccurs="0" />
+                <xs:element name="OfferDt" type="xs:string" minOccurs="0" />
+                <xs:element name="OfferValidDt" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerID" type="xs:string" minOccurs="0" />
+                <xs:element name="DeptID" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerID" type="xs:string" minOccurs="0" />
+                <xs:element name="Buyer" type="xs:string" minOccurs="0" />
+                <xs:element name="Customer" type="xs:string" minOccurs="0" />
+                <xs:element name="Department" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorID" type="xs:string" minOccurs="0" />
+                <xs:element name="Vendor" type="xs:string" minOccurs="0" />
+                <xs:element name="MerchID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCity" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyZip" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyState" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyFax" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyImage" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="BankID" type="xs:string" minOccurs="0" />
+                <xs:element name="BankName" type="xs:string" minOccurs="0" />
+                <xs:element name="BankAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCity" type="xs:string" minOccurs="0" />
+                <xs:element name="BankZip" type="xs:string" minOccurs="0" />
+                <xs:element name="BankState" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BankPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="BankPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="BankPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="BankFax" type="xs:string" minOccurs="0" />
+                <xs:element name="BankEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="BankWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="BankAccountNo" type="xs:string" minOccurs="0" />
+                <xs:element name="BankSwiftCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BankTelexNo" type="xs:string" minOccurs="0" />
+                <xs:element name="TeamID" type="xs:string" minOccurs="0" />
+                <xs:element name="Team" type="xs:string" minOccurs="0" />
+                <xs:element name="TeamCoOrdinator" type="xs:string" minOccurs="0" />
+                <xs:element name="MRTeam" type="xs:string" minOccurs="0" />
+                <xs:element name="MR" type="xs:string" minOccurs="0" />
+                <xs:element name="OfferRemarks" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="ShowCurrency" type="xs:int" minOccurs="0" />
+                <xs:element name="ShowVendor" type="xs:int" minOccurs="0" />
+                <xs:element name="CurrencyID" type="xs:string" minOccurs="0" />
+                <xs:element name="Currency" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyCode" type="xs:string" minOccurs="0" />
+                <xs:element name="PriceTermID" type="xs:string" minOccurs="0" />
+                <xs:element name="PriceTerm" type="xs:string" minOccurs="0" />
+                <xs:element name="PaymentID" type="xs:string" minOccurs="0" />
+                <xs:element name="PaymentTerm" type="xs:string" minOccurs="0" />
+                <xs:element name="SeasonID" type="xs:string" minOccurs="0" />
+                <xs:element name="Season" type="xs:string" minOccurs="0" />
+                <xs:element name="recAddDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recUserName" type="xs:string" minOccurs="0" />
+                <xs:element name="recAddUserName" type="xs:string" minOccurs="0" />
+                <xs:element name="TeamMode" type="xs:int" minOccurs="0" />
+                <xs:element name="Status" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipmentPort" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipmentPortDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="DischargePort" type="xs:string" minOccurs="0" />
+                <xs:element name="DischargePortDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipmentDateTerm" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipmentDateTermDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="EnclCount" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="OfferHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemCode" type="xs:string" minOccurs="0" />
+                <xs:element name="itemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="IntroCode" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="Particulars" type="xs:string" minOccurs="0" />
+                <xs:element name="Rate" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Qty" type="xs:int" minOccurs="0" />
+                <xs:element name="EOQ" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="Color" type="xs:string" minOccurs="0" />
+                <xs:element name="Weight" type="xs:decimal" minOccurs="0" />
+                <xs:element name="StyleRefNo" type="xs:string" minOccurs="0" />
+                <xs:element name="SampleRequestID" type="xs:string" minOccurs="0" />
+                <xs:element name="StyleID" type="xs:string" minOccurs="0" />
+                <xs:element name="ToRemove" type="xs:int" minOccurs="0" />
+                <xs:element name="Finish" type="xs:string" minOccurs="0" />
+                <xs:element name="InnerQty" type="xs:int" minOccurs="0" />
+                <xs:element name="MasterQty" type="xs:int" minOccurs="0" />
+                <xs:element name="CBM" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Remarks" type="xs:string" minOccurs="0" />
+                <xs:element name="composdescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ProductImage" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="RefProductImage" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="ImageName" type="xs:string" minOccurs="0" />
+                <xs:element name="Vendor" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorID" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <pRowID>DEL0000032</pRowID>
+    <OfferNo>FSL-31</OfferNo>
+    <OfferSrNo>31</OfferSrNo>
+    <OfferName>ACB1234561</OfferName>
+    <OfferDt>09-Jul-2014</OfferDt>
+    <OfferValidDt>09-Jan-2015</OfferValidDt>
+    <CustomerID>DEL0000002</CustomerID>
+    <DeptID xml:space="preserve">          </DeptID>
+    <BuyerID>DEL0000152</BuyerID>
+    <Buyer>*Amanda</Buyer>
+    <Customer>Aditya Group of companies</Customer>
+    <Department />
+    <VendorID>DEL0001356</VendorID>
+    <Vendor>FSL</Vendor>
+    <MerchID xml:space="preserve">          </MerchID>
+    <CompanyName>Fsl Software Technologies Pvt. Ltd.</CompanyName>
+    <Company_CIN>999883736763</Company_CIN>
+    <CompanyAddress>B-22, Sector 4</CompanyAddress>
+    <CompanyCity>Noida</CompanyCity>
+    <CompanyZip>201301</CompanyZip>
+    <CompanyState />
+    <CompanyCountryID>DEL0001056</CompanyCountryID>
+    <CompanyCountryDescr>India</CompanyCountryDescr>
+    <CompanyCountryCode />
+    <CompanyCityCode />
+    <CompanyPhoneNo1>42692100</CompanyPhoneNo1>
+    <CompanyPhoneNo2>29248101</CompanyPhoneNo2>
+    <CompanyPhoneNo3>29248102</CompanyPhoneNo3>
+    <CompanyFax>29248107 &amp; 29248104</CompanyFax>
+    <CompanyEmail>support@fsltech.in</CompanyEmail>
+    <CompanyWebURL>fsltechnologies.com</CompanyWebURL>
+    <CompanyAddr>B-22, Sector 4Noida - 201301IndiaPhone: 42692100 / 29248101 / 29248102Fax: 29248107 &amp; 29248104Email: support@fsltech.in</CompanyAddr>
+    <CompanyImage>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</CompanyImage>
+    <BankID>DEL0002355</BankID>
+    <BankName>SBI</BankName>
+    <BankAddress />
+    <BankCity />
+    <BankZip />
+    <BankState />
+    <BankCountryID>DEL0001056</BankCountryID>
+    <BankCountryDescr>India</BankCountryDescr>
+    <BankCountryCode>+91</BankCountryCode>
+    <BankCityCode />
+    <BankPhoneNo1 />
+    <BankPhoneNo2 />
+    <BankPhoneNo3 />
+    <BankFax />
+    <BankEmail />
+    <BankWebURL />
+    <BankAccountNo />
+    <BankSwiftCode />
+    <BankTelexNo />
+    <TeamID>DEL0000001</TeamID>
+    <Team>Business Unit#2-Kapil Goel</Team>
+    <TeamCoOrdinator>Kapil Goel</TeamCoOrdinator>
+    <MRTeam>DEL0000011</MRTeam>
+    <MR>Akram Zahid</MR>
+    <OfferRemarks />
+    <ColorID />
+    <ShowCurrency>1</ShowCurrency>
+    <ShowVendor>1</ShowVendor>
+    <CurrencyID xml:space="preserve">          </CurrencyID>
+    <Currency />
+    <CurrencyCode />
+    <PriceTermID xml:space="preserve">          </PriceTermID>
+    <PriceTerm />
+    <PaymentID xml:space="preserve">          </PaymentID>
+    <PaymentTerm />
+    <SeasonID>DEL0002688</SeasonID>
+    <Season>CORE</Season>
+    <recAddDt>2014-08-27T18:52:46.08+05:30</recAddDt>
+    <recDt>2014-08-27T18:52:46.08+05:30</recDt>
+    <recUserName>Administrator</recUserName>
+    <recAddUserName>Administrator</recAddUserName>
+    <TeamMode>1</TeamMode>
+    <Status>00</Status>
+    <ShipmentPort xml:space="preserve">          </ShipmentPort>
+    <ShipmentPortDescr />
+    <DischargePort xml:space="preserve">          </DischargePort>
+    <DischargePortDescr />
+    <ShipmentDateTerm xml:space="preserve">          </ShipmentDateTerm>
+    <ShipmentDateTermDescr />
+    <VendorBankID>DEL0002355</VendorBankID>
+    <VendorBankDescr />
+    <EnclCount>0</EnclCount>
+  </Table0>
+  <Table1>
+    <pRowID>DEL0000071</pRowID>
+    <OfferHdrID>DEL0000032</OfferHdrID>
+    <ItemCode>SAMPLE-2924 (AS01)</ItemCode>
+    <itemNo>AS00000001</itemNo>
+    <IntroCode>SAMPLE-2924</IntroCode>
+    <ItemRef />
+    <Particulars>SAMPLE-2924</Particulars>
+    <Rate>20.0000</Rate>
+    <Qty>10</Qty>
+    <EOQ>0.0000</EOQ>
+    <ColorID xml:space="preserve">          </ColorID>
+    <Color />
+    <Weight>5.2500</Weight>
+    <StyleRefNo />
+    <SampleRequestID>DEL0000454</SampleRequestID>
+    <StyleID>DEL0037693</StyleID>
+    <ToRemove>0</ToRemove>
+    <Finish />
+    <InnerQty>1</InnerQty>
+    <MasterQty>1</MasterQty>
+    <CBM>0.0000</CBM>
+    <Remarks />
+    <composdescr />
+    <ProductImage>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</ProductImage>
+    <RefProductImage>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</RefProductImage>
+    <ImageName>DEL0037693.jpg</ImageName>
+    <Vendor>FSL</Vendor>
+    <VendorID>DEL0001356</VendorID>
+  </Table1>
+</NewDataSet>

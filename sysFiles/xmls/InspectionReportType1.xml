@@ -1,0 +1,1203 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="InspectionDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="CustomerID" type="xs:string" minOccurs="0" />
+                <xs:element name="Customer" type="xs:string" minOccurs="0" />
+                <xs:element name="Department" type="xs:string" minOccurs="0" />
+                <xs:element name="InspAbbrv" type="xs:string" minOccurs="0" />
+                <xs:element name="QualityLevel" type="xs:string" minOccurs="0" />
+                <xs:element name="QualityLevel1" type="xs:string" minOccurs="0" />
+                <xs:element name="InspectorID" type="xs:string" minOccurs="0" />
+                <xs:element name="Inspector" type="xs:string" minOccurs="0" />
+                <xs:element name="QRID" type="xs:string" minOccurs="0" />
+                <xs:element name="QR" type="xs:string" minOccurs="0" />
+                <xs:element name="Activity" type="xs:string" minOccurs="0" />
+                <xs:element name="ActivityId" type="xs:string" minOccurs="0" />
+                <xs:element name="RptType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="DefectListType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="Status" type="xs:string" minOccurs="0" />
+                <xs:element name="StatusDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="RptFormat" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="RptDefectFormat" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="Suppressreport" type="xs:int" minOccurs="0" />
+                <xs:element name="TypeofInspectionID" type="xs:string" minOccurs="0" />
+                <xs:element name="TypeofInspection" type="xs:string" minOccurs="0" />
+                <xs:element name="InspectionPlanID" type="xs:string" minOccurs="0" />
+                <xs:element name="InspectionPlan" type="xs:string" minOccurs="0" />
+                <xs:element name="SamplingPlanID" type="xs:string" minOccurs="0" />
+                <xs:element name="SamplingPlan" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorID" type="xs:string" minOccurs="0" />
+                <xs:element name="Vendor" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorContact" type="xs:string" minOccurs="0" />
+                <xs:element name="SupplierNumber" type="xs:string" minOccurs="0" />
+                <xs:element name="ReferenceNumber" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorName" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCity" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorZip" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorState" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorFax" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="FinalVendorAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAbbrv" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCity" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyZip" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyState" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyFax" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyImage" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="FinalCompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="LogoImage" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryName" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryCity" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryZip" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryState" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryFax" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="FinalFactoryAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="QPA" type="xs:string" minOccurs="0" />
+                <xs:element name="QPAEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="QPAPhone" type="xs:string" minOccurs="0" />
+                <xs:element name="LR" type="xs:string" minOccurs="0" />
+                <xs:element name="MR" type="xs:string" minOccurs="0" />
+                <xs:element name="InspectionRemarks" type="xs:string" minOccurs="0" />
+                <xs:element name="CenterSignatory" type="xs:int" minOccurs="0" />
+                <xs:element name="MRCaption" type="xs:string" minOccurs="0" />
+                <xs:element name="LRCaption" type="xs:string" minOccurs="0" />
+                <xs:element name="QRCaption" type="xs:string" minOccurs="0" />
+                <xs:element name="QPACaption" type="xs:string" minOccurs="0" />
+                <xs:element name="NextActivityPlanDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="NextActivity" type="xs:string" minOccurs="0" />
+                <xs:element name="IsVendorAcceptance" type="xs:int" minOccurs="0" />
+                <xs:element name="VendorAcceptanceOn" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ArrivalTime" type="xs:string" minOccurs="0" />
+                <xs:element name="InspStartTime" type="xs:string" minOccurs="0" />
+                <xs:element name="CompleteTime" type="xs:string" minOccurs="0" />
+                <xs:element name="IsShowActivityTime" type="xs:int" minOccurs="0" />
+                <xs:element name="ShowFitness" type="xs:int" minOccurs="0" />
+                <xs:element name="ShowProductionStatus" type="xs:int" minOccurs="0" />
+                <xs:element name="ProductionCompletionDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ProductionStatusRemark" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table01">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="InspectionMode" type="xs:short" minOccurs="0" />
+                <xs:element name="DefectListType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="CustomerItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ProductDescription" type="xs:string" minOccurs="0" />
+                <xs:element name="ProductSize" type="xs:string" minOccurs="0" />
+                <xs:element name="POID" type="xs:string" minOccurs="0" />
+                <xs:element name="PONo" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="POStatus" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorDescrDtl" type="xs:string" minOccurs="0" />
+                <xs:element name="Product" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="QuantityEntryMode" type="xs:int" minOccurs="0" />
+                <xs:element name="Overall_InspectionResult" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_App_InspectionResult" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_Me_InspectionResult" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_InspectionResult" type="xs:string" minOccurs="0" />
+                <xs:element name="OnSiteTest_InspectionResult" type="xs:string" minOccurs="0" />
+                <xs:element name="WorkmanShip_InspectionResult" type="xs:string" minOccurs="0" />
+                <xs:element name="LatestDelDt" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipVia" type="xs:string" minOccurs="0" />
+                <xs:element name="OrderQty" type="xs:string" minOccurs="0" />
+                <xs:element name="AcceptedQty" type="xs:string" minOccurs="0" />
+                <xs:element name="AvailableQty" type="xs:string" minOccurs="0" />
+                <xs:element name="CriticalDefectsAllowed" type="xs:int" minOccurs="0" />
+                <xs:element name="MajorDefectsAllowed" type="xs:int" minOccurs="0" />
+                <xs:element name="MinorDefectsAllowed" type="xs:int" minOccurs="0" />
+                <xs:element name="CriticalDefect" type="xs:int" minOccurs="0" />
+                <xs:element name="MajorDefect" type="xs:int" minOccurs="0" />
+                <xs:element name="MinorDefect" type="xs:int" minOccurs="0" />
+                <xs:element name="TotalDefect" type="xs:int" minOccurs="0" />
+                <xs:element name="CartonsPacked" type="xs:int" minOccurs="0" />
+                <xs:element name="AllowedCartonInspection" type="xs:int" minOccurs="0" />
+                <xs:element name="CartonsInspected" type="xs:int" minOccurs="0" />
+                <xs:element name="SrNo" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSrNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSrNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSrNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSrNo4" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSrNo5" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSrNo6" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSrNo7" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSrNo8" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSrNo9" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSrNo10" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSrNo11" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSrNo12" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSrNo13" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSrNo14" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSrNo15" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSrNo16" type="xs:string" minOccurs="0" />
+                <xs:element name="CategoryDs" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="HologramNo" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="Comments" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="EnclosuresName" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table3">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="UDP1" type="xs:string" minOccurs="0" />
+                <xs:element name="UDPValue1" type="xs:string" minOccurs="0" />
+                <xs:element name="UDP2" type="xs:string" minOccurs="0" />
+                <xs:element name="UDPValue2" type="xs:string" minOccurs="0" />
+                <xs:element name="QRhdrID" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table31">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="Overall_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Qty_Remark" type="xs:string" minOccurs="0" />
+                <xs:element name="Qty_Pallet_Order_Qty" type="xs:int" minOccurs="0" />
+                <xs:element name="Qty_Master_Order_Qty" type="xs:int" minOccurs="0" />
+                <xs:element name="Qty_Inner_Order_Qty" type="xs:int" minOccurs="0" />
+                <xs:element name="Qty_Unit_Order_Qty" type="xs:int" minOccurs="0" />
+                <xs:element name="Qty_Unit_Inspected_Qty" type="xs:int" minOccurs="0" />
+                <xs:element name="Qty_Pallet_Packed_Qty" type="xs:int" minOccurs="0" />
+                <xs:element name="Qty_Pallet_Packed_Page" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Qty_Master_Packed_Qty" type="xs:int" minOccurs="0" />
+                <xs:element name="Qty_Master_Packed_Page" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Qty_Inner_Packed_Qty" type="xs:int" minOccurs="0" />
+                <xs:element name="Qty_Inner_Packed_Page" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Qty_Unit_Packed_Qty" type="xs:int" minOccurs="0" />
+                <xs:element name="Qty_Unit_Packed_Page" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Qty_Unit_Unpacked_Qty" type="xs:int" minOccurs="0" />
+                <xs:element name="Qty_Unit_Unpacked_Page" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Qty_Unit_Unfinished_Qty" type="xs:int" minOccurs="0" />
+                <xs:element name="Qty_Unit_Unfinished_Page" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Qty_Unit_Accepted_Qty" type="xs:int" minOccurs="0" />
+                <xs:element name="Qty_Unit_Accepted_Page" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Qty_Unit_Offered_Qty" type="xs:int" minOccurs="0" />
+                <xs:element name="Qty_Unit_Offered_Page" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Qty_Unit_POShort_Qty" type="xs:int" minOccurs="0" />
+                <xs:element name="Qty_Unit_POShort_Page" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_App_InspectionLevelDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_App_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_App_Remark" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_App_Pallet_SampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_App_Pallet_SampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_App_Pallet_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_App_Master_SampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_App_Master_SampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_App_Master_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_App_Inner_SampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_App_Inner_SampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_App_Inner_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_App_Unit_SampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_App_Unit_SampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_App_Unit_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_App_ShippingMark_SampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_App_ShippingMark_SampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_App_ShippingMark_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_Me_InspectionLevelDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_Me_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_Me_Remark" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_Me_Pallet_SampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_Me_Pallet_SampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Pallet_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_Me_Pallet_SpecificationL" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Pallet_SpecificationB" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Pallet_SpecificationH" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Pallet_SpecificationWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Pallet_SpecificationQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Pallet_FindingL" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Pallet_FindingB" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Pallet_FindingH" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Pallet_FindingWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Pallet_FindingQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Master_SampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_Me_Master_SampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Master_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_Me_Master_SpecificationL" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Master_SpecificationB" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Master_SpecificationH" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Master_SpecificationWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Master_SpecificationQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Master_FindingL" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Master_FindingB" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Master_FindingH" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Master_FindingWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Master_FindingQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Inner_SampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_Me_Inner_SampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Inner_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_Me_Inner_SpecificationL" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Inner_SpecificationB" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Inner_SpecificationH" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Inner_SpecificationWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Inner_SpecificationQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Inner_FindingL" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Inner_FindingB" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Inner_FindingH" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Inner_FindingWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Inner_FindingQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Unit_SampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_Me_Unit_SampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Unit_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PKG_Me_Unit_SpecificationL" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Unit_SpecificationB" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Unit_SpecificationH" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Unit_SpecificationWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Unit_FindingL" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Unit_FindingB" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Unit_FindingH" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PKG_Me_Unit_FindingWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PM_Unit" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_InspectionLevelDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_Remark" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_SampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_SampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Barcode_PalletInspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_Pallet_Specification" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_Pallet_Visual" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_Pallet_Scan" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_MasterSampleDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_MasterSampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Barcode_MasterInspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_Master_Specification" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_Master_Visual" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_Master_Scan" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_InnerSampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_InnerSampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Barcode_InnerInspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_Inner_Specification" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_Inner_Visual" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_Inner_Scan" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_UnitSampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_UnitSampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Barcode_UnitInspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_Unit_Specification" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_Unit_Visual" type="xs:string" minOccurs="0" />
+                <xs:element name="Barcode_Unit_Scan" type="xs:string" minOccurs="0" />
+                <xs:element name="OnSiteTest_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="OnSiteTest_Remark" type="xs:string" minOccurs="0" />
+                <xs:element name="OnSiteTest_IsApplicable" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="WorkmanShip_QRInspectionLevelDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="WorkmanShip_QLMajorDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="WorkmanShip_QLMinorDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="WorkmanShip_SampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="WorkmanShip_SampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="InspectedQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="WorkmanShip_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="WorkmanShip_Remark" type="xs:string" minOccurs="0" />
+                <xs:element name="DefaultImageName" type="xs:string" minOccurs="0" />
+                <xs:element name="DefaultDigitalImage" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="itmMstImage" type="xs:string" minOccurs="0" />
+                <xs:element name="PathToken" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemMeasure_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemMeasurement_Remark" type="xs:string" minOccurs="0" />
+                <xs:element name="ProdSpec_InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ProductSpecification_Remark" type="xs:string" minOccurs="0" />
+                <xs:element name="Overall_InspectionResultID" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table4">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="QrPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="DescrID" type="xs:string" minOccurs="0" />
+                <xs:element name="DescrIDDs" type="xs:string" minOccurs="0" />
+                <xs:element name="SampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="SampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="InspectionResultDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table5">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="QrPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="SamplePurposeID" type="xs:string" minOccurs="0" />
+                <xs:element name="SamplePurposeDs" type="xs:string" minOccurs="0" />
+                <xs:element name="SampleNumber" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table6">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="QrPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="OnSiteTestDs" type="xs:string" minOccurs="0" />
+                <xs:element name="InspectionLevelDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="SampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="OnSite_SampleSizeNumVal" type="xs:decimal" minOccurs="0" />
+                <xs:element name="InspectionResultDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table7">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="ImgTitle" type="xs:string" minOccurs="0" />
+                <xs:element name="DigitalImage" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="ImageName" type="xs:string" minOccurs="0" />
+                <xs:element name="ImageExtn" type="xs:string" minOccurs="0" />
+                <xs:element name="PathToken" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table8">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="QrPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="DefectID" type="xs:string" minOccurs="0" />
+                <xs:element name="DefectCode" type="xs:string" minOccurs="0" />
+                <xs:element name="DefectName" type="xs:string" minOccurs="0" />
+                <xs:element name="DCLTypeID" type="xs:string" minOccurs="0" />
+                <xs:element name="DCLTypeDs" type="xs:string" minOccurs="0" />
+                <xs:element name="DCLTypeSeq" type="xs:decimal" minOccurs="0" />
+                <xs:element name="DefectComments" type="xs:string" minOccurs="0" />
+                <xs:element name="CriticalDefect" type="xs:int" minOccurs="0" />
+                <xs:element name="MajorDefect" type="xs:int" minOccurs="0" />
+                <xs:element name="MinorDefect" type="xs:int" minOccurs="0" />
+                <xs:element name="TotalDefects" type="xs:int" minOccurs="0" />
+                <xs:element name="chkCritical" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="chkMajor" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="chkMinor" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="CriticalType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="MajorType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="MinorType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="SampleRqstCriticalRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="POItemHdrCriticalRowID" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table9">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemMeasurementDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Finding" type="xs:string" minOccurs="0" />
+                <xs:element name="SampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="InspectionResultDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Dim_Height" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Dim_Width" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Dim_Length" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Tolerance_Range" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table91">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemId" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRParamID" type="xs:string" minOccurs="0" />
+                <xs:element name="Name" type="xs:string" minOccurs="0" />
+                <xs:element name="Caption" type="xs:string" minOccurs="0" />
+                <xs:element name="IsApplicable" type="xs:short" minOccurs="0" />
+                <xs:element name="OptionValue" type="xs:string" minOccurs="0" />
+                <xs:element name="OptionSelected" type="xs:short" minOccurs="0" />
+                <xs:element name="OptionSelectedValue" type="xs:string" minOccurs="0" />
+                <xs:element name="PromptType" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Position" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Remarks" type="xs:string" minOccurs="0" />
+                <xs:element name="recDirty" type="xs:int" minOccurs="0" />
+                <xs:element name="ItemSpecific" type="xs:boolean" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table92">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRParamID" type="xs:string" minOccurs="0" />
+                <xs:element name="Name" type="xs:string" minOccurs="0" />
+                <xs:element name="Caption" type="xs:string" minOccurs="0" />
+                <xs:element name="IsApplicable" type="xs:short" minOccurs="0" />
+                <xs:element name="OptionValue" type="xs:string" minOccurs="0" />
+                <xs:element name="OptionSelected" type="xs:short" minOccurs="0" />
+                <xs:element name="OptionSelectedValue" type="xs:string" minOccurs="0" />
+                <xs:element name="PromptType" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Position" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Remarks" type="xs:string" minOccurs="0" />
+                <xs:element name="recDirty" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table10">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="PackagingAppearance" type="xs:int" minOccurs="0" />
+                <xs:element name="PackagingMeasurement" type="xs:int" minOccurs="0" />
+                <xs:element name="CartonPackDetails" type="xs:int" minOccurs="0" />
+                <xs:element name="Barcodes" type="xs:int" minOccurs="0" />
+                <xs:element name="OnSiteTest" type="xs:int" minOccurs="0" />
+                <xs:element name="Workmanship" type="xs:int" minOccurs="0" />
+                <xs:element name="SamplePurpose" type="xs:int" minOccurs="0" />
+                <xs:element name="ItemMeasurement" type="xs:int" minOccurs="0" />
+                <xs:element name="TestReport" type="xs:int" minOccurs="0" />
+                <xs:element name="Digital" type="xs:int" minOccurs="0" />
+                <xs:element name="ShowSizeQty" type="xs:int" minOccurs="0" />
+                <xs:element name="ShowShipToQty" type="xs:int" minOccurs="0" />
+                <xs:element name="ProductSpecification" type="xs:int" minOccurs="0" />
+                <xs:element name="ShowDefectCode" type="xs:int" minOccurs="0" />
+                <xs:element name="Unitpacking" type="xs:string" minOccurs="0" />
+                <xs:element name="Package" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table11">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="ActivityID" type="xs:string" minOccurs="0" />
+                <xs:element name="ActivityDs" type="xs:string" minOccurs="0" />
+                <xs:element name="DeliveryDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="POTnARowID" type="xs:string" minOccurs="0" />
+                <xs:element name="TestDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ValidUpto" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="TestReportName" type="xs:string" minOccurs="0" />
+                <xs:element name="FileExtn" type="xs:string" minOccurs="0" />
+                <xs:element name="TestRemarks" type="xs:string" minOccurs="0" />
+                <xs:element name="IsExpired" type="xs:int" minOccurs="0" />
+                <xs:element name="FileIcon" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table12">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="POID" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeID" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeGroupDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="OrderQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="AvailableQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="AcceptedQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="EarlierInspected" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table121">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="POID" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToID" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="OrderQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="AvailableQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="AcceptedQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="EarlierInspected" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table122">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="POID" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeID" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeGroupDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToID" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="OrderQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="AvailableQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="AcceptedQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="EarlierInspected" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table13">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QrPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeID" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeGroupDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table14">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QrPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="ProdSpecsID" type="xs:string" minOccurs="0" />
+                <xs:element name="ProdSpecsDs" type="xs:string" minOccurs="0" />
+                <xs:element name="ProdSpecsValue" type="xs:string" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="SampleSizeID" type="xs:string" minOccurs="0" />
+                <xs:element name="SampleSizeIDValue" type="xs:int" minOccurs="0" />
+                <xs:element name="InspectionResultID" type="xs:string" minOccurs="0" />
+                <xs:element name="Finding" type="xs:string" minOccurs="0" />
+                <xs:element name="SeqNo" type="xs:int" minOccurs="0" />
+                <xs:element name="recDirty" type="xs:int" minOccurs="0" />
+                <xs:element name="IsSelected" type="xs:int" minOccurs="0" />
+                <xs:element name="recType" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table15">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRPOItemDtlID" type="xs:string" minOccurs="0" />
+                <xs:element name="QrPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="POItemDtlRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="Status" type="xs:int" minOccurs="0" />
+                <xs:element name="POID" type="xs:string" minOccurs="0" />
+                <xs:element name="PONo" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="ProductDescription" type="xs:string" minOccurs="0" />
+                <xs:element name="ProductSize" type="xs:string" minOccurs="0" />
+                <xs:element name="ActivityID" type="xs:string" minOccurs="0" />
+                <xs:element name="InnerQty" type="xs:int" minOccurs="0" />
+                <xs:element name="OrderQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="InnerQty1" type="xs:int" minOccurs="0" />
+                <xs:element name="MasterQty" type="xs:int" minOccurs="0" />
+                <xs:element name="PalletQty" type="xs:int" minOccurs="0" />
+                <xs:element name="NoOfInner" type="xs:decimal" minOccurs="0" />
+                <xs:element name="NoOfMaster" type="xs:decimal" minOccurs="0" />
+                <xs:element name="NoOfPallet" type="xs:decimal" minOccurs="0" />
+                <xs:element name="VendorAddressID" type="xs:string" minOccurs="0" />
+                <xs:element name="IDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="IDimn" type="xs:string" minOccurs="0" />
+                <xs:element name="BarCodeCaption" type="xs:string" minOccurs="0" />
+                <xs:element name="UPCNo" type="xs:string" minOccurs="0" />
+                <xs:element name="CBM" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Weight" type="xs:decimal" minOccurs="0" />
+                <xs:element name="IPDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="IPDimn" type="xs:string" minOccurs="0" />
+                <xs:element name="InnerBarCode" type="xs:string" minOccurs="0" />
+                <xs:element name="InnerBarCodeValue" type="xs:string" minOccurs="0" />
+                <xs:element name="IPCBM" type="xs:decimal" minOccurs="0" />
+                <xs:element name="IPWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="IPQty" type="xs:int" minOccurs="0" />
+                <xs:element name="MPType" type="xs:string" minOccurs="0" />
+                <xs:element name="OPDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="MstPackBarCode" type="xs:string" minOccurs="0" />
+                <xs:element name="MstPackBarCodeValue" type="xs:string" minOccurs="0" />
+                <xs:element name="OPCBM" type="xs:decimal" minOccurs="0" />
+                <xs:element name="OPWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="OPQty" type="xs:int" minOccurs="0" />
+                <xs:element name="PalletDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PalletDimn" type="xs:string" minOccurs="0" />
+                <xs:element name="PalletBarCode" type="xs:string" minOccurs="0" />
+                <xs:element name="PalletBarCodeValue" type="xs:string" minOccurs="0" />
+                <xs:element name="PalletCBM" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PalletWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PalletQty1" type="xs:int" minOccurs="0" />
+                <xs:element name="WeightUnit" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="EarlierInspected" type="xs:decimal" minOccurs="0" />
+                <xs:element name="AcceptedQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="AvailableQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Qty_Unit_SizeWise" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeToDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table16">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="IsSize" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ItemSizeGroupID" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToCount" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table161">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemId" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRFitnessID" type="xs:string" minOccurs="0" />
+                <xs:element name="Name" type="xs:string" minOccurs="0" />
+                <xs:element name="Caption" type="xs:string" minOccurs="0" />
+                <xs:element name="IsApplicable" type="xs:short" minOccurs="0" />
+                <xs:element name="OptionValue" type="xs:string" minOccurs="0" />
+                <xs:element name="OptionSelected" type="xs:short" minOccurs="0" />
+                <xs:element name="OptionSelectedValue" type="xs:string" minOccurs="0" />
+                <xs:element name="PromptType" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Remarks" type="xs:string" minOccurs="0" />
+                <xs:element name="recDirty" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table17">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRPStatusID" type="xs:string" minOccurs="0" />
+                <xs:element name="Name" type="xs:string" minOccurs="0" />
+                <xs:element name="Percentage" type="xs:short" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table18">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="DocNO" type="xs:string" minOccurs="0" />
+                <xs:element name="RevNo" type="xs:string" minOccurs="0" />
+                <xs:element name="FormatNo" type="xs:string" minOccurs="0" />
+                <xs:element name="EffDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="InspectionDt" type="xs:dateTime" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <pRowID>DEL0000004</pRowID>
+    <InspectionDt>2025-03-17T00:00:00+05:30</InspectionDt>
+    <CustomerID>DEL0000008</CustomerID>
+    <Customer>PAN HOME</Customer>
+    <Department xml:space="preserve"> </Department>
+    <InspAbbrv>G-II</InspAbbrv>
+    <QualityLevel>100%-S</QualityLevel>
+    <QualityLevel1>100%-S</QualityLevel1>
+    <InspectorID>DEL0000003</InspectorID>
+    <Inspector>Hariram</Inspector>
+    <QRID>DEL0000002</QRID>
+    <QR>Hariram</QR>
+    <Activity>Final</Activity>
+    <ActivityId>SYS0000003</ActivityId>
+    <RptType>0</RptType>
+    <DefectListType>4</DefectListType>
+    <Status>0 </Status>
+    <StatusDescr>Making a Plan</StatusDescr>
+    <RptFormat>0</RptFormat>
+    <RptDefectFormat>0</RptDefectFormat>
+    <Suppressreport>0</Suppressreport>
+    <TypeofInspectionID xml:space="preserve">          </TypeofInspectionID>
+    <TypeofInspection />
+    <InspectionPlanID xml:space="preserve">          </InspectionPlanID>
+    <InspectionPlan />
+    <SamplingPlanID xml:space="preserve">          </SamplingPlanID>
+    <SamplingPlan />
+    <VendorID>DEL0000006</VendorID>
+    <Vendor>B.B.EXPORTS</Vendor>
+    <VendorContact />
+    <SupplierNumber>BBP</SupplierNumber>
+    <ReferenceNumber>PAN-QC-IND/BBP/2025/KI0002667</ReferenceNumber>
+    <VendorName>B.B.EXPORTS</VendorName>
+    <VendorAddress>G-585/586 A, EPIP, RIICO INDUSTRIAL AREA,JODHPUR (RAJASTHAN), INDIA
+</VendorAddress>
+    <VendorCity>JODHPUR</VendorCity>
+    <VendorZip />
+    <VendorState />
+    <VendorCountryID>DEL0002816</VendorCountryID>
+    <VendorCountryDescr>India</VendorCountryDescr>
+    <VendorCountryCode />
+    <VendorCityCode />
+    <VendorPhoneNo1>9414145669</VendorPhoneNo1>
+    <VendorPhoneNo2 />
+    <VendorPhoneNo3 />
+    <VendorFax />
+    <VendorEmail>bbexports39@gmail.com</VendorEmail>
+    <VendorWebURL />
+    <FinalVendorAddress>G-585/586 A, EPIP, RIICO INDUSTRIAL AREA,JODHPUR (RAJASTHAN), INDIA
+, JODHPUR, IndiaPhone: 9414145669</FinalVendorAddress>
+    <CompanyName>Complete Sourcing Network</CompanyName>
+    <CompanyAbbrv />
+    <Company_CIN />
+    <CompanyAddress />
+    <CompanyCity />
+    <CompanyZip />
+    <CompanyState />
+    <CompanyCountryID xml:space="preserve">          </CompanyCountryID>
+    <CompanyCountryDescr />
+    <CompanyCountryCode />
+    <CompanyCityCode />
+    <CompanyPhoneNo1 />
+    <CompanyPhoneNo2 />
+    <CompanyPhoneNo3 />
+    <CompanyFax />
+    <CompanyEmail />
+    <CompanyWebURL />
+    <CompanyImage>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</CompanyImage>
+    <FinalCompanyAddress />
+    <LogoImage />
+    <FactoryName>B.B.EXPORTS</FactoryName>
+    <FactoryAddress>G-585/586 A, EPIP, RIICO INDUSTRIAL AREA,JODHPUR (RAJASTHAN), INDIA
+</FactoryAddress>
+    <FactoryCity>JODHPUR</FactoryCity>
+    <FactoryZip />
+    <FactoryState />
+    <FactoryCountryID>DEL0002816</FactoryCountryID>
+    <FactoryCountryDescr>India</FactoryCountryDescr>
+    <FactoryCountryCode />
+    <FactoryCityCode />
+    <FactoryPhoneNo1>9414145669</FactoryPhoneNo1>
+    <FactoryPhoneNo2 />
+    <FactoryPhoneNo3 />
+    <FactoryFax />
+    <FactoryEmail>bbexports39@gmail.com</FactoryEmail>
+    <FactoryWebURL />
+    <FinalFactoryAddress>G-585/586 A, EPIP, RIICO INDUSTRIAL AREA,JODHPUR (RAJASTHAN), INDIA
+, JODHPUR, IndiaPhone: 9414145669</FinalFactoryAddress>
+    <BuyerPONo>KI0002667</BuyerPONo>
+    <QPA>Ajay Singh Bais</QPA>
+    <QPAEmail>ajay@csnsourcing.com</QPAEmail>
+    <QPAPhone />
+    <LR>Ajay Singh Bais</LR>
+    <MR>Jyoti Mourya</MR>
+    <InspectionRemarks>Remarks</InspectionRemarks>
+    <CenterSignatory>0</CenterSignatory>
+    <MRCaption>Merchandise Resource</MRCaption>
+    <LRCaption>Logistic Resource</LRCaption>
+    <QRCaption>Quality Resource</QRCaption>
+    <QPACaption>Quality Process Auditor</QPACaption>
+    <NextActivityPlanDate>1900-01-01T00:00:00+05:30</NextActivityPlanDate>
+    <NextActivity />
+    <IsVendorAcceptance>0</IsVendorAcceptance>
+    <ArrivalTime />
+    <InspStartTime />
+    <CompleteTime />
+    <IsShowActivityTime>0</IsShowActivityTime>
+    <ShowFitness>7</ShowFitness>
+    <ShowProductionStatus>7</ShowProductionStatus>
+    <ProductionStatusRemark />
+  </Table0>
+  <Table01>
+    <pRowID>DEL0000007</pRowID>
+    <QRHdrID>DEL0000004</QRHdrID>
+    <InspectionMode>0</InspectionMode>
+    <DefectListType>4</DefectListType>
+    <CustomerItemRef>023BBP1800001</CustomerItemRef>
+    <ItemID>DEL0000013</ItemID>
+    <ItemNo>DT00000008</ItemNo>
+    <ProductDescription>LAURENE 10 SEATER DINING TABLE MARBLE - BLACK &amp; GOLD
+ITA 291-270</ProductDescription>
+    <ProductSize />
+    <POID>DEL0000003</POID>
+    <PONo />
+    <BuyerPONo>KI0002667</BuyerPONo>
+    <POStatus />
+    <ColorDescrDtl />
+    <Product>DINING TABLE</Product>
+    <ShipToDescr />
+    <QuantityEntryMode>0</QuantityEntryMode>
+    <Overall_InspectionResult />
+    <PKG_App_InspectionResult />
+    <PKG_Me_InspectionResult />
+    <Barcode_InspectionResult />
+    <OnSiteTest_InspectionResult />
+    <WorkmanShip_InspectionResult>Pass</WorkmanShip_InspectionResult>
+    <LatestDelDt>05-Mar-2025</LatestDelDt>
+    <ShipVia />
+    <OrderQty>14</OrderQty>
+    <AcceptedQty>5</AcceptedQty>
+    <AvailableQty>10</AvailableQty>
+    <CriticalDefectsAllowed>0</CriticalDefectsAllowed>
+    <MajorDefectsAllowed>0</MajorDefectsAllowed>
+    <MinorDefectsAllowed>0</MinorDefectsAllowed>
+    <CriticalDefect>1</CriticalDefect>
+    <MajorDefect>1</MajorDefect>
+    <MinorDefect>1</MinorDefect>
+    <TotalDefect>2</TotalDefect>
+    <CartonsPacked>0</CartonsPacked>
+    <AllowedCartonInspection>2</AllowedCartonInspection>
+    <CartonsInspected>2</CartonsInspected>
+    <SrNo>1</SrNo>
+    <SubSrNo1>1.1</SubSrNo1>
+    <SubSrNo2 />
+    <SubSrNo3 />
+    <SubSrNo4 />
+    <SubSrNo5>1.2</SubSrNo5>
+    <SubSrNo6>1.3</SubSrNo6>
+    <SubSrNo7>1.4</SubSrNo7>
+    <SubSrNo8>0</SubSrNo8>
+    <SubSrNo9>1.5</SubSrNo9>
+    <SubSrNo10>0</SubSrNo10>
+    <SubSrNo11>1.6</SubSrNo11>
+    <SubSrNo12>1.7</SubSrNo12>
+    <SubSrNo13>0</SubSrNo13>
+    <SubSrNo14>0</SubSrNo14>
+    <SubSrNo15>1.8</SubSrNo15>
+    <SubSrNo16>1.9</SubSrNo16>
+    <CategoryDs />
+    <ItemDescr />
+    <HologramNo />
+  </Table01>
+  <Table31>
+    <QRHdrID>DEL0000004</QRHdrID>
+    <QRPOItemHdrID>DEL0000007</QRPOItemHdrID>
+    <ItemID>DEL0000013</ItemID>
+    <Overall_InspectionResultDescr />
+    <Qty_Remark />
+    <Qty_Unit_Order_Qty>14</Qty_Unit_Order_Qty>
+    <Qty_Pallet_Packed_Qty>0</Qty_Pallet_Packed_Qty>
+    <Qty_Pallet_Packed_Page>0</Qty_Pallet_Packed_Page>
+    <Qty_Master_Packed_Qty>0</Qty_Master_Packed_Qty>
+    <Qty_Master_Packed_Page>0</Qty_Master_Packed_Page>
+    <Qty_Inner_Packed_Qty>0</Qty_Inner_Packed_Qty>
+    <Qty_Inner_Packed_Page>0</Qty_Inner_Packed_Page>
+    <Qty_Unit_Packed_Qty>0</Qty_Unit_Packed_Qty>
+    <Qty_Unit_Packed_Page>0</Qty_Unit_Packed_Page>
+    <Qty_Unit_Unpacked_Page>0</Qty_Unit_Unpacked_Page>
+    <Qty_Unit_Unfinished_Page>0</Qty_Unit_Unfinished_Page>
+    <Qty_Unit_Accepted_Qty>5</Qty_Unit_Accepted_Qty>
+    <Qty_Unit_Accepted_Page>35.71</Qty_Unit_Accepted_Page>
+    <Qty_Unit_Offered_Qty>10</Qty_Unit_Offered_Qty>
+    <Qty_Unit_Offered_Page>71.43</Qty_Unit_Offered_Page>
+    <Qty_Unit_POShort_Qty>9</Qty_Unit_POShort_Qty>
+    <Qty_Unit_POShort_Page>64.29</Qty_Unit_POShort_Page>
+    <PKG_App_InspectionLevelDescr>G-II</PKG_App_InspectionLevelDescr>
+    <PKG_App_InspectionResultDescr />
+    <PKG_App_Remark />
+    <PKG_App_Pallet_SampleSizeDescr />
+    <PKG_App_Pallet_SampleSizeNumVal>0.0000</PKG_App_Pallet_SampleSizeNumVal>
+    <PKG_App_Pallet_InspectionResultDescr />
+    <PKG_App_Master_SampleSizeDescr />
+    <PKG_App_Master_SampleSizeNumVal>0.0000</PKG_App_Master_SampleSizeNumVal>
+    <PKG_App_Master_InspectionResultDescr />
+    <PKG_App_Inner_SampleSizeDescr />
+    <PKG_App_Inner_SampleSizeNumVal>0.0000</PKG_App_Inner_SampleSizeNumVal>
+    <PKG_App_Inner_InspectionResultDescr />
+    <PKG_App_Unit_SampleSizeDescr>H</PKG_App_Unit_SampleSizeDescr>
+    <PKG_App_Unit_SampleSizeNumVal>50.0000</PKG_App_Unit_SampleSizeNumVal>
+    <PKG_App_Unit_InspectionResultDescr>Pass</PKG_App_Unit_InspectionResultDescr>
+    <PKG_App_ShippingMark_SampleSizeDescr>J</PKG_App_ShippingMark_SampleSizeDescr>
+    <PKG_App_ShippingMark_SampleSizeNumVal>80.0000</PKG_App_ShippingMark_SampleSizeNumVal>
+    <PKG_App_ShippingMark_InspectionResultDescr>Pass</PKG_App_ShippingMark_InspectionResultDescr>
+    <PKG_Me_InspectionLevelDescr>G-II</PKG_Me_InspectionLevelDescr>
+    <PKG_Me_Remark />
+    <PKG_Me_Pallet_SampleSizeDescr />
+    <PKG_Me_Pallet_SampleSizeNumVal>0.0000</PKG_Me_Pallet_SampleSizeNumVal>
+    <PKG_Me_Pallet_SpecificationL>0.00</PKG_Me_Pallet_SpecificationL>
+    <PKG_Me_Pallet_SpecificationB>0.00</PKG_Me_Pallet_SpecificationB>
+    <PKG_Me_Pallet_SpecificationH>0.00</PKG_Me_Pallet_SpecificationH>
+    <PKG_Me_Pallet_SpecificationWt>0.00</PKG_Me_Pallet_SpecificationWt>
+    <PKG_Me_Pallet_SpecificationQty>0.00</PKG_Me_Pallet_SpecificationQty>
+    <PKG_Me_Pallet_FindingL>0</PKG_Me_Pallet_FindingL>
+    <PKG_Me_Pallet_FindingB>0</PKG_Me_Pallet_FindingB>
+    <PKG_Me_Pallet_FindingH>0</PKG_Me_Pallet_FindingH>
+    <PKG_Me_Pallet_FindingWt>0</PKG_Me_Pallet_FindingWt>
+    <PKG_Me_Pallet_FindingQty>0</PKG_Me_Pallet_FindingQty>
+    <PKG_Me_Master_SampleSizeDescr />
+    <PKG_Me_Master_SampleSizeNumVal>0.0000</PKG_Me_Master_SampleSizeNumVal>
+    <PKG_Me_Master_SpecificationL>0.00</PKG_Me_Master_SpecificationL>
+    <PKG_Me_Master_SpecificationB>0.00</PKG_Me_Master_SpecificationB>
+    <PKG_Me_Master_SpecificationH>0.00</PKG_Me_Master_SpecificationH>
+    <PKG_Me_Master_SpecificationWt>0.00</PKG_Me_Master_SpecificationWt>
+    <PKG_Me_Master_SpecificationQty>0.00</PKG_Me_Master_SpecificationQty>
+    <PKG_Me_Master_FindingL>0</PKG_Me_Master_FindingL>
+    <PKG_Me_Master_FindingB>0</PKG_Me_Master_FindingB>
+    <PKG_Me_Master_FindingH>0</PKG_Me_Master_FindingH>
+    <PKG_Me_Master_FindingWt>0</PKG_Me_Master_FindingWt>
+    <PKG_Me_Master_FindingQty>0</PKG_Me_Master_FindingQty>
+    <PKG_Me_Inner_SampleSizeDescr />
+    <PKG_Me_Inner_SampleSizeNumVal>0.0000</PKG_Me_Inner_SampleSizeNumVal>
+    <PKG_Me_Inner_SpecificationL>0.00</PKG_Me_Inner_SpecificationL>
+    <PKG_Me_Inner_SpecificationB>0.00</PKG_Me_Inner_SpecificationB>
+    <PKG_Me_Inner_SpecificationH>0.00</PKG_Me_Inner_SpecificationH>
+    <PKG_Me_Inner_SpecificationWt>0.00</PKG_Me_Inner_SpecificationWt>
+    <PKG_Me_Inner_SpecificationQty>0.00</PKG_Me_Inner_SpecificationQty>
+    <PKG_Me_Inner_FindingL>0</PKG_Me_Inner_FindingL>
+    <PKG_Me_Inner_FindingB>0</PKG_Me_Inner_FindingB>
+    <PKG_Me_Inner_FindingH>0</PKG_Me_Inner_FindingH>
+    <PKG_Me_Inner_FindingWt>0</PKG_Me_Inner_FindingWt>
+    <PKG_Me_Inner_FindingQty>0</PKG_Me_Inner_FindingQty>
+    <PKG_Me_Unit_SampleSizeDescr>G</PKG_Me_Unit_SampleSizeDescr>
+    <PKG_Me_Unit_SampleSizeNumVal>32.0000</PKG_Me_Unit_SampleSizeNumVal>
+    <PKG_Me_Unit_SpecificationL>0.00</PKG_Me_Unit_SpecificationL>
+    <PKG_Me_Unit_SpecificationB>0.00</PKG_Me_Unit_SpecificationB>
+    <PKG_Me_Unit_SpecificationH>0.00</PKG_Me_Unit_SpecificationH>
+    <PKG_Me_Unit_SpecificationWt>0.00</PKG_Me_Unit_SpecificationWt>
+    <PKG_Me_Unit_FindingL>0</PKG_Me_Unit_FindingL>
+    <PKG_Me_Unit_FindingB>0</PKG_Me_Unit_FindingB>
+    <PKG_Me_Unit_FindingH>0</PKG_Me_Unit_FindingH>
+    <PKG_Me_Unit_FindingWt>0</PKG_Me_Unit_FindingWt>
+    <PM_Unit>(inches)</PM_Unit>
+    <Barcode_InspectionLevelDescr>G-II</Barcode_InspectionLevelDescr>
+    <Barcode_Remark />
+    <Barcode_SampleSizeDescr />
+    <Barcode_SampleSizeNumVal>0.0000</Barcode_SampleSizeNumVal>
+    <Barcode_Pallet_Specification>-- Not Specified --</Barcode_Pallet_Specification>
+    <Barcode_Pallet_Visual />
+    <Barcode_Pallet_Scan />
+    <Barcode_MasterSampleDescr />
+    <Barcode_MasterSampleSizeNumVal>0.0000</Barcode_MasterSampleSizeNumVal>
+    <Barcode_Master_Specification>-- Not Specified --</Barcode_Master_Specification>
+    <Barcode_Master_Visual />
+    <Barcode_Master_Scan />
+    <Barcode_InnerSampleSizeDescr />
+    <Barcode_InnerSampleSizeNumVal>0.0000</Barcode_InnerSampleSizeNumVal>
+    <Barcode_Inner_Specification>-- Not Specified --</Barcode_Inner_Specification>
+    <Barcode_Inner_Visual />
+    <Barcode_Inner_Scan />
+    <Barcode_UnitSampleSizeDescr />
+    <Barcode_UnitSampleSizeNumVal>0.0000</Barcode_UnitSampleSizeNumVal>
+    <Barcode_Unit_Specification>-- Not Specified --</Barcode_Unit_Specification>
+    <Barcode_Unit_Visual />
+    <Barcode_Unit_Scan />
+    <OnSiteTest_Remark />
+    <OnSiteTest_IsApplicable>1</OnSiteTest_IsApplicable>
+    <WorkmanShip_QRInspectionLevelDescr>G-II</WorkmanShip_QRInspectionLevelDescr>
+    <WorkmanShip_QLMajorDescr>100%-S</WorkmanShip_QLMajorDescr>
+    <WorkmanShip_QLMinorDescr>100%-S</WorkmanShip_QLMinorDescr>
+    <WorkmanShip_SampleSizeDescr>B</WorkmanShip_SampleSizeDescr>
+    <WorkmanShip_SampleSizeNumVal>3.0000</WorkmanShip_SampleSizeNumVal>
+    <InspectedQty>8.0000</InspectedQty>
+    <WorkmanShip_InspectionResultDescr>Pass</WorkmanShip_InspectionResultDescr>
+    <WorkmanShip_Remark />
+    <DefaultImageName />
+    <itmMstImage />
+    <PathToken xml:space="preserve">          </PathToken>
+    <ItemMeasurement_Remark />
+    <ProductSpecification_Remark />
+    <Overall_InspectionResultID xml:space="preserve">          </Overall_InspectionResultID>
+  </Table31>
+  <Table8>
+    <QRHdrID>DEL0000004</QRHdrID>
+    <QrPOItemHdrID>DEL0000007</QrPOItemHdrID>
+    <pRowID>DEL0000003</pRowID>
+    <ItemID>DEL0000013</ItemID>
+    <ColorID xml:space="preserve">          </ColorID>
+    <DefectID xml:space="preserve">          </DefectID>
+    <DefectCode>SAMPLE</DefectCode>
+    <DefectName>test</DefectName>
+    <DCLTypeID xml:space="preserve">          </DCLTypeID>
+    <DCLTypeDs>[General]</DCLTypeDs>
+    <DCLTypeSeq>0.0000</DCLTypeSeq>
+    <DefectComments>remark</DefectComments>
+    <CriticalDefect>1</CriticalDefect>
+    <MajorDefect>1</MajorDefect>
+    <MinorDefect>1</MinorDefect>
+    <TotalDefects>3</TotalDefects>
+    <CriticalType>1</CriticalType>
+    <MajorType>1</MajorType>
+    <MinorType>1</MinorType>
+    <SampleRqstCriticalRowID xml:space="preserve">          </SampleRqstCriticalRowID>
+    <POItemHdrCriticalRowID />
+  </Table8>
+  <Table91>
+    <QRHdrID>DEL0000004</QRHdrID>
+    <pRowID>DEL0000001</pRowID>
+    <QRPOItemHdrID>DEL0000007</QRPOItemHdrID>
+    <ItemId>DEL0000013</ItemId>
+    <ColorID xml:space="preserve">          </ColorID>
+    <QRParamID>DEL0002866</QRParamID>
+    <Name>PI Picture</Name>
+    <Caption>PI Picture</Caption>
+    <IsApplicable>1</IsApplicable>
+    <OptionValue>Pass~0|Fail~1)S(2|1</OptionValue>
+    <OptionSelected>0</OptionSelected>
+    <OptionSelectedValue>Pass</OptionSelectedValue>
+    <PromptType>0.0000</PromptType>
+    <Position>6.0000</Position>
+    <Remarks>OK</Remarks>
+    <recDirty>0</recDirty>
+    <ItemSpecific>false</ItemSpecific>
+  </Table91>
+  <Table91>
+    <QRHdrID>DEL0000004</QRHdrID>
+    <pRowID>DEL0000002</pRowID>
+    <QRPOItemHdrID>DEL0000007</QRPOItemHdrID>
+    <ItemId>DEL0000013</ItemId>
+    <ColorID xml:space="preserve">          </ColorID>
+    <QRParamID>DEL0002867</QRParamID>
+    <Name>PI Product Specification</Name>
+    <Caption>PI Product Specifica</Caption>
+    <IsApplicable>1</IsApplicable>
+    <OptionValue>Pass~0|Fail~1)S(2|1</OptionValue>
+    <OptionSelected>0</OptionSelected>
+    <OptionSelectedValue>Pass</OptionSelectedValue>
+    <PromptType>0.0000</PromptType>
+    <Position>6.0000</Position>
+    <Remarks>PASS</Remarks>
+    <recDirty>0</recDirty>
+    <ItemSpecific>false</ItemSpecific>
+  </Table91>
+  <Table10>
+    <PackagingAppearance>0</PackagingAppearance>
+    <PackagingMeasurement>0</PackagingMeasurement>
+    <CartonPackDetails>0</CartonPackDetails>
+    <Barcodes>0</Barcodes>
+    <OnSiteTest>7</OnSiteTest>
+    <Workmanship>0</Workmanship>
+    <SamplePurpose>7</SamplePurpose>
+    <ItemMeasurement>0</ItemMeasurement>
+    <TestReport>0</TestReport>
+    <Digital>0</Digital>
+    <ShowSizeQty>0</ShowSizeQty>
+    <ShowShipToQty>0</ShowShipToQty>
+    <ProductSpecification>0</ProductSpecification>
+    <ShowDefectCode>7</ShowDefectCode>
+    <Unitpacking>Unit Packing</Unitpacking>
+    <Package>Package</Package>
+  </Table10>
+  <Table11>
+    <QRPOItemHdrID>DEL0000007</QRPOItemHdrID>
+    <ActivityID>SYS0000003</ActivityID>
+    <ActivityDs>Final</ActivityDs>
+    <DeliveryDt>2025-03-05T00:00:00+05:30</DeliveryDt>
+    <pRowID xml:space="preserve">          </pRowID>
+    <POTnARowID xml:space="preserve">          </POTnARowID>
+    <TestReportName />
+    <FileExtn />
+    <TestRemarks />
+    <IsExpired>1</IsExpired>
+    <FileIcon />
+  </Table11>
+  <Table15>
+    <QRPOItemDtlID>DEL0000007</QRPOItemDtlID>
+    <QrPOItemHdrID>DEL0000007</QrPOItemHdrID>
+    <POItemDtlRowID>DEL0000011</POItemDtlRowID>
+    <Status>0</Status>
+    <POID>DEL0000003</POID>
+    <PONo>DEL3                                              </PONo>
+    <BuyerPONo>KI0002667</BuyerPONo>
+    <CustomerItemRef>023BBP1800001</CustomerItemRef>
+    <ProductDescription>LAURENE 10 SEATER DINING TABLE MARBLE - BLACK &amp; GOLD
+ITA 291-270</ProductDescription>
+    <ProductSize />
+    <ActivityID>SYS0000003</ActivityID>
+    <InnerQty>0</InnerQty>
+    <OrderQty>14.0000</OrderQty>
+    <InnerQty1>0</InnerQty1>
+    <MasterQty>0</MasterQty>
+    <PalletQty>0</PalletQty>
+    <NoOfInner>0.0000</NoOfInner>
+    <NoOfMaster>0.0000</NoOfMaster>
+    <NoOfPallet>0.0000</NoOfPallet>
+    <VendorAddressID>DEL0000006</VendorAddressID>
+    <IDescr />
+    <IDimn />
+    <BarCodeCaption>UPC</BarCodeCaption>
+    <UPCNo />
+    <CBM>0.0000</CBM>
+    <Weight>0.0000</Weight>
+    <IPDescr />
+    <IPDimn />
+    <InnerBarCode>BarCode</InnerBarCode>
+    <InnerBarCodeValue />
+    <IPCBM>0.0000</IPCBM>
+    <IPWt>0.0000</IPWt>
+    <IPQty>0</IPQty>
+    <MPType />
+    <OPDescr />
+    <MstPackBarCode>BarCode</MstPackBarCode>
+    <MstPackBarCodeValue />
+    <OPCBM>0.0000</OPCBM>
+    <OPWt>0.0000</OPWt>
+    <OPQty>0</OPQty>
+    <PalletDescr />
+    <PalletDimn />
+    <PalletBarCode>BarCode</PalletBarCode>
+    <PalletBarCodeValue />
+    <PalletCBM>0.0000</PalletCBM>
+    <PalletWt>0.0000</PalletWt>
+    <PalletQty1>0</PalletQty1>
+    <WeightUnit>0</WeightUnit>
+    <EarlierInspected>0.0000</EarlierInspected>
+    <AcceptedQty>5.0000</AcceptedQty>
+    <AvailableQty>10.0000</AvailableQty>
+    <Qty_Unit_SizeWise />
+    <SizeToDescr />
+  </Table15>
+  <Table16>
+    <QRPOItemHdrID>DEL0000007</QRPOItemHdrID>
+    <IsSize>0.0000</IsSize>
+    <ItemSizeGroupID xml:space="preserve">          </ItemSizeGroupID>
+    <ShipToCount>0</ShipToCount>
+  </Table16>
+</NewDataSet>

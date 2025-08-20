@@ -1,0 +1,588 @@
+<PUBLIC:COMPONENT >
+
+<PUBLIC:PROPERTY NAME="headingColor" PUT="putHeadingColor" />
+<PUBLIC:PROPERTY NAME="headingForeColor" PUT="putHeadingForeColor" />
+<PUBLIC:PROPERTY NAME="selectedColor" PUT="putSelectedColor" />
+<PUBLIC:PROPERTY NAME="selectedForeColor" PUT="putSelectedForeColor" />
+<PUBLIC:PROPERTY NAME="unselectedColor" PUT="putUnselectedColor" />
+<PUBLIC:PROPERTY NAME="unselectedForeColor" PUT="putUnselectedForeColor" />
+<PUBLIC:PROPERTY NAME="gridColor" PUT="putGridColor" />
+<PUBLIC:PROPERTY NAME="cursor" PUT="putCursor" />
+<PUBLIC:PROPERTY NAME="font" PUT="putFont" />
+
+<PUBLIC:PROPERTY NAME="cols" GET="getCols" />
+<PUBLIC:PROPERTY NAME="records" GET="getRecords" />
+<PUBLIC:PROPERTY NAME="listIndex" GET="getListIndex" PUT="putListIndex" />
+<PUBLIC:PROPERTY NAME="itemData" GET="getItemData" PUT="putItemData" />
+<PUBLIC:PROPERTY NAME="ColFont" GET="getColFont" PUT="putColFont" />
+<PUBLIC:PROPERTY NAME="item" GET="getItem" />
+<PUBLIC:PROPERTY NAME="micols" GET="getcols" />
+
+<PUBLIC:PROPERTY NAME="heading" PUT="putHeading" />
+
+<PUBLIC:METHOD NAME="clear" />
+<PUBLIC:METHOD NAME="addItem" />
+<PUBLIC:METHOD NAME="addBreakItem" />
+<PUBLIC:METHOD NAME="removeItem" />
+<PUBLIC:METHOD NAME="editItem" />
+
+
+<PUBLIC:ATTACH EVENT="onload" FOR="window" HANDLER="initialize" />
+<PUBLIC:ATTACH EVENT="onkeydown" FOR="element" HANDLER="handleKeyDown" />
+
+<PUBLIC:EVENT NAME="onLoad" ID=objLoad />
+<PUBLIC:EVENT NAME="onSelect" ID=objSelect />
+<PUBLIC:EVENT NAME="onRowChange" ID=objRowChange />
+
+<SCRIPT LANGUAGE="javascript">
+
+	//------ Constants ------//
+
+	//-- Defaults --//
+	var DEFAULT_SELECTED_COLOR = "LightYellow";
+	var DEFAULT_SELECTED_FORECOLOR = "black";
+	var DEFAULT_UNSELECTED_COLOR = "White";
+	var DEFAULT_UNSELECTED_FORECOLOR = "black";
+	var DEFAULT_GRID_COLOR = "White";
+	var DEFAULT_HEADING_COLOR = "#e2e2e2";
+	var DEFAULT_HEADING_FORECOLOR = "Black";
+	var DEFAULT_CURSOR = "pointer";
+	var DEFAULT_FONT = "Verdana,Arial";
+
+	//-- Keyboard Constants --//
+	var KEY_RETURN = 13;
+	var KEY_UP_ARROW = 38;
+	var KEY_DOWN_ARROW = 40;
+	var KEY_ESCAPE = 27;
+
+	//------ Member Variables ------//
+	
+	//-- Style Properties --//
+	var msHeadingColor;
+	var msHeadingForeColor;
+	var msSelectedColor;
+	var msSelectedForeColor;
+	var msUnselectedColor;
+	var msUnselectedForeColor;
+	var msGridColor;
+	var msCursor;
+	var msFont;	
+	
+	//-- Attributes --//
+	var miCols = 0;
+	var miRows = 0;
+	var miRecords = 0;
+	
+	var miListIndex = -1;
+	var maItemData = new Array();
+	var maColFont = new Array();
+	
+	//--------------- Properties --------------//
+	function putHeadingColor(s)
+	{
+		msHeadingColor = s;
+	}
+	
+	function putHeadingForeColor(s)
+	{
+		msHeadingForeColor = s;
+	}
+	
+	function putSelectedColor(s)
+	{
+		msSelectedColor = s;
+	}
+	
+	function putSelectedForeColor(s)
+	{
+		msSelectedForeColor = s;
+	}
+	
+	function putUnselectedColor(s)
+	{
+		msUnselectedColor = s;
+	}
+	
+	function putUnselectedForeColor(s)
+	{
+		msUnselectedForeColor = s;
+	}
+	
+	function putGridColor(s)
+	{
+		msGridColor = s;
+	}
+	
+	function putGridForeColor(s)
+	{
+		msGridForeColor = s;
+	}
+	
+	function putCursor(s)
+	{
+		msCursor = s;
+	}
+	
+	function putFont(s)
+	{
+		msFont = s;
+	}
+
+
+	function getCols()
+	{
+		return miCols;
+	}
+
+	function getRecords()
+	{
+		return miRecords;
+	}
+	
+
+	function putHeading(sHeading)
+	{
+		var objRow;
+		var objCell;
+		var aCells;
+		var i;
+		
+		objRow = element.rows[0];
+		if (objRow==undefined)
+		{
+			objRow = element.insertRow();
+			
+		}
+
+		clearRowCells(objRow);
+		
+		aCells = sHeading.split("|");
+		
+		miCols = aCells.length;			//set number cols = to cols in heading
+		
+		for (i=0; i<aCells.length; i++)
+		{		
+			objCell = objRow.insertCell();
+			objCell.innerHTML = aCells[i];
+			objCell.style.backgroundColor = msHeadingColor;
+			objCell.style.fontWeight = "bold";	
+			objCell.style.fontSize = "xx-small";	
+			objCell.style.color = msHeadingForeColor;
+			objCell.align = "center";
+		}
+		
+		return objCell;
+	}
+	function getmicols()
+	{
+	return micols
+	}
+
+	function getListIndex()
+	{
+		return miListIndex;
+	}
+	
+	function putListIndex(iNewIndex)
+	{
+		var iCol;
+		var iRow;
+		var iNewRow;
+				
+		if (isNaN(iNewIndex) == false)
+		{
+			iNewRow = getRowIndexFromListIndex(iNewIndex);
+			
+			if (iNewRow >= 1 && iNewRow <= miRows)
+			{
+				if (miListIndex != -1)		//-- if item already selected clear highlight--//
+				{
+					iRow = getRowIndexFromListIndex(miListIndex);
+					if (iRow > -1)
+					{
+						for (iCol=0; iCol<miCols; iCol++)
+						{
+							element.rows(iRow).cells(iCol).style.backgroundColor = msUnselectedColor;
+							element.rows(iRow).cells(iCol).style.color = msUnselectedForeColor;
+						}
+					}
+				}
+				for (iCol=0; iCol<miCols; iCol++)
+					{
+						element.rows(iNewRow).cells(iCol).style.backgroundColor = "white";	
+						element.rows(iNewRow).cells(iCol).style.color = "#ef5518";
+					}						
+
+				miListIndex = iNewIndex;
+
+				//-- raise event --//
+				objEvent = createEventObject();
+				objEvent.result = miListIndex;
+				objEvent.itemData = maItemData[miListIndex];
+				
+				objRowChange.fire(objEvent);
+				
+				delete objEvent;
+				
+			}
+		}
+		else
+			alert("List index must be a number!");
+			
+	}
+	
+	function getItemData(iListIndex)
+	{
+		return maItemData[iListIndex];
+	}
+
+	function putItemData(iListIndex, s)
+	{
+		maItemData[iListIndex] = s;
+	}
+
+	function getColFont(iListIndex)
+	{
+		return maColFont[iListIndex];
+	}
+
+	function putColFont(iListIndex, s)
+	{
+	var iCol;
+	for (iCol=0; iCol<miCols; iCol++)
+	{
+	maColFont[iCol]=msFont;
+	}
+	
+		maColFont[iListIndex] = s;
+	}
+
+	function getItem(iListIndex)
+	{
+		var iRow;
+		var iCol;
+		var sReturn="";
+		
+		iRow = getRowIndexFromListIndex(iListIndex);
+
+		for (iCol=0; iCol<miCols; iCol++)
+		{	
+			sReturn	+= ( sReturn == "" ? "" : "|~!") + element.rows(iRow).cells(iCol).innerHTML;
+		}
+		return sReturn;
+	}
+
+	
+	function putItemData(iListIndex, s)
+	{
+		maItemData[iListIndex] = s;
+	}
+
+
+	//--------------- Event Functions ---------------//
+	function initialize()
+	{ 
+	    // initialize the properties
+
+	    if (msSelectedColor == null) 
+	         msSelectedColor = DEFAULT_SELECTED_COLOR;
+	    if (msSelectedForeColor == null) 
+	         msSelectedForeColor = DEFAULT_SELECTED_FORECOLOR;
+	    if (msUnselectedColor == null) 
+	         msUnselectedColor = DEFAULT_UNSELECTED_COLOR;
+	    if (msUnselectedForeColor == null) 
+	         msUnselectedForeColor = DEFAULT_UNSELECTED_FORECOLOR;
+	    if (msGridColor == null) 
+	         msGridColor = DEFAULT_GRID_COLOR;
+	    if (msHeadingColor == null) 
+	         msHeadingColor = DEFAULT_HEADING_COLOR;
+	    if (msHeadingForeColor == null) 
+	         msHeadingForeColor = DEFAULT_HEADING_FORECOLOR;
+
+	    if (msCursor == null) 
+	         msCursor = DEFAULT_CURSOR;
+	    if (msFont == null) 
+	         msFont = DEFAULT_FONT;
+		refresh();
+		
+		objEvent = createEventObject();				
+		objLoad.fire(objEvent);	
+		
+		//delete objEvent;	
+		
+	}
+
+	function handleKeyDown()
+	{
+		switch (event.keyCode)
+		{
+			case (KEY_UP_ARROW):
+			{
+				listIndex = (miListIndex-1);
+				break;
+			}
+			case (KEY_DOWN_ARROW):
+			{
+				listIndex = (miListIndex+1);
+				break;
+			}
+			case (KEY_RETURN):
+			{
+				rowSelect();
+				break;
+			}
+		}
+	}
+
+	function cellClick()
+	{
+	//	if()
+		if(event.srcElement.id!='')
+			listIndex =  event.srcElement.parentElement.parentElement.id          //Number(event.srcElement.parentElement.id);	//-- cell traps event but row has id --//
+		else
+			listIndex =  event.srcElement.parentElement.id          //Number(event.srcElement.parentElement.id);	//-- cell traps event but row has id --//
+		
+	}
+	
+	function rowSelect()
+	{
+		//-- raise event --//
+		objEvent = createEventObject();
+		objEvent.result = miListIndex;
+		objEvent.itemData = maItemData[miListIndex];
+		objEvent.listindex = miListIndex;
+
+		objSelect.fire(objEvent);
+	
+		delete objEvent;
+	}
+	function callme()
+	{
+		var objRow;
+		var objCell;
+		var aCells;
+		var i;
+		var iListIndex;
+		var sText;
+		stext = "ashish|jain"
+		
+		iListIndex=1;
+		objRow = element.rows[iListIndex];
+		
+		clearRowCells(objRow);
+		
+		aCells = sText.split("|");
+		
+		miCols = aCells.length;			//set number cols = to cols in heading
+		
+		for (i=0; i<aCells.length; i++)
+		{		
+			objCell = objRow.insertCell();
+			objCell.innerHTML = aCells[i];
+			objCell.style.cursor = msCursor;
+			objCell.style.fontWeight = "lighter";	
+			objCell.style.color = msUnselectedForeColor;
+			objCell.attachEvent("onclick", cellClick);		//-- attach event to cell --//
+			objCell.attachEvent("ondblclick", rowSelect);	//-- attach event to cell --//
+		}
+		
+	}		
+
+	
+	//------------------- Methods ------------------//
+	
+	function addItem(sText, sItemData, jMode, intdtformat)
+	{
+		var butup;
+		var objRow;
+		var objCell;
+		var aCells;
+		var strsex;
+		var str;
+		var i;
+		aCells = sText.split("|");		//-- split multiple columns --// 
+		
+		miCols = aCells.length;			//-- set number cols = to cols being added --  Pooja [20-Oct-2007] col=7 from 6//
+		miRows++;						//-- increment rows --//
+		miRecords++;					//-- increment records --//
+
+		objRow = element.insertRow();
+		objRow.setAttribute("id", miRecords);		//-- assign listindex --//
+		
+		maItemData[miRecords] = sItemData;			//-- store item data in array --//
+				
+		// -- Add Sr. No. column -----------------
+		for(i=0;i<aCells.length;i++)  //  from 6-7 range
+		    {
+		        var strval;
+                strsex = '';
+                str = '';
+		        objCell = objRow.insertCell();
+		        if (maColFont[1] == null)
+	                objCell.style.fontFamily = msFont;
+                else
+			        objCell.style.fontFamily = maColFont[1];
+		        switch (i) {
+		            case 1:         // Relation
+		                    objCell.innerHTML ="<input type=text name=txtrelation id=txtrelation value='" +aCells[1]+"' " + ( (jMode==0) ? " readOnly " : "") + " class='InputNoBorder XXSmall' style='Width:100%;'>" ;
+                            break;
+		            case 2:         // Name
+		                    objCell.innerHTML ="<input type=text name=txtname id=txtname value='" +aCells[2]+"' " + ( (jMode==0) ? " readOnly " : "") + " class='InputNoBorder XXSmall' style='Width:100%;'>" ;
+		                    break;
+		            case 3:         // DOB
+                            str = "<input type=text name=txtDob id=txtDob value='"+aCells[3]+"' class=InputNoBorder style=Width:90px onblur='checkDate(this,"+intdtformat+",0)'/>&nbsp;"
+                            str += "<IMG style='CURSOR: pointer'  alt='' onclick=javascript:MyShowCalendar('txtDob'," + miRows + ") src='../../sysImages/DateTime.gif' name='imgDt' id='imgDt' />";
+		                    objCell.innerHTML = str;
+                            break;
+		            case 4:         // Sex
+                            objCell.innerHTML ="<input type='radio' name='opt" +miRows+"' " + ( (jMode==0)? " disabled " : "") + " " + ( (aCells[4]=="0")? " checked " : "") + " value=0 onclick='OptRefClick(this," +miRows+")'><font style='FONT-SIZE: xx-small; COLOR: darkgreen; FONT-FAMILY: Verdana, Arial' >Male</FONT><BR><input type='radio' name='opt" +miRows+"' " + ( (jMode==0)? " disabled " : "") + " " + ( (aCells[4]=="1")? " checked " : "") + " value=1 onclick='OptRefClick(this," +miRows+")'><font style='FONT-SIZE: xx-small; COLOR: darkgreen; FONT-FAMILY: Verdana, Arial'>Female</FONT><input type=hidden name='txtOptRef' id='txtOptRef' value='"+aCells[4]+"'>";
+			                break;
+                    case 5:         // Nominee
+                            objCell.innerHTML ="<input type=checkbox id=chkNominee name=chkNominee style=WIDTH: 10px " + ( (jMode==0)? " disabled " : "") + " " + ( (aCells[5]=="1")? " checked " : "") + " value='')>";
+                            break;
+		            case 6:         // Remove 5->6
+            				str = "<input type=checkbox id=ChkCriteriaRem name=ChkCriteriaRem style=WIDTH: 10px " + ( (jMode==0)? " disabled " : "") + " " + ( (aCells[6]=="1")? " checked " : "") + " value='" + sItemData +"') />"
+            				str += "<input type='hidden' id='hdRpRowID' name='hdRpRowID' value='" +sItemData+"'>";
+                            objCell.innerHTML = str;
+                            break;
+                    default:         // Sr No
+                			objCell.innerHTML = "&nbsp;" + miRows + ".&nbsp;";
+		                    break;        
+		            }
+		            objCell.align = ((i==1 ||i==2 ||i==3) ? "left" :"center");
+		            objCell.nowrap;
+		            objCell.style.fontWeight = "lighter";	
+		            objCell.style.fontSize = "xx-small";	
+		            objCell.style.color = msUnselectedForeColor;
+//		            objCell.attachEvent("onclick", cellClick);		//-- attach event to cell --//
+//		            objCell.attachEvent("ondblclick", rowSelect);	//-- attach event to cell --//
+		        
+		    }
+
+	}
+
+function editItem(sText, sItemData, iListIndex)
+	{
+		var objRow;
+		var objCell;
+		var aCells;
+		var i;
+		
+		objRow = element.rows[iListIndex];
+		
+		clearRowCells(objRow);
+		
+		aCells = sText.split("|");
+		
+		miCols = aCells.length;			//set number cols = to cols in heading
+		
+		maItemData[miListIndex] = sItemData;
+		
+		for (i=0; i<aCells.length; i++)
+		{		
+			objCell = objRow.insertCell();
+			objCell.innerHTML = aCells[i];
+			objCell.style.cursor = msCursor;
+			objCell.style.fontWeight = "lighter";	
+			objCell.style.color = msUnselectedForeColor;
+			//objCell.attachEvent("onclick", cellClick);		//-- attach event to cell --//
+			//objCell.attachEvent("ondblclick", rowSelect);	//-- attach event to cell --//
+		}
+		
+	}
+	
+	function removeItem(iListIndex)
+	{
+		var iRow;
+		var i;
+		
+		iRow = getRowIndexFromListIndex(iListIndex);
+		if (iRow > -1)
+		{
+			element.deleteRow(iRow);
+			for (i=iRow; i<miRows; i++)
+			{				
+				if (element.rows(i).id.length > 0)	//-- shift all listindex and itemdata up for all items below --//
+				{					
+					element.rows(i).id--;
+					maItemData[Number(element.rows(i).id)] = maItemData[Number(element.rows(i).id)+1];
+				}
+			}
+			
+			miRows--;			//-- adjust rowcount --//
+			miRecords--;		//-- adjust recordcount --//
+			miListIndex = -1;	//-- unset current listindex --//
+		}
+
+		return iRow;					
+	}
+	
+	function addBreakItem()
+	{
+		var objRow;
+		var objCell;
+		var aCells;
+		var aIDs;
+		var i;
+		 
+		miRows++;
+		objRow = element.insertRow();
+				
+		objCell = objRow.insertCell();
+		objCell.innerHTML = "<HR>";
+		objCell.colSpan = miCols;
+		
+	}
+
+
+	
+	function clear()
+	{
+		while (element.rows.length > 1)		//-- clear all but the heading --//
+		{
+			element.deleteRow(1);
+		}
+		miRows = 0;			//-- reset member variables --//
+		miRecords = 0;
+		miListIndex = -1;
+	}
+
+
+
+	//--------- Internal (private) Functions --------//
+	function getRowIndexFromListIndex(iListIndex)
+	{
+		var iRow = 0;
+
+		while (element.rows(iRow).id != iListIndex)
+		{					
+			iRow++;
+			if (iRow > miRows)
+			{
+				iRow = -1;
+				break;
+			}
+		}
+		return iRow;	
+	}
+
+	function clearRowCells(objRow)
+	{
+		var i;
+		while (objRow.cells.length > 0)		//clear all but the heading
+		{
+			objRow.deleteCell(0);
+		}		
+	}
+
+	function refresh()
+	{
+		element.insertRow();
+		element.style.backgroundColor = msGridColor;
+		element.style.fontFamily = msFont;
+	}
+	
+</SCRIPT>
+</PUBLIC:COMPONENT>
+	
+	

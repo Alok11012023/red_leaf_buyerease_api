@@ -1,0 +1,1717 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="TeamTypeID" type="xs:string" minOccurs="0" />
+                <xs:element name="TeamDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Coordinator" type="xs:string" minOccurs="0" />
+                <xs:element name="SubTeamType" type="xs:string" minOccurs="0" />
+                <xs:element name="SubTeamDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyImage" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="imageName" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Amit Sharma</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Amit Sharma</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Amit Sharma</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Amit Sharma</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Amit Sharma</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Amit Sharma</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Amit Sharma</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Amit Sharma</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Amit Sharma</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Amit Sharma</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Amit Sharma</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Amit Sharma</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Amit Sharma</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Amit Sharma</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Amit Sharma</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Ashrita Charagi</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Ashrita Charagi</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Ashrita Charagi</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Ashrita Charagi</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Ashrita Charagi</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Ashrita Charagi</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Ashrita Charagi</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Ashrita Charagi</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Ashrita Charagi</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Ashrita Charagi</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Ashrita Charagi</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Ashrita Charagi</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Ashrita Charagi</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Ashrita Charagi</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Ashrita Charagi</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Lakshmi</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Lakshmi</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Lakshmi</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Lakshmi</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Lakshmi</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Lakshmi</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Lakshmi</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Lakshmi</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Lakshmi</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Lakshmi</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Lakshmi</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Lakshmi</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Lakshmi</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Lakshmi</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Lakshmi</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Mahesh Mathur</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Mahesh Mathur</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Mahesh Mathur</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Mahesh Mathur</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Mahesh Mathur</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Mahesh Mathur</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Mahesh Mathur</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Mahesh Mathur</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Mahesh Mathur</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Mahesh Mathur</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Mahesh Mathur</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Mahesh Mathur</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Mahesh Mathur</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Mahesh Mathur</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Mahesh Mathur</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Milan Sharma</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Milan Sharma</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Milan Sharma</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Milan Sharma</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Milan Sharma</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Milan Sharma</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Milan Sharma</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Milan Sharma</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Milan Sharma</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Milan Sharma</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Milan Sharma</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Milan Sharma</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Milan Sharma</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Milan Sharma</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Milan Sharma</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Parul Gupta</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Parul Gupta</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Parul Gupta</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Parul Gupta</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Parul Gupta</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Parul Gupta</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Parul Gupta</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Parul Gupta</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Parul Gupta</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Parul Gupta</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Parul Gupta</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Parul Gupta</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Parul Gupta</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Parul Gupta</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Parul Gupta</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Pooja Mangal</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Pooja Mangal</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Pooja Mangal</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Pooja Mangal</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Pooja Mangal</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Pooja Mangal</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Pooja Mangal</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Pooja Mangal</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Pooja Mangal</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Pooja Mangal</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Pooja Mangal</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Pooja Mangal</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Pooja Mangal</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Pooja Mangal</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Pooja Mangal</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Pritha Kumar</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Pritha Kumar</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Pritha Kumar</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Pritha Kumar</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Pritha Kumar</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Pritha Kumar</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Pritha Kumar</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Pritha Kumar</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Pritha Kumar</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Pritha Kumar</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Pritha Kumar</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Pritha Kumar</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Pritha Kumar</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Pritha Kumar</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Pritha Kumar</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Sarfraz</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Sarfraz</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Sarfraz</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Sarfraz</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Sarfraz</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Sarfraz</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Sarfraz</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Sarfraz</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Sarfraz</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Sarfraz</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Sarfraz</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Sarfraz</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Sarfraz</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Sarfraz</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Sarfraz</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Selvi Kumar</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Selvi Kumar</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Selvi Kumar</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Selvi Kumar</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Selvi Kumar</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Selvi Kumar</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Selvi Kumar</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Selvi Kumar</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Selvi Kumar</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Selvi Kumar</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Selvi Kumar</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Selvi Kumar</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Selvi Kumar</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Selvi Kumar</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Selvi Kumar</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Soumik Halder</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Soumik Halder</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Soumik Halder</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Soumik Halder</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Soumik Halder</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Soumik Halder</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Soumik Halder</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Soumik Halder</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Soumik Halder</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Soumik Halder</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Soumik Halder</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Soumik Halder</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Soumik Halder</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Soumik Halder</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Soumik Halder</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Vibha Bansal</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Vibha Bansal</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Vibha Bansal</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Vibha Bansal</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Vibha Bansal</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Vibha Bansal</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Vibha Bansal</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Vibha Bansal</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Vibha Bansal</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Vibha Bansal</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Vibha Bansal</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Vibha Bansal</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Vibha Bansal</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Vibha Bansal</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>01</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Customer</SubTeamType>
+    <SubTeamDescr>Vibha Bansal</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>02</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Vendor</SubTeamType>
+    <SubTeamDescr>Mannan Jain</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>02</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Vendor</SubTeamType>
+    <SubTeamDescr>Mannan Jain</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>02</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Vendor</SubTeamType>
+    <SubTeamDescr>Mannan Jain</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>02</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Vendor</SubTeamType>
+    <SubTeamDescr>Mannan Jain</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>02</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Vendor</SubTeamType>
+    <SubTeamDescr>Mannan Jain</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>02</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Vendor</SubTeamType>
+    <SubTeamDescr>Mannan Jain</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>02</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Vendor</SubTeamType>
+    <SubTeamDescr>Mannan Jain</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>02</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Vendor</SubTeamType>
+    <SubTeamDescr>Mannan Jain</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>02</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Vendor</SubTeamType>
+    <SubTeamDescr>Mannan Jain</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>02</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Vendor</SubTeamType>
+    <SubTeamDescr>Mannan Jain</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>02</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Vendor</SubTeamType>
+    <SubTeamDescr>Mannan Jain</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>02</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Vendor</SubTeamType>
+    <SubTeamDescr>Mannan Jain</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>02</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Vendor</SubTeamType>
+    <SubTeamDescr>Mannan Jain</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>02</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Vendor</SubTeamType>
+    <SubTeamDescr>Mannan Jain</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>02</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Vendor</SubTeamType>
+    <SubTeamDescr>Mannan Jain</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>02</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Vendor</SubTeamType>
+    <SubTeamDescr>Minaksi srivastav</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>02</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Vendor</SubTeamType>
+    <SubTeamDescr>Minaksi srivastav</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>02</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Vendor</SubTeamType>
+    <SubTeamDescr>Minaksi srivastav</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>02</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Vendor</SubTeamType>
+    <SubTeamDescr>Minaksi srivastav</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>02</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Vendor</SubTeamType>
+    <SubTeamDescr>Minaksi srivastav</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>02</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Vendor</SubTeamType>
+    <SubTeamDescr>Minaksi srivastav</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>02</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Vendor</SubTeamType>
+    <SubTeamDescr>Minaksi srivastav</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>02</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Vendor</SubTeamType>
+    <SubTeamDescr>Minaksi srivastav</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>02</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Vendor</SubTeamType>
+    <SubTeamDescr>Minaksi srivastav</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>02</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Vendor</SubTeamType>
+    <SubTeamDescr>Minaksi srivastav</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>02</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Vendor</SubTeamType>
+    <SubTeamDescr>Minaksi srivastav</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>02</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Vendor</SubTeamType>
+    <SubTeamDescr>Minaksi srivastav</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>02</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Vendor</SubTeamType>
+    <SubTeamDescr>Minaksi srivastav</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>02</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Vendor</SubTeamType>
+    <SubTeamDescr>Minaksi srivastav</SubTeamDescr>
+  </Table0>
+  <Table0>
+    <pRowID>DEL0000003</pRowID>
+    <TeamTypeID>02</TeamTypeID>
+    <TeamDescr>Business Unit 3a-Riba Khan</TeamDescr>
+    <Coordinator>Riba Khan</Coordinator>
+    <SubTeamType>Vendor</SubTeamType>
+    <SubTeamDescr>Minaksi srivastav</SubTeamDescr>
+  </Table0>
+  <Table1>
+    <CompanyName>FSL Software Technologies Ltd.</CompanyName>
+    <CompanyImage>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</CompanyImage>
+    <imageName>HomeImg02.bmp</imageName>
+  </Table1>
+</NewDataSet>

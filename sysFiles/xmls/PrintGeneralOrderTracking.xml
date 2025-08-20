@@ -1,0 +1,447 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="ReportName" type="xs:string" minOccurs="0" />
+                <xs:element name="POID" type="xs:string" minOccurs="0" />
+                <xs:element name="POType" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPODt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ReciptDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="IIPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyID" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerID" type="xs:string" minOccurs="0" />
+                <xs:element name="DeptID" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerID" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRID" type="xs:string" minOccurs="0" />
+                <xs:element name="LRID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorDS" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerDS" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyDS" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerDS" type="xs:string" minOccurs="0" />
+                <xs:element name="POIHdr_RowID" type="xs:string" minOccurs="0" />
+                <xs:element name="UnitID" type="xs:string" minOccurs="0" />
+                <xs:element name="UnitDS" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeGroupID" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeGroupDS" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemSet" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="UPCNo" type="xs:string" minOccurs="0" />
+                <xs:element name="POIDTL_RowID" type="xs:string" minOccurs="0" />
+                <xs:element name="POIDTL_ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="POIDTL_ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="POIDTL_QtySet" type="xs:decimal" minOccurs="0" />
+                <xs:element name="POIDTL_OrderQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="StartDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="EndDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorDS" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemImageName" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemImage" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="ItemCode" type="xs:string" minOccurs="0" />
+                <xs:element name="ProdDS" type="xs:string" minOccurs="0" />
+                <xs:element name="SubCatgDS" type="xs:string" minOccurs="0" />
+                <xs:element name="CatgDS" type="xs:string" minOccurs="0" />
+                <xs:element name="MRP_RowID" type="xs:string" minOccurs="0" />
+                <xs:element name="MRP_POItemQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="MRP_POItemUnit" type="xs:string" minOccurs="0" />
+                <xs:element name="MRP_ItemQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="MRP_ItemUnit" type="xs:string" minOccurs="0" />
+                <xs:element name="MRP_ItemUnitDS" type="xs:string" minOccurs="0" />
+                <xs:element name="MRP_OverageQty" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="MRP_RowID" type="xs:string" minOccurs="0" />
+                <xs:element name="CS_RowID" type="xs:string" minOccurs="0" />
+                <xs:element name="RW_RowID" type="xs:string" minOccurs="0" />
+                <xs:element name="Mat_Type" type="xs:int" minOccurs="0" />
+                <xs:element name="Mat_TypeDS" type="xs:string" minOccurs="0" />
+                <xs:element name="Mat_ID" type="xs:string" minOccurs="0" />
+                <xs:element name="Mat_ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="Mat_Width" type="xs:string" minOccurs="0" />
+                <xs:element name="Mat_UnitID" type="xs:string" minOccurs="0" />
+                <xs:element name="Mat_ReqQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Mat_No" type="xs:string" minOccurs="0" />
+                <xs:element name="Mat_DS" type="xs:string" minOccurs="0" />
+                <xs:element name="Mat_CatDS" type="xs:string" minOccurs="0" />
+                <xs:element name="Mat_ColorDS" type="xs:string" minOccurs="0" />
+                <xs:element name="Mat_UnitDS" type="xs:string" minOccurs="0" />
+                <xs:element name="Mat_Remark" type="xs:string" minOccurs="0" />
+                <xs:element name="OrderedQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="CancelledQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ReceivedQty" type="xs:double" minOccurs="0" />
+                <xs:element name="StockIN" type="xs:double" minOccurs="0" />
+                <xs:element name="StockOut" type="xs:double" minOccurs="0" />
+                <xs:element name="ReturnedQty" type="xs:double" minOccurs="0" />
+                <xs:element name="IssueBal" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="MRP_RowID" type="xs:string" minOccurs="0" />
+                <xs:element name="VHDR_RowID" type="xs:string" minOccurs="0" />
+                <xs:element name="IIVPONO" type="xs:string" minOccurs="0" />
+                <xs:element name="VPODate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Mat_ID" type="xs:string" minOccurs="0" />
+                <xs:element name="Mat_No" type="xs:string" minOccurs="0" />
+                <xs:element name="Mat_DS" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorDS" type="xs:string" minOccurs="0" />
+                <xs:element name="Width" type="xs:string" minOccurs="0" />
+                <xs:element name="Process" type="xs:string" minOccurs="0" />
+                <xs:element name="OrderQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="UnitID" type="xs:string" minOccurs="0" />
+                <xs:element name="UnitDS" type="xs:string" minOccurs="0" />
+                <xs:element name="ProgrammedQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ReceivedQty" type="xs:double" minOccurs="0" />
+                <xs:element name="PhysicalQty" type="xs:double" minOccurs="0" />
+                <xs:element name="AcceptedQty" type="xs:double" minOccurs="0" />
+                <xs:element name="CancelledQty" type="xs:int" minOccurs="0" />
+                <xs:element name="RejectedQty" type="xs:int" minOccurs="0" />
+                <xs:element name="BalanceQty" type="xs:int" minOccurs="0" />
+                <xs:element name="ReprocessIssueQty" type="xs:int" minOccurs="0" />
+                <xs:element name="Shortage" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table3">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="MRP_RowID" type="xs:string" minOccurs="0" />
+                <xs:element name="VHDR_RowID" type="xs:string" minOccurs="0" />
+                <xs:element name="IIVPONO" type="xs:string" minOccurs="0" />
+                <xs:element name="VPODate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ComponentID" type="xs:string" minOccurs="0" />
+                <xs:element name="ComponentDS" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table4">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="VHDR_RowID" type="xs:string" minOccurs="0" />
+                <xs:element name="Inp_MatID" type="xs:string" minOccurs="0" />
+                <xs:element name="Inp_MatCode" type="xs:string" minOccurs="0" />
+                <xs:element name="Inp_MatDS" type="xs:string" minOccurs="0" />
+                <xs:element name="Inp_ProgrammedQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Inp_IssuedQty" type="xs:double" minOccurs="0" />
+                <xs:element name="O_VHDRID" type="xs:string" minOccurs="0" />
+                <xs:element name="Out_MatID" type="xs:string" minOccurs="0" />
+                <xs:element name="Out_MatCode" type="xs:string" minOccurs="0" />
+                <xs:element name="Out_MatDS" type="xs:string" minOccurs="0" />
+                <xs:element name="Out_ProgrammedQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Out_ReceivedQty" type="xs:double" minOccurs="0" />
+                <xs:element name="Out_PhysicalQty" type="xs:double" minOccurs="0" />
+                <xs:element name="Out_AcceptedQty" type="xs:double" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <ReportName>General Order Tracking</ReportName>
+    <POID>TRI0000019</POID>
+    <POType>01</POType>
+    <BuyerPONo>1234567</BuyerPONo>
+    <ReciptDate>2015-05-07T00:00:00+05:30</ReciptDate>
+    <IIPONo>FSL-3237                                          </IIPONo>
+    <CompanyID>DEL0000762</CompanyID>
+    <CustomerID>DEL0001112</CustomerID>
+    <DeptID>DEL0000188</DeptID>
+    <BuyerID>TRI0000003</BuyerID>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <VendorID>DEL0000909</VendorID>
+    <QRID>DEL0000032</QRID>
+    <LRID>DEL0000022</LRID>
+    <VendorDS>00024926 - ZHEJIANG SHENJIA BRESS CO. LTD.</VendorDS>
+    <CustomerDS>00044 - Manohar Kumar</CustomerDS>
+    <CompanyDS>Frontline Securities Ltd.</CompanyDS>
+    <BuyerDS>zcfs sfsf</BuyerDS>
+    <POIHdr_RowID>TRI0000022</POIHdr_RowID>
+    <UnitID>DEL0002658</UnitID>
+    <UnitDS>CentiMeter</UnitDS>
+    <SizeGroupID xml:space="preserve">          </SizeGroupID>
+    <SizeGroupDS />
+    <ItemSet>1 AP3</ItemSet>
+    <CustomerItemRef>161281</CustomerItemRef>
+    <CustomerItemDescr>Floral Dress</CustomerItemDescr>
+    <UPCNo>UPC </UPCNo>
+    <POIDTL_RowID>TRI0000020</POIDTL_RowID>
+    <POIDTL_ItemID>DE10000003</POIDTL_ItemID>
+    <POIDTL_QtySet>1.0000</POIDTL_QtySet>
+    <POIDTL_OrderQty>56.0000</POIDTL_OrderQty>
+    <StartDt>2015-05-07T00:00:00+05:30</StartDt>
+    <EndDt>2015-05-18T00:00:00+05:30</EndDt>
+    <ItemNo>AP00000003</ItemNo>
+    <ItemDescr>Floral Dress</ItemDescr>
+    <ColorDS />
+    <ItemImageName>DE10000003.jpg</ItemImageName>
+    <ItemImage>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</ItemImage>
+    <ItemCode>AP3</ItemCode>
+    <ProdDS>Aprons</ProdDS>
+    <SubCatgDS>Kitchen Accessories</SubCatgDS>
+    <CatgDS>House Wares</CatgDS>
+    <MRP_RowID>DEL0000101</MRP_RowID>
+    <MRP_POItemQty>56.0000</MRP_POItemQty>
+    <MRP_POItemUnit>DEL0002658</MRP_POItemUnit>
+    <MRP_ItemQty>56.0000</MRP_ItemQty>
+    <MRP_ItemUnit>DEL0002658</MRP_ItemUnit>
+    <MRP_ItemUnitDS>CentiMeter</MRP_ItemUnitDS>
+    <MRP_OverageQty>84.0000</MRP_OverageQty>
+  </Table0>
+  <Table1>
+    <MRP_RowID>DEL0000101</MRP_RowID>
+    <CS_RowID>DEL0000688</CS_RowID>
+    <RW_RowID>DEL0000021</RW_RowID>
+    <Mat_Type>1</Mat_Type>
+    <Mat_TypeDS>Raw Material</Mat_TypeDS>
+    <Mat_ID>DEL0000175</Mat_ID>
+    <Mat_ColorID>DE10000001</Mat_ColorID>
+    <Mat_Width>32</Mat_Width>
+    <Mat_UnitID>DEL0001455</Mat_UnitID>
+    <Mat_ReqQty>88.2000</Mat_ReqQty>
+    <Mat_No>FB00000003</Mat_No>
+    <Mat_DS>Fabric SQM, Lenin</Mat_DS>
+    <Mat_CatDS>Fabric1</Mat_CatDS>
+    <Mat_ColorDS>Aqua</Mat_ColorDS>
+    <Mat_UnitDS>Meter</Mat_UnitDS>
+    <Mat_Remark>Test Bead</Mat_Remark>
+    <OrderedQty>88.2000</OrderedQty>
+    <CancelledQty>0.0000</CancelledQty>
+    <ReceivedQty>88.2</ReceivedQty>
+    <StockIN>88.2</StockIN>
+    <StockOut>0</StockOut>
+    <ReturnedQty>0</ReturnedQty>
+    <IssueBal>0</IssueBal>
+  </Table1>
+  <Table1>
+    <MRP_RowID>DEL0000101</MRP_RowID>
+    <CS_RowID>DEL0000689</CS_RowID>
+    <RW_RowID />
+    <Mat_Type>0</Mat_Type>
+    <Mat_TypeDS>Material</Mat_TypeDS>
+    <Mat_ID>DEL0000209</Mat_ID>
+    <Mat_ColorID xml:space="preserve">          </Mat_ColorID>
+    <Mat_Width>0                                                 </Mat_Width>
+    <Mat_UnitID>DEL0001454</Mat_UnitID>
+    <Mat_ReqQty>86.5200</Mat_ReqQty>
+    <Mat_No>as00000008</Mat_No>
+    <Mat_DS>AAAAAAAAA</Mat_DS>
+    <Mat_CatDS>asaa</Mat_CatDS>
+    <Mat_ColorDS />
+    <Mat_UnitDS>Pcs</Mat_UnitDS>
+    <Mat_Remark />
+    <OrderedQty>86.5200</OrderedQty>
+    <CancelledQty>0.0000</CancelledQty>
+    <ReceivedQty>86.52</ReceivedQty>
+    <StockIN>86.52</StockIN>
+    <StockOut>0</StockOut>
+    <ReturnedQty>0</ReturnedQty>
+    <IssueBal>0</IssueBal>
+  </Table1>
+  <Table1>
+    <MRP_RowID>DEL0000101</MRP_RowID>
+    <CS_RowID>DEL0000691</CS_RowID>
+    <RW_RowID />
+    <Mat_Type>0</Mat_Type>
+    <Mat_TypeDS>Material</Mat_TypeDS>
+    <Mat_ID>DEL0000215</Mat_ID>
+    <Mat_ColorID xml:space="preserve">          </Mat_ColorID>
+    <Mat_Width>0                                                 </Mat_Width>
+    <Mat_UnitID>DEL0001454</Mat_UnitID>
+    <Mat_ReqQty>84.0000</Mat_ReqQty>
+    <Mat_No>a_00000001</Mat_No>
+    <Mat_DS>ASD</Mat_DS>
+    <Mat_CatDS>a</Mat_CatDS>
+    <Mat_ColorDS />
+    <Mat_UnitDS>Pcs</Mat_UnitDS>
+    <Mat_Remark />
+    <OrderedQty>84.0000</OrderedQty>
+    <CancelledQty>0.0000</CancelledQty>
+    <ReceivedQty>0</ReceivedQty>
+    <StockIN>0</StockIN>
+    <StockOut>0</StockOut>
+    <ReturnedQty>0</ReturnedQty>
+    <IssueBal>0</IssueBal>
+  </Table1>
+  <Table1>
+    <MRP_RowID>DEL0000101</MRP_RowID>
+    <CS_RowID>DEL0000692</CS_RowID>
+    <RW_RowID>DEL0000022</RW_RowID>
+    <Mat_Type>1</Mat_Type>
+    <Mat_TypeDS>Raw Material</Mat_TypeDS>
+    <Mat_ID>DEL0000041</Mat_ID>
+    <Mat_ColorID xml:space="preserve">          </Mat_ColorID>
+    <Mat_Width />
+    <Mat_UnitID>DEL0001454</Mat_UnitID>
+    <Mat_ReqQty>88.2000</Mat_ReqQty>
+    <Mat_No>Fd00000003</Mat_No>
+    <Mat_DS>Spices</Mat_DS>
+    <Mat_CatDS>Food</Mat_CatDS>
+    <Mat_ColorDS />
+    <Mat_UnitDS>Pcs</Mat_UnitDS>
+    <Mat_Remark>Oil</Mat_Remark>
+    <OrderedQty>88.2000</OrderedQty>
+    <CancelledQty>0.0000</CancelledQty>
+    <ReceivedQty>88.2</ReceivedQty>
+    <StockIN>88.2</StockIN>
+    <StockOut>0</StockOut>
+    <ReturnedQty>0</ReturnedQty>
+    <IssueBal>0</IssueBal>
+  </Table1>
+  <Table2>
+    <MRP_RowID>DEL0000101</MRP_RowID>
+    <VHDR_RowID>DEL0000201</VHDR_RowID>
+    <IIVPONO>FSL-39                                            </IIVPONO>
+    <VPODate>2015-05-21T00:00:00+05:30</VPODate>
+    <Mat_ID>DEL0000120</Mat_ID>
+    <Mat_No>Bd00000008</Mat_No>
+    <Mat_DS>Test Bead</Mat_DS>
+    <ColorID xml:space="preserve">          </ColorID>
+    <ColorDS />
+    <Width xml:space="preserve">            </Width>
+    <Process>Boiling,Dying,Welding</Process>
+    <OrderQty>8.8200</OrderQty>
+    <UnitID>DEL0002658</UnitID>
+    <UnitDS>CentiMeter</UnitDS>
+    <ProgrammedQty>8.8200</ProgrammedQty>
+    <ReceivedQty>8.82</ReceivedQty>
+    <PhysicalQty>8.82</PhysicalQty>
+    <AcceptedQty>8.82</AcceptedQty>
+    <CancelledQty>0</CancelledQty>
+    <RejectedQty>0</RejectedQty>
+    <BalanceQty>0</BalanceQty>
+    <ReprocessIssueQty>0</ReprocessIssueQty>
+    <Shortage>0</Shortage>
+  </Table2>
+  <Table2>
+    <MRP_RowID>DEL0000101</MRP_RowID>
+    <VHDR_RowID>DEL0000201</VHDR_RowID>
+    <IIVPONO>FSL-39                                            </IIVPONO>
+    <VPODate>2015-05-21T00:00:00+05:30</VPODate>
+    <Mat_ID>DEL0000042</Mat_ID>
+    <Mat_No>Fd00000004</Mat_No>
+    <Mat_DS>Oil</Mat_DS>
+    <ColorID xml:space="preserve">          </ColorID>
+    <ColorDS />
+    <Width xml:space="preserve">            </Width>
+    <Process>Dying</Process>
+    <OrderQty>84.0000</OrderQty>
+    <UnitID>DEL0001454</UnitID>
+    <UnitDS>Pcs</UnitDS>
+    <ProgrammedQty>84.0000</ProgrammedQty>
+    <ReceivedQty>84</ReceivedQty>
+    <PhysicalQty>84</PhysicalQty>
+    <AcceptedQty>84</AcceptedQty>
+    <CancelledQty>0</CancelledQty>
+    <RejectedQty>0</RejectedQty>
+    <BalanceQty>0</BalanceQty>
+    <ReprocessIssueQty>0</ReprocessIssueQty>
+    <Shortage>0</Shortage>
+  </Table2>
+  <Table3>
+    <MRP_RowID>DEL0000101</MRP_RowID>
+    <VHDR_RowID>DEL0000202</VHDR_RowID>
+    <IIVPONO>55-FSL                                            </IIVPONO>
+    <VPODate>2015-05-21T00:00:00+05:30</VPODate>
+    <ComponentID>DEL0001373</ComponentID>
+    <ComponentDS>Cutting / Stitching </ComponentDS>
+  </Table3>
+  <Table3>
+    <MRP_RowID>DEL0000101</MRP_RowID>
+    <VHDR_RowID>DEL0000203</VHDR_RowID>
+    <IIVPONO>56-FSL                                            </IIVPONO>
+    <VPODate>2015-05-21T00:00:00+05:30</VPODate>
+    <ComponentID>DEL0001364</ComponentID>
+    <ComponentDS>Stitching</ComponentDS>
+  </Table3>
+  <Table4>
+    <VHDR_RowID>DEL0000202</VHDR_RowID>
+    <Inp_MatID>DEL0000042</Inp_MatID>
+    <Inp_MatCode>Fd00000004</Inp_MatCode>
+    <Inp_MatDS>Oil</Inp_MatDS>
+    <Inp_ProgrammedQty>10.0000</Inp_ProgrammedQty>
+    <Inp_IssuedQty>0</Inp_IssuedQty>
+    <O_VHDRID>DEL0000202</O_VHDRID>
+    <Out_MatID>DEL0002161</Out_MatID>
+    <Out_MatCode>JW92</Out_MatCode>
+    <Out_MatDS>12 Cd Bngl G/S Glittr Zigzag</Out_MatDS>
+    <Out_ProgrammedQty>20.0000</Out_ProgrammedQty>
+    <Out_ReceivedQty>0</Out_ReceivedQty>
+    <Out_PhysicalQty>0</Out_PhysicalQty>
+    <Out_AcceptedQty>0</Out_AcceptedQty>
+  </Table4>
+  <Table4>
+    <VHDR_RowID>DEL0000202</VHDR_RowID>
+    <Inp_MatID>DEL0000120</Inp_MatID>
+    <Inp_MatCode>Bd00000008</Inp_MatCode>
+    <Inp_MatDS>Test Bead</Inp_MatDS>
+    <Inp_ProgrammedQty>12.0000</Inp_ProgrammedQty>
+    <Inp_IssuedQty>0</Inp_IssuedQty>
+    <O_VHDRID xml:space="preserve">          </O_VHDRID>
+    <Out_MatID xml:space="preserve">          </Out_MatID>
+    <Out_MatCode />
+    <Out_MatDS />
+  </Table4>
+  <Table4>
+    <VHDR_RowID>DEL0000203</VHDR_RowID>
+    <Inp_MatID>DEL0000209</Inp_MatID>
+    <Inp_MatCode>as00000008</Inp_MatCode>
+    <Inp_MatDS>AAAAAAAAA</Inp_MatDS>
+    <Inp_ProgrammedQty>10.0000</Inp_ProgrammedQty>
+    <Inp_IssuedQty>0</Inp_IssuedQty>
+    <O_VHDRID>DEL0000203</O_VHDRID>
+    <Out_MatID>DEL0000336</Out_MatID>
+    <Out_MatCode>CU43</Out_MatCode>
+    <Out_MatDS>10 PCK BLACK RINGS</Out_MatDS>
+    <Out_ProgrammedQty>15.0000</Out_ProgrammedQty>
+    <Out_ReceivedQty>0</Out_ReceivedQty>
+    <Out_PhysicalQty>0</Out_PhysicalQty>
+    <Out_AcceptedQty>0</Out_AcceptedQty>
+  </Table4>
+  <Table4>
+    <VHDR_RowID>DEL0000203</VHDR_RowID>
+    <Inp_MatID>DEL0000215</Inp_MatID>
+    <Inp_MatCode>a_00000001</Inp_MatCode>
+    <Inp_MatDS>ASD</Inp_MatDS>
+    <Inp_ProgrammedQty>10.0000</Inp_ProgrammedQty>
+    <Inp_IssuedQty>0</Inp_IssuedQty>
+    <O_VHDRID>DEL0000203</O_VHDRID>
+    <Out_MatID>DEL0000492</Out_MatID>
+    <Out_MatCode>X-4</Out_MatCode>
+    <Out_MatDS>12" X-MAS TREE ANTQ. SILVER</Out_MatDS>
+    <Out_ProgrammedQty>10.0000</Out_ProgrammedQty>
+    <Out_ReceivedQty>0</Out_ReceivedQty>
+    <Out_PhysicalQty>0</Out_PhysicalQty>
+    <Out_AcceptedQty>0</Out_AcceptedQty>
+  </Table4>
+  <Table4>
+    <VHDR_RowID>DEL0000203</VHDR_RowID>
+    <Inp_MatID>DEL0002161</Inp_MatID>
+    <Inp_MatCode>JW92</Inp_MatCode>
+    <Inp_MatDS>12 Cd Bngl G/S Glittr Zigzag</Inp_MatDS>
+    <Inp_ProgrammedQty>20.0000</Inp_ProgrammedQty>
+    <Inp_IssuedQty>0</Inp_IssuedQty>
+    <O_VHDRID xml:space="preserve">          </O_VHDRID>
+    <Out_MatID xml:space="preserve">          </Out_MatID>
+    <Out_MatCode />
+    <Out_MatDS />
+  </Table4>
+</NewDataSet>

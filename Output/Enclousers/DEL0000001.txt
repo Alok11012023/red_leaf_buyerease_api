@@ -1,0 +1,102 @@
+ if (AssetTypeValue.ToString().Trim() == "11")
+                                    {
+                                        DataSet dsValidation = new DataSet();
+                                        dsValidation = new DataSet(); SP_params = new ArrayList();
+                                        SP_params.Add(spNames.Load_EquityNotification);
+                                        SP_params.Add("@nMode," + 2);
+                                        SP_params.Add("@ItemId," + Script_ID);
+                                        SP_params.Add("@AssetType," + 11);
+
+                                        dsValidation = SQLAdaptor.ExecuteSP(SP_params);
+                                        if (!string.IsNullOrEmpty(SQLAdaptor.ErrorMessage))
+                                        {
+                                            C1Prompt.ShowError(SQLAdaptor.ErrorMessage);
+                                           
+                                        }
+                                        if (dsValidation.Tables.Contains("Table") == true)
+                                        {
+                                            if (dsValidation.Tables[0].Rows.Count > 0)
+                                            {
+                                                double TargetAmount = Convert.ToDouble(dsValidation.Tables[0].Rows[0]["TargetAmount"]);
+                                                double DueAmount = Convert.ToDouble(dsValidation.Tables[0].Rows[0]["DueAmount"]);
+                                                double TotalBuyAmount = Convert.ToDouble(dsValidation.Tables[0].Rows[0]["TotalBuyAmount"]);
+                                                double TotalsaleAmount = Convert.ToDouble(dsValidation.Tables[0].Rows[0]["TotalsaleAmount"]);
+                                                string Law=dsValidation.Tables[0].Rows[0]["Law"].ToString();
+                                                if (Totalvalue > TargetAmount)
+                                                {
+                                                    if (Totalvalue > DueAmount)
+                                                    {
+                                                        C1Prompt.Show("Paid up Capital Hard Breach For Scrip:- " + ScriptNAME + " and Law for " + Law);
+                                                        bCheckBreachCondition = true;
+                                                      
+
+                                                    }
+
+                                                    else
+                                                    {
+                                                        if (txtorderPendingFile.Text=="")
+                                                        {
+                                                            C1Prompt.Show("Soft Breach Approval required For Scrip  " + ScriptNAME + " and Law for :- " + Law);
+                                                            bCheckSoftBreachCondition = true;
+                                                            txtorderPendingFile.Focus();
+                                                           
+                                                        }
+           
+                                                    }
+                                                }
+                                                if (bCheckBreachCondition == false)
+                                                {
+                                                    DataSet dsSecondValidation = new DataSet();
+                                                    dsSecondValidation = new DataSet(); SP_params = new ArrayList();
+                                                    SP_params.Add(spNames.Load_EquityNotification);
+                                                    SP_params.Add("@nMode," + 3);
+                                                    SP_params.Add("@ItemId," + Script_ID);
+                                                    SP_params.Add("@AssetType," + 11);
+
+                                                    dsSecondValidation = SQLAdaptor.ExecuteSP(SP_params);
+                                                    if (!string.IsNullOrEmpty(SQLAdaptor.ErrorMessage))
+                                                    {
+                                                        C1Prompt.ShowError(SQLAdaptor.ErrorMessage);
+
+                                                    }
+                                                    if (dsSecondValidation.Tables.Contains("Table") == true)
+                                                    {
+                                                        if (dsSecondValidation.Tables[0].Rows.Count > 0)
+                                                        {
+                                                            double TargetSecondAmount = Convert.ToDouble(dsSecondValidation.Tables[0].Rows[0]["TargetAmount"]);
+                                                            double DueSecondAmount = Convert.ToDouble(dsSecondValidation.Tables[0].Rows[0]["DueAmount"]);
+                                                            double TotalSecondBuyAmount = Convert.ToDouble(dsSecondValidation.Tables[0].Rows[0]["TotalBuyAmount"]);
+                                                            double TotalSecondsaleAmount = Convert.ToDouble(dsSecondValidation.Tables[0].Rows[0]["TotalsaleAmount"]);
+                                                            string LawS = dsSecondValidation.Tables[0].Rows[0]["Law"].ToString();
+                                                            if (Totalvalue > TargetSecondAmount)
+                                                            {
+                                                                if (Totalvalue > DueSecondAmount)
+                                                                {
+                                                                    C1Prompt.Show("Paid up Capital Hard Breach For Scrip:-  " + ScriptNAME + " and Law for :-" + LawS);
+                                                                    bCheckBreachCondition = true;
+                                                                    bCheckSoftBreachCondition = true;
+
+                                                                }
+
+                                                                else
+                                                                {
+                                                                        C1Prompt.Show("Soft Breach Approval required For Scrip:-  " + ScriptNAME + " and Law for :-" + LawS);
+                                                                        bCheckSoftBreachCondition = true;
+                                                                       
+                                                                    
+                                                                }
+                                                            }
+
+                                                           
+                                                        }
+
+                                                    }
+                                                }
+                                                
+                                            }
+
+                                        }
+
+                                       
+                                        
+                                    }

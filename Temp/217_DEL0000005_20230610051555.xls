@@ -1,0 +1,23 @@
+Sr. No.	Temp PO No.	Vendor PI No.	Vendor PI Date	Customer	Vendor	Order Quantity	Intro Code	Master Pack CBM	Total CBM Balance To Ship	Item CBM	Inner Pack CBM	Container CBM	Purchase Order CBM	No of Items per Inner Pack	No of Items per Master Pack	No of Master Carton	Master Carton CBM	Shipment Target	Delivery Date	Image
+1	DEL32                                             	ABW Ship Dt. 10 Jun		Expo Digital SCM BV	ABW	48	ABW22-032201 L	0.1213	5.82	0.0178	0.0000	0.0000		0	4	12.0000	1.4556	10-Jun-2023		NOI0000484.jpg
+2	DEL32                                             	ABW Ship Dt. 10 Jun		Expo Digital SCM BV	ABW	48	ABW22-032201 S	0.0876	4.2	0.0116	0.0000	0.0000		0	4	12.0000	1.0512	10-Jun-2023		NOI0000485.jpg
+3	DEL32                                             	ABW Ship Dt. 10 Jun		Expo Digital SCM BV	ABW	48	ABW22-032202 L	0.0881	4.23	0.0134	0.0000	0.0000		0	4	12.0000	1.0572	10-Jun-2023		NOI0000486.jpg
+4	DEL32                                             	ABW Ship Dt. 10 Jun		Expo Digital SCM BV	ABW	48	ABW22-032202 S	0.0755	3.62	0.0112	0.0000	0.0000		0	4	12.0000	0.9060	10-Jun-2023		NOI0000487.jpg
+5	DEL32                                             	ABW Ship Dt. 10 Jun		Expo Digital SCM BV	ABW	48	ABW22-032224 L	0.0956	4.59	0.0138	0.0000	0.0000		0	4	12.0000	1.1472	10-Jun-2023		NOI0000488.jpg
+6	DEL32                                             	ABW Ship Dt. 10 Jun		Expo Digital SCM BV	ABW	48	ABW22-032224 S	0.0710	3.41	0.0092	0.0000	0.0000		0	4	12.0000	0.8520	10-Jun-2023		NOI0000489.jpg
+7	DEL32                                             	ABW Ship Dt. 10 Jun		Expo Digital SCM BV	ABW	48	ABW05 L	0.0548	2.63	0.0037	0.0000	0.0000		0	6	8.0000	0.4384	10-Jun-2023		NOI0000490.jpg
+8	DEL32                                             	ABW Ship Dt. 10 Jun		Expo Digital SCM BV	ABW	48	ABW05 S	0.0368	1.77	0.0017	0.0000	0.0000		0	6	8.0000	0.2944	10-Jun-2023		NOI0000491.jpg
+9	DEL32                                             	ABW Ship Dt. 10 Jun		Expo Digital SCM BV	ABW	24	ABW21-082338 L	0.0813	1.95	0.0207	0.0000	0.0000		0	2	12.0000	0.9756	10-Jun-2023		DEL0000256.jpg
+10	DEL32                                             	ABW Ship Dt. 10 Jun		Expo Digital SCM BV	ABW	24	ABW21-082338 S	0.0524	1.26	0.0129	0.0000	0.0000		0	1	24.0000	1.2576	10-Jun-2023		NOI0000496.jpg
+11	DEL32                                             	ABW Ship Dt. 10 Jun		Expo Digital SCM BV	ABW	24	ABW22-032233GR L	0.0796	1.91	0.0092	0.0000	0.0000		0	3	8.0000	0.6368	10-Jun-2023		DEL0000258.jpg
+12	DEL32                                             	ABW Ship Dt. 10 Jun		Expo Digital SCM BV	ABW	24	ABW22-032233GR S	0.0000	0	0.0035	0.0000	0.0000		0	3	8.0000	0.0000	10-Jun-2023		DEL0000261.jpg
+13	DEL44                                             	Ship Dt. 10 Jun		Expo Digital SCM BV	RR INDUSTRIES	24	WPA3271A41W	0.0592	1.42	0.0000	0.0000	0.0000		0	1	24.0000	1.4208	10-Jun-2023		NOI0000595.jpg
+14	DEL44                                             	Ship Dt. 10 Jun		Expo Digital SCM BV	RR INDUSTRIES	24	WPA3274A45WW	0.0882	2.12	0.0000	0.0000	0.0000		0	1	24.0000	2.1168	10-Jun-2023		NOI0000596.jpg
+15	DEL44                                             	Ship Dt. 10 Jun		Expo Digital SCM BV	RR INDUSTRIES	24	WPA3242A42N	0.0429	1.03	0.0000	0.0000	0.0000		0	1	24.0000	1.0296	10-Jun-2023		DEL0000343.jpg
+16	DEL44                                             	Ship Dt. 10 Jun		Expo Digital SCM BV	RR INDUSTRIES	24	WPA3279A30N	0.0367	0.88	0.0000	0.0000	0.0000		0	1	24.0000	0.8808	10-Jun-2023		NOI0000598.jpg
+17	DEL44                                             	Ship Dt. 10 Jun		Expo Digital SCM BV	RR INDUSTRIES	16	WFA3741A30C	0.0803	1.28	0.0000	0.0000	0.0000		0	2	8.0000	0.6424	10-Jun-2023		NOI0000677.jpg
+18	DEL44                                             	Ship Dt. 10 Jun		Expo Digital SCM BV	RR INDUSTRIES	24	RR307	0.1065	2.56	0.0000	0.0000	0.0000		0	1	24.0000	2.5560	10-Jun-2023		NOI0000601.jpg
+19	DEL44                                             	Ship Dt. 10 Jun		Expo Digital SCM BV	RR INDUSTRIES	24	WFA3448A15N	0.0652	1.56	0.0118	0.0000	0.0000		0	8	3.0000	0.1956	10-Jun-2023		NOI0000626.jpg
+20	DEL44                                             	Ship Dt. 10 Jun		Expo Digital SCM BV	RR INDUSTRIES	16	WFA3745A30C	0.0692	1.11	0.0079	0.0000	0.0000		0	0	0.0000	0.0000	10-Jun-2023		NOI0000681.jpg
+
+Types: ALL; Action: All; Period: Shipment Target - 01-Jun-2023 - 10-Jun-2023; Type: All; Status: Not Cancelled POs and Items; Ship Status: All; PO Level: All; Color Code: All; Search: All; TnA Target: Target Date; Item: All; Customer: Expo Digital SCM BV

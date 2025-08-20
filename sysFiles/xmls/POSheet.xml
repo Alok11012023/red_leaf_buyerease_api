@@ -1,0 +1,296 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="POtype" type="xs:int" minOccurs="0" />
+                <xs:element name="PrintType" type="xs:int" minOccurs="0" />
+                <xs:element name="POID" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPODt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="OrderType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="VendorID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorName" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCity" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorZip" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorState" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorFax" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCity" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyZip" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyState" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerID" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerName" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerCity" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerZip" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerState" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerFax" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="BillTo" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToName" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToCity" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToZip" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToState" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToFax" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="BillToWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipTo" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToName" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToCity" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToZip" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToState" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToFax" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="PaymentID" type="xs:string" minOccurs="0" />
+                <xs:element name="PaymentTerms" type="xs:string" minOccurs="0" />
+                <xs:element name="VPaymentID" type="xs:string" minOccurs="0" />
+                <xs:element name="VPaymentTerms" type="xs:string" minOccurs="0" />
+                <xs:element name="PriceTermID" type="xs:string" minOccurs="0" />
+                <xs:element name="PriceTerms" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipmentTerms" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipTerms" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyID" type="xs:string" minOccurs="0" />
+                <xs:element name="Currency" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCurrencyID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCurrencyName" type="xs:string" minOccurs="0" />
+                <xs:element name="MRTeamID" type="xs:string" minOccurs="0" />
+                <xs:element name="MRTeamDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipModeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CommentsFlag" type="xs:int" minOccurs="0" />
+                <xs:element name="Caption" type="xs:string" minOccurs="0" />
+                <xs:element name="ShowSetDetails" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="PoweredBy" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="POID" type="xs:string" minOccurs="0" />
+                <xs:element name="POItemDtlID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemSet" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="UPCNo" type="xs:string" minOccurs="0" />
+                <xs:element name="Qty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="UnitID" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="UnitDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Price" type="xs:decimal" minOccurs="0" />
+                <xs:element name="VendorPrice" type="xs:decimal" minOccurs="0" />
+                <xs:element name="DeliveryDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ConfirmDelDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ExFactory" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="VendorDeliveryDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ShipTargetDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="IsSet" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ShipModeID" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipModeDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="POItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="QtySet" type="xs:decimal" minOccurs="0" />
+                <xs:element name="OrderQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="TnAID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ProductID" type="xs:string" minOccurs="0" />
+                <xs:element name="IsColor" type="xs:decimal" minOccurs="0" />
+                <xs:element name="IsSize" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="DefaultSizeID" type="xs:string" minOccurs="0" />
+                <xs:element name="QCQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="StartDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="EndDt" type="xs:dateTime" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <POtype>1</POtype>
+    <PrintType>0</PrintType>
+    <POID>TRI0000030</POID>
+    <BuyerPONo>561431230</BuyerPONo>
+    <BuyerPODt>2015-06-22T00:00:00+05:30</BuyerPODt>
+    <OrderType>0</OrderType>
+    <VendorID>DEL0000902</VendorID>
+    <VendorName>00022064 - SHANGHAI INTERNATIONALhghfhdfhfhhh</VendorName>
+    <VendorAddress />
+    <VendorCity />
+    <VendorZip />
+    <VendorState />
+    <VendorCountryID>DEL0001493</VendorCountryID>
+    <VendorCountryDescr>Brazil</VendorCountryDescr>
+    <VendorCountryCode>+55</VendorCountryCode>
+    <VendorCityCode />
+    <VendorPhoneNo1 />
+    <VendorPhoneNo2 />
+    <VendorPhoneNo3 />
+    <VendorFax />
+    <VendorEmail>buyerease@fsltechnologies.com</VendorEmail>
+    <VendorWebURL />
+    <CompanyName>Frontline Securities Ltd.</CompanyName>
+    <Company_CIN>Frontline001</Company_CIN>
+    <CompanyAddress>B-22, SECTOR - 4</CompanyAddress>
+    <CompanyCity>Noida</CompanyCity>
+    <CompanyZip>1100055</CompanyZip>
+    <CompanyState>UP</CompanyState>
+    <CompanyCountryID>DEL0001056</CompanyCountryID>
+    <CompanyCountryDescr>India</CompanyCountryDescr>
+    <CompanyCountryCode>+91</CompanyCountryCode>
+    <CompanyCityCode>120</CompanyCityCode>
+    <CustomerID>DEL0001112</CustomerID>
+    <CustomerName>101 - Manohar Kumar</CustomerName>
+    <CustomerAddress>291, New Street</CustomerAddress>
+    <CustomerCity />
+    <CustomerZip>247776</CustomerZip>
+    <CustomerState>Malbourne</CustomerState>
+    <CustomerCountryID>DEL0001496</CustomerCountryID>
+    <CustomerCountryDescr>Australia</CustomerCountryDescr>
+    <CustomerCountryCode>+61</CustomerCountryCode>
+    <CustomerCityCode />
+    <CustomerPhoneNo1 />
+    <CustomerPhoneNo2 />
+    <CustomerPhoneNo3 />
+    <CustomerFax />
+    <CustomerEmail>buyerease@fsltechnologies.com</CustomerEmail>
+    <CustomerWebURL>www.abc.com</CustomerWebURL>
+    <BillTo xml:space="preserve">          </BillTo>
+    <BillToName />
+    <BillToAddress />
+    <BillToCity />
+    <BillToZip />
+    <BillToState />
+    <BillToCountryID xml:space="preserve">          </BillToCountryID>
+    <BillToCountryDescr />
+    <BillToCountryCode />
+    <BillToCityCode />
+    <BillToPhoneNo1 />
+    <BillToPhoneNo2 />
+    <BillToPhoneNo3 />
+    <BillToFax />
+    <BillToEmail />
+    <BillToWebURL />
+    <ShipTo xml:space="preserve">          </ShipTo>
+    <ShipToName />
+    <ShipToAddress />
+    <ShipToCity />
+    <ShipToZip />
+    <ShipToState />
+    <ShipToCountryID xml:space="preserve">          </ShipToCountryID>
+    <ShipToCountryDescr />
+    <ShipToCountryCode />
+    <ShipToCityCode />
+    <ShipToPhoneNo1 />
+    <ShipToPhoneNo2 />
+    <ShipToPhoneNo3 />
+    <ShipToFax />
+    <ShipToEmail />
+    <ShipToWebURL />
+    <PaymentID xml:space="preserve">          </PaymentID>
+    <PaymentTerms />
+    <VPaymentID xml:space="preserve">          </VPaymentID>
+    <VPaymentTerms />
+    <PriceTermID xml:space="preserve">          </PriceTermID>
+    <PriceTerms />
+    <ShipmentTerms xml:space="preserve">          </ShipmentTerms>
+    <ShipTerms />
+    <CurrencyID>DEL0000003</CurrencyID>
+    <Currency>US$</Currency>
+    <VendorCurrencyID xml:space="preserve">          </VendorCurrencyID>
+    <VendorCurrencyName />
+    <MRTeamID>DEL0000149</MRTeamID>
+    <MRTeamDescr>abhishek</MRTeamDescr>
+    <ShipModeDescr />
+    <CommentsFlag>1</CommentsFlag>
+    <Caption>Purchase Order</Caption>
+    <ShowSetDetails>0</ShowSetDetails>
+    <PoweredBy>Powered By: Buyerease</PoweredBy>
+  </Table0>
+  <Table1>
+    <POID>TRI0000030</POID>
+    <POItemDtlID>TRI0000033</POItemDtlID>
+    <VendorItemRef>382295</VendorItemRef>
+    <ItemNo>CL00000005</ItemNo>
+    <CustomerItemDescr>SHIPS LANTERN</CustomerItemDescr>
+    <ItemDescr>SHIPS LANTERN</ItemDescr>
+    <ColorDescr />
+    <ItemSet>1 CL5</ItemSet>
+    <CustomerItemRef />
+    <UPCNo />
+    <Qty>260.0000</Qty>
+    <UnitID>DEL0001454</UnitID>
+    <SizeDescr />
+    <UnitDescr>Pc</UnitDescr>
+    <Price>55.0000</Price>
+    <VendorPrice>0.0000</VendorPrice>
+    <DeliveryDt>2015-06-26T00:00:00+05:30</DeliveryDt>
+    <ConfirmDelDt>2015-06-26T00:00:00+05:30</ConfirmDelDt>
+    <ExFactory>2015-06-11T00:00:00+05:30</ExFactory>
+    <VendorDeliveryDt>2015-06-11T00:00:00+05:30</VendorDeliveryDt>
+    <ShipTargetDt>2015-06-11T00:00:00+05:30</ShipTargetDt>
+    <IsSet>1.0000</IsSet>
+    <ShipModeID xml:space="preserve">          </ShipModeID>
+    <ShipModeDescr />
+  </Table1>
+</NewDataSet>

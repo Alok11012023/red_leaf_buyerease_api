@@ -1,0 +1,1 @@
+<%@ Application Inherits="BuyerEaseBH.Global" Language="VB" %>

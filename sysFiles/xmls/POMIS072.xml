@@ -1,0 +1,44 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyImage" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="XCaption1" type="xs:string" minOccurs="0" />
+                <xs:element name="XCaption2" type="xs:string" minOccurs="0" />
+                <xs:element name="XCaption3" type="xs:string" minOccurs="0" />
+                <xs:element name="SelCriteria0" type="xs:string" minOccurs="0" />
+                <xs:element name="SelCriteria1" type="xs:string" minOccurs="0" />
+                <xs:element name="SelCriteria2" type="xs:string" minOccurs="0" />
+                <xs:element name="SelCriteria3" type="xs:string" minOccurs="0" />
+                <xs:element name="SelCriteria4" type="xs:string" minOccurs="0" />
+                <xs:element name="YCaption11" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="YCaption12" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="YCaption21" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="YCaption22" type="xs:dateTime" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="XValue1" type="xs:string" minOccurs="0" />
+                <xs:element name="XValue2" type="xs:string" minOccurs="0" />
+                <xs:element name="XValue3" type="xs:string" minOccurs="0" />
+                <xs:element name="YValue1" type="xs:decimal" minOccurs="0" />
+                <xs:element name="YValue2" type="xs:decimal" minOccurs="0" />
+                <xs:element name="YCaption" type="xs:string" minOccurs="0" />
+                <xs:element name="YValue" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+</NewDataSet>

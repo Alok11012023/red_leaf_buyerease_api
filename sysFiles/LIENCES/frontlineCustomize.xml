@@ -1,0 +1,1136 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:MainDataTable="Table6" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table6">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="CustomerName" type="xs:string" minOccurs="0" />
+                <xs:element name="ProdRegKey" type="xs:string" minOccurs="0" />
+                <xs:element name="DisplayName" type="xs:string" minOccurs="0" />
+                <xs:element name="ProdCode" type="xs:string" minOccurs="0" />
+                <xs:element name="Version" type="xs:string" minOccurs="0" />
+                <xs:element name="sysSrNo" type="xs:int" minOccurs="0" />
+                <xs:element name="recType" type="xs:string" minOccurs="0" />
+                <xs:element name="CaptionToCustomize" type="xs:string" minOccurs="0" />
+                <xs:element name="TableName" type="xs:string" minOccurs="0" />
+                <xs:element name="ColumnName" type="xs:string" minOccurs="0" />
+                <xs:element name="RowFilter" type="xs:string" minOccurs="0" />
+                <xs:element name="RowFilterColumn" type="xs:string" minOccurs="0" />
+                <xs:element name="ValidationDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CustpRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="NewCaptionValue" type="xs:string" minOccurs="0" />
+                <xs:element name="NewColumnName" type="xs:string" minOccurs="0" />
+                <xs:element name="ValidationCboValue" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="usersysSrNo" type="xs:int" minOccurs="0" />
+                <xs:element name="Expirydt" type="xs:dateTime" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>1</sysSrNo>
+    <recType>FORM      </recType>
+    <CaptionToCustomize>Quota Category</CaptionToCustomize>
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr />
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>1</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>2</sysSrNo>
+    <recType>DB        </recType>
+    <CaptionToCustomize />
+    <TableName>GenDef</TableName>
+    <ColumnName>GenDescr</ColumnName>
+    <RowFilter>135</RowFilter>
+    <RowFilterColumn>GenID = '135'</RowFilterColumn>
+    <ValidationDescr />
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>2</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>3</sysSrNo>
+    <recType>FORM      </recType>
+    <CaptionToCustomize>Sample Request</CaptionToCustomize>
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr />
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>3</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>4</sysSrNo>
+    <recType>FORM      </recType>
+    <CaptionToCustomize>Consolidation</CaptionToCustomize>
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr />
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>4</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>5</sysSrNo>
+    <recType>FORM      </recType>
+    <CaptionToCustomize>Request Date</CaptionToCustomize>
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr />
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>5</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>6</sysSrNo>
+    <recType>FORM      </recType>
+    <CaptionToCustomize>Required By</CaptionToCustomize>
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr />
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>6</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>7</sysSrNo>
+    <recType>FORM      </recType>
+    <CaptionToCustomize>MR Team</CaptionToCustomize>
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr />
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>7</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>8</sysSrNo>
+    <recType>FORM      </recType>
+    <CaptionToCustomize>Set Code</CaptionToCustomize>
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr />
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>8</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>10</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize />
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr>Purchase Order Item Visibility</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>10</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>12</sysSrNo>
+    <recType>FORM      </recType>
+    <CaptionToCustomize>EP Copy Receipt Date</CaptionToCustomize>
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr />
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>12</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>13</sysSrNo>
+    <recType>FORM      </recType>
+    <CaptionToCustomize>GSP/Celarix Submission Date</CaptionToCustomize>
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr />
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>13</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>16</sysSrNo>
+    <recType>FORM      </recType>
+    <CaptionToCustomize>Volume</CaptionToCustomize>
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr />
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>16</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>19</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize xml:space="preserve"> </CaptionToCustomize>
+    <TableName xml:space="preserve"> </TableName>
+    <ColumnName xml:space="preserve"> </ColumnName>
+    <RowFilter xml:space="preserve"> </RowFilter>
+    <RowFilterColumn xml:space="preserve"> </RowFilterColumn>
+    <ValidationDescr>Set Power By BuyerEase in Footer</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>1</ValidationCboValue>
+    <usersysSrNo>19</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>20</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize xml:space="preserve"> </CaptionToCustomize>
+    <TableName xml:space="preserve"> </TableName>
+    <ColumnName xml:space="preserve"> </ColumnName>
+    <RowFilter xml:space="preserve"> </RowFilter>
+    <RowFilterColumn xml:space="preserve"> </RowFilterColumn>
+    <ValidationDescr>Hanger Required In Customer Purchase Order</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>20</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>22</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize xml:space="preserve"> </CaptionToCustomize>
+    <TableName xml:space="preserve"> </TableName>
+    <ColumnName xml:space="preserve"> </ColumnName>
+    <RowFilter xml:space="preserve"> </RowFilter>
+    <RowFilterColumn xml:space="preserve"> </RowFilterColumn>
+    <ValidationDescr>Test Report Updation On TnA Generation</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>22</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>24</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize xml:space="preserve"> </CaptionToCustomize>
+    <TableName xml:space="preserve"> </TableName>
+    <ColumnName xml:space="preserve"> </ColumnName>
+    <RowFilter xml:space="preserve"> </RowFilter>
+    <RowFilterColumn xml:space="preserve"> </RowFilterColumn>
+    <ValidationDescr>Extra Field On Style</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>24</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>26</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize xml:space="preserve"> </CaptionToCustomize>
+    <TableName xml:space="preserve"> </TableName>
+    <ColumnName xml:space="preserve"> </ColumnName>
+    <RowFilter xml:space="preserve"> </RowFilter>
+    <RowFilterColumn xml:space="preserve"> </RowFilterColumn>
+    <ValidationDescr>QRSend Intimation - Return mail applicable for QR only</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>26</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>30</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize xml:space="preserve"> </CaptionToCustomize>
+    <TableName xml:space="preserve"> </TableName>
+    <ColumnName xml:space="preserve"> </ColumnName>
+    <RowFilter xml:space="preserve"> </RowFilter>
+    <RowFilterColumn xml:space="preserve"> </RowFilterColumn>
+    <ValidationDescr>Allow Concurrent Login</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>30</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>32</sysSrNo>
+    <recType>FORM      </recType>
+    <CaptionToCustomize>Customer Order</CaptionToCustomize>
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr />
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>32</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>34</sysSrNo>
+    <recType>DB        </recType>
+    <CaptionToCustomize />
+    <TableName>sysRepConfig</TableName>
+    <ColumnName>ColumnName</ColumnName>
+    <RowFilter />
+    <RowFilterColumn>RepID = '016' And ColumnNo = '003'</RowFilterColumn>
+    <ValidationDescr />
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>34</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>35</sysSrNo>
+    <recType>DB        </recType>
+    <CaptionToCustomize />
+    <TableName>sysRepConfig</TableName>
+    <ColumnName>ColumnName</ColumnName>
+    <RowFilter />
+    <RowFilterColumn>RepID = '016' And ColumnNo = '004'</RowFilterColumn>
+    <ValidationDescr />
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>35</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>36</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize xml:space="preserve"> </CaptionToCustomize>
+    <TableName xml:space="preserve"> </TableName>
+    <ColumnName xml:space="preserve"> </ColumnName>
+    <RowFilter xml:space="preserve"> </RowFilter>
+    <RowFilterColumn xml:space="preserve"> </RowFilterColumn>
+    <ValidationDescr>Editing via Reports</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>36</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>38</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize xml:space="preserve"> </CaptionToCustomize>
+    <TableName xml:space="preserve"> </TableName>
+    <ColumnName xml:space="preserve"> </ColumnName>
+    <RowFilter xml:space="preserve"> </RowFilter>
+    <RowFilterColumn xml:space="preserve"> </RowFilterColumn>
+    <ValidationDescr>Invoice</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>38</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>43</sysSrNo>
+    <recType>FORM      </recType>
+    <CaptionToCustomize>ExpiryDate</CaptionToCustomize>
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr />
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>43</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>44</sysSrNo>
+    <recType>FORM      </recType>
+    <CaptionToCustomize>EDIX</CaptionToCustomize>
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr />
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>44</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>45</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize />
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr>Inventory Available</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>45</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>51</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize />
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr>Claim for Buying House</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>1</ValidationCboValue>
+    <usersysSrNo>51</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>53</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize />
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr>Show Total in Reports</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>1</ValidationCboValue>
+    <usersysSrNo>53</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>61</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize />
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr>QR More Parameters - Packing &amp; Logistic Control Worksheet - Format 1</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>61</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>75</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize />
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr>Coordination Order Packing</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>75</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>76</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize />
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr>Export Sales Order Packing</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>76</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>77</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize />
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr>Local Sales Order Packing</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>77</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>78</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize />
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr>BackToBack Order Packing</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>78</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>79</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize />
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr>PI version</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>79</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>81</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize />
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr>Offline Inspection Send Mail</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>81</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>93</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize xml:space="preserve"> </CaptionToCustomize>
+    <TableName xml:space="preserve"> </TableName>
+    <ColumnName xml:space="preserve"> </ColumnName>
+    <RowFilter xml:space="preserve"> </RowFilter>
+    <RowFilterColumn xml:space="preserve"> </RowFilterColumn>
+    <ValidationDescr>Order Qty Distribution in PO</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>93</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>95</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize />
+    <TableName />
+    <ColumnName />
+    <RowFilter xml:space="preserve"> </RowFilter>
+    <RowFilterColumn xml:space="preserve"> </RowFilterColumn>
+    <ValidationDescr>Import Purchase Order Packing</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>95</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>96</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize />
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr>Local Purchase Order</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>96</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>97</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize xml:space="preserve"> </CaptionToCustomize>
+    <TableName xml:space="preserve"> </TableName>
+    <ColumnName xml:space="preserve"> </ColumnName>
+    <RowFilter xml:space="preserve"> </RowFilter>
+    <RowFilterColumn xml:space="preserve"> </RowFilterColumn>
+    <ValidationDescr>Customer Purchase Order for GMax</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>97</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>98</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize xml:space="preserve"> </CaptionToCustomize>
+    <TableName xml:space="preserve"> </TableName>
+    <ColumnName xml:space="preserve"> </ColumnName>
+    <RowFilter xml:space="preserve"> </RowFilter>
+    <RowFilterColumn xml:space="preserve"> </RowFilterColumn>
+    <ValidationDescr>Inspection Current Date</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>98</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>99</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize xml:space="preserve"> </CaptionToCustomize>
+    <TableName xml:space="preserve"> </TableName>
+    <ColumnName xml:space="preserve"> </ColumnName>
+    <RowFilter xml:space="preserve"> </RowFilter>
+    <RowFilterColumn xml:space="preserve"> </RowFilterColumn>
+    <ValidationDescr>Exclude PO if Inspection Already Generate</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>99</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>100</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize xml:space="preserve"> </CaptionToCustomize>
+    <TableName xml:space="preserve"> </TableName>
+    <ColumnName xml:space="preserve"> </ColumnName>
+    <RowFilter xml:space="preserve"> </RowFilter>
+    <RowFilterColumn xml:space="preserve"> </RowFilterColumn>
+    <ValidationDescr>Show License Expire Message to admin only</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>100</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>101</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize xml:space="preserve"> </CaptionToCustomize>
+    <TableName xml:space="preserve"> </TableName>
+    <ColumnName xml:space="preserve"> </ColumnName>
+    <RowFilter xml:space="preserve"> </RowFilter>
+    <RowFilterColumn xml:space="preserve"> </RowFilterColumn>
+    <ValidationDescr>Attribute Field for POEDI [FlatWorld]</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>101</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>102</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize xml:space="preserve"> </CaptionToCustomize>
+    <TableName xml:space="preserve"> </TableName>
+    <ColumnName xml:space="preserve"> </ColumnName>
+    <RowFilter xml:space="preserve"> </RowFilter>
+    <RowFilterColumn xml:space="preserve"> </RowFilterColumn>
+    <ValidationDescr>Make Fields Optional in Shipping Invoice[Divine]</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>102</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>103</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize xml:space="preserve"> </CaptionToCustomize>
+    <TableName xml:space="preserve"> </TableName>
+    <ColumnName xml:space="preserve"> </ColumnName>
+    <RowFilter xml:space="preserve"> </RowFilter>
+    <RowFilterColumn xml:space="preserve"> </RowFilterColumn>
+    <ValidationDescr>Load Test Report in TnA If Expired for Repeat Order</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>103</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>104</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize xml:space="preserve"> </CaptionToCustomize>
+    <TableName xml:space="preserve"> </TableName>
+    <ColumnName xml:space="preserve"> </ColumnName>
+    <RowFilter xml:space="preserve"> </RowFilter>
+    <RowFilterColumn xml:space="preserve"> </RowFilterColumn>
+    <ValidationDescr>Multiple Notify Party</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>104</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>105</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize xml:space="preserve"> </CaptionToCustomize>
+    <TableName xml:space="preserve"> </TableName>
+    <ColumnName xml:space="preserve"> </ColumnName>
+    <RowFilter xml:space="preserve"> </RowFilter>
+    <RowFilterColumn xml:space="preserve"> </RowFilterColumn>
+    <ValidationDescr>Vendor Code ON Style</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>105</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>106</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize />
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr>Export Sales Order With Commission</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>106</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>107</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize />
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr>Commission Projection Days Setting</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>107</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>108</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize />
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr>Commission Slab Setting For Indian Inc</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>108</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>109</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize />
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr>Debit Note-Port wise Report File Name</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>109</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>110</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize />
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr>Update PO Shipped Qty on Invoice Ready </ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>110</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>111</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize />
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr>Division wise Commission BreakUp</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>111</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>112</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize />
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr>Commission Costomizable Report For EastEndAppparels</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>112</usersysSrNo>
+  </Table6>
+  <Table6>
+    <CustomerName>FSL SOFTWARE TECHNOLOGY LTD</CustomerName>
+    <ProdRegKey>B4-13651-1994</ProdRegKey>
+    <DisplayName>BuyerEase v6</DisplayName>
+    <ProdCode>B4    </ProdCode>
+    <Version>4</Version>
+    <sysSrNo>113</sysSrNo>
+    <recType>VALID     </recType>
+    <CaptionToCustomize />
+    <TableName />
+    <ColumnName />
+    <RowFilter />
+    <RowFilterColumn />
+    <ValidationDescr>Copy item remark in po remark</ValidationDescr>
+    <CustpRowID>DEL0000107</CustpRowID>
+    <NewCaptionValue />
+    <NewColumnName />
+    <ValidationCboValue>0</ValidationCboValue>
+    <usersysSrNo>113</usersysSrNo>
+  </Table6>
+</NewDataSet>

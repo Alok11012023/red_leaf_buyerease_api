@@ -1,0 +1,2194 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="ComplianceID" type="xs:string" minOccurs="0" />
+                <xs:element name="Descr" type="xs:string" minOccurs="0" />
+                <xs:element name="GradeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="imageName" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyImage" type="xs:base64Binary" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="ComplianceID" type="xs:string" minOccurs="0" />
+                <xs:element name="CriteriaDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Color" type="xs:string" minOccurs="0" />
+                <xs:element name="Marks" type="xs:int" minOccurs="0" />
+                <xs:element name="SignDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="ComplianceID" type="xs:string" minOccurs="0" />
+                <xs:element name="SectionID" type="xs:string" minOccurs="0" />
+                <xs:element name="Section" type="xs:string" minOccurs="0" />
+                <xs:element name="SectionSeqNo" type="xs:int" minOccurs="0" />
+                <xs:element name="SectionRating" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="SectionMaxRating" type="xs:int" minOccurs="0" />
+                <xs:element name="SectionCaption1" type="xs:string" minOccurs="0" />
+                <xs:element name="SectionCaption2" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSection" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSectionSeqNo" type="xs:int" minOccurs="0" />
+                <xs:element name="SubSectionRating" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="SubSectionMaxRating" type="xs:int" minOccurs="0" />
+                <xs:element name="SubSectionCaption1" type="xs:string" minOccurs="0" />
+                <xs:element name="SubSectionCaption2" type="xs:string" minOccurs="0" />
+                <xs:element name="QuesDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="QuesCritical" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="QuesMaxMarks" type="xs:int" minOccurs="0" />
+                <xs:element name="QuesSeqNo" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <Descr>Technical Audit</Descr>
+    <GradeDescr>A (&gt;= 80); B (&gt;= 65); C (&gt;= 55); D (&lt; 55)</GradeDescr>
+    <CompanyName>FSL Software Technologies Ltd.</CompanyName>
+    <imageName>HomeImg02.bmp</imageName>
+    <CompanyImage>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</CompanyImage>
+  </Table0>
+  <Table1>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <CriteriaDescr>A</CriteriaDescr>
+    <Color>#66FF00</Color>
+    <Marks>80</Marks>
+    <SignDescr>&gt;=</SignDescr>
+  </Table1>
+  <Table1>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <CriteriaDescr>B</CriteriaDescr>
+    <Color>#FFFF33</Color>
+    <Marks>65</Marks>
+    <SignDescr>&gt;=</SignDescr>
+  </Table1>
+  <Table1>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <CriteriaDescr>C</CriteriaDescr>
+    <Color>#3300CC</Color>
+    <Marks>55</Marks>
+    <SignDescr>&gt;=</SignDescr>
+  </Table1>
+  <Table1>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <CriteriaDescr>D</CriteriaDescr>
+    <Color>#CC0000</Color>
+    <Marks>55</Marks>
+    <SignDescr>&lt; </SignDescr>
+  </Table1>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Designing</SubSection>
+    <SubSectionSeqNo>1</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>5</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>In house CAD system</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>1</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Designing</SubSection>
+    <SubSectionSeqNo>1</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>5</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Factory have trained designer</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>2</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Designing</SubSection>
+    <SubSectionSeqNo>1</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>5</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Factory has Inhouse pattern/design/die developing process</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>3</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Major facility(Soft line)</SubSection>
+    <SubSectionSeqNo>2</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>15</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Yarn Spinning(Give details)</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>1</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Major facility(Soft line)</SubSection>
+    <SubSectionSeqNo>2</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>15</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Yarn Winding(Give details)</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>2</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Major facility(Soft line)</SubSection>
+    <SubSectionSeqNo>2</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>15</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Weaving(Give details)</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>3</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Major facility(Soft line)</SubSection>
+    <SubSectionSeqNo>2</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>15</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Dyeing(Give details)</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>4</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Major facility(Soft line)</SubSection>
+    <SubSectionSeqNo>2</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>15</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Drying(Give detail)</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>5</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Major facility(Soft line)</SubSection>
+    <SubSectionSeqNo>2</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>15</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Printing(Give details)</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>6</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Major facility(Soft line)</SubSection>
+    <SubSectionSeqNo>2</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>15</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Embroidery(Give details)</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>7</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Major facility(Soft line)</SubSection>
+    <SubSectionSeqNo>2</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>15</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Cutting(Give details)</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>8</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Major facility(Soft line)</SubSection>
+    <SubSectionSeqNo>2</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>15</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Sewing and overlocking machine(Give details)</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>9</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Major facility(Soft line)</SubSection>
+    <SubSectionSeqNo>2</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>15</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Washing facility(Give details)</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>10</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Major facility(Soft line)</SubSection>
+    <SubSectionSeqNo>2</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>15</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Steam pressing(Give details)</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>11</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Major facility(Soft line)</SubSection>
+    <SubSectionSeqNo>2</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>15</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Ironing table(Give details)</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>12</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Major facility(Soft line)</SubSection>
+    <SubSectionSeqNo>2</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>15</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Fabric inspection table(Give details)</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>13</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Major facility(Soft line)</SubSection>
+    <SubSectionSeqNo>2</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>15</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Metal detector</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>14</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Major facility(Soft line)</SubSection>
+    <SubSectionSeqNo>2</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>15</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Carton strapping</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>15</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Major facility(Soft line)</SubSection>
+    <SubSectionSeqNo>2</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>15</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Needle records</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>16</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Customer Base:General Information</SubSection>
+    <SubSectionSeqNo>3</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>4</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Does the factory maintained inspection records/audit reports/CAP records  issued by the buying agency.</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>1</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Customer Base:General Information</SubSection>
+    <SubSectionSeqNo>3</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>4</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Give details of your cusotmer</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>2</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Customer Base:General Information</SubSection>
+    <SubSectionSeqNo>3</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>4</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Give details of % business with each customer</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>3</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Customer Base:General Information</SubSection>
+    <SubSectionSeqNo>3</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>4</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Give details of each buying agency</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>4</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Customer Base:General Information</SubSection>
+    <SubSectionSeqNo>3</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>4</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Does the factory has been audited by other customer</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>5</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Customer Base:General Information</SubSection>
+    <SubSectionSeqNo>3</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>4</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Doe the factoy is out of risk(Give details)</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>6</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Major Facilies(Hard line)</SubSection>
+    <SubSectionSeqNo>4</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>15</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Tool Room(Give details)</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>1</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Major Facilies(Hard line)</SubSection>
+    <SubSectionSeqNo>4</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>15</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Plating Plant(Gived details)</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>2</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Major Facilies(Hard line)</SubSection>
+    <SubSectionSeqNo>4</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>15</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Powder Coating(Give details)</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>3</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Major Facilies(Hard line)</SubSection>
+    <SubSectionSeqNo>4</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>15</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Polishing(Give details)</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>4</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Major Facilies(Hard line)</SubSection>
+    <SubSectionSeqNo>4</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>15</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Seasoning Plant/Wood treatment plant(Give details)</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>10</QuesMaxMarks>
+    <QuesSeqNo>5</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Major Facilies(Hard line)</SubSection>
+    <SubSectionSeqNo>4</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>15</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Sand Blasting Plant</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>6</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Major Facilies(Hard line)</SubSection>
+    <SubSectionSeqNo>4</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>15</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Etching/Frosting m/c(Give details)</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>7</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Major Facilies(Hard line)</SubSection>
+    <SubSectionSeqNo>4</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>15</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Grinding/Welding m/c(Give details)</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>8</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Major Facilies(Hard line)</SubSection>
+    <SubSectionSeqNo>4</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>15</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Lacquaring plant</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>9</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Major Facilies(Hard line)</SubSection>
+    <SubSectionSeqNo>4</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>15</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Glass/Metal etching</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>10</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Major Facilies(Hard line)</SubSection>
+    <SubSectionSeqNo>4</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>15</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Casting unit</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>11</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Major Facilies(Hard line)</SubSection>
+    <SubSectionSeqNo>4</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>15</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Buffing unit</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>12</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Major Facilies(Hard line)</SubSection>
+    <SubSectionSeqNo>4</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>15</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Glass furnace</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>10</QuesMaxMarks>
+    <QuesSeqNo>13</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Major Facilies(Hard line)</SubSection>
+    <SubSectionSeqNo>4</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>15</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Other</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>14</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Raw Material Sourcing</SubSection>
+    <SubSectionSeqNo>5</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>2</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Does the factory purchase raw materials from their certified/approved vendors/supplier</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>1</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Raw Material Sourcing</SubSection>
+    <SubSectionSeqNo>5</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>2</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr />
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>2</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Plants,Lab &amp; equipments</SubSection>
+    <SubSectionSeqNo>6</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>5</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Does the factory have inhouse lab</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>1</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Plants,Lab &amp; equipments</SubSection>
+    <SubSectionSeqNo>6</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>5</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Does the factory have Effluent treatment plant</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>2</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000010</SectionID>
+    <Section>Facilities/Utilities</Section>
+    <SectionSeqNo>1</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection>Plants,Lab &amp; equipments</SubSection>
+    <SubSectionSeqNo>6</SubSectionSeqNo>
+    <SubSectionRating>1</SubSectionRating>
+    <SubSectionMaxRating>5</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Does the factory have sufficient equipments to checks their product at the initial stage &amp; final stage</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>3</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000008</SectionID>
+    <Section>Organisation</Section>
+    <SectionSeqNo>2</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>20</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Does factory is own?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>4</QuesMaxMarks>
+    <QuesSeqNo>1</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000008</SectionID>
+    <Section>Organisation</Section>
+    <SectionSeqNo>2</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>20</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Does factory has Govt approved registation &amp; licence to work?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>4</QuesMaxMarks>
+    <QuesSeqNo>2</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000008</SectionID>
+    <Section>Organisation</Section>
+    <SectionSeqNo>2</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>20</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Does the factory has valid export licence</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>3</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000008</SectionID>
+    <Section>Organisation</Section>
+    <SectionSeqNo>2</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>20</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Does the factory is 100% EOU?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>4</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000008</SectionID>
+    <Section>Organisation</Section>
+    <SectionSeqNo>2</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>20</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Does factory follow organisation hierarchy?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>5</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000008</SectionID>
+    <Section>Organisation</Section>
+    <SectionSeqNo>2</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>20</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Total Factory area (in Square Meter)</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>6</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000008</SectionID>
+    <Section>Organisation</Section>
+    <SectionSeqNo>2</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>20</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Local language used at shop floor/factory</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>7</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000008</SectionID>
+    <Section>Organisation</Section>
+    <SectionSeqNo>2</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>20</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Factory does not used subcontractor process to finished the product.</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>4</QuesMaxMarks>
+    <QuesSeqNo>8</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000008</SectionID>
+    <Section>Organisation</Section>
+    <SectionSeqNo>2</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>20</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Factory does not used contract workers</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>9</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000008</SectionID>
+    <Section>Organisation</Section>
+    <SectionSeqNo>2</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>20</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Factory has valid registration certificate for their contract workers</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>10</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000008</SectionID>
+    <Section>Organisation</Section>
+    <SectionSeqNo>2</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>20</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Total monthly Producttion capacity(CBM)?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>11</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000008</SectionID>
+    <Section>Organisation</Section>
+    <SectionSeqNo>2</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>20</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Average monthly despached(CBM)?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>12</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000008</SectionID>
+    <Section>Organisation</Section>
+    <SectionSeqNo>2</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>20</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Factory peak season?(Give detials)</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>13</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000008</SectionID>
+    <Section>Organisation</Section>
+    <SectionSeqNo>2</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>20</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Factory Process &amp; Product(Give details)</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>14</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000008</SectionID>
+    <Section>Organisation</Section>
+    <SectionSeqNo>2</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>20</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Type of Organisation: Manufacturer,Trading Company &amp; Other(Give details)</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>15</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000009</SectionID>
+    <Section>No. Of Employees</Section>
+    <SectionSeqNo>3</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1>Male</SectionCaption1>
+    <SectionCaption2>Female</SectionCaption2>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Total number of permanent employee</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>1</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000009</SectionID>
+    <Section>No. Of Employees</Section>
+    <SectionSeqNo>3</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1>Male</SectionCaption1>
+    <SectionCaption2>Female</SectionCaption2>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Total number of Contract workers</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>2</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000009</SectionID>
+    <Section>No. Of Employees</Section>
+    <SectionSeqNo>3</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1>Male</SectionCaption1>
+    <SectionCaption2>Female</SectionCaption2>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Production Manager</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>3</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000009</SectionID>
+    <Section>No. Of Employees</Section>
+    <SectionSeqNo>3</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1>Male</SectionCaption1>
+    <SectionCaption2>Female</SectionCaption2>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Quality Manager</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>4</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000009</SectionID>
+    <Section>No. Of Employees</Section>
+    <SectionSeqNo>3</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1>Male</SectionCaption1>
+    <SectionCaption2>Female</SectionCaption2>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Production supervisor</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>5</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000009</SectionID>
+    <Section>No. Of Employees</Section>
+    <SectionSeqNo>3</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1>Male</SectionCaption1>
+    <SectionCaption2>Female</SectionCaption2>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Production Assisstant</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>6</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000009</SectionID>
+    <Section>No. Of Employees</Section>
+    <SectionSeqNo>3</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1>Male</SectionCaption1>
+    <SectionCaption2>Female</SectionCaption2>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Quality Supervisor</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>7</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000009</SectionID>
+    <Section>No. Of Employees</Section>
+    <SectionSeqNo>3</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1>Male</SectionCaption1>
+    <SectionCaption2>Female</SectionCaption2>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Quality Assisstance</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>8</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000009</SectionID>
+    <Section>No. Of Employees</Section>
+    <SectionSeqNo>3</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1>Male</SectionCaption1>
+    <SectionCaption2>Female</SectionCaption2>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Finishing Staff</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>9</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000009</SectionID>
+    <Section>No. Of Employees</Section>
+    <SectionSeqNo>3</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1>Male</SectionCaption1>
+    <SectionCaption2>Female</SectionCaption2>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Packing Staff</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>10</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000009</SectionID>
+    <Section>No. Of Employees</Section>
+    <SectionSeqNo>3</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1>Male</SectionCaption1>
+    <SectionCaption2>Female</SectionCaption2>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Despatch staff</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>11</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000009</SectionID>
+    <Section>No. Of Employees</Section>
+    <SectionSeqNo>3</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1>Male</SectionCaption1>
+    <SectionCaption2>Female</SectionCaption2>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Field staff</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>12</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000009</SectionID>
+    <Section>No. Of Employees</Section>
+    <SectionSeqNo>3</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1>Male</SectionCaption1>
+    <SectionCaption2>Female</SectionCaption2>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Security staff</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>13</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000009</SectionID>
+    <Section>No. Of Employees</Section>
+    <SectionSeqNo>3</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1>Male</SectionCaption1>
+    <SectionCaption2>Female</SectionCaption2>
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Office staff</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>14</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000013</SectionID>
+    <Section>General Remark</Section>
+    <SectionSeqNo>4</SectionSeqNo>
+    <SectionRating>0</SectionRating>
+    <SectionMaxRating>0</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Remark</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>0</QuesMaxMarks>
+    <QuesSeqNo>1</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000032</SectionID>
+    <Section>Internal Quality Control</Section>
+    <SectionSeqNo>5</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>30</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Does the factory have internal quality procedures/documents</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>1</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000032</SectionID>
+    <Section>Internal Quality Control</Section>
+    <SectionSeqNo>5</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>30</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Does factory use outgoing AQL-level in process</QuesDescr>
+    <QuesCritical>1</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>2</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000032</SectionID>
+    <Section>Internal Quality Control</Section>
+    <SectionSeqNo>5</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>30</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Does the factory have trained QA/QC staff</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>3</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000032</SectionID>
+    <Section>Internal Quality Control</Section>
+    <SectionSeqNo>5</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>30</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Does the factory carry internal inspection on goods</QuesDescr>
+    <QuesCritical>1</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>4</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000032</SectionID>
+    <Section>Internal Quality Control</Section>
+    <SectionSeqNo>5</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>30</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Does the factory keep records of internal inspection</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>5</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000032</SectionID>
+    <Section>Internal Quality Control</Section>
+    <SectionSeqNo>5</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>30</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Does the factory keep check of incoming raw materials against the given specifications</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>6</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000032</SectionID>
+    <Section>Internal Quality Control</Section>
+    <SectionSeqNo>5</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>30</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Does the factory keep records of raw material checking</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>7</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000032</SectionID>
+    <Section>Internal Quality Control</Section>
+    <SectionSeqNo>5</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>30</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Does the factory checks transit packaging as per the customer's specification</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>8</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000032</SectionID>
+    <Section>Internal Quality Control</Section>
+    <SectionSeqNo>5</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>30</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Does the factory maintain technical file for their received order</QuesDescr>
+    <QuesCritical>1</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>9</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000032</SectionID>
+    <Section>Internal Quality Control</Section>
+    <SectionSeqNo>5</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>30</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Does the factory have list of approved suppliers</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>10</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000032</SectionID>
+    <Section>Internal Quality Control</Section>
+    <SectionSeqNo>5</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>30</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Is there appropriate safety certification available for their products(If applicable)</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>11</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000032</SectionID>
+    <Section>Internal Quality Control</Section>
+    <SectionSeqNo>5</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>30</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Does the factory have a records of Material Safety Data sheet for chemicals used in the process</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>12</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000032</SectionID>
+    <Section>Internal Quality Control</Section>
+    <SectionSeqNo>5</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>30</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Does different production batches easily identified(Order number)</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>13</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000032</SectionID>
+    <Section>Internal Quality Control</Section>
+    <SectionSeqNo>5</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>30</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Is customer property suitably cared(sealed/approved sample)</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>14</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000032</SectionID>
+    <Section>Internal Quality Control</Section>
+    <SectionSeqNo>5</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>30</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Is there an effective positive released process before the goods leave the factory (Based on final inspection status or authorised approval)</QuesDescr>
+    <QuesCritical>1</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>15</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000032</SectionID>
+    <Section>Internal Quality Control</Section>
+    <SectionSeqNo>5</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>30</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Is there a separate area for packed goods/despatched section</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>16</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000032</SectionID>
+    <Section>Internal Quality Control</Section>
+    <SectionSeqNo>5</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>30</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Does the factory mentioend raw material specification in the purchase order</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>17</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000032</SectionID>
+    <Section>Internal Quality Control</Section>
+    <SectionSeqNo>5</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>30</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Does the factory have separate space for rejected goods.</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>18</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000033</SectionID>
+    <Section>Social Standards</Section>
+    <SectionSeqNo>6</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>15</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>House keeping is neat and clean in all areas</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>1</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000033</SectionID>
+    <Section>Social Standards</Section>
+    <SectionSeqNo>6</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>15</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Factory have sufficient lighting in all areas</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>2</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000033</SectionID>
+    <Section>Social Standards</Section>
+    <SectionSeqNo>6</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>15</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Factory have proper ventilation in all areas</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>3</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000033</SectionID>
+    <Section>Social Standards</Section>
+    <SectionSeqNo>6</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>15</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Toilets are clean</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>4</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000033</SectionID>
+    <Section>Social Standards</Section>
+    <SectionSeqNo>6</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>15</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Are work temperatures kept safe and healthy levels?</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>5</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000033</SectionID>
+    <Section>Social Standards</Section>
+    <SectionSeqNo>6</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>15</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Does the factory employed child labor</QuesDescr>
+    <QuesCritical>1</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>6</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000033</SectionID>
+    <Section>Social Standards</Section>
+    <SectionSeqNo>6</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>15</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Are emergency exits unblocked</QuesDescr>
+    <QuesCritical>1</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>7</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000033</SectionID>
+    <Section>Social Standards</Section>
+    <SectionSeqNo>6</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>15</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Accomodation is clealy segrefated from the production area(if provided)</QuesDescr>
+    <QuesCritical>1</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>8</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000033</SectionID>
+    <Section>Social Standards</Section>
+    <SectionSeqNo>6</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>15</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Does Factory provide machinery safe guard and PPE to the workers</QuesDescr>
+    <QuesCritical>1</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>9</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000033</SectionID>
+    <Section>Social Standards</Section>
+    <SectionSeqNo>6</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>15</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Does Factory provide reasonable first aid facility to the workers</QuesDescr>
+    <QuesCritical>1</QuesCritical>
+    <QuesMaxMarks>1</QuesMaxMarks>
+    <QuesSeqNo>10</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000033</SectionID>
+    <Section>Social Standards</Section>
+    <SectionSeqNo>6</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>15</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Factroy provide wages as per minimum wages act and overtime as per legal law</QuesDescr>
+    <QuesCritical>1</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>11</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000038</SectionID>
+    <Section>Management willingness</Section>
+    <SectionSeqNo>7</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>4</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Does management agreed to works on given Corrective action plan</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>1</QuesSeqNo>
+  </Table2>
+  <Table2>
+    <ComplianceID>DEL0000003</ComplianceID>
+    <SectionID>DEL0000038</SectionID>
+    <Section>Management willingness</Section>
+    <SectionSeqNo>7</SectionSeqNo>
+    <SectionRating>1</SectionRating>
+    <SectionMaxRating>4</SectionMaxRating>
+    <SectionCaption1 />
+    <SectionCaption2 />
+    <SubSection />
+    <SubSectionSeqNo>0</SubSectionSeqNo>
+    <SubSectionRating>0</SubSectionRating>
+    <SubSectionMaxRating>0</SubSectionMaxRating>
+    <SubSectionCaption1 />
+    <SubSectionCaption2 />
+    <QuesDescr>Does management attitude in right direction to improvement in quality area</QuesDescr>
+    <QuesCritical>0</QuesCritical>
+    <QuesMaxMarks>2</QuesMaxMarks>
+    <QuesSeqNo>2</QuesSeqNo>
+  </Table2>
+</NewDataSet>

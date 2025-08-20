@@ -1,0 +1,132 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="LocID" type="xs:string" minOccurs="0" />
+                <xs:element name="IIVArticleNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ArticleSrNo" type="xs:int" minOccurs="0" />
+                <xs:element name="CompanyID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoType" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoContactID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoContactName" type="xs:string" minOccurs="0" />
+                <xs:element name="ArticleDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Purpose" type="xs:string" minOccurs="0" />
+                <xs:element name="IsReturnable" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="Status" type="xs:string" minOccurs="0" />
+                <xs:element name="CancelID" type="xs:string" minOccurs="0" />
+                <xs:element name="CancelReason" type="xs:string" minOccurs="0" />
+                <xs:element name="Remarks" type="xs:string" minOccurs="0" />
+                <xs:element name="recDirty" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="recEnable" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="recUser" type="xs:string" minOccurs="0" />
+                <xs:element name="recdt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recAddUser" type="xs:string" minOccurs="0" />
+                <xs:element name="recAdddt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="AssoHdrDS" type="xs:string" minOccurs="0" />
+                <xs:element name="recAddUserName" type="xs:string" minOccurs="0" />
+                <xs:element name="recUserName" type="xs:string" minOccurs="0" />
+                <xs:element name="NameOfRep" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="ArticleIssueHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="SampleRqstHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="Qty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="recEnable" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="recDirty" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="Item_Code" type="xs:string" minOccurs="0" />
+                <xs:element name="Item_Ref_No" type="xs:string" minOccurs="0" />
+                <xs:element name="Item_Description" type="xs:string" minOccurs="0" />
+                <xs:element name="NumVal1" type="xs:decimal" minOccurs="0" />
+                <xs:element name="NumVal2" type="xs:decimal" minOccurs="0" />
+                <xs:element name="NumVal3" type="xs:decimal" minOccurs="0" />
+                <xs:element name="SampleRqstHdrDS" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorDS" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <pRowID>DEL0000005</pRowID>
+    <LocID>DEL</LocID>
+    <IIVArticleNo>FSLS-01</IIVArticleNo>
+    <ArticleSrNo>1</ArticleSrNo>
+    <CompanyID>DEL0000761</CompanyID>
+    <AssoType>01</AssoType>
+    <AssoHdrID>DEL0000877</AssoHdrID>
+    <AssoContactID>DEL0001737</AssoContactID>
+    <AssoContactName>Buyer ABC Testing XYZ</AssoContactName>
+    <ArticleDate>2015-10-13T00:00:00+05:30</ArticleDate>
+    <Purpose>G</Purpose>
+    <IsReturnable>1</IsReturnable>
+    <Status>00</Status>
+    <CancelID xml:space="preserve">          </CancelID>
+    <CancelReason />
+    <Remarks />
+    <recDirty>1</recDirty>
+    <recEnable>1</recEnable>
+    <recUser>DEL0000002</recUser>
+    <recdt>2015-10-14T08:57:54.217+05:30</recdt>
+    <recAddUser>DEL0000002</recAddUser>
+    <recAdddt>2015-10-12T17:12:16.873+05:30</recAdddt>
+    <AssoHdrDS>100319 - Mortex</AssoHdrDS>
+    <recAddUserName>Administrator</recAddUserName>
+    <recUserName>Administrator</recUserName>
+    <NameOfRep>Reprentative Vivek</NameOfRep>
+  </Table0>
+  <Table1>
+    <pRowID>DEL0000010</pRowID>
+    <ArticleIssueHdrID>DEL0000005</ArticleIssueHdrID>
+    <SampleRqstHdrID xml:space="preserve">          </SampleRqstHdrID>
+    <SizeID xml:space="preserve">          </SizeID>
+    <ColorID xml:space="preserve">          </ColorID>
+    <ItemID>DEL0008565</ItemID>
+    <Qty>156.0000</Qty>
+    <recEnable>1</recEnable>
+    <recDirty>1</recDirty>
+    <Item_Code>__1000</Item_Code>
+    <Item_Ref_No>A113381.V.TS.VX</Item_Ref_No>
+    <Item_Description>LADIES : T-SHIRT ( __1000 )</Item_Description>
+    <NumVal1>0.0000</NumVal1>
+    <NumVal2>0.0000</NumVal2>
+    <NumVal3>1.0000</NumVal3>
+    <SampleRqstHdrDS xml:space="preserve">          </SampleRqstHdrDS>
+    <ColorDS />
+  </Table1>
+  <Table1>
+    <pRowID>DEL0000011</pRowID>
+    <ArticleIssueHdrID>DEL0000005</ArticleIssueHdrID>
+    <SampleRqstHdrID xml:space="preserve">          </SampleRqstHdrID>
+    <SizeID xml:space="preserve">          </SizeID>
+    <ColorID xml:space="preserve">          </ColorID>
+    <ItemID>DEL0008566</ItemID>
+    <Qty>485.0000</Qty>
+    <recEnable>1</recEnable>
+    <recDirty>1</recDirty>
+    <Item_Code>__1001</Item_Code>
+    <Item_Ref_No>A113382.G.TS.VX</Item_Ref_No>
+    <Item_Description>BOYS 3-6 : T-SHIRT ( __1001 )</Item_Description>
+    <NumVal1>0.0000</NumVal1>
+    <NumVal2>0.0000</NumVal2>
+    <NumVal3>1.0000</NumVal3>
+    <SampleRqstHdrDS xml:space="preserve">          </SampleRqstHdrDS>
+    <ColorDS />
+  </Table1>
+</NewDataSet>

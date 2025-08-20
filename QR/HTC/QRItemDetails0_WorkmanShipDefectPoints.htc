@@ -1,0 +1,579 @@
+<PUBLIC:COMPONENT>
+
+<PUBLIC:PROPERTY NAME="headingColor" PUT="putHeadingColor" />
+<PUBLIC:PROPERTY NAME="headingForeColor" PUT="putHeadingForeColor" />
+<PUBLIC:PROPERTY NAME="selectedColor" PUT="putSelectedColor" />
+<PUBLIC:PROPERTY NAME="selectedForeColor" PUT="putSelectedForeColor" />
+<PUBLIC:PROPERTY NAME="unselectedColor" PUT="putUnselectedColor" />
+<PUBLIC:PROPERTY NAME="unselectedForeColor" PUT="putUnselectedForeColor" />
+<PUBLIC:PROPERTY NAME="gridColor" PUT="putGridColor" />
+<PUBLIC:PROPERTY NAME="cursor" PUT="putCursor" />
+<PUBLIC:PROPERTY NAME="font" PUT="putFont" />
+
+<PUBLIC:PROPERTY NAME="cols" GET="getCols" />
+<PUBLIC:PROPERTY NAME="records" GET="getRecords" />
+<PUBLIC:PROPERTY NAME="listIndex" GET="getListIndex" PUT="putListIndex" />
+<PUBLIC:PROPERTY NAME="itemData" GET="getItemData" PUT="putItemData" />
+<PUBLIC:PROPERTY NAME="ColFont" GET="getColFont" PUT="putColFont" />
+<PUBLIC:PROPERTY NAME="item" GET="getItem" />
+<PUBLIC:PROPERTY NAME="micols" GET="getcols" />
+
+<PUBLIC:PROPERTY NAME="heading" PUT="putHeading" />
+
+<PUBLIC:PROPERTY NAME="helpString" PUT="puthelpString" />
+
+<PUBLIC:METHOD NAME="clear" />
+<PUBLIC:METHOD NAME="addItem" />
+<PUBLIC:METHOD NAME="addBreakItem" />
+<PUBLIC:METHOD NAME="removeItem" />
+<PUBLIC:METHOD NAME="editItem" />
+
+<PUBLIC:ATTACH EVENT="onload" FOR="window" HANDLER="initialize" />
+<PUBLIC:ATTACH EVENT="onkeydown" FOR="element" HANDLER="handleKeyDown" />
+
+<PUBLIC:EVENT NAME="onLoad" ID=objLoad />
+<PUBLIC:EVENT NAME="onSelect" ID=objSelect />
+<PUBLIC:EVENT NAME="onRowChange" ID=objRowChange />
+
+<SCRIPT LANGUAGE="javascript">
+
+	//------ Constants ------//
+
+	//-- Defaults --//
+	var DEFAULT_SELECTED_COLOR = "LightYellow";
+	var DEFAULT_SELECTED_FORECOLOR = "black";
+	var DEFAULT_UNSELECTED_COLOR = "white";
+	var DEFAULT_UNSELECTED_FORECOLOR = "Black";
+	var DEFAULT_GRID_COLOR = "White";
+	var DEFAULT_HEADING_COLOR = "#e2e2e2";
+	var DEFAULT_HEADING_FORECOLOR = "Black";
+	var DEFAULT_CURSOR = "pointer";
+	var DEFAULT_FONT = "Arial";
+
+	//-- Keyboard Constants --//
+	var KEY_RETURN = 13;
+	var KEY_UP_ARROW = 38;
+	var KEY_DOWN_ARROW = 40;
+	var KEY_ESCAPE = 27;
+
+	//------ Member Variables ------//
+	
+	//-- Style Properties --//
+	var msHeadingColor;
+	var msHeadingForeColor;
+	var msSelectedColor;
+	var msSelectedForeColor;
+	var msUnselectedColor;
+	var msUnselectedForeColor;
+	var msGridColor;
+	var msCursor;
+	var msFont;	
+	var Helpstring;
+	
+	//-- Attributes --//
+	var miCols = 0;
+	var miRows = 0;
+	var miRecords = 0;
+	
+	var miListIndex = -1;
+	var maItemData = new Array();
+	var maColFont = new Array();
+	
+	//--------------- Properties --------------//
+	function putHeadingColor(s)
+	{
+		msHeadingColor = s;
+	}
+	function puthelpString(s)
+	{
+		Helpstring=s
+	}
+	
+	function putHeadingForeColor(s)
+	{		
+		msHeadingForeColor = s;
+	}
+	
+	function putSelectedColor(s)
+	{
+		msSelectedColor = s;
+	}
+	
+	function putSelectedForeColor(s)
+	{
+		msSelectedForeColor = s;
+	}
+	
+	function putUnselectedColor(s)
+	{
+		msUnselectedColor = s;
+	}
+	
+	function putUnselectedForeColor(s)
+	{
+		msUnselectedForeColor = s;
+	}
+	
+	function putGridColor(s)
+	{
+		msGridColor = s;
+	}
+	
+	function putGridForeColor(s)
+	{
+		msGridForeColor = s;
+	}
+	
+	function putCursor(s)
+	{
+		msCursor = s;
+	}
+	
+	function putFont(s)
+	{
+		msFont = s;
+	}
+
+
+	function getCols()
+	{
+		return miCols;
+	}
+
+	function getRecords()
+	{
+		return miRecords;
+	}
+
+	function putHeading(sHeading)
+	{
+		var objRow;
+		var objCell;
+		var aCells;
+		var i;
+		
+		objRow = element.rows[0];
+		if (objRow==undefined) objRow = element.insertRow();
+
+		clearRowCells(objRow);
+		
+		aCells = sHeading.split("|");
+		
+		miCols = aCells.length;			//set number cols = to cols in heading
+		
+		for (i=0; i<aCells.length; i++)
+		{		
+			objCell = objRow.insertCell();
+			objCell.innerHTML = aCells[i];
+			objCell.style.backgroundColor = msHeadingColor;
+			objCell.style.fontWeight = "bold";	
+			objCell.style.fontSize = "xx-small";	
+			objCell.style.color = msHeadingForeColor;
+			objCell.style.borderTop = "none";
+			objCell.style.borderLeft = "none";
+			objCell.align = "center";
+		}
+		
+		return objCell;
+	}
+	function getmicols()
+	{
+	return micols
+	}
+
+	function getListIndex()
+	{
+		return miListIndex;
+	}
+	
+	function putListIndex(iNewIndex)
+	{
+		var iCol;
+		var iRow;
+		var iNewRow;
+		
+		if (isNaN(iNewIndex) == false)
+		{
+			iNewRow = getRowIndexFromListIndex(iNewIndex);
+			
+			if (iNewRow >= 1 && iNewRow <= miRows)
+			{
+				
+				if (miListIndex != -1)		//-- if item already selected clear highlight--//
+				{
+				
+					iRow = getRowIndexFromListIndex(miListIndex);
+					if (iRow > -1)
+					{
+				
+						for (iCol=0; iCol<miCols; iCol++)
+						{
+				
+							element.rows(iRow).cells(iCol).style.backgroundColor = msUnselectedColor;
+							element.rows(iRow).cells(iCol).style.color = msUnselectedForeColor;
+						}
+					}
+				}
+				for (iCol=0; iCol<miCols; iCol++)
+				{
+					element.rows(iNewRow).cells(iCol).style.backgroundColor = msSelectedColor;	
+					element.rows(iNewRow).cells(iCol).style.color = msSelectedForeColor;
+				}
+
+				miListIndex = iNewIndex;
+
+				//-- raise event --//
+				objEvent = createEventObject();
+				objEvent.result = miListIndex;
+				objEvent.itemData = maItemData[miListIndex];
+				
+				objRowChange.fire(objEvent);
+				
+				delete objEvent;
+				
+			}
+		}
+		else
+			alert("List index must be a number!");
+			
+	}
+	
+	function getItemData(iListIndex)
+	{
+		return maItemData[iListIndex];
+	}
+
+	function putItemData(iListIndex, s)
+	{
+		maItemData[iListIndex] = s;
+	}
+
+	function getColFont(iListIndex)
+	{
+		return maColFont[iListIndex];
+	}
+
+	function putColFont(iListIndex, s)
+	{
+	var iCol;
+	for (iCol=0; iCol<miCols; iCol++)
+	{
+	maColFont[iCol]=msFont;
+	}
+	
+		maColFont[iListIndex] = s;
+	}
+
+	function getItem(iListIndex)
+	{
+		var iRow;
+		var iCol;
+		var sReturn="";
+		
+		iRow = getRowIndexFromListIndex(iListIndex);
+
+		for (iCol=0; iCol<miCols; iCol++)
+		{	
+			sReturn	+= element.rows(iRow).cells(iCol).innerText + "|"
+		}
+		return sReturn.substr(0, sReturn.length-1);
+	}
+
+	
+	function putItemData(iListIndex, s)
+	{
+		maItemData[iListIndex] = s;
+	}
+
+
+	//--------------- Event Functions ---------------//
+	function initialize()
+	{ 
+	    // initialize the properties
+
+	    if (msSelectedColor == null) 
+	         msSelectedColor = DEFAULT_SELECTED_COLOR;
+	    if (msSelectedForeColor == null) 
+	         msSelectedForeColor = DEFAULT_SELECTED_FORECOLOR;
+	    if (msUnselectedColor == null) 
+	         msUnselectedColor = DEFAULT_UNSELECTED_COLOR;
+	    if (msUnselectedForeColor == null) 
+	         msUnselectedForeColor = DEFAULT_UNSELECTED_FORECOLOR;
+	    if (msGridColor == null) 
+	         msGridColor = DEFAULT_GRID_COLOR;
+	    if (msHeadingColor == null) 
+	         msHeadingColor = DEFAULT_HEADING_COLOR;
+	    if (msHeadingForeColor == null) 
+	         msHeadingForeColor = DEFAULT_HEADING_FORECOLOR;
+
+	    if (msCursor == null) 
+	         msCursor = DEFAULT_CURSOR;
+	    if (msFont == null) 
+	         msFont = DEFAULT_FONT;
+		refresh();
+		
+		objEvent = createEventObject();				
+		objLoad.fire(objEvent);	
+		
+		//delete objEvent;	
+		
+	}
+
+	function handleKeyDown()
+	{
+		switch (event.keyCode)
+		{
+			case (KEY_UP_ARROW):
+			{
+				listIndex = (miListIndex-1);
+				break;
+			}
+			case (KEY_DOWN_ARROW):
+			{
+				listIndex = (miListIndex+1);
+				break;
+			}
+			case (KEY_RETURN):
+			{
+				rowSelect();
+				break;
+			}
+		}
+	}
+
+	function cellClick()
+	{
+		if(event.srcElement.id!='')
+			listIndex =  event.srcElement.parentElement.parentElement.id          //Number(event.srcElement.parentElement.id);	//-- cell traps event but row has id --//
+		else
+			listIndex =  event.srcElement.parentElement.id          //Number(event.srcElement.parentElement.id);	//-- cell traps event but row has id --//
+	}
+	
+	function rowSelect()
+	{
+		//-- raise event --//
+		objEvent = createEventObject();
+		objEvent.result = miListIndex;
+		objEvent.itemData = maItemData[miListIndex];
+		objEvent.listindex = miListIndex;
+				
+		objSelect.fire(objEvent);
+	
+		delete objEvent;
+	}
+
+	//------------------- Methods ------------------//
+	
+	function addItem(sText, sItemData, jMode, sIsDefect, jFeedDefect)
+	{
+	    var str;
+		var butup;
+		var objRow;
+		var objCell;
+		var aCells, aIsDefect;
+		var i, j, IsDefect;
+
+		aCells = sText.split("|");		//-- split multiple columns --// 
+		aIsDefect = sIsDefect.split("|");		//-- split multiple columns --// 
+        
+		
+		miCols = 8;     // aCells.length;			//-- set number cols = to cols being added --//
+		miRows++;						//-- increment rows --//
+		miRecords++;					//-- increment records --//
+		maItemData[miRecords] = sItemData;			//-- store item data in array --//
+
+		objRow = element.insertRow();
+		objRow.setAttribute("id", miRecords);		//-- assign listindex --//
+
+		for(i=0;i<miCols;i++) {
+		        objCell = objRow.insertCell();
+
+		        switch (i) {
+		                case 1:             // Defect Code
+		                    str = "<input type='text' name='txtWorkmanshipDefectPoint_DefectCode' id='txtWorkmanshipDefectPoint_DefectCode' value='" + aCells[2] + "' " 
+				                    + ((jMode>0) ? " onblur='LoadDefectCodeDetails("+(miRows-1)+",2)' " : " readOnly " )
+				                    + " class='InputNoBorder questions' style='width:70px; background-color: transparent; ' />"
+                                + "<span name='divWorkmanshipDefectPoint_DefectCodeMessage' id='divWorkmanshipDefectPoint_DefectCodeMessage' class='ErrorMessage' style='visibility:" + ((jMode > 0 && IsBlank(aCells[1]) && !IsBlank(aCells[2]) && jFeedDefect == 1) ? "" : "hidden") + "'><br />New</span>"
+				                + "<input type='hidden' name='hdWorkmanshipDefectPoint_DefectID' id='hdWorkmanshipDefectPoint_DefectID' value='"+aCells[1]+"' />"
+				                + "<input type='hidden' name='hdWorkmanshipDefectPoint_RowID' id='hdWorkmanshipDefectPoint_RowID' value='" + sItemData + "' />"
+				                + "<input type='hidden' name='hdWorkmanshipDefectPoint_DefectCode2' id='hdWorkmanshipDefectPoint_DefectCode2' value='" + aCells[2] + "' />"
+                                + "<input type='hidden' name='hdWorkmanshipDefectPoint_DefectMessage' id='hdWorkmanshipDefectPoint_DefectMessage' value='" + aCells[4] + "' />"
+				                + "<input type='hidden' name='hdWorkmanshipDefectPoint_ChkDefect0' id='hdWorkmanshipDefectPoint_ChkDefect0' value='" + aIsDefect[0] + "' />"
+				                + "<input type='hidden' name='hdWorkmanshipDefectPoint_ChkDefect1' id='hdWorkmanshipDefectPoint_ChkDefect1' value='" + aIsDefect[1] + "' />"
+				                + "<input type='hidden' name='hdWorkmanshipDefectPoint_ChkDefect2' id='hdWorkmanshipDefectPoint_ChkDefect2' value='" + aIsDefect[2] + "' />"
+				                + "<input type='hidden' name='hdWorkmanshipDefectPoint_CriticalType' id='hdWorkmanshipDefectPoint_CriticalType' value='" + aCells[9] + "' />"
+				                + "<input type='hidden' name='hdWorkmanshipDefectPoint_MajorType' id='hdWorkmanshipDefectPoint_MajorType' value='" + aCells[10] + "' />"
+				                + "<input type='hidden' name='hdWorkmanshipDefectPoint_MinorType' id='hdWorkmanshipDefectPoint_MinorType' value='" + aCells[11] + "' />";
+		                    objCell.innerHTML = str;
+		                    break;
+		                case 2:             // Defect Name
+		                    str = "<input type='text' name='txtWorkmanshipDefectPoint_DefectName' id='txtWorkmanshipDefectPoint_DefectName' value='" + aCells[3] + "' maxlength='250' class='InputNoBorder XXSmall' style='BACKGROUND-COLOR: transparent; TEXT-ALIGN: left; Width:100%;' " + ((jMode > 0 && IsBlank(aCells[1]) && jFeedDefect == 1) ? "" : "readOnly") + " />" 
+                                  + "<span name='divWorkmanshipDefectPoint_DefectMessage' id='divWorkmanshipDefectPoint_DefectMessage' class='ErrorMessage' style='visibility:" + (!IsBlank(aCells[4]) ? "" : "hidden") + "'><br />" + aCells[4] + "</span>";
+		                        objCell.innerHTML = str;
+		                        break;
+		                case 3:             // Defect 0
+		                case 4:             // Defect 1
+		                case 5:             // Defect 2
+		                        j = i - 3;
+		                        str = "<span id='spnWorkmanshipDefectPoint_Defect" + j + "' name='spnWorkmanshipDefectPoint_Defect" + j + "' style='visibility:" + (getInteger(aIsDefect[j]) > 0 ? "" : "hidden") + "'>";
+		                        str += "<input type='checkbox' id='chkWorkmanshipDefectPoint_Defect" + j + "' name='chkWorkmanshipDefectPoint_Defect" + j + "' value='1' "
+			                        + " onclick='DefectCountChecked(" + (miRows - 1) + ", " + j + ")' "
+			                        + " " + ( (jMode>0) ? "" : " disabled ") + " " + ( (getInteger(aIsDefect[j]) > 0 && getInteger(aCells[j+5]) > 0) ? " checked " : "") + " />";
+		                        str += "<input type='text' name='txtWorkmanshipDefectPoint_Defect" + j + "' id='txtWorkmanshipDefectPoint_Defect" + j + "' "
+				                    //commented By NT on 15 march 2011 for DefectType
+				                    //+ " value='" + ( (getInteger(aIsDefect[j]) > 0 && getInteger(aCells[j+5]) > 0) ? getInteger(aCells[j+5]) : "") + "' "
+			                        + " value='" + ( (getInteger(aCells[j+5]) > 0) ? getInteger(aCells[j+5]) : "") + "' "
+			                        + " " + ( (jMode>0) ? " onblur='CalcDefectCount("+(miRows-1)+", "+j+")' " : " readOnly " ) 
+			                        + " class='InputNoBorder questions' "
+			                        + " style='width:50px; background-color: transparent; border-bottom: solid 1px silver; Text-Align:right; visibility:" + ( (getInteger(aCells[j+5]) > 0) ? "" : "hidden") + "' />";
+		                        str += "</span>";
+		                        objCell.innerHTML = str;
+		                        break;
+		                    case 6:             // Total Defect
+		                        str = "<input type='text' name='txtWorkmanshipDefectPoint_DefectT' id='txtWorkmanshipDefectPoint_DefectT' value='" + (getInteger(aCells[8]) > 0 ? getInteger(aCells[8]) : "") + "' "
+				                        + " readOnly class='InputNoBorder questions Bold' style='width:60px; background-color: transparent;Text-Align:center; ' />";
+		                        objCell.innerHTML = str;
+		                        break;
+		                    case 7:             // Remove Checkbox
+		                        str = "<input type='checkbox' id='chkWorkmanshipDefectPoint_Remove' name='chkWorkmanshipDefectPoint_Remove' value='1' "
+			                        + " " + ((jMode > 0) ? "" : " disabled ") + " " + ((getInteger(aCells[12]) > 0) ? " checked " : "") + " />";
+		                        objCell.innerHTML = str;
+		                        break;
+		                    default:
+		                        objCell.innerHTML = "&nbsp;" + miRows + ".&nbsp;";
+		            }
+	            objCell.noWrap='noWrap';
+                objCell.vAlign = 'top';
+                objCell.align = ((i == 7) ? "center" : ((i == 0) ? "right" : "left"));
+                objCell.width = ((i == 2) ? "50%" : "1%");
+                objCell.style.fontWeight = "lighter";	
+                objCell.style.fontSize = "x-small";
+                objCell.style.borderLeft = "none";
+                objCell.style.borderTop = "none";
+                objCell.attachEvent("onclick", cellClick);		//-- attach event to cell --//
+                objCell.attachEvent("ondblclick", rowSelect);	//-- attach event to cell --//
+		    }
+	}
+
+	function editItem(sText, sItemData, iListIndex)
+	{
+		var objRow;
+		var objCell;
+		var aCells;
+		var i;
+		
+		objRow = element.rows[iListIndex];
+		
+		clearRowCells(objRow);
+		
+		aCells = sText.split("|");
+		
+		miCols = aCells.length;			//set number cols = to cols in heading
+		
+		for (i=0; i<aCells.length; i++)
+		{	
+			objCell = objRow.insertCell();
+			objCell.innerHTML = aCells[i];
+			objCell.style.cursor = msCursor;
+			objCell.style.fontWeight = "lighter";	
+			objCell.style.color = msUnselectedForeColor;
+			objCell.attachEvent("onclick", cellClick);		//-- attach event to cell --//
+			objCell.attachEvent("ondblclick", rowSelect);	//-- attach event to cell --//
+		}
+		
+	}
+	
+	function removeItem(iListIndex)
+	{
+		var iRow;
+		var i;
+		
+		iRow = getRowIndexFromListIndex(iListIndex);
+		if (iRow > -1)
+		{
+			element.deleteRow(iRow);
+			for (i=iRow; i<miRows; i++)
+			{				
+				if (element.rows(i).id.length > 0)	//-- shift all listindex and itemdata up for all items below --//
+				{					
+					element.rows(i).id--;
+					maItemData[Number(element.rows(i).id)] = maItemData[Number(element.rows(i).id)+1];
+				}
+			}
+			
+			miRows--;			//-- adjust rowcount --//
+			miRecords--;		//-- adjust recordcount --//
+			miListIndex = -1;	//-- unset current listindex --//
+		}
+
+		return iRow;					
+	}
+	
+	function addBreakItem()
+	{
+		var objRow;
+		var objCell;
+		var aCells;
+		var aIDs;
+		var i;
+		 
+		miRows++;
+		objRow = element.insertRow();
+				
+		objCell = objRow.insertCell();
+		objCell.innerHTML = "<HR>";
+		objCell.colSpan = miCols;
+		
+	}
+
+
+	
+	function clear()
+	{
+		while (element.rows.length > 1)		//-- clear all but the heading --//
+		{
+			element.deleteRow(1);
+		}
+		miRows = 0;			//-- reset member variables --//
+		miRecords = 0;
+		miListIndex = -1;
+	}
+
+
+
+	//--------- Internal (private) Functions --------//
+	function getRowIndexFromListIndex(iListIndex)
+	{
+		var iRow = 0;
+
+		while (element.rows(iRow).id != iListIndex)
+		{					
+			iRow++;
+			if (iRow > miRows)
+			{
+				iRow = -1;
+				break;
+			}
+		}
+		return iRow;	
+	}
+
+	function clearRowCells(objRow)
+	{
+		var i;
+		while (objRow.cells.length > 0)		//clear all but the heading
+		{
+			objRow.deleteCell(0);
+		}		
+	}
+
+	function refresh()
+	{
+		element.insertRow();
+		element.style.backgroundColor = msGridColor;
+		element.style.fontFamily = msFont;
+	}
+	
+</SCRIPT>
+</PUBLIC:COMPONENT>
+	

@@ -1,0 +1,295 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="InspectionDate" type="xs:string" minOccurs="0" />
+                <xs:element name="Remarks" type="xs:string" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvNo" type="xs:string" minOccurs="0" />
+                <xs:element name="Status" type="xs:string" minOccurs="0" />
+                <xs:element name="IC_No" type="xs:string" minOccurs="0" />
+                <xs:element name="ICSeqNo" type="xs:int" minOccurs="0" />
+                <xs:element name="ICSeqNo1" type="xs:int" minOccurs="0" />
+                <xs:element name="InvoiceYear" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerName" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerCity" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerZip" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerState" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerFax" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="ICFormat" type="xs:short" minOccurs="0" />
+                <xs:element name="ICNumber" type="xs:short" minOccurs="0" />
+                <xs:element name="CompanyID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCity" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyZip" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyState" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyFax" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyLetterHeadLogo" type="xs:int" minOccurs="0" />
+                <xs:element name="CompanyLetterHeadName" type="xs:int" minOccurs="0" />
+                <xs:element name="CompanyLetterHeadAddress" type="xs:int" minOccurs="0" />
+                <xs:element name="FinalCompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="FinalCompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorID" type="xs:string" minOccurs="0" />
+                <xs:element name="Vendor" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCity" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorZip" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorState" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorFax" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvoiceValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="GoodsValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Deduction" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Currency" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyCaption" type="xs:string" minOccurs="0" />
+                <xs:element name="LoginUserName" type="xs:string" minOccurs="0" />
+                <xs:element name="Designation" type="xs:string" minOccurs="0" />
+                <xs:element name="LRName" type="xs:string" minOccurs="0" />
+                <xs:element name="Zone" type="xs:string" minOccurs="0" />
+                <xs:element name="DepartureDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="DepartureMonth" type="xs:int" minOccurs="0" />
+                <xs:element name="DepartureDay" type="xs:int" minOccurs="0" />
+                <xs:element name="DepartureYear" type="xs:int" minOccurs="0" />
+                <xs:element name="VesselName" type="xs:string" minOccurs="0" />
+                <xs:element name="ICInspectionDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ICInspectionDay" type="xs:int" minOccurs="0" />
+                <xs:element name="ICStationary" type="xs:short" minOccurs="0" />
+                <xs:element name="ICSign1ImageName" type="xs:string" minOccurs="0" />
+                <xs:element name="ICSign2ImageName" type="xs:string" minOccurs="0" />
+                <xs:element name="ICSign1" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="ICSign2" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="ICDateCaption" type="xs:string" minOccurs="0" />
+                <xs:element name="ICInspDateCaption" type="xs:string" minOccurs="0" />
+                <xs:element name="ICDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ICText" type="xs:string" minOccurs="0" />
+                <xs:element name="ICDay" type="xs:int" minOccurs="0" />
+                <xs:element name="ICName" type="xs:string" minOccurs="0" />
+                <xs:element name="ICDesignation" type="xs:string" minOccurs="0" />
+                <xs:element name="PONo" type="xs:string" minOccurs="0" />
+                <xs:element name="ArticleNo" type="xs:string" minOccurs="0" />
+                <xs:element name="Mainstring" type="xs:string" minOccurs="0" />
+                <xs:element name="LCNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ICApprovedBy" type="xs:string" minOccurs="0" />
+                <xs:element name="ICApprovedByDesignation" type="xs:string" minOccurs="0" />
+                <xs:element name="AWBNo" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerInformation" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorInformation" type="xs:string" minOccurs="0" />
+                <xs:element name="AddtionalDiscountPrintingEffect" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="AddtionalDiscountPrintingCaption" type="xs:string" minOccurs="0" />
+                <xs:element name="AddtionalDiscountPrintingValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="DeliveryAddress" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="InspDay" type="xs:int" minOccurs="0" />
+                <xs:element name="InspMonth" type="xs:int" minOccurs="0" />
+                <xs:element name="InspYear" type="xs:int" minOccurs="0" />
+                <xs:element name="InsptDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="PONo" type="xs:string" minOccurs="0" />
+                <xs:element name="ArticleNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ShippedQty" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="CompanyAbbrv" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyImage" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="imageName" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <InspectionDate />
+    <Remarks />
+    <pRowID>DEL0018650</pRowID>
+    <InvNo>MWEPL/14-15/694</InvNo>
+    <Status>20</Status>
+    <IC_No>J&amp;J/NA/15/9142</IC_No>
+    <ICSeqNo>0</ICSeqNo>
+    <ICSeqNo1>9142</ICSeqNo1>
+    <InvoiceYear>15</InvoiceYear>
+    <CustomerName>Lowe's Companies Inc. USA</CustomerName>
+    <CustomerAddress>Mooresville</CustomerAddress>
+    <CustomerCity>Charlotte</CustomerCity>
+    <CustomerZip>n/a</CustomerZip>
+    <CustomerState>North Carolina</CustomerState>
+    <CustomerCountryID>DEL0000043</CustomerCountryID>
+    <CustomerCountryDescr>United States Of America</CustomerCountryDescr>
+    <CustomerCountryCode>+1</CustomerCountryCode>
+    <CustomerCityCode>704</CustomerCityCode>
+    <CustomerPhoneNo1>n/a</CustomerPhoneNo1>
+    <CustomerPhoneNo2 />
+    <CustomerPhoneNo3 />
+    <CustomerFax>n/a</CustomerFax>
+    <CustomerEmail>n/a</CustomerEmail>
+    <CustomerWebURL>www.lowes.com</CustomerWebURL>
+    <ICFormat>2</ICFormat>
+    <ICNumber>2</ICNumber>
+    <CompanyID>DEL0000183</CompanyID>
+    <CompanyName>ABLAZE INTERNATIONAL</CompanyName>
+    <Company_CIN />
+    <CompanyAddress>15-A, Milan Vihar Delhi Road, Moradabad- 244001</CompanyAddress>
+    <CompanyCity>Gurgaon</CompanyCity>
+    <CompanyZip>122001</CompanyZip>
+    <CompanyState>Haryana</CompanyState>
+    <CompanyCountryID>DEL0001056</CompanyCountryID>
+    <CompanyCountryDescr>India</CompanyCountryDescr>
+    <CompanyCountryCode />
+    <CompanyCityCode />
+    <CompanyPhoneNo1>91.124.4632222</CompanyPhoneNo1>
+    <CompanyPhoneNo2>91.124.4300707</CompanyPhoneNo2>
+    <CompanyPhoneNo3 />
+    <CompanyFax>91.124.4300705/06</CompanyFax>
+    <CompanyEmail>info@jandjbuying.com</CompanyEmail>
+    <CompanyWebURL>www.jandjbuying.com</CompanyWebURL>
+    <CompanyLetterHeadLogo>1</CompanyLetterHeadLogo>
+    <CompanyLetterHeadName>3</CompanyLetterHeadName>
+    <CompanyLetterHeadAddress>7</CompanyLetterHeadAddress>
+    <FinalCompanyName>ABLAZE INTERNATIONAL</FinalCompanyName>
+    <FinalCompanyAddress>15-A, Milan Vihar Delhi Road, Moradabad- 244001, Gurgaon - 122001, Haryana - India, Phone: 91.124.4632222 / 91.124.4300707, Fax: 91.124.4300705/06</FinalCompanyAddress>
+    <VendorID>DEL0000108</VendorID>
+    <Vendor>Magickwoods Exports (P) Ltd</Vendor>
+    <VendorAddress>A-8, Industrial Complex , Maraimalai Nagar
+</VendorAddress>
+    <VendorCity>Kancheepuram</VendorCity>
+    <VendorZip>603209</VendorZip>
+    <VendorState>Tamil Nadu</VendorState>
+    <VendorCountryID>DEL0001056</VendorCountryID>
+    <VendorCountryDescr>India</VendorCountryDescr>
+    <VendorCountryCode>+91</VendorCountryCode>
+    <VendorCityCode>44</VendorCityCode>
+    <VendorPhoneNo1>47402900</VendorPhoneNo1>
+    <VendorPhoneNo2>9940196779</VendorPhoneNo2>
+    <VendorPhoneNo3>9940009657</VendorPhoneNo3>
+    <VendorFax>27454955</VendorFax>
+    <VendorEmail>PrabhuP@magickwoods.com</VendorEmail>
+    <VendorWebURL>www.magicwoods.com</VendorWebURL>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <InvoiceValue>16249.0800</InvoiceValue>
+    <GoodsValue>16249.0800</GoodsValue>
+    <Deduction>0.0000</Deduction>
+    <Currency>US $</Currency>
+    <CurrencyCaption>US Dollar</CurrencyCaption>
+    <LoginUserName>Administrator</LoginUserName>
+    <Designation>Systam Administrator</Designation>
+    <LRName>OM(NA) - South</LRName>
+    <Zone>NA</Zone>
+    <DepartureDate>2015-02-01T00:00:00+05:30</DepartureDate>
+    <DepartureMonth>2</DepartureMonth>
+    <DepartureDay>1</DepartureDay>
+    <DepartureYear>2015</DepartureYear>
+    <VesselName>IBN AL ABBAR V-0021E</VesselName>
+    <ICInspectionDate>2015-01-29T00:00:00+05:30</ICInspectionDate>
+    <ICInspectionDay>29</ICInspectionDay>
+    <ICStationary>0</ICStationary>
+    <ICSign1ImageName>inspection certificate sig1.jpg</ICSign1ImageName>
+    <ICSign2ImageName />
+    <ICSign1>/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAAjAJADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3+iuDuF8XeKZZJtPv4dL0osREVbMrgfxHGSCfTIxVP/hBNWe9FvN4svTIY/M3BWI64/v1g6svsxPRjgaSX72qk+yTdvW2h6RRXAx+CPEdgfMsvF9wWXkLMp2H6jJFdT4dvbq+0kNevby3EcjRPNbHMUpU43Kf0PoQRVxm27SVjGthoQjz06ikvRp/ijVooorQ5AooooAKKKz9bikn0iaNBIwYr5ixEh2j3DeFxzkruHHPpSbsrlQjzSUX1JodTsLi5a3gvbaWdfvRpKpYfUA5qyrK6hlIZSMgg5BFcDqHgzwxc6RcX+jMbW4to2lSW3mbKsoJAYE5HT2NdL4TkuW8M2cd4EFxb77ZyhyCYnaPI+u3P41nCcnK0kddfD0o0/aU5PezTVn+bNqsHxH4w0fwtGn9ozt50gykEQ3Ow9cdh7mqHiL4gaboF+dPWCe9vVAMkcAGIwem4nofauFttG1Dxzrt/rItwvmSbVNx0iQDCp9cDJx6+9elh8Jze/V0ieFi8cqfuUven2Omb4t6Pc2FwbC3uWv1X9zBMgAdvUkEgAdTXnOp3viTWZmnvdXbcTkRI7Ki+wA4Feh6J8N0WeWbVtqkHaiQEfOOuSfT2q3r3gGzGny3GmeYk8SlhETuDgdh3BrspTwlGfLHVvqebXWYV6fO1ZLp1+4800Lxtr3hTUY0u55bqyyN8Ej7gV7lCeh/ya+gIJ4rq3iuIHDwyoHRx0ZSMg/lXzjrUDT2KmNC7IwI2jJx3r03wF8QdKvbLTdBnV7W8hgjt4zIcpKVULwexOOh+mTSzDDXSnBeprlOM5ly1H6GtrfhO7S9l1nw1eNZak3zSQk/ubg+46An8s+nWoLLXNQ8R2VydN8uy1+3gEU0MykrC4k5zkdwDjrXbVxms+ErnUvFc99Y6jdaWZLWMPNb9JHDMPm5GSF218/ODjrDr0PscNiY1Fy12rx2bV/k+6/L0OW1DT/FSXQm8Vfb7vSFOZhYzKFA7kqOw79PrWs3imbQPEetaUBawabpWns9pAqYDPiMoCepJ3kfj+Na9h4IlW7jn1jXb7VFiYOkErER7hyMjJz9KsXfgbTr7X9Q1a4eR5by3MIQgYiJTYXHvgDHpz+GapVFrHfzOyeNws3yVbNJfZTSvdbJ9bXu7FLwf4qvdU8K3epX4E90ty8UMMKAFyEUhFHc8n8Mk8Cuai+IWsf8IRdal5kL6g2oeUoCcQxbFOcem44ye5rsvCPg6PwvbOj3j3cjOXUldqpkAEhcnkgDJ9seueF8UeH4fDPhLULTT2aSJ7uJbiaT77kfMkagcYUEEnuT7cKftYwTb6MvDfUquJlCMU05RtppbqvT8/Q6jV/FfkaFoFs975V3qX2cXU6/KYY2UF3B6KT0HpkntTdPl1O38IXf2Gd7iSTU9ulm5k3GSLzVxk9SvDt/u89Ku33g2z1Hwhp+izn7NMmxhIg3Hzgh3E5+9kbv09Kn8OeEoPD+2We9nv7mJCkbzZ2wrjoi8444z+HFaclRy12scrr4SFFqL95Sva29np6LpvtfuZXgfxff6x/bMmsSRKll5eBGmMZLgjjkklRir89lqvimeYvqcumafE5i+zWxHnMw+8XYHjnoB2we9N0PwVYaJrtxfpdTTLdOZIocYjTksM/3iMnBPTnvzT9Z8MaZrV3JqNvdXlnfbMvLaE5fHygle5+XH4U406vIlJX+ZNTEYRYlyovlTSs+W9tF0/X7u5Lofgex0DVH1C3vLyaWSNo5BO4YOCQeePYVp3up6foem3Ii8kGztnnFrEQDsUZ4A6DoM+9ci/ga9fKXHi7VJIiVBBRsHccAZLY61q2Hg/RNO0jU7ON5i13bslxczNl9nzDI9ADk/lmnGM0rRhYzrTw85KdWtzvTZNaert0OJs0ax8b6Krra3H9tRR3twXhB+aUsSBkn04NdH42vNVsLYXHhqNYbTTZDNetCoAZ+BtIH3gBkt9R6cJb/AA0g0+40y6i1a8+02z4eRYw24dto52AAkZ59a2NS0AXssaWurTafZPbtZzWflgiVC2CRu6Md2N3J5H4p/WJwam395tz5dSrwnSUdL392yevVJdVt+JT8SeJLaTVdL0WW9exgukeW9lV/LeJQmVTd/CSevfAx/FWl4UubqHw1o0OpGVry5D48w5cJ8zKW+i7QfcgVT8R+DdO8R2dpaQTSWrWe8xyohdSCcMCT1bK565z9a0fDfh+30aHzGuri8vZUw1xdE79o/hAP3R7fn2pxjUVRtrQyqVcI8IoQeva3XXW/zV99kvM4bxp4ct9CubaWzytvOGHlk52MMdD6HP6V53eWcs3iCzhsVP2ud0CBTg7y2Afb6179rHhe2127Sa9ubgpGCI4kIAXPXt3xUeh+CtF0C7a8toXlvGBH2idt7gHsOw/AV78MwjGilLWR8W8qm8S5xXLA6GiiivHPoAooooAK4O6le8+IsOkXBElhFP8AaUhIGBIItwbPU/MScHjNFFY1vs+qPQy/eo+0JP5ndMiuyFhyhyvPfBH9TQiCNAi5wBgZJJ/M0UVseeN+zxb0cLgoSRgkDJ6nHQ9T+dI1vEysNm3cu0lTtOOwyOe5oop3YrIDbxli2GySDwxxwcjj/OaBbQjeNmQ4IYMSQQevB+tFFF2FkOSNUZmXIzgYycceg7U37PHs2FSRk8liSM+h6iiii7CyHpGkabERVTn5VGBz1pqQxoqKFzsOVLEsQfXJ57miilcLIkooooGf/9k=</ICSign1>
+    <ICDateCaption>IC Date</ICDateCaption>
+    <ICInspDateCaption>Inspection Date</ICInspDateCaption>
+    <ICDate>2015-02-05T00:00:00+05:30</ICDate>
+    <ICText>We confirm to L G Sourcing, Inc., a wholly owned subsidary of Lowe's Companies, Inc. a United States Corporation, that we have conducted an inspection of the above merchandise to  ensure compliance with exacting criteria and that this is not intended to be the final inspection.
+ 
+If the merchandise covered by this Inspection Certificate proves to be defective when received at its destination, we shall negotiate the claim with the manufacturer but no settlement of this claim shall be made unless approved by L G Sourcing, Inc.</ICText>
+    <ICDay>5</ICDay>
+    <ICName>Amjeesh</ICName>
+    <ICDesignation>Systam Administrator</ICDesignation>
+    <PONo>353373261</PONo>
+    <ArticleNo />
+    <Mainstring>J&amp;J/NA/15/9142</Mainstring>
+    <LCNo />
+    <ICApprovedBy />
+    <ICApprovedByDesignation />
+    <AWBNo>NYKS3500796000</AWBNo>
+    <CustomerInformation>MooresvilleCharlotte - n/aNorth Carolina - United States Of America</CustomerInformation>
+    <VendorInformation>A-8, Industrial Complex , Maraimalai Nagar
+Kancheepuram - 603209Tamil Nadu - India</VendorInformation>
+    <AddtionalDiscountPrintingEffect>0</AddtionalDiscountPrintingEffect>
+    <AddtionalDiscountPrintingCaption />
+    <AddtionalDiscountPrintingValue>0.0000</AddtionalDiscountPrintingValue>
+    <DeliveryAddress />
+  </Table0>
+  <Table1>
+    <InspDay>27</InspDay>
+    <InspMonth>1</InspMonth>
+    <InspYear>2015</InspYear>
+    <InsptDt>2015-01-27T00:00:00+05:30</InsptDt>
+    <BuyerPONo>353373261</BuyerPONo>
+    <PONo>DEL0019667</PONo>
+    <ArticleNo>0120948</ArticleNo>
+    <ItemNo>VA00000025</ItemNo>
+    <ShippedQty>76.0000</ShippedQty>
+  </Table1>
+  <Table1>
+    <InspDay>29</InspDay>
+    <InspMonth>1</InspMonth>
+    <InspYear>2015</InspYear>
+    <InsptDt>2015-01-29T00:00:00+05:30</InsptDt>
+    <BuyerPONo>353373261</BuyerPONo>
+    <PONo>DEL0019667</PONo>
+    <ArticleNo>0297598</ArticleNo>
+    <ItemNo>VA00000016</ItemNo>
+    <ShippedQty>62.0000</ShippedQty>
+  </Table1>
+  <Table1>
+    <InspDay>29</InspDay>
+    <InspMonth>1</InspMonth>
+    <InspYear>2015</InspYear>
+    <InsptDt>2015-01-29T00:00:00+05:30</InsptDt>
+    <BuyerPONo>353373261</BuyerPONo>
+    <PONo>DEL0019667</PONo>
+    <ArticleNo>0402349</ArticleNo>
+    <ItemNo>VA00000039</ItemNo>
+    <ShippedQty>242.0000</ShippedQty>
+  </Table1>
+  <Table2>
+    <CompanyAbbrv>J&amp;J</CompanyAbbrv>
+    <imageName />
+  </Table2>
+</NewDataSet>

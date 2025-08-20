@@ -1,0 +1,186 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="ReturnValues" type="xs:string" minOccurs="0" />
+                <xs:element name="OrderType" type="xs:string" minOccurs="0" />
+                <xs:element name="InvoiceNo" type="xs:string" minOccurs="0" />
+                <xs:element name="InvoiceDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Status" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorID" type="xs:string" minOccurs="0" />
+                <xs:element name="Party" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoTypeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorInvoiceNo" type="xs:string" minOccurs="0" />
+                <xs:element name="Remarks" type="xs:string" minOccurs="0" />
+                <xs:element name="TotalTaxAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ProcessID" type="xs:string" minOccurs="0" />
+                <xs:element name="PActivityDS" type="xs:string" minOccurs="0" />
+                <xs:element name="Party_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="SupplierAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="ApprovedUser" type="xs:string" minOccurs="0" />
+                <xs:element name="DNAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="LoginUserName" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrentTime" type="xs:dateTime" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="VPOItemDtlID" type="xs:string" minOccurs="0" />
+                <xs:element name="VPOID" type="xs:string" minOccurs="0" />
+                <xs:element name="IIVPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="RMatDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="OrderQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="InvoiceQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ItemPrice" type="xs:decimal" minOccurs="0" />
+                <xs:element name="InvoicePrice" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TotalAmt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ShippedQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ReceivedQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="RemoveFlag" type="xs:int" minOccurs="0" />
+                <xs:element name="VPOItemProcessID" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerPoNo" type="xs:string" minOccurs="0" />
+                <xs:element name="AcceptedQty" type="xs:double" minOccurs="0" />
+                <xs:element name="ChallanRefNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ChallanNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ChallanHdrID" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvoiceHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="TaxHeadID" type="xs:string" minOccurs="0" />
+                <xs:element name="TaxHeadName" type="xs:string" minOccurs="0" />
+                <xs:element name="SeqNo" type="xs:int" minOccurs="0" />
+                <xs:element name="TaxFormulaType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="TaxFormulaValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TaxCalculateValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="recEnable" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="recDirty" type="xs:unsignedByte" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table3">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="IIPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="VPO_DtlID" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table4">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="ChallanNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ChallanRefNo" type="xs:string" minOccurs="0" />
+                <xs:element name="VPOItemDtlID" type="xs:string" minOccurs="0" />
+                <xs:element name="VPOInputItemDtlID" type="xs:string" minOccurs="0" />
+                <xs:element name="AcceptedQty" type="xs:double" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <ReturnValues>TRI0003981</ReturnValues>
+    <OrderType>31</OrderType>
+    <InvoiceNo>105/19.02.2016</InvoiceNo>
+    <InvoiceDate>2016-02-19T00:00:00+05:30</InvoiceDate>
+    <Status>00</Status>
+    <VendorID>TRI0000334</VendorID>
+    <Party>SR exports</Party>
+    <AssoTypeDescr>Jobworker Order</AssoTypeDescr>
+    <CompanyID>DEL0000002</CompanyID>
+    <CompanyName>Toram Exports Private Limited</CompanyName>
+    <Company_CIN />
+    <CompanyAddress>NO.60/38,1st Floor , Ramnagar 3rd street
+ P.N.Road,
+TIN -33686253841
+CST no:1162237
+</CompanyAddress>
+    <VendorInvoiceNo>468</VendorInvoiceNo>
+    <Remarks />
+    <TotalTaxAmount>3997.3900</TotalTaxAmount>
+    <ProcessID>TRI0000668</ProcessID>
+    <PActivityDS>stitching to pack</PActivityDS>
+    <Party_CIN />
+    <SupplierAddress>AVP road,
+SM Mahal(opp),
+Annuparpalayam pudur,
+TIrupur</SupplierAddress>
+    <ApprovedUser>Rajaram.R</ApprovedUser>
+    <DNAmount>100.0000</DNAmount>
+    <LoginUserName>FSL</LoginUserName>
+    <CurrentTime>2016-03-05T13:59:15.94+05:30</CurrentTime>
+  </Table0>
+  <Table1>
+    <pRowID>TRI0009486</pRowID>
+    <VPOItemDtlID>TRI0006811</VPOItemDtlID>
+    <VPOID>TRI0004232</VPOID>
+    <IIVPONo>3188                                              </IIVPONo>
+    <ItemNo>DK00000006</ItemNo>
+    <ItemDescr>160 GSM ELASTHAN JERSY AOP KIDS DRESS WITH PANTEES</ItemDescr>
+    <RMatDescr>TRI0000897</RMatDescr>
+    <OrderQty>3365.0000</OrderQty>
+    <InvoiceQty>3337.0000</InvoiceQty>
+    <ItemPrice>60.0000</ItemPrice>
+    <InvoicePrice>59.8950</InvoicePrice>
+    <TotalAmt>199869.6150</TotalAmt>
+    <ShippedQty>3337.0000</ShippedQty>
+    <ReceivedQty>3337.0000</ReceivedQty>
+    <RemoveFlag>0</RemoveFlag>
+    <VPOItemProcessID>TRI0000888</VPOItemProcessID>
+    <CustomerPoNo>SMART APRILE</CustomerPoNo>
+    <AcceptedQty>3337</AcceptedQty>
+    <ChallanRefNo>3188-R</ChallanRefNo>
+    <ChallanNo>3188-R</ChallanNo>
+    <ChallanHdrID>TRI0008060</ChallanHdrID>
+  </Table1>
+  <Table2>
+    <pRowID>TRI0002460</pRowID>
+    <InvoiceHdrID>TRI0003981</InvoiceHdrID>
+    <TaxHeadID>TRI0001030</TaxHeadID>
+    <TaxHeadName>B.E.D Excess Duty</TaxHeadName>
+    <SeqNo>1</SeqNo>
+    <TaxFormulaType>0</TaxFormulaType>
+    <TaxFormulaValue>2.0000</TaxFormulaValue>
+    <TaxCalculateValue>3997.3922</TaxCalculateValue>
+    <recEnable>1</recEnable>
+    <recDirty>1</recDirty>
+  </Table2>
+  <Table3>
+    <pRowID>TRI0000833</pRowID>
+    <IIPONo>TRI833                                            </IIPONo>
+    <BuyerPONo>SMART APRILE</BuyerPONo>
+    <VPO_DtlID>TRI0006811</VPO_DtlID>
+  </Table3>
+  <Table4>
+    <pRowID>TRI0008060</pRowID>
+    <ChallanNo>3188-R</ChallanNo>
+    <ChallanRefNo>3188-R</ChallanRefNo>
+    <VPOItemDtlID xml:space="preserve">          </VPOItemDtlID>
+    <VPOInputItemDtlID>TRI0000888</VPOInputItemDtlID>
+    <AcceptedQty>3337</AcceptedQty>
+  </Table4>
+</NewDataSet>

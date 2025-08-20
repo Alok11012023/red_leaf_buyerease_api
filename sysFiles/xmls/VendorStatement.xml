@@ -1,0 +1,96 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="IIPONo" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="InvNo" type="xs:string" minOccurs="0" />
+                <xs:element name="InvDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ICApprovedBy" type="xs:string" minOccurs="0" />
+                <xs:element name="ICApprovedByDesignation" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="VendorStatements" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table3">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="VendorStatements" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <BuyerPONo />
+    <IIPONo>FSLS-3042                                         </IIPONo>
+  </Table0>
+  <Table1>
+    <BuyerPONo>FSLS-3042</BuyerPONo>
+    <InvNo>VTYu</InvNo>
+    <InvDt>2011-02-16T00:00:00+05:30</InvDt>
+    <ICApprovedBy>Mohit Yadav</ICApprovedBy>
+    <ICApprovedByDesignation>Authorised Signatory</ICApprovedByDesignation>
+    <CompanyName>FSL Technologies</CompanyName>
+  </Table1>
+  <Table2>
+    <VendorStatements>It is certify that the manufacturing of product :</VendorStatements>
+  </Table2>
+  <Table3>
+    <VendorStatements>Complies with all application laws and regulations, including but not limited to all environmental laws and regulation. And all laws regulation and internationally adopted restrictions concerning bribery and corruption.</VendorStatements>
+  </Table3>
+  <Table3>
+    <VendorStatements>Vendor and the factories provide their workers with a safe and healthy workplace and safe working conditions.</VendorStatements>
+  </Table3>
+  <Table3>
+    <VendorStatements>Vendors and the factories do not use child labour, force labour the term child will be governed by the nation law of the country in which the production is being conducted including laws defining the age of completing compulsory education. If the laws of that country do not provide a definition or if the definition includes in individual below the age of 14, we define a, child to be any one below 14 years of age.</VendorStatements>
+  </Table3>
+  <Table3>
+    <VendorStatements>Vendor and the factories do not use force labour, whether in the form of prison labour, indentured labour, bounded labour or otherwise</VendorStatements>
+  </Table3>
+  <Table3>
+    <VendorStatements>Vendor and the factories abide with all applicable laws relating to wages and benefits, and must pay the legally prescribed minimum wage of the prevailing industry wage which ever is higher.</VendorStatements>
+  </Table3>
+  <Table3>
+    <VendorStatements>Vendor and the factories do not require their employees, on a regular basis to work in access of 60 hours a week (or fewer hours if prescribed by applicable laws and regulations). All over time must be voluntary and must be fully compensated in accordance with the requirement of local law, and accept in extraordinary circumstances employee must be entitled to at lease one day rest in every seven day period.</VendorStatements>
+  </Table3>
+  <Table3>
+    <VendorStatements>Vendor and factories the rights and dignity of their employees.</VendorStatements>
+  </Table3>
+  <Table3>
+    <VendorStatements>Vendor and factories will not tolerate human rights abuses, including physical sexual, psychological or verbal harassment or abuse of workers.</VendorStatements>
+  </Table3>
+  <Table3>
+    <VendorStatements>Workers are employed, retained and compensated based on their ability to perform their jobs and must not be discriminated against on the basis of gender, race, color, nation, origin, religion, ethnic or cultural beliefs, age or any other prohibited basis.</VendorStatements>
+  </Table3>
+  <Table3>
+    <VendorStatements>Vendor and factories respect the rights of their workers to choose ( or choose not) to freely associate and to bargain collectively where law recognises such rights.</VendorStatements>
+  </Table3>
+  <Table3>
+    <VendorStatements>Vendor and factories ensure that they understand TJX company Inc principles, they also understand if it is found that any of the above principle are not being met, action will be taken upto and including cancellation of purchase orders and termination of our business relationship.</VendorStatements>
+  </Table3>
+  <Table3>
+    <VendorStatements>The country of origin is true No false or otherwise, unlawfull statement, act or omission regarding the country of origin of the document the merchandise include but not limited or illegal transshipment, was made when exported to the united state presented for payment are exact duplicates of the presented to all other parties including but not limited to the freight forwarder, the government of the country of exportation and to the designated customs house broker or notify party for the submission to the country of destination.</VendorStatements>
+  </Table3>
+</NewDataSet>

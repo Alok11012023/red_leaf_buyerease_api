@@ -1,0 +1,2214 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="UserID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyImage" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="imageName" type="xs:string" minOccurs="0" />
+                <xs:element name="LoginName" type="xs:string" minOccurs="0" />
+                <xs:element name="UserName" type="xs:string" minOccurs="0" />
+                <xs:element name="Desg" type="xs:string" minOccurs="0" />
+                <xs:element name="IsAdmin" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="recEnable" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="BirthDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="AnniversaryDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="JoiningDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="LeavingDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Address" type="xs:string" minOccurs="0" />
+                <xs:element name="City" type="xs:string" minOccurs="0" />
+                <xs:element name="Zip" type="xs:string" minOccurs="0" />
+                <xs:element name="State" type="xs:string" minOccurs="0" />
+                <xs:element name="Country" type="xs:string" minOccurs="0" />
+                <xs:element name="PhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="PhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="PhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="Fax" type="xs:string" minOccurs="0" />
+                <xs:element name="Email" type="xs:string" minOccurs="0" />
+                <xs:element name="WebUrl" type="xs:string" minOccurs="0" />
+                <xs:element name="LeaseTill" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="fCommunityID" type="xs:string" minOccurs="0" />
+                <xs:element name="fContactID" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="UserID" type="xs:string" minOccurs="0" />
+                <xs:element name="Option_ID1" type="xs:string" minOccurs="0" />
+                <xs:element name="OptionName1" type="xs:string" minOccurs="0" />
+                <xs:element name="Option_ID2" type="xs:string" minOccurs="0" />
+                <xs:element name="OptionName2" type="xs:string" minOccurs="0" />
+                <xs:element name="Option_ID3" type="xs:string" minOccurs="0" />
+                <xs:element name="OptionName3" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <UserID>DEL0000004</UserID>
+    <CompanyName>FSL Software Technologies Ltd.</CompanyName>
+    <CompanyImage>/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCABqAJADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwCGDS9d1m/u5La7eK2Wdk82WZgMg9ABkmtVfBmolfm8SkN3CxuR/OsNl8RafqN2LO2vBE8zMY2tyyMc9cY/UVbXWPEoXDaGrH1+zSj+tVjKuZKo/q7jy9NVf53/AEPPwsMDyfvlLm67/hYlvfCniC3jZ7XUxeADOxJHRz9AeD+dZdjpviLU7BbyyknmjZ3QKsxDZUAscHsNw/Opri+8VXCMi2dxbqwwfItmU4+pyfyqCwfxRpkaR2UN/Cib9oFuTjfjd1Hfav5V2YKpiuR/WZRv0s/z6fcc2KhhudewjK3X/gEk2j+KLeznu7gXEMMKJIzPP2cgLjB5PNW73wv4vsZ/JcTSPsDkRXG7CltoJ5HU1WuL3xfdWslrOuoPBIqq6G36hTlf4exqZtY8bO7OzaiWZQpJtuwO4D7vrXZ7R/zRObkh2l/X9Ii/sHxdlh9nvPlLKf3w4KgE/wAXuKq31l4j0y2Fxei7ghJVQzS9Sw3AdfQGtGLW/GsTE7b187+HtcjLDBP3etZ9+fE2qRJFewX86RkFQ1ueCBtzwPSnGrrq42FKmre6pXM3+0r7/n8n/wC/ho/tK+/5/J/+/hqT+xtU/wCgbef9+G/wo/sbVP8AoG3n/fhv8K19rS/mX3mPs6nZkf8AaV9/z+T/APfw0f2lff8AP5P/AN/DUn9jap/0Dbz/AL8N/hR/Y2qf9A28/wC/Df4Ue1pfzL7w9nU7Mj/tK+/5/J/+/ho/tK+/5/J/+/hqT+xtU/6Bt5/34b/Cj+xtU/6Bt5/34b/Cj2tL+ZfeHs6nZkf9pX3/AD+T/wDfw0f2lff8/k//AH8NSf2Nqn/QNvP+/Df4Uf2Nqn/QNvP+/Df4Ue1pfzL7w9nU7Mj/ALSvv+fyf/v4aBqV9uH+mT/9/DUn9jap/wBA28/78N/hQNG1TcP+Jbedf+eDf4Ue1pfzL7w9nU7M+mTY2hOTawEnuYxR9gs/+fSD/v2KsUEgAknAHevmvYUv5V9yPrPaS7lf7BZ/8+kH/fsUfYLP/n0g/wC/YqrYat/aN5cRQ2k628B2/aXwElP+xzlhjv0qe81K0sR+/lAbsg5Y/hU1adCkuaokl52CE51HaDbH/YLP/n0g/wC/Ypv2G0JwLSDHr5YrGm8UrnENqxHq7Y/lU954h+xX0lu1tvVMfMHweQD0xXn/AF/LrOV1ZNL4e9/LyZ0/VsTe2v3mp9gs/wDn0g/79immysv+fSD/AL9iqtrrlleME3mJz0WTjP49Kt3Uz29rLMkEk7IpYRR43PjsMkDNddL6tXXNSUWvkYz9rTdp3Q37FZ/8+kH/AH7FKbGzwP8ARIP+/YrK8NeJ7PxPZyS26SQzwuUntpeHiPuP8963T0Fayw0ItqUFf0RnGs5pSjLQrfYrP/n0g/79inCxsj/y6Qf9+xUtFL2NL+Vfci+eXcj+wWf/AD6Qf9+xUYs7QNhrOAf9sxVoN60MoYVSoUX9lfciXOfch+wWf/PpB/37FH2Cz/59IP8Av2KlQ5GD1FPp/V6X8q+5C9pPuV/sFn/z6Qf9+xR9gs/+fSD/AL9irFFHsKX8q+5D9pPuFc+Zz4h1aezjP/ErsX2XLD/l4m6+X/urxu9ScdAc2PFWsf2D4Zv9RXHmRR4iB7ueF/UiodHtl8N+DraN/mlihDyE9XlblifqxNbylGlTdWWy/pmFnUqKmv67D9a1n7EPstrjzscnsg/xrlyGkcu7FmY5JJyTQWeWRpJCWZjuZj3zU6Rn0P5V+fYvE1cdV55bdF2/4J9NRpQoQst+pEI6v6ymdVmP+7/6CKYsXtV3VY86hKfp/IVpCh/s8l5x/KRLqfvF6P8AQxGjrW0jWntXW3umLQHgMeqf/Wqk6Yqs6iualUqYWoqlN2f5+TNZRjWjyyLXifT20DVovGOmoR5eE1OFOk0J6vj1Xg/h7V2qSJLCksbBkdQysOhB6GsXQp0v9MlsrgCQIpjZW53IRjH8xR4SV4NBSwkYs9hLJabj3VGIU/8AfO2vv8PiY4rDRqr+vL5M+ZqUXQruHf8Ar8TboooxVWLEpyntSYo6GhaAB4cN68Gn01/umnVZIUUUUAcV8S4Lm60XToIYJJIm1GHzyikhUyeT7ZIrY8USFbCKMfxyc/gDW7WF4pjJsYZB0WTB/EGuHN5t4CcV0X6q5tgoJYlSfX9DDF7K0aII1XYiICJDyFJ6jHI5PFSfaHwS+ApDj5pSSdwHU4ycbapxmlm85TviTf8ALjjqv0r5ahmFd6OX4I9iphqa2RorKZDvMchJABIBOcd+cVZvbjfdtLHFKR2wMfw4/CuaeS8iCGY+XnDDerDcPx7GkS4uXdUjkR2J4Vd2TXV9aalqndtPbr/TMfZXW+hsG4JXywib9pGWOG65zyKabx0ct5CEllI+bphieuO+aoRm7kUxyRsCD95wRt+mec1PIetY18fWjrF/gjSnh4PdfiXvDbmPVBHnh4yD+HNbGi3FvPNqv2dt2y+dZPlIw4VQR+lY3h5C+rBh0SNif5V1MUMcAYRRqgd2dsd2JyT+dexkEn9Tafd2/A4cyjeumuxLRmkyaWvYucQUlLSUhjicJz6U6kxlcGlrQkKKKKACquoWovbCWDuw+U+hHSrVFRUhGpBwls9CoycWpLoedjdGxVwVZTgg9jWtbRpaQrdXS5Lcwwnq3ufatfUNKhM7agkBmlVc+SOjt2J/zzXLy3Us9w0szFpCeR0xjtjtXxNXDPL6lqmrfw9rd3/l9+m/uwq/WY+78/8AL/gl57p55DJI25jSebjkHB9RTJdQt5ZWf7EVBChVG3AwxJ79wcUz7XblGBtmDFXwcA8n7vft61u4wbf76L+8zTdvgZfLrqabCQt4o+UngSj0PvWPLuVirAhgcEHqDTp50eYvEhiXjC+lbVlZ/wBtRRz3cbKyEAyDjz19/wDGudweMqOlB3muvRrv6+fX131UlQjzy+H8v6/rQn8OWZitHuXGGmPy/wC6P8a28CkACgADAAwAO1LX1+Fw8cPRjSj0/pni1qjqzc31FGOlJjFFLnsa6DIQ0g5NKRg0qjvQkMdRRRVkhRRRQAUUUUAFY9zBo+qX0toZohfxjLojgSAepXuPfFbFVLjTbO7mE81upnC7BKPlcDOcBhyOaipRpVo8lVXQ1OcHzQdmYcvhaUH9zdIR/trj+VNXwtck/PcxAewJrQm0fUVGLLX7yEf3Zo45gPxK5/Ws6fw1r138tx4wvFj7i2to4j+Yya87+wMA3fb5yN3mWJSta/3CXyaB4Yg+06vepkcqsh5b/dQcmumjcNGjqMAqCB0wK5rTvh54fsbn7VPBLqF1nPnX0hlOfoeP0rqNvpXfDC4fDx5cOrd/63+8w9tWqu9YTNGaNpowfSqux6BmkpdppwUCizYaIQDI5p1FFUkSFFFFMAooooAKKKKACiiigAooooACMimjcBzzTqKAG7wOoI/Ck8xfWn0UAR+YT91SaArsQWP4VJRQIKKKKBhRRRQAUUUUAf/Z</CompanyImage>
+    <imageName>HomeImg02.bmp</imageName>
+    <LoginName>alok</LoginName>
+    <UserName>Alok Jain</UserName>
+    <Desg />
+    <IsAdmin>0</IsAdmin>
+    <recEnable>1</recEnable>
+    <Address>B-22, Sector-4</Address>
+    <City>Noida</City>
+    <Zip>201 301</Zip>
+    <State>UP</State>
+    <Country>India</Country>
+    <PhoneNo1>0120-4250 222</PhoneNo1>
+    <PhoneNo2>0120-4250 816</PhoneNo2>
+    <PhoneNo3>0120-4250 817</PhoneNo3>
+    <Fax>0120-4250 818</Fax>
+    <Email>buyerease@fsltechnologies.com</Email>
+    <WebUrl>www.buyerease.com</WebUrl>
+    <fCommunityID xml:space="preserve">          </fCommunityID>
+    <fContactID xml:space="preserve">          </fContactID>
+  </Table0>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301015   </Option_ID1>
+    <OptionName1>Purchase Order</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301016   </Option_ID1>
+    <OptionName1>Purchase Order Tracking</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301021   </Option_ID1>
+    <OptionName1>Quality Inspection</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301052   </Option_ID1>
+    <OptionName1>Associate Information</OptionName1>
+    <Option_ID2>01             </Option_ID2>
+    <OptionName2>Customer</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301052   </Option_ID1>
+    <OptionName1>Associate Information</OptionName1>
+    <Option_ID2>01             </Option_ID2>
+    <OptionName2>Customer</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301052   </Option_ID1>
+    <OptionName1>Associate Information</OptionName1>
+    <Option_ID2>01             </Option_ID2>
+    <OptionName2>Customer</OptionName2>
+    <Option_ID3>012      </Option_ID3>
+    <OptionName3>Edit Color Code</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301052   </Option_ID1>
+    <OptionName1>Associate Information</OptionName1>
+    <Option_ID2>01             </Option_ID2>
+    <OptionName2>Customer</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301052   </Option_ID1>
+    <OptionName1>Associate Information</OptionName1>
+    <Option_ID2>01             </Option_ID2>
+    <OptionName2>Customer</OptionName2>
+    <Option_ID3>021      </Option_ID3>
+    <OptionName3>Delete</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301052   </Option_ID1>
+    <OptionName1>Associate Information</OptionName1>
+    <Option_ID2>01             </Option_ID2>
+    <OptionName2>Customer</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301052   </Option_ID1>
+    <OptionName1>Associate Information</OptionName1>
+    <Option_ID2>01             </Option_ID2>
+    <OptionName2>Customer</OptionName2>
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301052   </Option_ID1>
+    <OptionName1>Associate Information</OptionName1>
+    <Option_ID2>01             </Option_ID2>
+    <OptionName2>Customer</OptionName2>
+    <Option_ID3>035      </Option_ID3>
+    <OptionName3>View Commissions</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301052   </Option_ID1>
+    <OptionName1>Associate Information</OptionName1>
+    <Option_ID2>01             </Option_ID2>
+    <OptionName2>Customer</OptionName2>
+    <Option_ID3>036      </Option_ID3>
+    <OptionName3>Update Commissions</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301052   </Option_ID1>
+    <OptionName1>Associate Information</OptionName1>
+    <Option_ID2>01             </Option_ID2>
+    <OptionName2>Customer</OptionName2>
+    <Option_ID3>037      </Option_ID3>
+    <OptionName3>Approve</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301052   </Option_ID1>
+    <OptionName1>Associate Information</OptionName1>
+    <Option_ID2>01             </Option_ID2>
+    <OptionName2>Customer</OptionName2>
+    <Option_ID3>039      </Option_ID3>
+    <OptionName3>Print Vendor Profile</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301052   </Option_ID1>
+    <OptionName1>Associate Information</OptionName1>
+    <Option_ID2>02             </Option_ID2>
+    <OptionName2>Vendor</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301052   </Option_ID1>
+    <OptionName1>Associate Information</OptionName1>
+    <Option_ID2>02             </Option_ID2>
+    <OptionName2>Vendor</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301052   </Option_ID1>
+    <OptionName1>Associate Information</OptionName1>
+    <Option_ID2>02             </Option_ID2>
+    <OptionName2>Vendor</OptionName2>
+    <Option_ID3>012      </Option_ID3>
+    <OptionName3>Edit Color Code</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301052   </Option_ID1>
+    <OptionName1>Associate Information</OptionName1>
+    <Option_ID2>02             </Option_ID2>
+    <OptionName2>Vendor</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301052   </Option_ID1>
+    <OptionName1>Associate Information</OptionName1>
+    <Option_ID2>02             </Option_ID2>
+    <OptionName2>Vendor</OptionName2>
+    <Option_ID3>021      </Option_ID3>
+    <OptionName3>Delete</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301052   </Option_ID1>
+    <OptionName1>Associate Information</OptionName1>
+    <Option_ID2>02             </Option_ID2>
+    <OptionName2>Vendor</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301052   </Option_ID1>
+    <OptionName1>Associate Information</OptionName1>
+    <Option_ID2>02             </Option_ID2>
+    <OptionName2>Vendor</OptionName2>
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301052   </Option_ID1>
+    <OptionName1>Associate Information</OptionName1>
+    <Option_ID2>02             </Option_ID2>
+    <OptionName2>Vendor</OptionName2>
+    <Option_ID3>035      </Option_ID3>
+    <OptionName3>View Commissions</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301052   </Option_ID1>
+    <OptionName1>Associate Information</OptionName1>
+    <Option_ID2>02             </Option_ID2>
+    <OptionName2>Vendor</OptionName2>
+    <Option_ID3>036      </Option_ID3>
+    <OptionName3>Update Commissions</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301052   </Option_ID1>
+    <OptionName1>Associate Information</OptionName1>
+    <Option_ID2>02             </Option_ID2>
+    <OptionName2>Vendor</OptionName2>
+    <Option_ID3>037      </Option_ID3>
+    <OptionName3>Approve</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301052   </Option_ID1>
+    <OptionName1>Associate Information</OptionName1>
+    <Option_ID2>02             </Option_ID2>
+    <OptionName2>Vendor</OptionName2>
+    <Option_ID3>039      </Option_ID3>
+    <OptionName3>Print Vendor Profile</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301057   </Option_ID1>
+    <OptionName1>Address Book</OptionName1>
+    <Option_ID2>81             </Option_ID2>
+    <OptionName2>Yellow Pages</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301057   </Option_ID1>
+    <OptionName1>Address Book</OptionName1>
+    <Option_ID2>81             </Option_ID2>
+    <OptionName2>Yellow Pages</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301057   </Option_ID1>
+    <OptionName1>Address Book</OptionName1>
+    <Option_ID2>81             </Option_ID2>
+    <OptionName2>Yellow Pages</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301057   </Option_ID1>
+    <OptionName1>Address Book</OptionName1>
+    <Option_ID2>81             </Option_ID2>
+    <OptionName2>Yellow Pages</OptionName2>
+    <Option_ID3>021      </Option_ID3>
+    <OptionName3>Delete</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301057   </Option_ID1>
+    <OptionName1>Address Book</OptionName1>
+    <Option_ID2>81             </Option_ID2>
+    <OptionName2>Yellow Pages</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301057   </Option_ID1>
+    <OptionName1>Address Book</OptionName1>
+    <Option_ID2>81             </Option_ID2>
+    <OptionName2>Yellow Pages</OptionName2>
+    <Option_ID3>037      </Option_ID3>
+    <OptionName3>Approve</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301057   </Option_ID1>
+    <OptionName1>Address Book</OptionName1>
+    <Option_ID2>82             </Option_ID2>
+    <OptionName2>Personal Address Book</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301057   </Option_ID1>
+    <OptionName1>Address Book</OptionName1>
+    <Option_ID2>82             </Option_ID2>
+    <OptionName2>Personal Address Book</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301057   </Option_ID1>
+    <OptionName1>Address Book</OptionName1>
+    <Option_ID2>82             </Option_ID2>
+    <OptionName2>Personal Address Book</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301057   </Option_ID1>
+    <OptionName1>Address Book</OptionName1>
+    <Option_ID2>82             </Option_ID2>
+    <OptionName2>Personal Address Book</OptionName2>
+    <Option_ID3>021      </Option_ID3>
+    <OptionName3>Delete</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301057   </Option_ID1>
+    <OptionName1>Address Book</OptionName1>
+    <Option_ID2>82             </Option_ID2>
+    <OptionName2>Personal Address Book</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301057   </Option_ID1>
+    <OptionName1>Address Book</OptionName1>
+    <Option_ID2>82             </Option_ID2>
+    <OptionName2>Personal Address Book</OptionName2>
+    <Option_ID3>037      </Option_ID3>
+    <OptionName3>Approve</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301061   </Option_ID1>
+    <OptionName1>Style Library</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301061   </Option_ID1>
+    <OptionName1>Style Library</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301061   </Option_ID1>
+    <OptionName1>Style Library</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301061   </Option_ID1>
+    <OptionName1>Style Library</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>020      </Option_ID3>
+    <OptionName3>Approve</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301061   </Option_ID1>
+    <OptionName1>Style Library</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301061   </Option_ID1>
+    <OptionName1>Style Library</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301064   </Option_ID1>
+    <OptionName1>Activity Calnedar Templates</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301064   </Option_ID1>
+    <OptionName1>Activity Calnedar Templates</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301064   </Option_ID1>
+    <OptionName1>Activity Calnedar Templates</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301064   </Option_ID1>
+    <OptionName1>Activity Calnedar Templates</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>020      </Option_ID3>
+    <OptionName3>Approve</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301064   </Option_ID1>
+    <OptionName1>Activity Calnedar Templates</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301065   </Option_ID1>
+    <OptionName1>Quality Level</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301066   </Option_ID1>
+    <OptionName1>Inspection Level</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301067   </Option_ID1>
+    <OptionName1>Quality Defects</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301068   </Option_ID1>
+    <OptionName1>Material Master</OptionName1>
+    <Option_ID2>02             </Option_ID2>
+    <OptionName2>Base Material</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301068   </Option_ID1>
+    <OptionName1>Material Master</OptionName1>
+    <Option_ID2>02             </Option_ID2>
+    <OptionName2>Base Material</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301068   </Option_ID1>
+    <OptionName1>Material Master</OptionName1>
+    <Option_ID2>02             </Option_ID2>
+    <OptionName2>Base Material</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301068   </Option_ID1>
+    <OptionName1>Material Master</OptionName1>
+    <Option_ID2>02             </Option_ID2>
+    <OptionName2>Base Material</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301068   </Option_ID1>
+    <OptionName1>Material Master</OptionName1>
+    <Option_ID2>11             </Option_ID2>
+    <OptionName2>Add-on Material</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301068   </Option_ID1>
+    <OptionName1>Material Master</OptionName1>
+    <Option_ID2>11             </Option_ID2>
+    <OptionName2>Add-on Material</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301068   </Option_ID1>
+    <OptionName1>Material Master</OptionName1>
+    <Option_ID2>11             </Option_ID2>
+    <OptionName2>Add-on Material</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301068   </Option_ID1>
+    <OptionName1>Material Master</OptionName1>
+    <Option_ID2>11             </Option_ID2>
+    <OptionName2>Add-on Material</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301068   </Option_ID1>
+    <OptionName1>Material Master</OptionName1>
+    <Option_ID2>12             </Option_ID2>
+    <OptionName2>Labels</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301068   </Option_ID1>
+    <OptionName1>Material Master</OptionName1>
+    <Option_ID2>12             </Option_ID2>
+    <OptionName2>Labels</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301068   </Option_ID1>
+    <OptionName1>Material Master</OptionName1>
+    <Option_ID2>12             </Option_ID2>
+    <OptionName2>Labels</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301068   </Option_ID1>
+    <OptionName1>Material Master</OptionName1>
+    <Option_ID2>12             </Option_ID2>
+    <OptionName2>Labels</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301068   </Option_ID1>
+    <OptionName1>Material Master</OptionName1>
+    <Option_ID2>71             </Option_ID2>
+    <OptionName2>Packing Materials</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301068   </Option_ID1>
+    <OptionName1>Material Master</OptionName1>
+    <Option_ID2>71             </Option_ID2>
+    <OptionName2>Packing Materials</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301068   </Option_ID1>
+    <OptionName1>Material Master</OptionName1>
+    <Option_ID2>71             </Option_ID2>
+    <OptionName2>Packing Materials</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301068   </Option_ID1>
+    <OptionName1>Material Master</OptionName1>
+    <Option_ID2>71             </Option_ID2>
+    <OptionName2>Packing Materials</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301071   </Option_ID1>
+    <OptionName1>Report Template Configuration</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301081   </Option_ID1>
+    <OptionName1>Team Definition</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301081   </Option_ID1>
+    <OptionName1>Team Definition</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301081   </Option_ID1>
+    <OptionName1>Team Definition</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301081   </Option_ID1>
+    <OptionName1>Team Definition</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301081   </Option_ID1>
+    <OptionName1>Team Definition</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301083   </Option_ID1>
+    <OptionName1>User Profile</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301083   </Option_ID1>
+    <OptionName1>User Profile</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301083   </Option_ID1>
+    <OptionName1>User Profile</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301083   </Option_ID1>
+    <OptionName1>User Profile</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301083   </Option_ID1>
+    <OptionName1>User Profile</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>005|           </Option_ID2>
+    <OptionName2>Season</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>005|           </Option_ID2>
+    <OptionName2>Season</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>005|           </Option_ID2>
+    <OptionName2>Season</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>005|           </Option_ID2>
+    <OptionName2>Season</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>005|           </Option_ID2>
+    <OptionName2>Season</OptionName2>
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>010|           </Option_ID2>
+    <OptionName2>Color</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>010|           </Option_ID2>
+    <OptionName2>Color</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>010|           </Option_ID2>
+    <OptionName2>Color</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>010|           </Option_ID2>
+    <OptionName2>Color</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>010|           </Option_ID2>
+    <OptionName2>Color</OptionName2>
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>015|           </Option_ID2>
+    <OptionName2>Product Category</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>015|           </Option_ID2>
+    <OptionName2>Product Category</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>015|           </Option_ID2>
+    <OptionName2>Product Category</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>015|           </Option_ID2>
+    <OptionName2>Product Category</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>015|           </Option_ID2>
+    <OptionName2>Product Category</OptionName2>
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>020|           </Option_ID2>
+    <OptionName2>Product Sub-Category</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>020|           </Option_ID2>
+    <OptionName2>Product Sub-Category</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>020|           </Option_ID2>
+    <OptionName2>Product Sub-Category</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>020|           </Option_ID2>
+    <OptionName2>Product Sub-Category</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>020|           </Option_ID2>
+    <OptionName2>Product Sub-Category</OptionName2>
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>035|           </Option_ID2>
+    <OptionName2>Product</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>035|           </Option_ID2>
+    <OptionName2>Product</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>035|           </Option_ID2>
+    <OptionName2>Product</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>035|           </Option_ID2>
+    <OptionName2>Product</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>035|           </Option_ID2>
+    <OptionName2>Product</OptionName2>
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>040|           </Option_ID2>
+    <OptionName2>Group Company</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>040|           </Option_ID2>
+    <OptionName2>Group Company</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>040|           </Option_ID2>
+    <OptionName2>Group Company</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>040|           </Option_ID2>
+    <OptionName2>Group Company</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>040|           </Option_ID2>
+    <OptionName2>Group Company</OptionName2>
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>045|           </Option_ID2>
+    <OptionName2>Activities - Purchase Order</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>045|           </Option_ID2>
+    <OptionName2>Activities - Purchase Order</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>045|           </Option_ID2>
+    <OptionName2>Activities - Purchase Order</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>045|           </Option_ID2>
+    <OptionName2>Activities - Purchase Order</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>045|           </Option_ID2>
+    <OptionName2>Activities - Purchase Order</OptionName2>
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>050|           </Option_ID2>
+    <OptionName2>Unit</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>050|           </Option_ID2>
+    <OptionName2>Unit</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>050|           </Option_ID2>
+    <OptionName2>Unit</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>050|           </Option_ID2>
+    <OptionName2>Unit</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>050|           </Option_ID2>
+    <OptionName2>Unit</OptionName2>
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>060|           </Option_ID2>
+    <OptionName2>Time Zone</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>060|           </Option_ID2>
+    <OptionName2>Time Zone</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>060|           </Option_ID2>
+    <OptionName2>Time Zone</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>060|           </Option_ID2>
+    <OptionName2>Time Zone</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>060|           </Option_ID2>
+    <OptionName2>Time Zone</OptionName2>
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>075|           </Option_ID2>
+    <OptionName2>File Type</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>075|           </Option_ID2>
+    <OptionName2>File Type</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>075|           </Option_ID2>
+    <OptionName2>File Type</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>075|           </Option_ID2>
+    <OptionName2>File Type</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>075|           </Option_ID2>
+    <OptionName2>File Type</OptionName2>
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>085|           </Option_ID2>
+    <OptionName2>BuyerEase News</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>085|           </Option_ID2>
+    <OptionName2>BuyerEase News</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>085|           </Option_ID2>
+    <OptionName2>BuyerEase News</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>085|           </Option_ID2>
+    <OptionName2>BuyerEase News</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>085|           </Option_ID2>
+    <OptionName2>BuyerEase News</OptionName2>
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>090|           </Option_ID2>
+    <OptionName2>FAQ - Groups</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>090|           </Option_ID2>
+    <OptionName2>FAQ - Groups</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>090|           </Option_ID2>
+    <OptionName2>FAQ - Groups</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>090|           </Option_ID2>
+    <OptionName2>FAQ - Groups</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>090|           </Option_ID2>
+    <OptionName2>FAQ - Groups</OptionName2>
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>095|           </Option_ID2>
+    <OptionName2>FAQs</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>095|           </Option_ID2>
+    <OptionName2>FAQs</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>095|           </Option_ID2>
+    <OptionName2>FAQs</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>095|           </Option_ID2>
+    <OptionName2>FAQs</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>095|           </Option_ID2>
+    <OptionName2>FAQs</OptionName2>
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>140|           </Option_ID2>
+    <OptionName2>Material Category</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>140|           </Option_ID2>
+    <OptionName2>Material Category</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>140|           </Option_ID2>
+    <OptionName2>Material Category</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>140|           </Option_ID2>
+    <OptionName2>Material Category</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>140|           </Option_ID2>
+    <OptionName2>Material Category</OptionName2>
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>160|           </Option_ID2>
+    <OptionName2>Shipment Terms</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>160|           </Option_ID2>
+    <OptionName2>Shipment Terms</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>160|           </Option_ID2>
+    <OptionName2>Shipment Terms</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>160|           </Option_ID2>
+    <OptionName2>Shipment Terms</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>160|           </Option_ID2>
+    <OptionName2>Shipment Terms</OptionName2>
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>165|           </Option_ID2>
+    <OptionName2>Price Term</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>165|           </Option_ID2>
+    <OptionName2>Price Term</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>165|           </Option_ID2>
+    <OptionName2>Price Term</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>165|           </Option_ID2>
+    <OptionName2>Price Term</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>165|           </Option_ID2>
+    <OptionName2>Price Term</OptionName2>
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>170|           </Option_ID2>
+    <OptionName2>Payment Term</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>170|           </Option_ID2>
+    <OptionName2>Payment Term</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>170|           </Option_ID2>
+    <OptionName2>Payment Term</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>170|           </Option_ID2>
+    <OptionName2>Payment Term</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>170|           </Option_ID2>
+    <OptionName2>Payment Term</OptionName2>
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>175|           </Option_ID2>
+    <OptionName2>Ship Mode</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>175|           </Option_ID2>
+    <OptionName2>Ship Mode</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>175|           </Option_ID2>
+    <OptionName2>Ship Mode</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>175|           </Option_ID2>
+    <OptionName2>Ship Mode</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>175|           </Option_ID2>
+    <OptionName2>Ship Mode</OptionName2>
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>180|           </Option_ID2>
+    <OptionName2>Currency</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>180|           </Option_ID2>
+    <OptionName2>Currency</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>180|           </Option_ID2>
+    <OptionName2>Currency</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>180|           </Option_ID2>
+    <OptionName2>Currency</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>180|           </Option_ID2>
+    <OptionName2>Currency</OptionName2>
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>185|           </Option_ID2>
+    <OptionName2>Country</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>185|           </Option_ID2>
+    <OptionName2>Country</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>185|           </Option_ID2>
+    <OptionName2>Country</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>185|           </Option_ID2>
+    <OptionName2>Country</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>185|           </Option_ID2>
+    <OptionName2>Country</OptionName2>
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>205|           </Option_ID2>
+    <OptionName2>Zone</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>205|           </Option_ID2>
+    <OptionName2>Zone</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>205|           </Option_ID2>
+    <OptionName2>Zone</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>205|           </Option_ID2>
+    <OptionName2>Zone</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>205|           </Option_ID2>
+    <OptionName2>Zone</OptionName2>
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>245|           </Option_ID2>
+    <OptionName2>File Cabinet</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>245|           </Option_ID2>
+    <OptionName2>File Cabinet</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>245|           </Option_ID2>
+    <OptionName2>File Cabinet</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>245|           </Option_ID2>
+    <OptionName2>File Cabinet</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>245|           </Option_ID2>
+    <OptionName2>File Cabinet</OptionName2>
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>260|           </Option_ID2>
+    <OptionName2>Download - Groups</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>260|           </Option_ID2>
+    <OptionName2>Download - Groups</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>260|           </Option_ID2>
+    <OptionName2>Download - Groups</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>260|           </Option_ID2>
+    <OptionName2>Download - Groups</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>260|           </Option_ID2>
+    <OptionName2>Download - Groups</OptionName2>
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>265|           </Option_ID2>
+    <OptionName2>Downloads</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>265|           </Option_ID2>
+    <OptionName2>Downloads</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>265|           </Option_ID2>
+    <OptionName2>Downloads</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>265|           </Option_ID2>
+    <OptionName2>Downloads</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>265|           </Option_ID2>
+    <OptionName2>Downloads</OptionName2>
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>285|           </Option_ID2>
+    <OptionName2>News</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>285|           </Option_ID2>
+    <OptionName2>News</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>285|           </Option_ID2>
+    <OptionName2>News</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>285|           </Option_ID2>
+    <OptionName2>News</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>285|           </Option_ID2>
+    <OptionName2>News</OptionName2>
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>310|           </Option_ID2>
+    <OptionName2>User Define Parameters</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>310|           </Option_ID2>
+    <OptionName2>User Define Parameters</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>310|           </Option_ID2>
+    <OptionName2>User Define Parameters</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>310|           </Option_ID2>
+    <OptionName2>User Define Parameters</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>310|           </Option_ID2>
+    <OptionName2>User Define Parameters</OptionName2>
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>315|           </Option_ID2>
+    <OptionName2>Customer Department</OptionName2>
+    <Option_ID3>001      </Option_ID3>
+    <OptionName3>Add</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>315|           </Option_ID2>
+    <OptionName2>Customer Department</OptionName2>
+    <Option_ID3>011      </Option_ID3>
+    <OptionName3>Edit</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>315|           </Option_ID2>
+    <OptionName2>Customer Department</OptionName2>
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>315|           </Option_ID2>
+    <OptionName2>Customer Department</OptionName2>
+    <Option_ID3>026      </Option_ID3>
+    <OptionName3>Enable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>301085   </Option_ID1>
+    <OptionName1>General Definition</OptionName1>
+    <Option_ID2>315|           </Option_ID2>
+    <OptionName2>Customer Department</OptionName2>
+    <Option_ID3>027      </Option_ID3>
+    <OptionName3>Disable</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>401021   </Option_ID1>
+    <OptionName1>Customer Listing</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>Print</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>401021   </Option_ID1>
+    <OptionName1>Customer Listing</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>051      </Option_ID3>
+    <OptionName3>Configuration</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>401022   </Option_ID1>
+    <OptionName1>Customer Address Listing</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>Print</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>401022   </Option_ID1>
+    <OptionName1>Customer Address Listing</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>051      </Option_ID3>
+    <OptionName3>Configuration</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>401023   </Option_ID1>
+    <OptionName1>Customer Contact Listing</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>Print</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>401023   </Option_ID1>
+    <OptionName1>Customer Contact Listing</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>051      </Option_ID3>
+    <OptionName3>Configuration</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>401024   </Option_ID1>
+    <OptionName1>Customer Department Listing</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>Print</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>401024   </Option_ID1>
+    <OptionName1>Customer Department Listing</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>051      </Option_ID3>
+    <OptionName3>Configuration</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>401026   </Option_ID1>
+    <OptionName1>Vendor Listing</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>Print</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>401026   </Option_ID1>
+    <OptionName1>Vendor Listing</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>051      </Option_ID3>
+    <OptionName3>Configuration</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>401027   </Option_ID1>
+    <OptionName1>Vendor Address Listing</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>Print</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>401027   </Option_ID1>
+    <OptionName1>Vendor Address Listing</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>051      </Option_ID3>
+    <OptionName3>Configuration</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>401028   </Option_ID1>
+    <OptionName1>Vendor Contact Listing</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>Print</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>401028   </Option_ID1>
+    <OptionName1>Vendor Contact Listing</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>051      </Option_ID3>
+    <OptionName3>Configuration</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>401031   </Option_ID1>
+    <OptionName1>PO Listing</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>Print</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>401031   </Option_ID1>
+    <OptionName1>PO Listing</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>051      </Option_ID3>
+    <OptionName3>Configuration</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>401032   </Option_ID1>
+    <OptionName1>PO Tracking Statement</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>Print</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>401032   </Option_ID1>
+    <OptionName1>PO Tracking Statement</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>051      </Option_ID3>
+    <OptionName3>Configuration</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>401051   </Option_ID1>
+    <OptionName1>Invoice Listing</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>Print</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>401051   </Option_ID1>
+    <OptionName1>Invoice Listing</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>051      </Option_ID3>
+    <OptionName3>Configuration</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>401060   </Option_ID1>
+    <OptionName1>Report Sub System</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>View</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>401071   </Option_ID1>
+    <OptionName1>PO Periodic Comparison</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>Print</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>401072   </Option_ID1>
+    <OptionName1>PO Growth Comparison</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>Print</OptionName3>
+  </Table1>
+  <Table1>
+    <UserID>DEL0000004</UserID>
+    <Option_ID1>401081   </Option_ID1>
+    <OptionName1>PO Statistics</OptionName1>
+    <Option_ID2 />
+    <OptionName2 />
+    <Option_ID3>016      </Option_ID3>
+    <OptionName3>Print</OptionName3>
+  </Table1>
+</NewDataSet>

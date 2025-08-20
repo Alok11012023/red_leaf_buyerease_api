@@ -1,0 +1,828 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="HeaderID" type="xs:string" minOccurs="0" />
+                <xs:element name="DNNo" type="xs:string" minOccurs="0" />
+                <xs:element name="DNRefNo" type="xs:string" minOccurs="0" />
+                <xs:element name="DNDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="DNDueDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="DNAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="DNRemarks" type="xs:string" minOccurs="0" />
+                <xs:element name="AutoCompute" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="AssociateTypeID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssociateTypeName" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoName" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoCity" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoZip" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoState" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoFax" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCity" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyZip" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyState" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyFax" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="TaxAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="NetAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="BankID" type="xs:string" minOccurs="0" />
+                <xs:element name="BankAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="BankName" type="xs:string" minOccurs="0" />
+                <xs:element name="BankAddress1" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCity" type="xs:string" minOccurs="0" />
+                <xs:element name="BankZip" type="xs:string" minOccurs="0" />
+                <xs:element name="BankState" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BankPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="BankPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="BankPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="BankFax" type="xs:string" minOccurs="0" />
+                <xs:element name="BankEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="BankWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="BankAccountNo" type="xs:string" minOccurs="0" />
+                <xs:element name="BankSwiftCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BankTelexNo" type="xs:string" minOccurs="0" />
+                <xs:element name="DepartmentID" type="xs:string" minOccurs="0" />
+                <xs:element name="DepartmentName" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoContactID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoContactName" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyID" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyName" type="xs:string" minOccurs="0" />
+                <xs:element name="recAddDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recUserName" type="xs:string" minOccurs="0" />
+                <xs:element name="Status" type="xs:short" minOccurs="0" />
+                <xs:element name="Commission_Page" type="xs:string" minOccurs="0" />
+                <xs:element name="PaymentDetails" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="_h_InvHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="Invoice_Number" type="xs:string" minOccurs="0" />
+                <xs:element name="Invoice_Date" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="BL_Or_AWB_Number" type="xs:string" minOccurs="0" />
+                <xs:element name="BL_Or_AWB_Date" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Master_BL_Number" type="xs:string" minOccurs="0" />
+                <xs:element name="Container_Number" type="xs:string" minOccurs="0" />
+                <xs:element name="Vessel_Name" type="xs:string" minOccurs="0" />
+                <xs:element name="Vessel_ETD" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Total_Invoice_Net_Value" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Invoice_Value" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Commission_Value" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Party_Name" type="xs:string" minOccurs="0" />
+                <xs:element name="Currency_" type="xs:string" minOccurs="0" />
+                <xs:element name="Ship_To" type="xs:string" minOccurs="0" />
+                <xs:element name="Port_of_Discharge" type="xs:string" minOccurs="0" />
+                <xs:element name="Buyer_PONo" type="xs:string" minOccurs="0" />
+                <xs:element name="Customer_Department" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="Shipped_Qty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Price_Per_Unit" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Commission_Page" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ShippedValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="CommisionValue" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="VendorBankName" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankCity" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankZip" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankState" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankFax" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="AccountNumber" type="xs:string" minOccurs="0" />
+                <xs:element name="SwiftCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Address" type="xs:string" minOccurs="0" />
+                <xs:element name="City" type="xs:string" minOccurs="0" />
+                <xs:element name="Zip" type="xs:string" minOccurs="0" />
+                <xs:element name="State" type="xs:string" minOccurs="0" />
+                <xs:element name="PhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="PhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="Fax" type="xs:string" minOccurs="0" />
+                <xs:element name="Email" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyImage" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="imageName" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table3">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Row_ID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvoiceHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="TaxHeadID" type="xs:string" minOccurs="0" />
+                <xs:element name="TaxHeadName" type="xs:string" minOccurs="0" />
+                <xs:element name="SeqNo" type="xs:int" minOccurs="0" />
+                <xs:element name="TaxFormulaType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="TaxFormulaValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TaxCalculateValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="recEnable" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="recDirty" type="xs:unsignedByte" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <HeaderID>GN10001305</HeaderID>
+    <DNNo>DD-20-AA-C</DNNo>
+    <DNRefNo />
+    <DNDt>2019-02-28T00:00:00+05:30</DNDt>
+    <DNDueDt>2019-02-28T00:00:00+05:30</DNDueDt>
+    <DNAmount>193967.7200</DNAmount>
+    <DNRemarks />
+    <AutoCompute>1</AutoCompute>
+    <AssociateTypeID>02</AssociateTypeID>
+    <AssociateTypeName>Vendor</AssociateTypeName>
+    <AssoID>GN10000081</AssoID>
+    <AssoName>AAN APPARELS AND ACCESSORIES</AssoName>
+    <AssoAddress>B-25. PHASE II, NOIDA</AssoAddress>
+    <AssoCity>NOIDA</AssoCity>
+    <AssoZip>201301</AssoZip>
+    <AssoState>UTTAR PRADESH</AssoState>
+    <AssoCountryID>DEL0001056</AssoCountryID>
+    <AssoCountryDescr>India</AssoCountryDescr>
+    <AssoCountryCode>+91</AssoCountryCode>
+    <AssoCityCode />
+    <AssoPhoneNo1 />
+    <AssoPhoneNo2 />
+    <AssoPhoneNo3 />
+    <AssoFax />
+    <AssoEmail />
+    <AssoWebURL />
+    <CompanyID>DEL0000001</CompanyID>
+    <CompanyName>Divine Design</CompanyName>
+    <Company_CIN />
+    <CompanyAddress>Plot No-885, Udyog Vihar Phase-5,</CompanyAddress>
+    <CompanyCity>Gurgaon</CompanyCity>
+    <CompanyZip>122016</CompanyZip>
+    <CompanyState>Haryana</CompanyState>
+    <CompanyCountryID>DEL0001056</CompanyCountryID>
+    <CompanyCountryDescr>India</CompanyCountryDescr>
+    <CompanyCountryCode>+91</CompanyCountryCode>
+    <CompanyCityCode />
+    <CompanyPhoneNo1>0124-4765885</CompanyPhoneNo1>
+    <CompanyPhoneNo2 />
+    <CompanyPhoneNo3 />
+    <CompanyFax />
+    <CompanyEmail>varun@divinesourcing.com</CompanyEmail>
+    <CompanyWebURL>www.divinesourcing.com</CompanyWebURL>
+    <TaxAmount>0.00</TaxAmount>
+    <NetAmount>193967.72</NetAmount>
+    <BankID xml:space="preserve">          </BankID>
+    <BankAddress />
+    <BankName />
+    <BankAddress1 />
+    <BankCity />
+    <BankZip />
+    <BankState />
+    <BankCountryID xml:space="preserve">          </BankCountryID>
+    <BankCountryDescr />
+    <BankCountryCode />
+    <BankCityCode />
+    <BankPhoneNo1 />
+    <BankPhoneNo2 />
+    <BankPhoneNo3 />
+    <BankFax />
+    <BankEmail />
+    <BankWebURL />
+    <BankAccountNo />
+    <BankSwiftCode />
+    <BankTelexNo />
+    <DepartmentID xml:space="preserve">          </DepartmentID>
+    <DepartmentName />
+    <AssoContactID xml:space="preserve">          </AssoContactID>
+    <AssoContactName />
+    <CurrencyID>DEL0000497</CurrencyID>
+    <CurrencyName>Rs.</CurrencyName>
+    <recAddDt>2019-04-25T17:35:14.223+05:30</recAddDt>
+    <recDt>2019-04-25T17:35:14.223+05:30</recDt>
+    <recUserName>divine</recUserName>
+    <Status>0</Status>
+    <Commission_Page />
+    <PaymentDetails />
+  </Table0>
+  <Table1>
+    <_h_InvHdrID>GN10005660</_h_InvHdrID>
+    <Invoice_Number>E/67/18-19</Invoice_Number>
+    <Invoice_Date>2019-02-05T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>E/67/18-19</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2019-02-12T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number />
+    <Container_Number />
+    <Vessel_Name />
+    <Vessel_ETD>2019-02-12T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>16850.5500</Total_Invoice_Net_Value>
+    <Invoice_Value>16850.5500</Invoice_Value>
+    <Commission_Value>72591.7800</Commission_Value>
+    <Party_Name>Decofurn</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To />
+    <Port_of_Discharge>DURBAN</Port_of_Discharge>
+    <Buyer_PONo>1078872</Buyer_PONo>
+    <Customer_Department>LADIES</Customer_Department>
+    <ItemNo>W19SK1910</ItemNo>
+    <Shipped_Qty>790.0000</Shipped_Qty>
+    <Price_Per_Unit>4.6500</Price_Per_Unit>
+    <Commission_Page>5.0000</Commission_Page>
+    <ShippedValue>3673.5000</ShippedValue>
+    <CommisionValue>183.6750</CommisionValue>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>GN10005660</_h_InvHdrID>
+    <Invoice_Number>E/67/18-19</Invoice_Number>
+    <Invoice_Date>2019-02-05T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>E/67/18-19</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2019-02-12T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number />
+    <Container_Number />
+    <Vessel_Name />
+    <Vessel_ETD>2019-02-12T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>16850.5500</Total_Invoice_Net_Value>
+    <Invoice_Value>16850.5500</Invoice_Value>
+    <Commission_Value>72591.7800</Commission_Value>
+    <Party_Name>Decofurn</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To />
+    <Port_of_Discharge>DURBAN</Port_of_Discharge>
+    <Buyer_PONo>1078872</Buyer_PONo>
+    <Customer_Department>LADIES</Customer_Department>
+    <ItemNo>W19SK1910</ItemNo>
+    <Shipped_Qty>790.0000</Shipped_Qty>
+    <Price_Per_Unit>4.6500</Price_Per_Unit>
+    <Commission_Page>5.0000</Commission_Page>
+    <ShippedValue>3673.5000</ShippedValue>
+    <CommisionValue>183.6750</CommisionValue>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>GN10005660</_h_InvHdrID>
+    <Invoice_Number>E/67/18-19</Invoice_Number>
+    <Invoice_Date>2019-02-05T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>E/67/18-19</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2019-02-12T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number />
+    <Container_Number />
+    <Vessel_Name />
+    <Vessel_ETD>2019-02-12T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>16850.5500</Total_Invoice_Net_Value>
+    <Invoice_Value>16850.5500</Invoice_Value>
+    <Commission_Value>72591.7800</Commission_Value>
+    <Party_Name>Decofurn</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To />
+    <Port_of_Discharge>DURBAN</Port_of_Discharge>
+    <Buyer_PONo>1078880</Buyer_PONo>
+    <Customer_Department>LADIES</Customer_Department>
+    <ItemNo>W19B1810</ItemNo>
+    <Shipped_Qty>995.0000</Shipped_Qty>
+    <Price_Per_Unit>3.2500</Price_Per_Unit>
+    <Commission_Page>7.0000</Commission_Page>
+    <ShippedValue>3233.7500</ShippedValue>
+    <CommisionValue>226.3625</CommisionValue>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>GN10005660</_h_InvHdrID>
+    <Invoice_Number>E/67/18-19</Invoice_Number>
+    <Invoice_Date>2019-02-05T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>E/67/18-19</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2019-02-12T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number />
+    <Container_Number />
+    <Vessel_Name />
+    <Vessel_ETD>2019-02-12T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>16850.5500</Total_Invoice_Net_Value>
+    <Invoice_Value>16850.5500</Invoice_Value>
+    <Commission_Value>72591.7800</Commission_Value>
+    <Party_Name>Decofurn</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To />
+    <Port_of_Discharge>DURBAN</Port_of_Discharge>
+    <Buyer_PONo>1078874</Buyer_PONo>
+    <Customer_Department>LADIES</Customer_Department>
+    <ItemNo>W19SK7286</ItemNo>
+    <Shipped_Qty>877.0000</Shipped_Qty>
+    <Price_Per_Unit>5.2000</Price_Per_Unit>
+    <Commission_Page>7.0000</Commission_Page>
+    <ShippedValue>4560.4000</ShippedValue>
+    <CommisionValue>319.2280</CommisionValue>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>GN10005660</_h_InvHdrID>
+    <Invoice_Number>E/67/18-19</Invoice_Number>
+    <Invoice_Date>2019-02-05T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>E/67/18-19</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2019-02-12T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number />
+    <Container_Number />
+    <Vessel_Name />
+    <Vessel_ETD>2019-02-12T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>16850.5500</Total_Invoice_Net_Value>
+    <Invoice_Value>16850.5500</Invoice_Value>
+    <Commission_Value>72591.7800</Commission_Value>
+    <Party_Name>Decofurn</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To />
+    <Port_of_Discharge>DURBAN</Port_of_Discharge>
+    <Buyer_PONo>1078437</Buyer_PONo>
+    <Customer_Department>LADIES</Customer_Department>
+    <ItemNo>W19B7035</ItemNo>
+    <Shipped_Qty>250.0000</Shipped_Qty>
+    <Price_Per_Unit>3.7000</Price_Per_Unit>
+    <Commission_Page>7.0000</Commission_Page>
+    <ShippedValue>925.0000</ShippedValue>
+    <CommisionValue>64.7500</CommisionValue>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>GN10005660</_h_InvHdrID>
+    <Invoice_Number>E/67/18-19</Invoice_Number>
+    <Invoice_Date>2019-02-05T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>E/67/18-19</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2019-02-12T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number />
+    <Container_Number />
+    <Vessel_Name />
+    <Vessel_ETD>2019-02-12T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>16850.5500</Total_Invoice_Net_Value>
+    <Invoice_Value>16850.5500</Invoice_Value>
+    <Commission_Value>72591.7800</Commission_Value>
+    <Party_Name>Decofurn</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To />
+    <Port_of_Discharge>DURBAN</Port_of_Discharge>
+    <Buyer_PONo>1078437</Buyer_PONo>
+    <Customer_Department>LADIES</Customer_Department>
+    <ItemNo>W19B7035</ItemNo>
+    <Shipped_Qty>212.0000</Shipped_Qty>
+    <Price_Per_Unit>3.7000</Price_Per_Unit>
+    <Commission_Page>7.0000</Commission_Page>
+    <ShippedValue>784.4000</ShippedValue>
+    <CommisionValue>54.9080</CommisionValue>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>GN10005673</_h_InvHdrID>
+    <Invoice_Number>E/64/18-19</Invoice_Number>
+    <Invoice_Date>2019-01-16T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>E/64/18-19</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2019-01-23T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number />
+    <Container_Number />
+    <Vessel_Name />
+    <Vessel_ETD>2019-01-23T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>26119.5000</Total_Invoice_Net_Value>
+    <Invoice_Value>26119.5000</Invoice_Value>
+    <Commission_Value>121375.9400</Commission_Value>
+    <Party_Name>Decofurn</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To />
+    <Port_of_Discharge>DURBAN</Port_of_Discharge>
+    <Buyer_PONo>1078870</Buyer_PONo>
+    <Customer_Department>LADIES</Customer_Department>
+    <ItemNo>W19B7009</ItemNo>
+    <Shipped_Qty>790.0000</Shipped_Qty>
+    <Price_Per_Unit>3.3000</Price_Per_Unit>
+    <Commission_Page>5.0000</Commission_Page>
+    <ShippedValue>2607.0000</ShippedValue>
+    <CommisionValue>130.3500</CommisionValue>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>GN10005673</_h_InvHdrID>
+    <Invoice_Number>E/64/18-19</Invoice_Number>
+    <Invoice_Date>2019-01-16T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>E/64/18-19</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2019-01-23T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number />
+    <Container_Number />
+    <Vessel_Name />
+    <Vessel_ETD>2019-01-23T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>26119.5000</Total_Invoice_Net_Value>
+    <Invoice_Value>26119.5000</Invoice_Value>
+    <Commission_Value>121375.9400</Commission_Value>
+    <Party_Name>Decofurn</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To />
+    <Port_of_Discharge>DURBAN</Port_of_Discharge>
+    <Buyer_PONo>1078870</Buyer_PONo>
+    <Customer_Department>LADIES</Customer_Department>
+    <ItemNo>W19B7009</ItemNo>
+    <Shipped_Qty>790.0000</Shipped_Qty>
+    <Price_Per_Unit>3.3000</Price_Per_Unit>
+    <Commission_Page>5.0000</Commission_Page>
+    <ShippedValue>2607.0000</ShippedValue>
+    <CommisionValue>130.3500</CommisionValue>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>GN10005673</_h_InvHdrID>
+    <Invoice_Number>E/64/18-19</Invoice_Number>
+    <Invoice_Date>2019-01-16T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>E/64/18-19</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2019-01-23T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number />
+    <Container_Number />
+    <Vessel_Name />
+    <Vessel_ETD>2019-01-23T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>26119.5000</Total_Invoice_Net_Value>
+    <Invoice_Value>26119.5000</Invoice_Value>
+    <Commission_Value>121375.9400</Commission_Value>
+    <Party_Name>Decofurn</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To />
+    <Port_of_Discharge>DURBAN</Port_of_Discharge>
+    <Buyer_PONo>1078882</Buyer_PONo>
+    <Customer_Department>LADIES</Customer_Department>
+    <ItemNo>W19SK7275</ItemNo>
+    <Shipped_Qty>1006.0000</Shipped_Qty>
+    <Price_Per_Unit>4.5000</Price_Per_Unit>
+    <Commission_Page>7.0000</Commission_Page>
+    <ShippedValue>4527.0000</ShippedValue>
+    <CommisionValue>316.8900</CommisionValue>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>GN10005673</_h_InvHdrID>
+    <Invoice_Number>E/64/18-19</Invoice_Number>
+    <Invoice_Date>2019-01-16T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>E/64/18-19</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2019-01-23T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number />
+    <Container_Number />
+    <Vessel_Name />
+    <Vessel_ETD>2019-01-23T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>26119.5000</Total_Invoice_Net_Value>
+    <Invoice_Value>26119.5000</Invoice_Value>
+    <Commission_Value>121375.9400</Commission_Value>
+    <Party_Name>Decofurn</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To />
+    <Port_of_Discharge>DURBAN</Port_of_Discharge>
+    <Buyer_PONo>1078838</Buyer_PONo>
+    <Customer_Department>LADIES</Customer_Department>
+    <ItemNo>W19B7007</ItemNo>
+    <Shipped_Qty>240.0000</Shipped_Qty>
+    <Price_Per_Unit>5.9500</Price_Per_Unit>
+    <Commission_Page>7.0000</Commission_Page>
+    <ShippedValue>1428.0000</ShippedValue>
+    <CommisionValue>99.9600</CommisionValue>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>GN10005673</_h_InvHdrID>
+    <Invoice_Number>E/64/18-19</Invoice_Number>
+    <Invoice_Date>2019-01-16T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>E/64/18-19</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2019-01-23T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number />
+    <Container_Number />
+    <Vessel_Name />
+    <Vessel_ETD>2019-01-23T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>26119.5000</Total_Invoice_Net_Value>
+    <Invoice_Value>26119.5000</Invoice_Value>
+    <Commission_Value>121375.9400</Commission_Value>
+    <Party_Name>Decofurn</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To />
+    <Port_of_Discharge>DURBAN</Port_of_Discharge>
+    <Buyer_PONo>1078838</Buyer_PONo>
+    <Customer_Department>LADIES</Customer_Department>
+    <ItemNo>W19B7007</ItemNo>
+    <Shipped_Qty>240.0000</Shipped_Qty>
+    <Price_Per_Unit>5.9500</Price_Per_Unit>
+    <Commission_Page>7.0000</Commission_Page>
+    <ShippedValue>1428.0000</ShippedValue>
+    <CommisionValue>99.9600</CommisionValue>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>GN10005673</_h_InvHdrID>
+    <Invoice_Number>E/64/18-19</Invoice_Number>
+    <Invoice_Date>2019-01-16T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>E/64/18-19</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2019-01-23T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number />
+    <Container_Number />
+    <Vessel_Name />
+    <Vessel_ETD>2019-01-23T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>26119.5000</Total_Invoice_Net_Value>
+    <Invoice_Value>26119.5000</Invoice_Value>
+    <Commission_Value>121375.9400</Commission_Value>
+    <Party_Name>Decofurn</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To />
+    <Port_of_Discharge>DURBAN</Port_of_Discharge>
+    <Buyer_PONo>1078839</Buyer_PONo>
+    <Customer_Department>LADIES</Customer_Department>
+    <ItemNo>W19B7038</ItemNo>
+    <Shipped_Qty>256.0000</Shipped_Qty>
+    <Price_Per_Unit>3.5000</Price_Per_Unit>
+    <Commission_Page>7.0000</Commission_Page>
+    <ShippedValue>896.0000</ShippedValue>
+    <CommisionValue>62.7200</CommisionValue>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>GN10005673</_h_InvHdrID>
+    <Invoice_Number>E/64/18-19</Invoice_Number>
+    <Invoice_Date>2019-01-16T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>E/64/18-19</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2019-01-23T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number />
+    <Container_Number />
+    <Vessel_Name />
+    <Vessel_ETD>2019-01-23T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>26119.5000</Total_Invoice_Net_Value>
+    <Invoice_Value>26119.5000</Invoice_Value>
+    <Commission_Value>121375.9400</Commission_Value>
+    <Party_Name>Decofurn</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To />
+    <Port_of_Discharge>DURBAN</Port_of_Discharge>
+    <Buyer_PONo>1078839</Buyer_PONo>
+    <Customer_Department>LADIES</Customer_Department>
+    <ItemNo>W19B7038</ItemNo>
+    <Shipped_Qty>256.0000</Shipped_Qty>
+    <Price_Per_Unit>3.5000</Price_Per_Unit>
+    <Commission_Page>7.0000</Commission_Page>
+    <ShippedValue>896.0000</ShippedValue>
+    <CommisionValue>62.7200</CommisionValue>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>GN10005673</_h_InvHdrID>
+    <Invoice_Number>E/64/18-19</Invoice_Number>
+    <Invoice_Date>2019-01-16T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>E/64/18-19</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2019-01-23T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number />
+    <Container_Number />
+    <Vessel_Name />
+    <Vessel_ETD>2019-01-23T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>26119.5000</Total_Invoice_Net_Value>
+    <Invoice_Value>26119.5000</Invoice_Value>
+    <Commission_Value>121375.9400</Commission_Value>
+    <Party_Name>Decofurn</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To />
+    <Port_of_Discharge>DURBAN</Port_of_Discharge>
+    <Buyer_PONo>1078438</Buyer_PONo>
+    <Customer_Department>LADIES</Customer_Department>
+    <ItemNo>W19B7038</ItemNo>
+    <Shipped_Qty>256.0000</Shipped_Qty>
+    <Price_Per_Unit>3.5000</Price_Per_Unit>
+    <Commission_Page>7.0000</Commission_Page>
+    <ShippedValue>896.0000</ShippedValue>
+    <CommisionValue>62.7200</CommisionValue>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>GN10005673</_h_InvHdrID>
+    <Invoice_Number>E/64/18-19</Invoice_Number>
+    <Invoice_Date>2019-01-16T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>E/64/18-19</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2019-01-23T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number />
+    <Container_Number />
+    <Vessel_Name />
+    <Vessel_ETD>2019-01-23T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>26119.5000</Total_Invoice_Net_Value>
+    <Invoice_Value>26119.5000</Invoice_Value>
+    <Commission_Value>121375.9400</Commission_Value>
+    <Party_Name>Decofurn</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To />
+    <Port_of_Discharge>DURBAN</Port_of_Discharge>
+    <Buyer_PONo>1078438</Buyer_PONo>
+    <Customer_Department>LADIES</Customer_Department>
+    <ItemNo>W19B7038</ItemNo>
+    <Shipped_Qty>256.0000</Shipped_Qty>
+    <Price_Per_Unit>3.5000</Price_Per_Unit>
+    <Commission_Page>7.0000</Commission_Page>
+    <ShippedValue>896.0000</ShippedValue>
+    <CommisionValue>62.7200</CommisionValue>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>GN10005673</_h_InvHdrID>
+    <Invoice_Number>E/64/18-19</Invoice_Number>
+    <Invoice_Date>2019-01-16T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>E/64/18-19</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2019-01-23T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number />
+    <Container_Number />
+    <Vessel_Name />
+    <Vessel_ETD>2019-01-23T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>26119.5000</Total_Invoice_Net_Value>
+    <Invoice_Value>26119.5000</Invoice_Value>
+    <Commission_Value>121375.9400</Commission_Value>
+    <Party_Name>Decofurn</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To />
+    <Port_of_Discharge>DURBAN</Port_of_Discharge>
+    <Buyer_PONo>1078439</Buyer_PONo>
+    <Customer_Department>LADIES</Customer_Department>
+    <ItemNo>W19B7037</ItemNo>
+    <Shipped_Qty>250.0000</Shipped_Qty>
+    <Price_Per_Unit>4.3500</Price_Per_Unit>
+    <Commission_Page>7.0000</Commission_Page>
+    <ShippedValue>1087.5000</ShippedValue>
+    <CommisionValue>76.1250</CommisionValue>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>GN10005673</_h_InvHdrID>
+    <Invoice_Number>E/64/18-19</Invoice_Number>
+    <Invoice_Date>2019-01-16T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>E/64/18-19</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2019-01-23T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number />
+    <Container_Number />
+    <Vessel_Name />
+    <Vessel_ETD>2019-01-23T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>26119.5000</Total_Invoice_Net_Value>
+    <Invoice_Value>26119.5000</Invoice_Value>
+    <Commission_Value>121375.9400</Commission_Value>
+    <Party_Name>Decofurn</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To />
+    <Port_of_Discharge>DURBAN</Port_of_Discharge>
+    <Buyer_PONo>1078439</Buyer_PONo>
+    <Customer_Department>LADIES</Customer_Department>
+    <ItemNo>W19B7037</ItemNo>
+    <Shipped_Qty>250.0000</Shipped_Qty>
+    <Price_Per_Unit>4.3500</Price_Per_Unit>
+    <Commission_Page>7.0000</Commission_Page>
+    <ShippedValue>1087.5000</ShippedValue>
+    <CommisionValue>76.1250</CommisionValue>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>GN10005673</_h_InvHdrID>
+    <Invoice_Number>E/64/18-19</Invoice_Number>
+    <Invoice_Date>2019-01-16T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>E/64/18-19</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2019-01-23T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number />
+    <Container_Number />
+    <Vessel_Name />
+    <Vessel_ETD>2019-01-23T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>26119.5000</Total_Invoice_Net_Value>
+    <Invoice_Value>26119.5000</Invoice_Value>
+    <Commission_Value>121375.9400</Commission_Value>
+    <Party_Name>Decofurn</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To />
+    <Port_of_Discharge>DURBAN</Port_of_Discharge>
+    <Buyer_PONo>1078436</Buyer_PONo>
+    <Customer_Department>LADIES</Customer_Department>
+    <ItemNo>W19B7008</ItemNo>
+    <Shipped_Qty>250.0000</Shipped_Qty>
+    <Price_Per_Unit>3.5000</Price_Per_Unit>
+    <Commission_Page>7.0000</Commission_Page>
+    <ShippedValue>875.0000</ShippedValue>
+    <CommisionValue>61.2500</CommisionValue>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>GN10005673</_h_InvHdrID>
+    <Invoice_Number>E/64/18-19</Invoice_Number>
+    <Invoice_Date>2019-01-16T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>E/64/18-19</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2019-01-23T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number />
+    <Container_Number />
+    <Vessel_Name />
+    <Vessel_ETD>2019-01-23T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>26119.5000</Total_Invoice_Net_Value>
+    <Invoice_Value>26119.5000</Invoice_Value>
+    <Commission_Value>121375.9400</Commission_Value>
+    <Party_Name>Decofurn</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To />
+    <Port_of_Discharge>DURBAN</Port_of_Discharge>
+    <Buyer_PONo>1078436</Buyer_PONo>
+    <Customer_Department>LADIES</Customer_Department>
+    <ItemNo>W19B7008</ItemNo>
+    <Shipped_Qty>250.0000</Shipped_Qty>
+    <Price_Per_Unit>3.5000</Price_Per_Unit>
+    <Commission_Page>7.0000</Commission_Page>
+    <ShippedValue>875.0000</ShippedValue>
+    <CommisionValue>61.2500</CommisionValue>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>GN10005673</_h_InvHdrID>
+    <Invoice_Number>E/64/18-19</Invoice_Number>
+    <Invoice_Date>2019-01-16T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>E/64/18-19</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2019-01-23T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number />
+    <Container_Number />
+    <Vessel_Name />
+    <Vessel_ETD>2019-01-23T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>26119.5000</Total_Invoice_Net_Value>
+    <Invoice_Value>26119.5000</Invoice_Value>
+    <Commission_Value>121375.9400</Commission_Value>
+    <Party_Name>Decofurn</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To />
+    <Port_of_Discharge>DURBAN</Port_of_Discharge>
+    <Buyer_PONo>1081146</Buyer_PONo>
+    <Customer_Department>LADIES</Customer_Department>
+    <ItemNo>W19B7020</ItemNo>
+    <Shipped_Qty>1055.0000</Shipped_Qty>
+    <Price_Per_Unit>2.8500</Price_Per_Unit>
+    <Commission_Page>7.0000</Commission_Page>
+    <ShippedValue>3006.7500</ShippedValue>
+    <CommisionValue>210.4725</CommisionValue>
+  </Table1>
+  <Table1>
+    <_h_InvHdrID>GN10005673</_h_InvHdrID>
+    <Invoice_Number>E/64/18-19</Invoice_Number>
+    <Invoice_Date>2019-01-16T00:00:00+05:30</Invoice_Date>
+    <BL_Or_AWB_Number>E/64/18-19</BL_Or_AWB_Number>
+    <BL_Or_AWB_Date>2019-01-23T00:00:00+05:30</BL_Or_AWB_Date>
+    <Master_BL_Number />
+    <Container_Number />
+    <Vessel_Name />
+    <Vessel_ETD>2019-01-23T00:00:00+05:30</Vessel_ETD>
+    <Total_Invoice_Net_Value>26119.5000</Total_Invoice_Net_Value>
+    <Invoice_Value>26119.5000</Invoice_Value>
+    <Commission_Value>121375.9400</Commission_Value>
+    <Party_Name>Decofurn</Party_Name>
+    <Currency_>US $</Currency_>
+    <Ship_To />
+    <Port_of_Discharge>DURBAN</Port_of_Discharge>
+    <Buyer_PONo>1081146</Buyer_PONo>
+    <Customer_Department>LADIES</Customer_Department>
+    <ItemNo>W19B7020</ItemNo>
+    <Shipped_Qty>1055.0000</Shipped_Qty>
+    <Price_Per_Unit>2.8500</Price_Per_Unit>
+    <Commission_Page>7.0000</Commission_Page>
+    <ShippedValue>3006.7500</ShippedValue>
+    <CommisionValue>210.4725</CommisionValue>
+  </Table1>
+  <Table2>
+    <VendorBankAddress />
+    <VendorBankCity />
+    <VendorBankZip />
+    <VendorBankState />
+    <VendorBankCountryID xml:space="preserve">          </VendorBankCountryID>
+    <VendorBankCountryDescr />
+    <VendorBankCountryCode />
+    <VendorBankCityCode />
+    <VendorBankPhoneNo1 />
+    <VendorBankPhoneNo2 />
+    <VendorBankPhoneNo3 />
+    <VendorBankFax />
+    <VendorBankEmail />
+    <VendorBankWebURL />
+    <AccountNumber />
+    <SwiftCode />
+    <CompanyName>Divine Sourcing</CompanyName>
+    <Address>Plot No-885, Udyog Vihar Phase-5,</Address>
+    <City>Gurgaon</City>
+    <Zip>122016</Zip>
+    <State>Haryana</State>
+    <PhoneNo1>0124-4765885</PhoneNo1>
+    <PhoneNo2 />
+    <Fax />
+    <Email>varun@divinesourcing.com</Email>
+    <CompanyImage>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</CompanyImage>
+    <imageName>BuyerEaseLogo.jpg</imageName>
+  </Table2>
+</NewDataSet>

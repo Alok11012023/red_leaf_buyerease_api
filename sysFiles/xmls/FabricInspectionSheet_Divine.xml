@@ -1,0 +1,165 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="InspectionNo" type="xs:string" minOccurs="0" />
+                <xs:element name="InspectionDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Customer" type="xs:string" minOccurs="0" />
+                <xs:element name="StatusDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Status" type="xs:string" minOccurs="0" />
+                <xs:element name="Inspector" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorName" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyImage" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="FinalCompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorContact" type="xs:string" minOccurs="0" />
+                <xs:element name="IsVendorAcceptance" type="xs:int" minOccurs="0" />
+                <xs:element name="VendorAcceptanceOn" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="FactoryName" type="xs:string" minOccurs="0" />
+                <xs:element name="GSM" type="xs:string" minOccurs="0" />
+                <xs:element name="NoOfLots" type="xs:string" minOccurs="0" />
+                <xs:element name="Weight" type="xs:string" minOccurs="0" />
+                <xs:element name="Dia" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRID" type="xs:string" minOccurs="0" />
+                <xs:element name="QR" type="xs:string" minOccurs="0" />
+                <xs:element name="InspectionResult" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorDescrDtl" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="FabricDs" type="xs:string" minOccurs="0" />
+                <xs:element name="FabricAddOnInfo" type="xs:string" minOccurs="0" />
+                <xs:element name="OrderQty" type="xs:string" minOccurs="0" />
+                <xs:element name="InspectedQty" type="xs:string" minOccurs="0" />
+                <xs:element name="AcceptedQty" type="xs:string" minOccurs="0" />
+                <xs:element name="StyleDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="BalanceExpectedBy" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="FabricInspection_Remark" type="xs:string" minOccurs="0" />
+                <xs:element name="FabricInspection_InspectionResult" type="xs:string" minOccurs="0" />
+                <xs:element name="PONO" type="xs:string" minOccurs="0" />
+                <xs:element name="IIPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="POID" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="DefectDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Shell" type="xs:string" minOccurs="0" />
+                <xs:element name="Lining" type="xs:string" minOccurs="0" />
+                <xs:element name="Other" type="xs:string" minOccurs="0" />
+                <xs:element name="Remark" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table3">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="ContentShell" type="xs:string" minOccurs="0" />
+                <xs:element name="ContentLining" type="xs:string" minOccurs="0" />
+                <xs:element name="ContentOther" type="xs:string" minOccurs="0" />
+                <xs:element name="ContentRemark" type="xs:string" minOccurs="0" />
+                <xs:element name="CountShell" type="xs:string" minOccurs="0" />
+                <xs:element name="CountLining" type="xs:string" minOccurs="0" />
+                <xs:element name="CountOther" type="xs:string" minOccurs="0" />
+                <xs:element name="CountRemark" type="xs:string" minOccurs="0" />
+                <xs:element name="GSMShell" type="xs:string" minOccurs="0" />
+                <xs:element name="GSMLining" type="xs:string" minOccurs="0" />
+                <xs:element name="GSMOther" type="xs:string" minOccurs="0" />
+                <xs:element name="GSMRemark" type="xs:string" minOccurs="0" />
+                <xs:element name="FabricShell" type="xs:string" minOccurs="0" />
+                <xs:element name="FabricLining" type="xs:string" minOccurs="0" />
+                <xs:element name="FabricOther" type="xs:string" minOccurs="0" />
+                <xs:element name="FabricRemark" type="xs:string" minOccurs="0" />
+                <xs:element name="LotsShell" type="xs:string" minOccurs="0" />
+                <xs:element name="LotsLining" type="xs:string" minOccurs="0" />
+                <xs:element name="LotsOther" type="xs:string" minOccurs="0" />
+                <xs:element name="LotsRemark" type="xs:string" minOccurs="0" />
+                <xs:element name="RQtyShell" type="xs:string" minOccurs="0" />
+                <xs:element name="RQtyLining" type="xs:string" minOccurs="0" />
+                <xs:element name="RQtyOther" type="xs:string" minOccurs="0" />
+                <xs:element name="RQtyRemark" type="xs:string" minOccurs="0" />
+                <xs:element name="IQtyShell" type="xs:string" minOccurs="0" />
+                <xs:element name="IQtyLining" type="xs:string" minOccurs="0" />
+                <xs:element name="IQtyOther" type="xs:string" minOccurs="0" />
+                <xs:element name="IQtyRemark" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorShell" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorLining" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorOther" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorRemark" type="xs:string" minOccurs="0" />
+                <xs:element name="GPTShell" type="xs:string" minOccurs="0" />
+                <xs:element name="GPTLining" type="xs:string" minOccurs="0" />
+                <xs:element name="GPTOther" type="xs:string" minOccurs="0" />
+                <xs:element name="GPTRemark" type="xs:string" minOccurs="0" />
+                <xs:element name="FPTShell" type="xs:string" minOccurs="0" />
+                <xs:element name="FPTLining" type="xs:string" minOccurs="0" />
+                <xs:element name="FPTOther" type="xs:string" minOccurs="0" />
+                <xs:element name="FPTRemark" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <pRowID>GN10000009</pRowID>
+    <InspectionNo>GN19</InspectionNo>
+    <InspectionDt>2015-05-15T00:00:00+05:30</InspectionDt>
+    <Customer>JD williams</Customer>
+    <StatusDescr>Making a Plan</StatusDescr>
+    <Status>00</Status>
+    <Inspector>Quality</Inspector>
+    <VendorName>Ishvar International</VendorName>
+    <CompanyName>Divine Sourcing</CompanyName>
+    <Company_CIN />
+    <CompanyImage>/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCACQAI8DASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD1Xxb4sXQUW3t1V72RcgHpGPU15vc+IdXvJC82oTcnOFOFH0ApPEV0974gvpnJP7wqMnoBxisys2y0i3/amof8/wBP/wB9mj+1NQ/5/Z/+/hqpRUjLf9qah/z+z/8Afw0f2pqH/P7P/wB/DVSigC3/AGpqH/P7P/38NH9qah/z+z/9/DVSigC3/amof8/s/wD38NH9qah/z+z/APfw1UooAt/2pqH/AD+z/wDfw0f2pqH/AD+z/wDfw1UooAt/2pqH/P7P/wB/DR/amof8/s//AH8NVKKALf8Aamof8/s//fw0f2pqH/P7P/32aqUUAa1n4m1iwcNBfyHBztkO4H8DXpnhXxRH4ht2SRVivIh+8RT19x7V47Wt4c1B9N1qK4UnG1lYL/ECP8apSsJoq6r/AMhe8/66t/OqdXNV/wCQxef9dm/nVOpGFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABVmw/4/Y/x/karVZsf+PyP8f5GgB+q/8hi8/wCuzfzqnVzVf+Qxef8AXZv51ToBBRRRQAUU5AGkRT0ZgD9M123jTw7pmj6VbXFlAY5ZJArHcTxjNCVwOHooNdz4a8HWdxpa6pq0jCF1Lqm7aoX1Y00rg9Dhs/5NFelj/hAI/k3Wpxxn5jQmg+D9c3x6dMqTAf8ALFyCPwPWizFc80orQ1rSZtF1SWymO7byrgcMp71n0hhRRRQAUVNaRrLeQI4yryKrD1BNdd458P6bo1tZvYwGNpXIf5ic4FFgOLqzYf8AH7H+P8jVarNj/wAfkf4/yNAD9V/5DF5/12b+dU6uar/yGLz/AK7N/OqdAIKKKKAHxf6+P/fX+delfEf/AJAFn/11H/oNeaxf6+P/AH1/nXpXxH/5AFn/ANdh/wCg1UdiZbnmJ6H3r1S+DXPwzQ2/zf6KhIHcDr/WvLVVpHVFUszHAA716z4P0/VNP0j7NqghFv8AeiUtllB7HtiiI5Hkv8q1/C9wlr4msZpJFiiWQ7nJwAMetdF4o8EmINqGjqHgPzSQKclfdfUe1cN2OR3xSd0w0aOu+IN3aXmq2slpPHMohKsyMD3rkaKKHqNIKKKKQFix/wCQha/9dl/nXf8AxN/489O/66N/KuAsf+Qha/8AXZf513/xO/48tO/66N/KqWwnuecVZsf+P2P8f5Gq1WbH/j9j/H+RqRj9V/5DF5/12b+dVFUu6qoJZjgAd6t6r/yGLz/rs386gtXEV5BIeiyKT+YoBbEt3pt9YKhu7WWANwpdcZqrXpfxHiMui2VwnKJJyR7ivNKbVgWo6L/XR/76/wA69L+I/wDyALP/AK7D/wBBrzi0iae+t4lBLPKoAA969E+JcoTS7KD+Iy7vyFNaIl7nNeBLVLnxPE0gBWGNpAD69Af1q58QNVuJNa+wLKywQoCUU4DMRnJqL4eOF8TlCfvwOv8AI1B49jdPFk7MOJI1Kn1GKOmgW1E8NeLrjRJRDOXnsmPKE5Ke4/wrotd8MWfiC1Gq6I8fmuMlF4WQ+ns1ec1q6H4gvNBuvNgbfCx+eFjw3/16Sfcdux02l+FbCbwjPeXltIt9GsmcsRgjOOK4aKN5nWONS8jkAKvc17hKZNU0GQRJ5T3MBAWT+Ekd68jj0+70PxBaJfRNEY5lIbHDDPUGqaQkyld6deWG37Xaywb87d4xmq1ei/E6JmttOnA+RXZS3pkDH8q86qWikWLH/kIWv/XZf513/wATv+PLTv8Aro38q4TSITcazZRKCS0y8D612/xNlATTof4tzN+FNbEvc88qzY/8fsf4/wAjVarNj/x+x/j/ACNSUP1X/kMXn/XZv51Tq5qv/IYvP+uzfzqqiPI6pGpZ2OFUdSaAR32g+L9NudIXTNdwNq7N7rlXXtn0NXRo/geX51ntwD6TkV55Lpt7AFMtrKgZtoJHf0qFLWWWZolhJkH3l28jHXNPmFZHpcU3gvQZftNvLAZ1HylWMjfhXE+JdefX9SEwUpBGuyJD2Hcn3rKFvKZWiWJi653Ljlcdc057S5jiaV4JFjV/LZiOA3p9ad7hYl03UJtL1GG9g/1kRzj1HcV6Mdd8K+JLdBqJiSQfwT5Ur9DXm0VjdTyeVHbyM+0NgDse9MuLWa1k8ueJo2xkBh1HrQnYbsek/wBh+CCc+fB/4En/ABpY4/BOkSecs1s0i8qS5kIPsK85j0u9lg85LORozzuA6inQ6VfTxCWK1kaNhwwHBouKx1WuePZ57yEaQTDDC2Szj/WexHpUut+KNI1zw1/pEBGoK3yRg8o394H0rkE0u+khEqWkrIwyCB1quYZQ6IY2DOAUGOWz0xRdhZHoOj+LtL1HSU07XtqsihSzrlXA6HPY1ZXRvA0g3LPb4PpcEV5ytldPKsSW7s7ZIUDrjg086XeicQNZyeaV3BdvUetFxWPRobvwZ4fc3FrJC04GBsJdvw9K4TxFrcmvaq10y7Y1G2JPRff3qqdLvkmWH7LIJGGQuBnFRXFpcWjBbiF4mIyAw6ik2BDVmx/4/Y/x/karVZsf+P2P8f5GkUP1X/kL3n/XZv50aScazZEnAEy98d6NV/5DF5/12b+dU6AR1ToLSO5aW1ktV+0RPvkl3+ZiTsKqiyuLS81O6njMcDxy7JNwwxbpj68VgEkjkk+mTmgk8DJwOgz0ougNie8Mmn2T7V8+4kCzyA8uqEY+nv64q7eXMaQyQTMGtri9mWTB+7kLhvwNczRyQQTnJp3A6m9tp3iubSBhLOiWxIjbllAOT7/SsnV4RbwWke6cHYxMMzAtHz7evXFZgyO5z6g80ck5PJ96LisdPbW0sz2TvBLgRqBeQTbVQAdSDxkdxTPs7TadZFbCa6CwkeZHMVH3j1Fc5kgYDNj0zQGYDAZgPQE0rhY6O2lsku9IEv2oTqigbHAQfMcZHt3psBSSP7dIyF9Od9wz97JJTH45rnf8j2o/l6U7hY6OLzLnTViifdcSWJ2jd8zHzMn8aNPtbuBWgut8m+2l2W2/Djkd+2a5zJ9T+dLnnOTn1zRcdjoIraeK4njTT3i3wENBJOS0g3D7p9ap6vbmC1swVmhyWxbyyb9nP3h9ay9xznc2exzyKQkk5PP1NFwCrNj/AMfkf4/yNVqs2H/H7H+P8jSAfqv/ACGLz/rs386p1b1X/kL3n/XVv51UoBBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAVZsf+PyP8f5Gq1WtP5vovx/kaALPiG1az8QXsLjpKSCe4PNZler+LvCR1tRd2ZVbxFxg9JB6V5pdaVqFlKY7mzmjYccocfnTkncSZToqTyJunkyf98mj7PP/AM8pP++TSGR0VJ9nn/55P/3yaPs8/wDzyf8A75NAyOipPs8//PJ/++TR9nn/AOeUn/fJoAjoqT7PN/zxk/75NH2eb/njJ/3yaAI6Kk+zz/8APJ/++TR9nn/55P8A98mgCOipPs8//PJ/++TR9nn/AOeT/wDfJoAjoqT7PP8A88n/AO+TR9nnz/qpP++TQBHWr4dsX1DW4bdM8qzEj+EAGoLPR9Rv5QlvZTPk4ztIH516j4T8L/2DavJOyteyj52UZ2D+6KpK5LZ//9k=</CompanyImage>
+    <FinalCompanyAddress />
+    <VendorContact />
+    <IsVendorAcceptance>2</IsVendorAcceptance>
+    <FactoryName>Ishvar International</FactoryName>
+    <GSM />
+    <NoOfLots />
+    <Weight />
+    <Dia />
+    <ColorID xml:space="preserve">          </ColorID>
+    <QRID>GN10000002</QRID>
+    <QR>Quality</QR>
+  </Table0>
+  <Table1>
+    <QRPOItemHdrID>GN10000009</QRPOItemHdrID>
+    <CustomerItemRef>HX679</CustomerItemRef>
+    <ColorDescrDtl>CHARCOAL</ColorDescrDtl>
+    <ItemNo>L_07</ItemNo>
+    <ItemDescr>JOE BROWNS DRESS</ItemDescr>
+    <FabricDs />
+    <FabricAddOnInfo />
+    <OrderQty>0</OrderQty>
+    <InspectedQty>0</InspectedQty>
+    <AcceptedQty>0</AcceptedQty>
+    <StyleDescr />
+    <FabricInspection_Remark />
+    <FabricInspection_InspectionResult />
+    <PONO>544693</PONO>
+    <IIPONo>GN128                                             </IIPONo>
+    <POID>GN10000028</POID>
+  </Table1>
+</NewDataSet>

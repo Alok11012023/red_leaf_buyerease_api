@@ -1,0 +1,118 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="POtype" type="xs:int" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvNo" type="xs:string" minOccurs="0" />
+                <xs:element name="InvDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Currency" type="xs:string" minOccurs="0" />
+                <xs:element name="PaymentTerms" type="xs:string" minOccurs="0" />
+                <xs:element name="PriceTerm" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipModeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PreCarrigeBy" type="xs:string" minOccurs="0" />
+                <xs:element name="PlaceReceipt" type="xs:string" minOccurs="0" />
+                <xs:element name="FinalDestinaton" type="xs:string" minOccurs="0" />
+                <xs:element name="PortofLoading" type="xs:string" minOccurs="0" />
+                <xs:element name="PortLoading" type="xs:string" minOccurs="0" />
+                <xs:element name="PortofDischarge" type="xs:string" minOccurs="0" />
+                <xs:element name="PortDischarge" type="xs:string" minOccurs="0" />
+                <xs:element name="TotaNetWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TotalGrossWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TotalCBM" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TotalNoCarton" type="xs:int" minOccurs="0" />
+                <xs:element name="CartonSeries" type="xs:string" minOccurs="0" />
+                <xs:element name="VesselDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="AwbDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ConsignerName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsignerAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsigneeName" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsigneeAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerName" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="ExporterRef" type="xs:string" minOccurs="0" />
+                <xs:element name="OtherRef" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryOfOrigin" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryOfFinalDestination" type="xs:string" minOccurs="0" />
+                <xs:element name="TermsOfDeliveryAndPayment" type="xs:string" minOccurs="0" />
+                <xs:element name="PriceTerm1" type="xs:string" minOccurs="0" />
+                <xs:element name="ShowSetDetails" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="ICApprovedBy" type="xs:string" minOccurs="0" />
+                <xs:element name="ICApprovedByDesignation" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDesc" type="xs:string" minOccurs="0" />
+                <xs:element name="CartonRunningNo" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <POtype>26</POtype>
+    <pRowID>DEL0001390</pRowID>
+    <InvNo>Crys01</InvNo>
+    <InvDt>2009-07-04T00:00:00+05:30</InvDt>
+    <Currency>¥</Currency>
+    <PaymentTerms>DA 120</PaymentTerms>
+    <PriceTerm>FOB India</PriceTerm>
+    <ShipModeDescr>Sea</ShipModeDescr>
+    <PreCarrigeBy>Truck</PreCarrigeBy>
+    <PlaceReceipt>Delhi</PlaceReceipt>
+    <FinalDestinaton>Mumbai</FinalDestinaton>
+    <PortofLoading>DEL0001874</PortofLoading>
+    <PortLoading>CHICAGO</PortLoading>
+    <PortofDischarge>DEL0001834</PortofDischarge>
+    <PortDischarge>Hong Kong</PortDischarge>
+    <TotaNetWt>29.0000</TotaNetWt>
+    <TotalGrossWt>31.2500</TotalGrossWt>
+    <TotalCBM>0.4220</TotalCBM>
+    <TotalNoCarton>6</TotalNoCarton>
+    <CartonSeries />
+    <VesselDescr>CrysVessel</VesselDescr>
+    <AwbDate>2009-08-26T00:00:00+05:30</AwbDate>
+    <ConsignerName>FSL Technologies</ConsignerName>
+    <Company_CIN></Company_CIN>
+    <ConsignerAddress>B-22, Sector IV
+Noida - 201301
+Uttar Predesh - India
+Phone: 0120 - 4250811 / 0120 - 4250812 / 0120 - 4250222
+Fax: 0120 - 4250811 / 0120 - 4250812 / 0120 - 42502220120 - 4250818</ConsignerAddress>
+    <ConsigneeName>Atul Enterpries</ConsigneeName>
+    <ConsigneeAddress>29-C Ramnagar,
+New Delhi-55
+New Delhi - 1100055
+Delhi - India
+Phone: +91-23681507 / 23528621
+Fax: +91-23681507 / 2352862123561256</ConsigneeAddress>
+    <BuyerName>Atul Enterpries</BuyerName>
+    <BuyerAddress>29-C Ramnagar,
+New Delhi-55
+New Delhi - 1100055
+Delhi - India
+Phone: +91-23681507 / 23528621
+Fax: +91-23681507 / 2352862123561256</BuyerAddress>
+    <ExporterRef />
+    <OtherRef />
+    <BuyerPONo>LocalSales03, LocalSales04</BuyerPONo>
+    <CountryOfOrigin>India</CountryOfOrigin>
+    <CountryOfFinalDestination>India</CountryOfFinalDestination>
+    <TermsOfDeliveryAndPayment>Ship by: Sea
+Payment Terms: DA 120
+Price Term: FOB India</TermsOfDeliveryAndPayment>
+    <PriceTerm1 />
+    <ShowSetDetails>0</ShowSetDetails>
+    <ICApprovedBy>Ashish</ICApprovedBy>
+    <ICApprovedByDesignation>Senior Developer</ICApprovedByDesignation>
+    <ItemDesc>Aprons, Candles, Dress, Hangings, New Product, B 
+ Aprons, Candles, Dress, Hangings, New Product, B</ItemDesc>
+    <CartonRunningNo>Crys/1/09 To Crys/6/09</CartonRunningNo>
+  </Table0>
+</NewDataSet>

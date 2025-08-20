@@ -1,0 +1,15 @@
+Stock Ledger- RM For the  period from Jul 1 to Oct 16, 2014      As on Oct 15, 2014		
+Item	Description	Color	Size	Expiry Date	Challan No.	Date	Particulars	Opening	Opening	Receipt	Receipt	Issue	Issue	Closing	Closing
+								Qty	Value	Qty	Value	Qty	Value	Qty	Value
+Frontline Securities Ltd.		
+Production Unit1		
+PA10	Lac				PU1-R-2	07-10-14	Receipt from Processor								
+					PU1-R-5	07-10-14	Receipt from Processor			15				15	
+					Summary					15				15	
+PA12	Rubber				PU1-R-3	06-10-14	Receipt from Vendor Supplier_New			50	500			50	500
+					PU1-R-3	07-10-14	Receipt from Processor	50	500	15				65	500
+					Summary					65	500			65	500
+as3	a1a1				PU1-R-11	15-10-14	Receipt from Vendor Sohan Lala Pvt LTd			5	5,000			5	5,000
+as8	AAAAAAAAA				PU1-R-11	15-10-14	Receipt from Vendor Sohan Lala Pvt LTd			10	5,000			10	5,000
+											10,500				10,500
+

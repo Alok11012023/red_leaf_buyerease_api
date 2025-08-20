@@ -1,0 +1,342 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="OfferNo" type="xs:string" minOccurs="0" />
+                <xs:element name="OfferSrNo" type="xs:int" minOccurs="0" />
+                <xs:element name="OfferName" type="xs:string" minOccurs="0" />
+                <xs:element name="OfferDt" type="xs:string" minOccurs="0" />
+                <xs:element name="OfferValidDt" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerID" type="xs:string" minOccurs="0" />
+                <xs:element name="DeptID" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerID" type="xs:string" minOccurs="0" />
+                <xs:element name="Buyer" type="xs:string" minOccurs="0" />
+                <xs:element name="Customer" type="xs:string" minOccurs="0" />
+                <xs:element name="Department" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorID" type="xs:string" minOccurs="0" />
+                <xs:element name="Vendor" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCountry" type="xs:string" minOccurs="0" />
+                <xs:element name="MerchID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCity" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyZip" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyState" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyFax" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyImage" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="BankID" type="xs:string" minOccurs="0" />
+                <xs:element name="BankName" type="xs:string" minOccurs="0" />
+                <xs:element name="BankAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCity" type="xs:string" minOccurs="0" />
+                <xs:element name="BankZip" type="xs:string" minOccurs="0" />
+                <xs:element name="BankState" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BankPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="BankPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="BankPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="BankFax" type="xs:string" minOccurs="0" />
+                <xs:element name="BankEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="BankWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="BankAccountNo" type="xs:string" minOccurs="0" />
+                <xs:element name="BankSwiftCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BankTelexNo" type="xs:string" minOccurs="0" />
+                <xs:element name="TeamID" type="xs:string" minOccurs="0" />
+                <xs:element name="Team" type="xs:string" minOccurs="0" />
+                <xs:element name="TeamCoOrdinator" type="xs:string" minOccurs="0" />
+                <xs:element name="MRTeam" type="xs:string" minOccurs="0" />
+                <xs:element name="MR" type="xs:string" minOccurs="0" />
+                <xs:element name="OfferRemarks" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="ShowCurrency" type="xs:int" minOccurs="0" />
+                <xs:element name="ShowVendor" type="xs:int" minOccurs="0" />
+                <xs:element name="CurrencyID" type="xs:string" minOccurs="0" />
+                <xs:element name="Currency" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyCode" type="xs:string" minOccurs="0" />
+                <xs:element name="PriceTermID" type="xs:string" minOccurs="0" />
+                <xs:element name="PriceTerm" type="xs:string" minOccurs="0" />
+                <xs:element name="PaymentID" type="xs:string" minOccurs="0" />
+                <xs:element name="PaymentTerm" type="xs:string" minOccurs="0" />
+                <xs:element name="SeasonID" type="xs:string" minOccurs="0" />
+                <xs:element name="Season" type="xs:string" minOccurs="0" />
+                <xs:element name="recAddDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recUserName" type="xs:string" minOccurs="0" />
+                <xs:element name="recAddUserName" type="xs:string" minOccurs="0" />
+                <xs:element name="TeamMode" type="xs:int" minOccurs="0" />
+                <xs:element name="Status" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipmentPort" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipmentPortDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="DischargePort" type="xs:string" minOccurs="0" />
+                <xs:element name="DischargePortDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipmentDateTerm" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipmentDateTermDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorBankID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyBankDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="EnclCount" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemCode" type="xs:string" minOccurs="0" />
+                <xs:element name="itemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="IntroCode" type="xs:string" minOccurs="0" />
+                <xs:element name="Particulars" type="xs:string" minOccurs="0" />
+                <xs:element name="StyleRefNo" type="xs:string" minOccurs="0" />
+                <xs:element name="SampleRequestID" type="xs:string" minOccurs="0" />
+                <xs:element name="StyleID" type="xs:string" minOccurs="0" />
+                <xs:element name="Remarks" type="xs:string" minOccurs="0" />
+                <xs:element name="Finish" type="xs:string" minOccurs="0" />
+                <xs:element name="MPType" type="xs:string" minOccurs="0" />
+                <xs:element name="MPTypeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CrtnQty" type="xs:int" minOccurs="0" />
+                <xs:element name="ItWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="CrtnWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="WeightUnitDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="IDimn" type="xs:string" minOccurs="0" />
+                <xs:element name="CrtnCBM" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TnALeadDays" type="xs:int" minOccurs="0" />
+                <xs:element name="OPDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Container1" type="xs:int" minOccurs="0" />
+                <xs:element name="Container2" type="xs:int" minOccurs="0" />
+                <xs:element name="Container3" type="xs:int" minOccurs="0" />
+                <xs:element name="Container4" type="xs:int" minOccurs="0" />
+                <xs:element name="TargetCost" type="xs:decimal" minOccurs="0" />
+                <xs:element name="QuotedPrice" type="xs:decimal" minOccurs="0" />
+                <xs:element name="LeadTime" type="xs:int" minOccurs="0" />
+                <xs:element name="ColorDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PBaseMaterial" type="xs:string" minOccurs="0" />
+                <xs:element name="PBaseMaterialCatgID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemBriefDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PBaseMaterialDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="SBaseMaterial" type="xs:string" minOccurs="0" />
+                <xs:element name="SBaseMaterialDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ProdSpecsDs" type="xs:string" minOccurs="0" />
+                <xs:element name="ComponentDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCountry" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="SRID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table3">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="SRID" type="xs:string" minOccurs="0" />
+                <xs:element name="Title" type="xs:string" minOccurs="0" />
+                <xs:element name="ImageName" type="xs:string" minOccurs="0" />
+                <xs:element name="ImageExtn" type="xs:string" minOccurs="0" />
+                <xs:element name="ProductImage" type="xs:base64Binary" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table4">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="SRID" type="xs:string" minOccurs="0" />
+                <xs:element name="ProdSpecsID" type="xs:string" minOccurs="0" />
+                <xs:element name="Descr" type="xs:string" minOccurs="0" />
+                <xs:element name="ProdSpecsDs" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table5">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="SRID" type="xs:string" minOccurs="0" />
+                <xs:element name="CSRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="ComponentType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="AddOnInfo" type="xs:string" minOccurs="0" />
+                <xs:element name="ComponentDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <pRowID>DEL0000055</pRowID>
+    <OfferNo>FSL-PRI-Business_Unit_1-Renu_Rathore-5</OfferNo>
+    <OfferSrNo>5</OfferSrNo>
+    <OfferName>Offer 26</OfferName>
+    <OfferDt>02-Jan-2014</OfferDt>
+    <OfferValidDt>06-Jan-2014</OfferValidDt>
+    <CustomerID>DEL0000875</CustomerID>
+    <DeptID>DEL0000144</DeptID>
+    <BuyerID>DEL0001708</BuyerID>
+    <Buyer>Suresh Saini</Buyer>
+    <Customer>100084 - PRIMARK</Customer>
+    <Department>01 Collectibles</Department>
+    <VendorID xml:space="preserve">          </VendorID>
+    <Vendor />
+    <VendorCountry />
+    <MerchID xml:space="preserve">          </MerchID>
+    <CompanyName>Frontline Securities Ltd.</CompanyName>
+    <Company_CIN>Frontline001</Company_CIN>
+    <CompanyAddress>B-22</CompanyAddress>
+    <CompanyCity />
+    <CompanyZip />
+    <CompanyState />
+    <CompanyCountryID>DEL0001056</CompanyCountryID>
+    <CompanyCountryDescr>India</CompanyCountryDescr>
+    <CompanyCountryCode>+91</CompanyCountryCode>
+    <CompanyCityCode />
+    <CompanyPhoneNo1 />
+    <CompanyPhoneNo2 />
+    <CompanyPhoneNo3 />
+    <CompanyFax />
+    <CompanyEmail />
+    <CompanyWebURL />
+    <CompanyAddr>B-22
+India
+Phone: +91</CompanyAddr>
+    <CompanyImage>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</CompanyImage>
+    <BankID xml:space="preserve">          </BankID>
+    <BankName />
+    <BankAddress />
+    <BankCity />
+    <BankZip />
+    <BankState />
+    <BankCountryID xml:space="preserve">          </BankCountryID>
+    <BankCountryDescr />
+    <BankCountryCode />
+    <BankCityCode />
+    <BankPhoneNo1 />
+    <BankPhoneNo2 />
+    <BankPhoneNo3 />
+    <BankFax />
+    <BankEmail />
+    <BankWebURL />
+    <BankAccountNo />
+    <BankSwiftCode />
+    <BankTelexNo />
+    <TeamID>DEL0000002</TeamID>
+    <Team>Business Unit 1-Renu Rathore</Team>
+    <TeamCoOrdinator>Amit Kumar Sharma</TeamCoOrdinator>
+    <MRTeam>DEL0000121</MRTeam>
+    <MR>Aditya bansal</MR>
+    <OfferRemarks />
+    <ColorID />
+    <ShowCurrency>1</ShowCurrency>
+    <ShowVendor>1</ShowVendor>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <Currency>USD</Currency>
+    <CurrencyCode>US$</CurrencyCode>
+    <PriceTermID>DEL0000031</PriceTermID>
+    <PriceTerm>CnF</PriceTerm>
+    <PaymentID>DEL0001573</PaymentID>
+    <PaymentTerm>Document Against Acceptance 15</PaymentTerm>
+    <SeasonID xml:space="preserve">          </SeasonID>
+    <Season />
+    <recAddDt>2014-01-03T10:34:12.307+05:30</recAddDt>
+    <recDt>2014-01-03T10:34:12.307+05:30</recDt>
+    <recUserName>Administrator</recUserName>
+    <recAddUserName>Administrator</recAddUserName>
+    <TeamMode>1</TeamMode>
+    <Status>00</Status>
+    <ShipmentPort xml:space="preserve">          </ShipmentPort>
+    <ShipmentPortDescr />
+    <DischargePort>SYS1770001</DischargePort>
+    <DischargePortDescr>Bruxells</DischargePortDescr>
+    <ShipmentDateTerm>DEL0001519</ShipmentDateTerm>
+    <ShipmentDateTermDescr>FOB Cochin</ShipmentDateTermDescr>
+    <VendorBankID xml:space="preserve">          </VendorBankID>
+    <CompanyBankDescr />
+    <EnclCount>0</EnclCount>
+  </Table0>
+  <Table1>
+    <pRowID>DEL0000037</pRowID>
+    <ItemCode>621351 (BG01)</ItemCode>
+    <itemNo>BG00000001</itemNo>
+    <IntroCode>621351</IntroCode>
+    <Particulars>Beaded Snowflk ornaments</Particulars>
+    <StyleRefNo />
+    <SampleRequestID>DEL0003614</SampleRequestID>
+    <StyleID>DEL0000007</StyleID>
+    <Remarks />
+    <Finish />
+    <MPType />
+    <MPTypeDescr />
+    <CrtnQty>10</CrtnQty>
+    <ItWt>0.0000</ItWt>
+    <CrtnWt>0.0000</CrtnWt>
+    <WeightUnitDescr>Kgs</WeightUnitDescr>
+    <IDimn>0x0x0x0</IDimn>
+    <CrtnCBM>0.0000</CrtnCBM>
+    <TnALeadDays>60</TnALeadDays>
+    <OPDescr>0x0x0x0</OPDescr>
+    <Container1>0</Container1>
+    <Container2>0</Container2>
+    <Container3>0</Container3>
+    <Container4>0</Container4>
+    <TargetCost>0.0000</TargetCost>
+    <QuotedPrice>1000.0000</QuotedPrice>
+    <LeadTime>0</LeadTime>
+    <ColorDescr />
+    <PBaseMaterial>DEL0000067</PBaseMaterial>
+    <PBaseMaterialCatgID>DEL0001484</PBaseMaterialCatgID>
+    <ItemBriefDescr />
+    <PBaseMaterialDescr>Rhine Stone</PBaseMaterialDescr>
+    <SBaseMaterial xml:space="preserve">          </SBaseMaterial>
+    <SBaseMaterialDescr />
+    <ProdSpecsDs />
+    <ComponentDescr>Rhine Stone</ComponentDescr>
+    <VendorCountry />
+  </Table1>
+  <Table3>
+    <SRID>DEL0003614</SRID>
+    <Title>Desert</Title>
+    <ImageName>DEL0000320.jpg</ImageName>
+    <ImageExtn>jpg</ImageExtn>
+    <ProductImage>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</ProductImage>
+  </Table3>
+  <Table4>
+    <SRID>DEL0003614</SRID>
+    <ProdSpecsID>DEL0000157</ProdSpecsID>
+    <Descr>Spec1</Descr>
+    <ProdSpecsDs>Specification1 3614</ProdSpecsDs>
+  </Table4>
+  <Table4>
+    <SRID>DEL0003614</SRID>
+    <ProdSpecsID>DEL0000158</ProdSpecsID>
+    <Descr>Spec2</Descr>
+    <ProdSpecsDs>Specification2 3614</ProdSpecsDs>
+  </Table4>
+  <Table5>
+    <SRID>DEL0003614</SRID>
+    <CSRowID>DEL0000108</CSRowID>
+    <ComponentType>1</ComponentType>
+    <AddOnInfo />
+    <ComponentDescr>Rhine Stone</ComponentDescr>
+  </Table5>
+</NewDataSet>

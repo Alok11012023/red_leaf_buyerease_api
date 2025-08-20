@@ -1,0 +1,250 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="DNNo" type="xs:string" minOccurs="0" />
+                <xs:element name="DNRefNo" type="xs:string" minOccurs="0" />
+                <xs:element name="DNDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="DNDueDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="DNAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="DNRemarks" type="xs:string" minOccurs="0" />
+                <xs:element name="AutoCompute" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="AssociateTypeID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssociateTypeName" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoName" type="xs:string" minOccurs="0" />
+                <xs:element name="DepartmentID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoContactID" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyID" type="xs:string" minOccurs="0" />
+                <xs:element name="Address" type="xs:string" minOccurs="0" />
+                <xs:element name="City" type="xs:string" minOccurs="0" />
+                <xs:element name="Zip" type="xs:string" minOccurs="0" />
+                <xs:element name="State" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryName" type="xs:string" minOccurs="0" />
+                <xs:element name="ZoneID" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="ReceivedTD" type="xs:decimal" minOccurs="0" />
+                <xs:element name="recAddDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recUserName" type="xs:string" minOccurs="0" />
+                <xs:element name="Status" type="xs:short" minOccurs="0" />
+                <xs:element name="CurrencyDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCity" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyZip" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyState" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyFax" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="BankID" type="xs:string" minOccurs="0" />
+                <xs:element name="TaxAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="NetAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="BankName" type="xs:string" minOccurs="0" />
+                <xs:element name="BankAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCity" type="xs:string" minOccurs="0" />
+                <xs:element name="BankZip" type="xs:string" minOccurs="0" />
+                <xs:element name="BankState" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BankPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="BankPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="BankPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="BankFax" type="xs:string" minOccurs="0" />
+                <xs:element name="BankEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="BankWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="BankAccountNo" type="xs:string" minOccurs="0" />
+                <xs:element name="BankSwiftCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BankTelexNo" type="xs:string" minOccurs="0" />
+                <xs:element name="DepartmentID1" type="xs:string" minOccurs="0" />
+                <xs:element name="DepartmentName" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoContactID1" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoContactName" type="xs:string" minOccurs="0" />
+                <xs:element name="recAddDt1" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recDt1" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recUserName1" type="xs:string" minOccurs="0" />
+                <xs:element name="Status1" type="xs:short" minOccurs="0" />
+                <xs:element name="Commission_Page" type="xs:string" minOccurs="0" />
+                <xs:element name="PaymentDetails" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="IsSelected" type="xs:int" minOccurs="0" />
+                <xs:element name="recDirty" type="xs:int" minOccurs="0" />
+                <xs:element name="AssoID2" type="xs:string" minOccurs="0" />
+                <xs:element name="PartyName" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrConv" type="xs:decimal" minOccurs="0" />
+                <xs:element name="InvAmount" type="xs:double" minOccurs="0" />
+                <xs:element name="CommissionAmount" type="xs:double" minOccurs="0" />
+                <xs:element name="RecdTD" type="xs:decimal" minOccurs="0" />
+                <xs:element name="CalcDNAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="DNAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="InvHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvNo" type="xs:string" minOccurs="0" />
+                <xs:element name="InvDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="LR" type="xs:string" minOccurs="0" />
+                <xs:element name="AWBNo" type="xs:string" minOccurs="0" />
+                <xs:element name="AwbDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="VesselID" type="xs:string" minOccurs="0" />
+                <xs:element name="VesselDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ETD" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ActETD" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="CurrencyID" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Address" type="xs:string" minOccurs="0" />
+                <xs:element name="City" type="xs:string" minOccurs="0" />
+                <xs:element name="Zip" type="xs:string" minOccurs="0" />
+                <xs:element name="State" type="xs:string" minOccurs="0" />
+                <xs:element name="DebitNoteCaption" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <pRowID>DEL0000001</pRowID>
+    <DNNo>123456</DNNo>
+    <DNRefNo />
+    <DNDt>2018-03-15T00:00:00+05:30</DNDt>
+    <DNDueDt>2018-03-15T00:00:00+05:30</DNDueDt>
+    <DNAmount>103.2000</DNAmount>
+    <DNRemarks />
+    <AutoCompute>1</AutoCompute>
+    <AssociateTypeID>01</AssociateTypeID>
+    <AssociateTypeName>Customer</AssociateTypeName>
+    <AssoID>DEL0000003</AssoID>
+    <AssoName>Burleigh Point Ltd. BBG</AssoName>
+    <DepartmentID xml:space="preserve">          </DepartmentID>
+    <AssoContactID xml:space="preserve">          </AssoContactID>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <Address>117 Waterworks Way
+</Address>
+    <City>Irvine</City>
+    <Zip>CA-92618</Zip>
+    <State />
+    <CountryID>DEL0000043</CountryID>
+    <CountryName>USA</CountryName>
+    <ZoneID xml:space="preserve">          </ZoneID>
+    <CountryCode>+1</CountryCode>
+    <CityCode />
+    <ReceivedTD>0.0000</ReceivedTD>
+    <recAddDt>2018-03-15T17:21:54.353+05:30</recAddDt>
+    <recDt>2018-03-15T17:21:54.353+05:30</recDt>
+    <recUserName>Administrator</recUserName>
+    <Status>0</Status>
+    <CurrencyDescr>US Dollar (US $)</CurrencyDescr>
+    <CompanyID>DEL0000001</CompanyID>
+    <CompanyName>East End Apparels</CompanyName>
+    <Company_CIN />
+    <CompanyAddress />
+    <CompanyCity />
+    <CompanyZip />
+    <CompanyState />
+    <CompanyCountryID xml:space="preserve">          </CompanyCountryID>
+    <CompanyCountryDescr />
+    <CompanyCountryCode />
+    <CompanyCityCode />
+    <CompanyPhoneNo1 />
+    <CompanyPhoneNo2 />
+    <CompanyPhoneNo3 />
+    <CompanyFax />
+    <CompanyEmail />
+    <CompanyWebURL />
+    <BankID xml:space="preserve">          </BankID>
+    <TaxAmount>0.00</TaxAmount>
+    <NetAmount>103.20</NetAmount>
+    <BankName />
+    <BankAddress />
+    <BankCity />
+    <BankZip />
+    <BankState />
+    <BankCountryID xml:space="preserve">          </BankCountryID>
+    <BankCountryDescr />
+    <BankCountryCode />
+    <BankCityCode />
+    <BankPhoneNo1 />
+    <BankPhoneNo2 />
+    <BankPhoneNo3 />
+    <BankFax />
+    <BankEmail />
+    <BankWebURL />
+    <BankAccountNo />
+    <BankSwiftCode />
+    <BankTelexNo />
+    <DepartmentID1 xml:space="preserve">          </DepartmentID1>
+    <DepartmentName />
+    <AssoContactID1 xml:space="preserve">          </AssoContactID1>
+    <AssoContactName />
+    <recAddDt1>2018-03-15T17:21:54.353+05:30</recAddDt1>
+    <recDt1>2018-03-15T17:21:54.353+05:30</recDt1>
+    <recUserName1>Administrator</recUserName1>
+    <Status1>0</Status1>
+    <Commission_Page />
+    <PaymentDetails />
+  </Table0>
+  <Table1>
+    <pRowID>DEL0000001</pRowID>
+    <IsSelected>1</IsSelected>
+    <recDirty>0</recDirty>
+    <AssoID2>DEL0000017</AssoID2>
+    <PartyName>Tanya Impex</PartyName>
+    <CurrConv>1.0000</CurrConv>
+    <InvAmount>2064</InvAmount>
+    <CommissionAmount>103.2</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>103.2000</CalcDNAmount>
+    <DNAmount>103.2000</DNAmount>
+    <InvHdrID>DEL0000001</InvHdrID>
+    <InvNo>1364</InvNo>
+    <InvDt>2018-03-15T00:00:00+05:30</InvDt>
+    <LR>Administrator</LR>
+    <AWBNo>14785</AWBNo>
+    <AwbDate>2018-03-22T00:00:00+05:30</AwbDate>
+    <VesselID>DEL0000001</VesselID>
+    <VesselDescr>sdfsdf</VesselDescr>
+    <ETD>2018-03-15T00:00:00+05:30</ETD>
+    <ActETD>2018-03-15T00:00:00+05:30</ActETD>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>US $</CurrencyDescr>
+  </Table1>
+  <Table2>
+    <CompanyName>East End Apparels</CompanyName>
+    <Address />
+    <City />
+    <Zip />
+    <State />
+    <DebitNoteCaption>Debit Note</DebitNoteCaption>
+  </Table2>
+</NewDataSet>

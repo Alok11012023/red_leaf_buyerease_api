@@ -1,0 +1,123 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="DNNo" type="xs:string" minOccurs="0" />
+                <xs:element name="DNDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="DisplayName" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCity" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyZip" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyState" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyFax" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="DisplayName1" type="xs:string" minOccurs="0" />
+                <xs:element name="Department" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyM" type="xs:string" minOccurs="0" />
+                <xs:element name="Currency" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="InvNo" type="xs:string" minOccurs="0" />
+                <xs:element name="DNAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="InvHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="AWBNo" type="xs:string" minOccurs="0" />
+                <xs:element name="vInvoiceValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="DisplayName" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <DNNo>CN/121/0910</DNNo>
+    <DNDt>2009-09-15T00:00:00+05:30</DNDt>
+    <DisplayName>A.M.Glass International [Head Off ]</DisplayName>
+    <CompanyAddress>Opp. Rasna Talkies
+Bari Ka Nagla
+Bye Pass Road
+Firozabad - 283203
+Uttar Pradesh - India
+Phone: +91-5612-281074 / 280341
+Fax: 281074</CompanyAddress>
+    <CompanyCity>Firozabad</CompanyCity>
+    <CompanyZip>283203</CompanyZip>
+    <CompanyState>Uttar Pradesh</CompanyState>
+    <CompanyCountryDescr>India</CompanyCountryDescr>
+    <CompanyCountryCode>+91</CompanyCountryCode>
+    <CompanyCityCode>5612</CompanyCityCode>
+    <CompanyPhoneNo1>281074</CompanyPhoneNo1>
+    <CompanyPhoneNo2>280341</CompanyPhoneNo2>
+    <CompanyPhoneNo3 />
+    <CompanyFax>281074</CompanyFax>
+    <CompanyEmail />
+    <CompanyWebURL />
+    <DisplayName1>Prem</DisplayName1>
+    <Department />
+    <CurrencyM>Euro</CurrencyM>
+    <Currency>€</Currency>
+  </Table0>
+  <Table1>
+    <InvNo>NTas01</InvNo>
+    <DNAmount>32.2000</DNAmount>
+    <InvHdrID>DEL0001359</InvHdrID>
+    <AWBNo>ASnt1</AWBNo>
+    <vInvoiceValue>2300.0000</vInvoiceValue>
+    <DisplayName>ELECTRONICS LIMITED</DisplayName>
+    <BuyerPONo>NTAS01</BuyerPONo>
+  </Table1>
+  <Table1>
+    <InvNo>db1</InvNo>
+    <DNAmount>1084.0500</DNAmount>
+    <InvHdrID>DEL0001377</InvHdrID>
+    <AWBNo>ASnt1</AWBNo>
+    <vInvoiceValue>21201.0000</vInvoiceValue>
+    <DisplayName>ELECTRONICS LIMITED</DisplayName>
+    <BuyerPONo>JJ123, DB1, DB2</BuyerPONo>
+  </Table1>
+  <Table1>
+    <InvNo>fsla12</InvNo>
+    <DNAmount>1814.3200</DNAmount>
+    <InvHdrID>DEL0001374</InvHdrID>
+    <AWBNo>fsla123</AWBNo>
+    <vInvoiceValue>3687648.0000</vInvoiceValue>
+    <DisplayName>ELECTRONICS LIMITED</DisplayName>
+    <BuyerPONo>FslA12</BuyerPONo>
+  </Table1>
+  <Table1>
+    <InvNo>fsla06</InvNo>
+    <DNAmount>2680.0000</DNAmount>
+    <InvHdrID>DEL0001357</InvHdrID>
+    <AWBNo>fsla08</AWBNo>
+    <vInvoiceValue>50000.0000</vInvoiceValue>
+    <DisplayName>ELECTRONICS LIMITED</DisplayName>
+    <BuyerPONo>TheFox</BuyerPONo>
+  </Table1>
+  <Table1>
+    <InvNo>PR02</InvNo>
+    <DNAmount>7675.2000</DNAmount>
+    <InvHdrID>DEL0001362</InvHdrID>
+    <AWBNo>PR01</AWBNo>
+    <vInvoiceValue>98400.0000</vInvoiceValue>
+    <DisplayName>ELECTRONICS LIMITED</DisplayName>
+    <BuyerPONo>PR01</BuyerPONo>
+  </Table1>
+</NewDataSet>

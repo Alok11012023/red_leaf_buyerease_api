@@ -1,0 +1,297 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="DNNo" type="xs:string" minOccurs="0" />
+                <xs:element name="DNRefNo" type="xs:string" minOccurs="0" />
+                <xs:element name="DNDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="DNDueDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="DNAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="DNRemarks" type="xs:string" minOccurs="0" />
+                <xs:element name="AutoCompute" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="AssociateTypeID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssociateTypeName" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoName" type="xs:string" minOccurs="0" />
+                <xs:element name="DepartmentID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoContactID" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyID" type="xs:string" minOccurs="0" />
+                <xs:element name="Address" type="xs:string" minOccurs="0" />
+                <xs:element name="City" type="xs:string" minOccurs="0" />
+                <xs:element name="Zip" type="xs:string" minOccurs="0" />
+                <xs:element name="State" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryName" type="xs:string" minOccurs="0" />
+                <xs:element name="ZoneID" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="ReceivedTD" type="xs:decimal" minOccurs="0" />
+                <xs:element name="recAddDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recUserName" type="xs:string" minOccurs="0" />
+                <xs:element name="Status" type="xs:short" minOccurs="0" />
+                <xs:element name="CurrencyDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCity" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyZip" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyState" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyFax" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="BankID" type="xs:string" minOccurs="0" />
+                <xs:element name="TaxAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="NetAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="BankName" type="xs:string" minOccurs="0" />
+                <xs:element name="BankAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCity" type="xs:string" minOccurs="0" />
+                <xs:element name="BankZip" type="xs:string" minOccurs="0" />
+                <xs:element name="BankState" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BankPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="BankPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="BankPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="BankFax" type="xs:string" minOccurs="0" />
+                <xs:element name="BankEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="BankWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="BankAccountNo" type="xs:string" minOccurs="0" />
+                <xs:element name="BankSwiftCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BankTelexNo" type="xs:string" minOccurs="0" />
+                <xs:element name="DepartmentID1" type="xs:string" minOccurs="0" />
+                <xs:element name="DepartmentName" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoContactID1" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoContactName" type="xs:string" minOccurs="0" />
+                <xs:element name="recAddDt1" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recDt1" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recUserName1" type="xs:string" minOccurs="0" />
+                <xs:element name="Status1" type="xs:short" minOccurs="0" />
+                <xs:element name="Commission_Page" type="xs:string" minOccurs="0" />
+                <xs:element name="PaymentDetails" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyGSTNO" type="xs:string" minOccurs="0" />
+                <xs:element name="GST" type="xs:string" minOccurs="0" />
+                <xs:element name="CommissionNoteType" type="xs:string" minOccurs="0" />
+                <xs:element name="TaxHeadID" type="xs:string" minOccurs="0" />
+                <xs:element name="TaxHeadName" type="xs:string" minOccurs="0" />
+                <xs:element name="TaxFormulaValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TaxCalculateValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="CommissionPage" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="IsSelected" type="xs:int" minOccurs="0" />
+                <xs:element name="recDirty" type="xs:int" minOccurs="0" />
+                <xs:element name="AssoID2" type="xs:string" minOccurs="0" />
+                <xs:element name="PartyName" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrConv" type="xs:decimal" minOccurs="0" />
+                <xs:element name="CurrConv1" type="xs:decimal" minOccurs="0" />
+                <xs:element name="InvAmount" type="xs:double" minOccurs="0" />
+                <xs:element name="IIPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="CommissionAmount" type="xs:double" minOccurs="0" />
+                <xs:element name="RecdTD" type="xs:decimal" minOccurs="0" />
+                <xs:element name="CalcDNAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="DNAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="InvHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvNo" type="xs:string" minOccurs="0" />
+                <xs:element name="InvDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="LR" type="xs:string" minOccurs="0" />
+                <xs:element name="AWBNo" type="xs:string" minOccurs="0" />
+                <xs:element name="AwbDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="VesselID" type="xs:string" minOccurs="0" />
+                <xs:element name="VesselDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ETD" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ActETD" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="CurrencyID" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Address" type="xs:string" minOccurs="0" />
+                <xs:element name="City" type="xs:string" minOccurs="0" />
+                <xs:element name="Zip" type="xs:string" minOccurs="0" />
+                <xs:element name="State" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyImage" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="imageName" type="xs:string" minOccurs="0" />
+                <xs:element name="DebitNoteCaption" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <pRowID>DEL0000700</pRowID>
+    <DNNo>43654uyrehy</DNNo>
+    <DNRefNo />
+    <DNDt>2022-06-23T00:00:00+05:30</DNDt>
+    <DNAmount>1970.0000</DNAmount>
+    <DNRemarks />
+    <AutoCompute>1</AutoCompute>
+    <AssociateTypeID>01</AssociateTypeID>
+    <AssociateTypeName>Customer</AssociateTypeName>
+    <AssoID>DEL0001883</AssoID>
+    <AssoName>ABC COMPLANY</AssoName>
+    <DepartmentID xml:space="preserve">          </DepartmentID>
+    <AssoContactID xml:space="preserve">          </AssoContactID>
+    <CurrencyID>DEL0000042</CurrencyID>
+    <Address>delhi</Address>
+    <City />
+    <Zip />
+    <State />
+    <CountryID>DEL0001056</CountryID>
+    <CountryName>India</CountryName>
+    <ZoneID xml:space="preserve">          </ZoneID>
+    <CountryCode>+91</CountryCode>
+    <CityCode />
+    <ReceivedTD>0.0000</ReceivedTD>
+    <recAddDt>2022-06-23T16:26:25.91+05:30</recAddDt>
+    <recDt>2022-06-23T16:26:25.91+05:30</recDt>
+    <recUserName>Admin</recUserName>
+    <Status>0</Status>
+    <CurrencyDescr>Euro (€)</CurrencyDescr>
+    <CompanyID>DEL0001356</CompanyID>
+    <CompanyName>Fsl Software Technologies Pvt. Ltd</CompanyName>
+    <Company_CIN>999883736763</Company_CIN>
+    <CompanyAddress>b-22, sec-4</CompanyAddress>
+    <CompanyCity>Noida</CompanyCity>
+    <CompanyZip>201301</CompanyZip>
+    <CompanyState />
+    <CompanyCountryID>DEL0001056</CompanyCountryID>
+    <CompanyCountryDescr>India</CompanyCountryDescr>
+    <CompanyCountryCode />
+    <CompanyCityCode />
+    <CompanyPhoneNo1>42692100</CompanyPhoneNo1>
+    <CompanyPhoneNo2>29248101</CompanyPhoneNo2>
+    <CompanyPhoneNo3>29248102</CompanyPhoneNo3>
+    <CompanyFax>29248107 &amp; 29248104</CompanyFax>
+    <CompanyEmail>support@fsltech.in</CompanyEmail>
+    <CompanyWebURL>www.fsltechnologies.com</CompanyWebURL>
+    <BankID xml:space="preserve">          </BankID>
+    <TaxAmount>0.00</TaxAmount>
+    <NetAmount>1970.00</NetAmount>
+    <BankName />
+    <BankAddress />
+    <BankCity />
+    <BankZip />
+    <BankState />
+    <BankCountryID xml:space="preserve">          </BankCountryID>
+    <BankCountryDescr />
+    <BankCountryCode />
+    <BankCityCode />
+    <BankPhoneNo1 />
+    <BankPhoneNo2 />
+    <BankPhoneNo3 />
+    <BankFax />
+    <BankEmail />
+    <BankWebURL />
+    <BankAccountNo />
+    <BankSwiftCode />
+    <BankTelexNo />
+    <DepartmentID1 xml:space="preserve">          </DepartmentID1>
+    <DepartmentName />
+    <AssoContactID1 xml:space="preserve">          </AssoContactID1>
+    <AssoContactName />
+    <recAddDt1>2022-06-23T16:26:26.91+05:30</recAddDt1>
+    <recDt1>2022-06-23T16:26:26.91+05:30</recDt1>
+    <recUserName1>Admin</recUserName1>
+    <Status1>0</Status1>
+    <Commission_Page />
+    <PaymentDetails />
+    <CompanyGSTNO>678900009999</CompanyGSTNO>
+    <GST />
+    <CommissionNoteType />
+    <TaxHeadName />
+    <TaxFormulaValue>0.0000</TaxFormulaValue>
+    <TaxCalculateValue>0.0000</TaxCalculateValue>
+    <CommissionPage>2.0000</CommissionPage>
+  </Table0>
+  <Table1>
+    <pRowID>DEL0010369</pRowID>
+    <IsSelected>1</IsSelected>
+    <recDirty>0</recDirty>
+    <AssoID2>DEL0001525</AssoID2>
+    <PartyName>A B C</PartyName>
+    <CurrConv>1.0000</CurrConv>
+    <CurrConv1>1.0000</CurrConv1>
+    <InvAmount>50000</InvAmount>
+    <IIPONo>BB002</IIPONo>
+    <CommissionAmount>1000</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>1000.0000</CalcDNAmount>
+    <DNAmount>1000.0000</DNAmount>
+    <InvHdrID>DEL0032615</InvHdrID>
+    <InvNo>7/1515</InvNo>
+    <InvDt>2015-04-10T00:00:00+05:30</InvDt>
+    <LR>Akilesh Verma</LR>
+    <AWBNo>ruj</AWBNo>
+    <AwbDate>2018-02-06T00:00:00+05:30</AwbDate>
+    <VesselID>DEL0009639</VesselID>
+    <VesselDescr>RP vessle</VesselDescr>
+    <ETD>2016-01-14T00:00:00+05:30</ETD>
+    <CurrencyID>DEL0000042</CurrencyID>
+    <CurrencyDescr>€</CurrencyDescr>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0010370</pRowID>
+    <IsSelected>1</IsSelected>
+    <recDirty>0</recDirty>
+    <AssoID2>DEL0001525</AssoID2>
+    <PartyName>A B C</PartyName>
+    <CurrConv>1.0000</CurrConv>
+    <CurrConv1>1.0000</CurrConv1>
+    <InvAmount>48500</InvAmount>
+    <IIPONo>BB002</IIPONo>
+    <CommissionAmount>970</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>970.0000</CalcDNAmount>
+    <DNAmount>970.0000</DNAmount>
+    <InvHdrID>DEL0032618</InvHdrID>
+    <InvNo>10/1515</InvNo>
+    <InvDt>2015-05-07T00:00:00+05:30</InvDt>
+    <LR>Akilesh Verma</LR>
+    <AWBNo>asdf</AWBNo>
+    <AwbDate>2018-02-03T00:00:00+05:30</AwbDate>
+    <VesselID>DEL0009649</VesselID>
+    <VesselDescr>dfh</VesselDescr>
+    <ETD>2018-02-03T00:00:00+05:30</ETD>
+    <ActETD>2018-02-04T00:00:00+05:30</ActETD>
+    <CurrencyID>DEL0000042</CurrencyID>
+    <CurrencyDescr>€</CurrencyDescr>
+  </Table1>
+  <Table2>
+    <CompanyName>FSL SOFTWARE TECHNOLOGY LTD</CompanyName>
+    <Address>b-22, sec-4</Address>
+    <City>Noida</City>
+    <Zip>201301</Zip>
+    <State />
+    <CompanyImage>/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAD0APQDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3+iiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigD//2Q==</CompanyImage>
+    <imageName>HomeImg02.gif</imageName>
+    <DebitNoteCaption>Debit Note</DebitNoteCaption>
+  </Table2>
+</NewDataSet>

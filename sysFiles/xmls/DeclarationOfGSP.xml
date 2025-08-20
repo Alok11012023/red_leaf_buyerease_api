@@ -1,0 +1,96 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="IIPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="IntroCode" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemSet" type="xs:string" minOccurs="0" />
+                <xs:element name="Color" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="InvNo" type="xs:string" minOccurs="0" />
+                <xs:element name="InvDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="TotalNoCarton" type="xs:int" minOccurs="0" />
+                <xs:element name="ItemDesc" type="xs:string" minOccurs="0" />
+                <xs:element name="ICApprovedBy" type="xs:string" minOccurs="0" />
+                <xs:element name="ICApprovedByDesignation" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCity" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipToCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Header" type="xs:string" minOccurs="0" />
+                <xs:element name="Footer" type="xs:string" minOccurs="0" />
+                <xs:element name="POItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="SignatoryDate" type="xs:dateTime" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Header" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table3">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Footer" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <BuyerPONo>112233</BuyerPONo>
+    <IIPONo>DEL45847                                          </IIPONo>
+    <ItemDescr>Painted Foyer Table</ItemDescr>
+    <ItemNo>TB00000186</ItemNo>
+    <IntroCode>SKU-1000299</IntroCode>
+    <ItemID>DEL0006626</ItemID>
+    <CustomerItemRef>SKU-1000299</CustomerItemRef>
+    <ItemSet>1 TB186</ItemSet>
+    <Color />
+  </Table0>
+  <Table1>
+    <BuyerPONo>112233</BuyerPONo>
+    <InvNo>112233</InvNo>
+    <InvDt>2014-07-10T00:00:00+05:30</InvDt>
+    <TotalNoCarton>100</TotalNoCarton>
+    <ItemDesc>Tables
+</ItemDesc>
+    <ICApprovedBy>Gaurav Chandra</ICApprovedBy>
+    <ICApprovedByDesignation>Accounts Executive</ICApprovedByDesignation>
+    <CompanyCity>NOIDA</CompanyCity>
+    <ShipToCountryID xml:space="preserve">          </ShipToCountryID>
+    <ShipToCountryDescr />
+    <CompanyCountryDescr>INDIA</CompanyCountryDescr>
+    <Header>As specified in title 28, united states code section 1746 and entitled 19 code of federal regulations sections 10.171, etseg., I, Gaurav Chandra hereby declare the article described below were wholly the growth, product, or manufactured of 'INDIA' and were shipped from that country to the INDIA. This declaration pertains to the following merchandise :</Header>
+    <Footer>I have personal knowledge of the facts and circumtances stated above and I am competant to execute this declaration. I declare under penalty of perjury under the laws of the INDIA. The fore going is true and correct to the best of my knowledge and belief.</Footer>
+    <POItemDescr>&lt;B&gt;SKU-1000299&lt;/B&gt; (Painted Foyer Table)</POItemDescr>
+    <SignatoryDate>2014-07-10T00:00:00+05:30</SignatoryDate>
+  </Table1>
+  <Table3>
+    <Footer>In the event it becomes necessary to submit evidence supporting GSP came, I will provide document within a reasonable period of time. To confirm that teh said merchandise wholly the growth, product, or manufacture of the above stated country. These document may includes raw material purchase, prove of factory, labor, and support of manufacturing overhead, quality assureance report and direct costs of processing operations are performed on any of the articles, a description of processing operation will be provided; a description of material production process and country of production, and the cost of value of the material.</Footer>
+  </Table3>
+  <Table3>
+    <Footer>Further more, I hereby declare that this merchandise was not produce and / or manufactured using force, indentured, prison or child labor.</Footer>
+  </Table3>
+</NewDataSet>

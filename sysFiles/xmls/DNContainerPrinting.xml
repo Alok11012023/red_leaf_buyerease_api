@@ -1,0 +1,437 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="DNNo" type="xs:string" minOccurs="0" />
+                <xs:element name="DNDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="DNDueDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="DNAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="DNRemarks" type="xs:string" minOccurs="0" />
+                <xs:element name="AutoCompute" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="AssociateTypeID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssociateTypeName" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoName" type="xs:string" minOccurs="0" />
+                <xs:element name="DepartmentID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoContactID" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyID" type="xs:string" minOccurs="0" />
+                <xs:element name="Address" type="xs:string" minOccurs="0" />
+                <xs:element name="City" type="xs:string" minOccurs="0" />
+                <xs:element name="Zip" type="xs:string" minOccurs="0" />
+                <xs:element name="State" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryName" type="xs:string" minOccurs="0" />
+                <xs:element name="ZoneID" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="recAddDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recUserName" type="xs:string" minOccurs="0" />
+                <xs:element name="Status" type="xs:short" minOccurs="0" />
+                <xs:element name="CurrencyM" type="xs:string" minOccurs="0" />
+                <xs:element name="Currency" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCity" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyZip" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyState" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyFax" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="BankName" type="xs:string" minOccurs="0" />
+                <xs:element name="BankAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCity" type="xs:string" minOccurs="0" />
+                <xs:element name="BankZip" type="xs:string" minOccurs="0" />
+                <xs:element name="BankState" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BankCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="BankPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="BankPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="BankPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="BankFax" type="xs:string" minOccurs="0" />
+                <xs:element name="BankEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="BankWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="AccountNo" type="xs:string" minOccurs="0" />
+                <xs:element name="SwiftCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="IsSelected" type="xs:int" minOccurs="0" />
+                <xs:element name="recDirty" type="xs:int" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoID2" type="xs:string" minOccurs="0" />
+                <xs:element name="PartyName" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCity" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrConv" type="xs:decimal" minOccurs="0" />
+                <xs:element name="InvAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="CommissionAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="RecdTD" type="xs:decimal" minOccurs="0" />
+                <xs:element name="CalcDNAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="DNAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="InvHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvoiceHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvNo" type="xs:string" minOccurs="0" />
+                <xs:element name="InvDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="LR" type="xs:string" minOccurs="0" />
+                <xs:element name="AWBNo" type="xs:string" minOccurs="0" />
+                <xs:element name="AwbDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="VesselID" type="xs:string" minOccurs="0" />
+                <xs:element name="VesselDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ETD" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ActETD" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="CurrencyID" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="ContainerNo" type="xs:string" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvoiceHDrID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ContainerType" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <pRowID>DEL0000001</pRowID>
+    <DNNo>MS/FDM/091/718</DNNo>
+    <DNDt>2010-09-06T00:00:00+05:30</DNDt>
+    <DNDueDt>2010-11-24T00:00:00+05:30</DNDueDt>
+    <DNAmount>8210.4700</DNAmount>
+    <DNRemarks />
+    <AutoCompute>0</AutoCompute>
+    <AssociateTypeID>01</AssociateTypeID>
+    <AssociateTypeName>Customer</AssociateTypeName>
+    <AssoID>DEL0000021</AssoID>
+    <AssoName>STEINHOFF ASIA PACIFIC</AssoName>
+    <DepartmentID xml:space="preserve">          </DepartmentID>
+    <AssoContactID xml:space="preserve">          </AssoContactID>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <Address>3, APOLLO PLACE</Address>
+    <City>LANE COVE</City>
+    <Zip>NSW 2066</Zip>
+    <State />
+    <CountryID>DEL0001496</CountryID>
+    <CountryName>AUSTRALIA</CountryName>
+    <ZoneID xml:space="preserve">          </ZoneID>
+    <CountryCode>+61</CountryCode>
+    <CityCode>2</CityCode>
+    <recAddDt>2010-12-10T15:39:22.577+05:30</recAddDt>
+    <recDt>2010-12-20T15:11:50.843+05:30</recDt>
+    <recUserName>Ashok Kumar</recUserName>
+    <Status>0</Status>
+    <CurrencyM>USD</CurrencyM>
+    <Currency>$</Currency>
+    <CompanyName>Multitech Services</CompanyName>
+    <CompanyAddress>D-92/1, Okhla Industrial Area Phase - I</CompanyAddress>
+    <CompanyCity>New Delhi</CompanyCity>
+    <CompanyZip>110020</CompanyZip>
+    <CompanyState />
+    <CompanyCountryID>DEL0001056</CompanyCountryID>
+    <CompanyCountryDescr>INDIA</CompanyCountryDescr>
+    <CompanyCountryCode>+91</CompanyCountryCode>
+    <CompanyCityCode>11</CompanyCityCode>
+    <CompanyPhoneNo1>26814076</CompanyPhoneNo1>
+    <CompanyPhoneNo2>26819095</CompanyPhoneNo2>
+    <CompanyPhoneNo3 />
+    <CompanyFax>26812989</CompanyFax>
+    <CompanyEmail>multitechservices@airtelmail.in</CompanyEmail>
+    <CompanyWebURL>www.multitechservices.in</CompanyWebURL>
+    <BankName>CANARA BANK</BankName>
+    <BankAddress>DDA BUILDING 
+NEHRU PLACE BRANCH</BankAddress>
+    <BankCity />
+    <BankZip>110019</BankZip>
+    <BankState>NEW DELHI</BankState>
+    <BankCountryID>DEL0001056</BankCountryID>
+    <BankCountryDescr>INDIA</BankCountryDescr>
+    <BankCountryCode>+91</BankCountryCode>
+    <BankCityCode />
+    <BankPhoneNo1 />
+    <BankPhoneNo2 />
+    <BankPhoneNo3 />
+    <BankFax>+91 11 2647 5955</BankFax>
+    <BankEmail />
+    <BankWebURL />
+    <AccountNo>0390201005535</AccountNo>
+    <SwiftCode>CNRBINBBDXN</SwiftCode>
+    <CompanyAddr>D-92/1, Okhla Industrial Area Phase - I
+New Delhi - 110020
+INDIA
+Phone: +91-11-26814076 / 26819095
+Fax: 26812989
+Email: multitechservices@airtelmail.in</CompanyAddr>
+  </Table0>
+  <Table1>
+    <pRowID>MS00000004</pRowID>
+    <IsSelected>1</IsSelected>
+    <recDirty>0</recDirty>
+    <BuyerPONo>F01177689</BuyerPONo>
+    <AssoID2>DEL0000005</AssoID2>
+    <PartyName>DESIGN EAST</PartyName>
+    <VendorCity>NEW DELHI</VendorCity>
+    <CurrConv>1.0000</CurrConv>
+    <InvAmount>6720.8000</InvAmount>
+    <CommissionAmount>336.0400</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>336.0400</CalcDNAmount>
+    <DNAmount>336.0400</DNAmount>
+    <InvHdrID>DEL0000009</InvHdrID>
+    <InvoiceHdrID>DEL0000009</InvoiceHdrID>
+    <InvNo>44/10/2010-11</InvNo>
+    <InvDt>2010-10-26T00:00:00+05:30</InvDt>
+    <LR>Ashok Kumar</LR>
+    <AWBNo>DEL584383</AWBNo>
+    <AwbDate>2010-12-10T00:00:00+05:30</AwbDate>
+    <VesselID>DEL0000005</VesselID>
+    <VesselDescr>HYUNDIA BRIDGE</VesselDescr>
+    <ETD>2010-12-10T00:00:00+05:30</ETD>
+    <ActETD>2010-12-11T00:00:00+05:30</ActETD>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>$</CurrencyDescr>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0000001</pRowID>
+    <IsSelected>1</IsSelected>
+    <recDirty>0</recDirty>
+    <BuyerPONo>F01160140, F01160145</BuyerPONo>
+    <AssoID2>DEL0000006</AssoID2>
+    <PartyName>VAMANI OVERSEAS PVT. LTD.</PartyName>
+    <VendorCity>FARIDABAD</VendorCity>
+    <CurrConv>1.0000</CurrConv>
+    <InvAmount>35731.5000</InvAmount>
+    <CommissionAmount>1786.5750</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>1786.5800</CalcDNAmount>
+    <DNAmount>1786.5800</DNAmount>
+    <InvHdrID>DEL0000018</InvHdrID>
+    <InvoiceHdrID>DEL0000018</InvoiceHdrID>
+    <InvNo>49</InvNo>
+    <InvDt>2010-07-17T00:00:00+05:30</InvDt>
+    <LR>Ashok Kumar</LR>
+    <AWBNo>DEL584258</AWBNo>
+    <AwbDate>2010-08-25T00:00:00+05:30</AwbDate>
+    <VesselID>DEL0000006</VesselID>
+    <VesselDescr>OOCL LEHAVRE</VesselDescr>
+    <ETD>2010-12-11T00:00:00+05:30</ETD>
+    <ActETD>2010-08-23T00:00:00+05:30</ActETD>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>$</CurrencyDescr>
+  </Table1>
+  <Table1>
+    <pRowID>MS00000001</pRowID>
+    <IsSelected>1</IsSelected>
+    <recDirty>0</recDirty>
+    <BuyerPONo>F01169427, F01180394</BuyerPONo>
+    <AssoID2>DEL0000006</AssoID2>
+    <PartyName>VAMANI OVERSEAS PVT. LTD.</PartyName>
+    <VendorCity>FARIDABAD</VendorCity>
+    <CurrConv>1.0000</CurrConv>
+    <InvAmount>28153.0000</InvAmount>
+    <CommissionAmount>1407.6500</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>1407.6500</CalcDNAmount>
+    <DNAmount>1407.6500</DNAmount>
+    <InvHdrID>DEL0000006</InvHdrID>
+    <InvoiceHdrID>DEL0000006</InvoiceHdrID>
+    <InvNo>91</InvNo>
+    <InvDt>2010-10-22T00:00:00+05:30</InvDt>
+    <LR>Ashok Kumar</LR>
+    <AWBNo>DEL584386</AWBNo>
+    <AwbDate>2010-12-10T00:00:00+05:30</AwbDate>
+    <VesselID>DEL0000002</VesselID>
+    <VesselDescr>OOCL LE HAVRE</VesselDescr>
+    <ETD>2010-12-10T00:00:00+05:30</ETD>
+    <ActETD>2010-07-31T00:00:00+05:30</ActETD>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>$</CurrencyDescr>
+  </Table1>
+  <Table1>
+    <pRowID>MS00000002</pRowID>
+    <IsSelected>1</IsSelected>
+    <recDirty>0</recDirty>
+    <BuyerPONo>F01169427</BuyerPONo>
+    <AssoID2>DEL0000006</AssoID2>
+    <PartyName>VAMANI OVERSEAS PVT. LTD.</PartyName>
+    <VendorCity>FARIDABAD</VendorCity>
+    <CurrConv>1.0000</CurrConv>
+    <InvAmount>22176.0000</InvAmount>
+    <CommissionAmount>1108.8000</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>1108.8000</CalcDNAmount>
+    <DNAmount>1108.8000</DNAmount>
+    <InvHdrID>DEL0000003</InvHdrID>
+    <InvoiceHdrID>DEL0000003</InvoiceHdrID>
+    <InvNo>92</InvNo>
+    <InvDt>2010-10-22T00:00:00+05:30</InvDt>
+    <LR>Ashok Kumar</LR>
+    <AWBNo>DEL584378</AWBNo>
+    <AwbDate>2010-11-08T00:00:00+05:30</AwbDate>
+    <VesselID>DEL0000003</VesselID>
+    <VesselDescr>APL DOHA</VesselDescr>
+    <ETD>2010-12-10T00:00:00+05:30</ETD>
+    <ActETD>2010-12-11T00:00:00+05:30</ActETD>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>$</CurrencyDescr>
+  </Table1>
+  <Table1>
+    <pRowID>MS00000003</pRowID>
+    <IsSelected>1</IsSelected>
+    <recDirty>0</recDirty>
+    <BuyerPONo>F01180394</BuyerPONo>
+    <AssoID2>DEL0000006</AssoID2>
+    <PartyName>VAMANI OVERSEAS PVT. LTD.</PartyName>
+    <VendorCity>FARIDABAD</VendorCity>
+    <CurrConv>1.0000</CurrConv>
+    <InvAmount>17205.0000</InvAmount>
+    <CommissionAmount>860.2500</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>860.2500</CalcDNAmount>
+    <DNAmount>860.2500</DNAmount>
+    <InvHdrID>DEL0000005</InvHdrID>
+    <InvoiceHdrID>DEL0000005</InvoiceHdrID>
+    <InvNo>93</InvNo>
+    <InvDt>2010-10-25T00:00:00+05:30</InvDt>
+    <LR>Ashok Kumar</LR>
+    <AWBNo>DEL584379</AWBNo>
+    <AwbDate>2010-11-08T00:00:00+05:30</AwbDate>
+    <VesselID>DEL0000003</VesselID>
+    <VesselDescr>APL DOHA</VesselDescr>
+    <ETD>2010-12-10T00:00:00+05:30</ETD>
+    <ActETD>2010-12-11T00:00:00+05:30</ActETD>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>$</CurrencyDescr>
+  </Table1>
+  <Table1>
+    <pRowID>MS00000005</pRowID>
+    <IsSelected>1</IsSelected>
+    <recDirty>0</recDirty>
+    <BuyerPONo>F01180394, F01164995, F01164994, F01169427</BuyerPONo>
+    <AssoID2>DEL0000006</AssoID2>
+    <PartyName>VAMANI OVERSEAS PVT. LTD.</PartyName>
+    <VendorCity>FARIDABAD</VendorCity>
+    <CurrConv>1.0000</CurrConv>
+    <InvAmount>25451.0000</InvAmount>
+    <CommissionAmount>1272.5500</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>1272.5500</CalcDNAmount>
+    <DNAmount>1272.5500</DNAmount>
+    <InvHdrID>DEL0000007</InvHdrID>
+    <InvoiceHdrID>DEL0000007</InvoiceHdrID>
+    <InvNo>96</InvNo>
+    <InvDt>2010-10-29T00:00:00+05:30</InvDt>
+    <LR>Ashok Kumar</LR>
+    <AWBNo>DEL588147</AWBNo>
+    <AwbDate>2010-11-22T00:00:00+05:30</AwbDate>
+    <VesselID>DEL0000004</VesselID>
+    <VesselDescr>OOCL JAKARTA</VesselDescr>
+    <ETD>2010-12-10T00:00:00+05:30</ETD>
+    <ActETD>2010-12-11T00:00:00+05:30</ActETD>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>$</CurrencyDescr>
+  </Table1>
+  <Table1>
+    <pRowID>MS00000006</pRowID>
+    <IsSelected>1</IsSelected>
+    <recDirty>0</recDirty>
+    <BuyerPONo>F01180394</BuyerPONo>
+    <AssoID2>DEL0000006</AssoID2>
+    <PartyName>VAMANI OVERSEAS PVT. LTD.</PartyName>
+    <VendorCity>FARIDABAD</VendorCity>
+    <CurrConv>1.0000</CurrConv>
+    <InvAmount>28772.0000</InvAmount>
+    <CommissionAmount>1438.6000</CommissionAmount>
+    <RecdTD>0.0000</RecdTD>
+    <CalcDNAmount>1438.6000</CalcDNAmount>
+    <DNAmount>1438.6000</DNAmount>
+    <InvHdrID>DEL0000008</InvHdrID>
+    <InvoiceHdrID>DEL0000008</InvoiceHdrID>
+    <InvNo>97</InvNo>
+    <InvDt>2010-10-29T00:00:00+05:30</InvDt>
+    <LR>Ashok Kumar</LR>
+    <AWBNo>DEL584389</AWBNo>
+    <AwbDate>2010-11-22T00:00:00+05:30</AwbDate>
+    <VesselID>DEL0000004</VesselID>
+    <VesselDescr>OOCL JAKARTA</VesselDescr>
+    <ETD>2010-12-10T00:00:00+05:30</ETD>
+    <ActETD>2010-12-11T00:00:00+05:30</ActETD>
+    <CurrencyID>DEL0000003</CurrencyID>
+    <CurrencyDescr>$</CurrencyDescr>
+  </Table1>
+  <Table2>
+    <ContainerNo>BMOU-2276284</ContainerNo>
+    <pRowID>DEL0000009</pRowID>
+    <InvoiceHDrID>DEL0000009</InvoiceHDrID>
+    <InvNo>44/10/2010-11</InvNo>
+    <ContainerType>LCL</ContainerType>
+  </Table2>
+  <Table2>
+    <ContainerNo>BMOU-4459896</ContainerNo>
+    <pRowID>DEL0000018</pRowID>
+    <InvoiceHDrID>DEL0000018</InvoiceHDrID>
+    <InvNo>49</InvNo>
+    <ContainerType>40 HQ</ContainerType>
+  </Table2>
+  <Table2>
+    <ContainerNo>CRSU-9196884</ContainerNo>
+    <pRowID>DEL0000006</pRowID>
+    <InvoiceHDrID>DEL0000006</InvoiceHDrID>
+    <InvNo>91</InvNo>
+    <ContainerType>40 HQ</ContainerType>
+  </Table2>
+  <Table2>
+    <ContainerNo>OOLU1571629</ContainerNo>
+    <pRowID>DEL0000003</pRowID>
+    <InvoiceHDrID>DEL0000003</InvoiceHDrID>
+    <InvNo>92</InvNo>
+    <ContainerType>20 FT</ContainerType>
+  </Table2>
+  <Table2>
+    <ContainerNo>OOLU8049513</ContainerNo>
+    <pRowID>DEL0000005</pRowID>
+    <InvoiceHDrID>DEL0000005</InvoiceHDrID>
+    <InvNo>93</InvNo>
+    <ContainerType>40 HQ</ContainerType>
+  </Table2>
+  <Table2>
+    <ContainerNo>OOLU8105089</ContainerNo>
+    <pRowID>DEL0000008</pRowID>
+    <InvoiceHDrID>DEL0000008</InvoiceHDrID>
+    <InvNo>97</InvNo>
+    <ContainerType>40 HQ</ContainerType>
+  </Table2>
+  <Table2>
+    <ContainerNo>OOLU8335950</ContainerNo>
+    <pRowID>DEL0000007</pRowID>
+    <InvoiceHDrID>DEL0000007</InvoiceHDrID>
+    <InvNo>96</InvNo>
+    <ContainerType>40 HQ</ContainerType>
+  </Table2>
+</NewDataSet>

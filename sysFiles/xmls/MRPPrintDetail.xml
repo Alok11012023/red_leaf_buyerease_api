@@ -1,0 +1,352 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="POType" type="xs:string" minOccurs="0" />
+                <xs:element name="POID" type="xs:string" minOccurs="0" />
+                <xs:element name="poItemhdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPODt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="IIPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="ReciptDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="CustomerID" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerName" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorName" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="MRTeam" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemHdrRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="SetQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ItemSet" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="UPCNo" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="DeliveryDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ConfirmDelDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ShipTargetDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ExtendedDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="QtySet" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TnAID" type="xs:string" minOccurs="0" />
+                <xs:element name="TnADescr" type="xs:string" minOccurs="0" />
+                <xs:element name="TnADays" type="xs:int" minOccurs="0" />
+                <xs:element name="SOReciptDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="SOBuyerPODt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="OveragePer" type="xs:decimal" minOccurs="0" />
+                <xs:element name="OverageQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ReportName" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="ComponentType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="ItemQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Rate" type="xs:decimal" minOccurs="0" />
+                <xs:element name="BaseConsumption" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Westage" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Consumption" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ComponentValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="WastePage" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ComponentID" type="xs:string" minOccurs="0" />
+                <xs:element name="ComponentDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemTypeID" type="xs:int" minOccurs="0" />
+                <xs:element name="ItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="CategoryID" type="xs:string" minOccurs="0" />
+                <xs:element name="ProcessorName" type="xs:string" minOccurs="0" />
+                <xs:element name="TotalQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="CategoryDs" type="xs:string" minOccurs="0" />
+                <xs:element name="RMaterialDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ProcessActivityDs" type="xs:string" minOccurs="0" />
+                <xs:element name="UnitDs" type="xs:string" minOccurs="0" />
+                <xs:element name="CalFormulaDs" type="xs:string" minOccurs="0" />
+                <xs:element name="RMatReqQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="RMatValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ProcValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ProcRate" type="xs:decimal" minOccurs="0" />
+                <xs:element name="RMatRate" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="ComponentID" type="xs:string" minOccurs="0" />
+                <xs:element name="POMRPHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="POMRPCostSheetID" type="xs:string" minOccurs="0" />
+                <xs:element name="POMRPProcID" type="xs:string" minOccurs="0" />
+                <xs:element name="InputDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="OutputDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="ProductionActivity" type="xs:string" minOccurs="0" />
+                <xs:element name="JobWorkerName" type="xs:string" minOccurs="0" />
+                <xs:element name="Rate" type="xs:decimal" minOccurs="0" />
+                <xs:element name="InpQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="OutQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="CapacityPerDay" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ComponentValue" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <POType>76</POType>
+    <POID>DEL0006390</POID>
+    <poItemhdrID>DEL0023638</poItemhdrID>
+    <BuyerPONo />
+    <IIPONo>DEL6390                                           </IIPONo>
+    <ReciptDate>2014-11-07T18:14:22.103+05:30</ReciptDate>
+    <CustomerID>DEL0000762</CustomerID>
+    <CustomerName>Frontline Securities Ltd.</CustomerName>
+    <VendorID>DEL0000904</VendorID>
+    <VendorName>00022409 - SHISHI BINLU FASHION</VendorName>
+    <CompanyID>DEL0000762</CompanyID>
+    <CompanyName>Frontline Securities Ltd.</CompanyName>
+    <Company_CIN>Frontline001</Company_CIN>
+    <MRTeam>DEL0000121</MRTeam>
+    <ItemHdrRowID>DEL0023638</ItemHdrRowID>
+    <SetQty>11.0000</SetQty>
+    <ItemSet>1 AP2</ItemSet>
+    <CustomerItemRef />
+    <UPCNo>UPC </UPCNo>
+    <CustomerItemDescr>Test 4 size</CustomerItemDescr>
+    <DeliveryDt>2014-11-19T00:00:00+05:30</DeliveryDt>
+    <ConfirmDelDt>2014-11-19T00:00:00+05:30</ConfirmDelDt>
+    <ShipTargetDt>2014-11-04T00:00:00+05:30</ShipTargetDt>
+    <QtySet>1.0000</QtySet>
+    <TnAID>DEL0000229</TnAID>
+    <TnADescr>100% COMPACT COTTON 8ggd</TnADescr>
+    <TnADays>60</TnADays>
+    <OveragePer>0.0000</OveragePer>
+    <OverageQty>11.0000</OverageQty>
+    <ItemNo>AP00000002</ItemNo>
+    <ItemDescr>Test 4 size</ItemDescr>
+    <ReportName> Material Resource Planning </ReportName>
+  </Table0>
+  <Table1>
+    <pRowID>DEL0000174</pRowID>
+    <ComponentType>1</ComponentType>
+    <ItemQty>11.0000</ItemQty>
+    <Rate>120.0000</Rate>
+    <BaseConsumption>1.0000</BaseConsumption>
+    <Westage>0.0000</Westage>
+    <Consumption>1.0000</Consumption>
+    <ComponentValue>1320.0000</ComponentValue>
+    <ComponentID>DEL0000065</ComponentID>
+    <ComponentDescr>Glass Bead</ComponentDescr>
+    <ItemTypeID>2</ItemTypeID>
+    <ItemNo>Bd00000001</ItemNo>
+    <CategoryID>DEL0001484</CategoryID>
+    <ProcessorName />
+    <TotalQty>11.0000</TotalQty>
+    <CategoryDs>Bead</CategoryDs>
+    <RMaterialDescr />
+    <ProcessActivityDs />
+    <UnitDs>Pc</UnitDs>
+    <CalFormulaDs />
+  </Table1>
+  <Table1>
+    <pRowID>DEL0000175</pRowID>
+    <ComponentType>1</ComponentType>
+    <ItemQty>11.0000</ItemQty>
+    <Rate>210.0000</Rate>
+    <BaseConsumption>11.1000</BaseConsumption>
+    <Westage>10.0000</Westage>
+    <Consumption>12.2100</Consumption>
+    <ComponentValue>124270.9000</ComponentValue>
+    <WastePage>7.0000</WastePage>
+    <ComponentID>DEL0000183</ComponentID>
+    <ComponentDescr>Fabric 1 LM, Lenin</ComponentDescr>
+    <ItemTypeID>2</ItemTypeID>
+    <ItemNo>FB00000008</ItemNo>
+    <CategoryID>DEL0002052</CategoryID>
+    <ProcessorName>best company processor</ProcessorName>
+    <TotalQty>134.3100</TotalQty>
+    <CategoryDs>Fabric1</CategoryDs>
+    <RMaterialDescr>Yarn</RMaterialDescr>
+    <ProcessActivityDs>Material Processing 1</ProcessActivityDs>
+    <UnitDs>Mt</UnitDs>
+    <CalFormulaDs>LM</CalFormulaDs>
+    <RMatReqQty>2875.0000</RMatReqQty>
+    <RMatValue>28750.0000</RMatValue>
+    <ProcValue>32234.4000</ProcValue>
+    <ProcRate>12.0000</ProcRate>
+    <RMatRate>10.0000</RMatRate>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0000175</pRowID>
+    <ComponentType>1</ComponentType>
+    <ItemQty>11.0000</ItemQty>
+    <Rate>210.0000</Rate>
+    <BaseConsumption>11.1000</BaseConsumption>
+    <Westage>10.0000</Westage>
+    <Consumption>12.2100</Consumption>
+    <ComponentValue>124270.9000</ComponentValue>
+    <WastePage>2.0000</WastePage>
+    <ComponentID>DEL0000183</ComponentID>
+    <ComponentDescr>Fabric 1 LM, Lenin</ComponentDescr>
+    <ItemTypeID>2</ItemTypeID>
+    <ItemNo>FB00000008</ItemNo>
+    <CategoryID>DEL0002052</CategoryID>
+    <ProcessorName>Processor_New</ProcessorName>
+    <TotalQty>134.3100</TotalQty>
+    <CategoryDs>Fabric1</CategoryDs>
+    <RMaterialDescr>Bead</RMaterialDescr>
+    <ProcessActivityDs>Material Processing 1</ProcessActivityDs>
+    <UnitDs>Mt</UnitDs>
+    <CalFormulaDs>LM</CalFormulaDs>
+    <RMatReqQty>1438.0000</RMatReqQty>
+    <RMatValue>43140.0000</RMatValue>
+    <ProcValue>13431.0000</ProcValue>
+    <ProcRate>10.0000</ProcRate>
+    <RMatRate>30.0000</RMatRate>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0000175</pRowID>
+    <ComponentType>1</ComponentType>
+    <ItemQty>11.0000</ItemQty>
+    <Rate>210.0000</Rate>
+    <BaseConsumption>11.1000</BaseConsumption>
+    <Westage>10.0000</Westage>
+    <Consumption>12.2100</Consumption>
+    <ComponentValue>124270.9000</ComponentValue>
+    <WastePage>5.0000</WastePage>
+    <ComponentID>DEL0000183</ComponentID>
+    <ComponentDescr>Fabric 1 LM, Lenin</ComponentDescr>
+    <ItemTypeID>2</ItemTypeID>
+    <ItemNo>FB00000008</ItemNo>
+    <CategoryID>DEL0002052</CategoryID>
+    <ProcessorName>best company processor</ProcessorName>
+    <TotalQty>134.3100</TotalQty>
+    <CategoryDs>Fabric1</CategoryDs>
+    <RMaterialDescr>Bead</RMaterialDescr>
+    <ProcessActivityDs>Dying</ProcessActivityDs>
+    <UnitDs>Mt</UnitDs>
+    <CalFormulaDs>LM</CalFormulaDs>
+    <RMatReqQty>1438.0000</RMatReqQty>
+    <RMatValue>43140.0000</RMatValue>
+    <ProcValue>6715.5000</ProcValue>
+    <ProcRate>5.0000</ProcRate>
+    <RMatRate>30.0000</RMatRate>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0000176</pRowID>
+    <ComponentType>1</ComponentType>
+    <ItemQty>11.0000</ItemQty>
+    <Rate>112.0000</Rate>
+    <BaseConsumption>1.0000</BaseConsumption>
+    <Westage>0.0000</Westage>
+    <Consumption>1.0000</Consumption>
+    <ComponentValue>1232.0000</ComponentValue>
+    <ComponentID>DEL0000207</ComponentID>
+    <ComponentDescr>Yarn</ComponentDescr>
+    <ItemTypeID>2</ItemTypeID>
+    <ItemNo>as00000006</ItemNo>
+    <CategoryID>DEL0002613</CategoryID>
+    <ProcessorName />
+    <TotalQty>11.0000</TotalQty>
+    <CategoryDs>asaa</CategoryDs>
+    <RMaterialDescr />
+    <ProcessActivityDs />
+    <UnitDs>CM</UnitDs>
+    <CalFormulaDs>LM</CalFormulaDs>
+  </Table1>
+  <Table2>
+    <ComponentID>DEL0001373</ComponentID>
+    <POMRPHdrID>DEL0000021</POMRPHdrID>
+    <POMRPCostSheetID>DEL0000178</POMRPCostSheetID>
+    <POMRPProcID>DEL0001373</POMRPProcID>
+    <InputDescr>Glass Bead</InputDescr>
+    <OutputDescr>293</OutputDescr>
+    <ProductionActivity>Cutting / Stitching </ProductionActivity>
+    <JobWorkerName>Jobworker_new</JobWorkerName>
+    <Rate>12.0000</Rate>
+    <InpQty>10.0000</InpQty>
+    <OutQty>10.0000</OutQty>
+    <CapacityPerDay>11.0000</CapacityPerDay>
+    <ComponentValue>132.0000</ComponentValue>
+  </Table2>
+  <Table2>
+    <ComponentID>DEL0001373</ComponentID>
+    <POMRPHdrID>DEL0000021</POMRPHdrID>
+    <POMRPCostSheetID>DEL0000178</POMRPCostSheetID>
+    <POMRPProcID>DEL0001373</POMRPProcID>
+    <InputDescr>Yarn</InputDescr>
+    <OutputDescr>8</OutputDescr>
+    <ProductionActivity>Cutting / Stitching </ProductionActivity>
+    <JobWorkerName>Jobworker_new</JobWorkerName>
+    <Rate>12.0000</Rate>
+    <InpQty>30.0000</InpQty>
+    <OutQty>0.0000</OutQty>
+    <CapacityPerDay>11.0000</CapacityPerDay>
+    <ComponentValue>132.0000</ComponentValue>
+  </Table2>
+  <Table2>
+    <ComponentID>DEL0001373</ComponentID>
+    <POMRPHdrID>DEL0000021</POMRPHdrID>
+    <POMRPCostSheetID>DEL0000178</POMRPCostSheetID>
+    <POMRPProcID>DEL0001373</POMRPProcID>
+    <InputDescr>294</InputDescr>
+    <ProductionActivity>Cutting / Stitching </ProductionActivity>
+    <JobWorkerName>Jobworker_new</JobWorkerName>
+    <Rate>12.0000</Rate>
+    <InpQty>50.0000</InpQty>
+    <CapacityPerDay>11.0000</CapacityPerDay>
+    <ComponentValue>132.0000</ComponentValue>
+  </Table2>
+  <Table2>
+    <ComponentID>DEL0001378</ComponentID>
+    <POMRPHdrID>DEL0000021</POMRPHdrID>
+    <POMRPCostSheetID>DEL0000179</POMRPCostSheetID>
+    <POMRPProcID>DEL0001378</POMRPProcID>
+    <InputDescr>294</InputDescr>
+    <ProductionActivity>Prod</ProductionActivity>
+    <JobWorkerName>Nishant Work Unit</JobWorkerName>
+    <Rate>110.0000</Rate>
+    <InpQty>100.0000</InpQty>
+    <CapacityPerDay>11.0000</CapacityPerDay>
+    <ComponentValue>2310.0000</ComponentValue>
+  </Table2>
+  <Table2>
+    <ComponentID>DEL0001389</ComponentID>
+    <POMRPHdrID>DEL0000021</POMRPHdrID>
+    <POMRPCostSheetID>DEL0000177</POMRPCostSheetID>
+    <POMRPProcID>DEL0001389</POMRPProcID>
+    <InputDescr>Glass Bead</InputDescr>
+    <OutputDescr>293</OutputDescr>
+    <ProductionActivity>Packaging</ProductionActivity>
+    <JobWorkerName>Nishant Work Unit</JobWorkerName>
+    <Rate>110.0000</Rate>
+    <InpQty>10.0000</InpQty>
+    <OutQty>3.0000</OutQty>
+    <CapacityPerDay>10.0000</CapacityPerDay>
+    <ComponentValue>1210.0000</ComponentValue>
+  </Table2>
+  <Table2>
+    <ComponentID>DEL0001389</ComponentID>
+    <POMRPHdrID>DEL0000021</POMRPHdrID>
+    <POMRPCostSheetID>DEL0000177</POMRPCostSheetID>
+    <POMRPProcID>DEL0001389</POMRPProcID>
+    <InputDescr>Yarn</InputDescr>
+    <OutputDescr>294</OutputDescr>
+    <ProductionActivity>Packaging</ProductionActivity>
+    <JobWorkerName>Nishant Work Unit</JobWorkerName>
+    <Rate>110.0000</Rate>
+    <InpQty>5.0000</InpQty>
+    <OutQty>2.0000</OutQty>
+    <CapacityPerDay>10.0000</CapacityPerDay>
+    <ComponentValue>1210.0000</ComponentValue>
+  </Table2>
+</NewDataSet>

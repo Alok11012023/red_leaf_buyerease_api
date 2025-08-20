@@ -1,0 +1,142 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="ReportName" type="xs:string" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="CNNo" type="xs:string" minOccurs="0" />
+                <xs:element name="CNDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="AssoID" type="xs:string" minOccurs="0" />
+                <xs:element name="Agent" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyID" type="xs:string" minOccurs="0" />
+                <xs:element name="Column1" type="xs:string" minOccurs="0" />
+                <xs:element name="AgentRefNo" type="xs:string" minOccurs="0" />
+                <xs:element name="AgentRefDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Status" type="xs:short" minOccurs="0" />
+                <xs:element name="BankID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssociateTypeID" type="xs:string" minOccurs="0" />
+                <xs:element name="FinYearID" type="xs:string" minOccurs="0" />
+                <xs:element name="YearName" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyID" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCity" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyZip" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyState" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompAddr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyFax" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="AssociateTypeName" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoName" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoCity" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoZip" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoState" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoCountryDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="CANo" type="xs:string" minOccurs="0" />
+                <xs:element name="CAdt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="TotalCommissionAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="CurrencyID" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="CNHDRID" type="xs:string" minOccurs="0" />
+                <xs:element name="CANoteHDRID" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrConv" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TotalCAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="CNAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="recEnable" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="recDirty" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="recAddUser" type="xs:string" minOccurs="0" />
+                <xs:element name="RecdTD" type="xs:decimal" minOccurs="0" />
+                <xs:element name="AFLAG" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <ReportName>Payment Against Agent Commission Note </ReportName>
+    <pRowID>NOI0000007</pRowID>
+    <CNNo>FSLS-1516-07</CNNo>
+    <CNDt>2015-07-10T00:00:00+05:30</CNDt>
+    <AssoID>DEL0000770</AssoID>
+    <Agent>Indian Inc</Agent>
+    <CompanyID>DEL0000761</CompanyID>
+    <Column1 />
+    <AgentRefNo />
+    <Status>0</Status>
+    <BankID xml:space="preserve">          </BankID>
+    <AssociateTypeID>21</AssociateTypeID>
+    <FinYearID>DEL0000010</FinYearID>
+    <YearName>2015-2016</YearName>
+    <CurrencyID>DEL0002572</CurrencyID>
+    <CurrencyDescr>a</CurrencyDescr>
+    <CompanyName>FSL Technologies</CompanyName>
+    <Company_CIN>FSL001</Company_CIN>
+    <CompanyAddress>B-22,Sector IV,
+Near HDFC Bank,
+Near Rajni Gandha Chowk</CompanyAddress>
+    <CompanyCity>Noida</CompanyCity>
+    <CompanyZip>1100055</CompanyZip>
+    <CompanyState>Uttar Pradesh</CompanyState>
+    <CompanyCountryID>DEL0001056</CompanyCountryID>
+    <CompanyCountryDescr>India</CompanyCountryDescr>
+    <CompanyCountryCode>91</CompanyCountryCode>
+    <CompanyCityCode>120</CompanyCityCode>
+    <CompAddr>40789545</CompAddr>
+    <CompanyPhoneNo2>40789545</CompanyPhoneNo2>
+    <CompanyPhoneNo3>40789545</CompanyPhoneNo3>
+    <CompanyFax>40783549</CompanyFax>
+    <CompanyEmail>buyerease@fsltechnologies.com</CompanyEmail>
+    <CompanyWebURL>http://www.buyerease.com</CompanyWebURL>
+    <AssociateTypeName>Liasion Agencies</AssociateTypeName>
+    <AssoName>Indian Inc</AssoName>
+    <AssoAddress />
+    <AssoCity>New Delhi</AssoCity>
+    <AssoZip>110096</AssoZip>
+    <AssoState>Delhi</AssoState>
+    <AssoCountryID>DEL0001056</AssoCountryID>
+    <AssoCountryDescr>India</AssoCountryDescr>
+  </Table0>
+  <Table1>
+    <CANo>FSLS-01</CANo>
+    <CAdt>2015-07-09T00:00:00+05:30</CAdt>
+    <TotalCommissionAmount>123513.1800</TotalCommissionAmount>
+    <CurrencyID>DEL0002572</CurrencyID>
+    <CurrencyDescr>a</CurrencyDescr>
+    <pRowID>NOI0000006</pRowID>
+    <CNHDRID>NOI0000007</CNHDRID>
+    <CANoteHDRID>NOI0000006</CANoteHDRID>
+    <CurrConv>1.0000</CurrConv>
+    <TotalCAmount>123460.2000</TotalCAmount>
+    <CNAmount>123460.2000</CNAmount>
+    <recEnable>1</recEnable>
+    <recDirty>1</recDirty>
+    <recAddUser>DEL0000002</recAddUser>
+    <RecdTD>52.9831</RecdTD>
+    <AFLAG>0</AFLAG>
+  </Table1>
+</NewDataSet>

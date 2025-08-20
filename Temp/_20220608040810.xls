@@ -1,0 +1,16 @@
+<tr><td colspan='2' align='center' valign='top'>
+<table cellspacing='0' cellpadding='2' border='0' width='100%'>
+<tr>
+<td width='30%'  align=left valign=middle class='silver GroupBorderLeft GroupBorderTop BorderRightWhite questions Bold'>Agent</td>
+<td width='20%'  align=right valign=middle class='silver GroupBorderLeft GroupBorderTop BorderRightWhite questions Bold'>Total Order Value</td>
+<td width='20%' align=right valign=middle class='silver GroupBorderLeft GroupBorderTop BorderRightWhite questions Bold'>Total Shipped Value</td>
+<td width='20%'  align=right valign=middle class='silver GroupBorderLeft GroupBorderTop BorderRightWhite questions Bold'>Commission Due</td>
+</tr>
+<tr>
+<td width='10%' nowrap align=left valign='top' class='BorderTopSilver BorderRight questions'>DHL</a></td>
+<td width='10%' nowrap align=right valign='top' class='BorderTopSilver BorderRight questions'>500.0000</a></td>
+<td width='10%' nowrap align=right valign='top' class='BorderTopSilver BorderRight questions'>500.0000</a></td>
+<td width='10%' nowrap align=right valign='top' class='BorderTopSilver BorderRight questions'>40.00</a></td>
+</tr>
+</table>
+

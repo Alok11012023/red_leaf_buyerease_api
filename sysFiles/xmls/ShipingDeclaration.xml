@@ -1,0 +1,164 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="POtype" type="xs:int" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="InvNo" type="xs:string" minOccurs="0" />
+                <xs:element name="InvDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Currency" type="xs:string" minOccurs="0" />
+                <xs:element name="PaymentTerms" type="xs:string" minOccurs="0" />
+                <xs:element name="PriceTerm" type="xs:string" minOccurs="0" />
+                <xs:element name="ShipModeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PreCarrigeBy" type="xs:string" minOccurs="0" />
+                <xs:element name="PlaceReceipt" type="xs:string" minOccurs="0" />
+                <xs:element name="FinalDestinaton" type="xs:string" minOccurs="0" />
+                <xs:element name="PortofLoading" type="xs:string" minOccurs="0" />
+                <xs:element name="PortLoading" type="xs:string" minOccurs="0" />
+                <xs:element name="PortofDischarge" type="xs:string" minOccurs="0" />
+                <xs:element name="PortDischarge" type="xs:string" minOccurs="0" />
+                <xs:element name="TotaNetWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TotalGrossWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TotalCBM" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TotalNoCarton" type="xs:int" minOccurs="0" />
+                <xs:element name="CartonSeries" type="xs:string" minOccurs="0" />
+                <xs:element name="VesselDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="AwbDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ConsignerName" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="ConsignerAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryOfOrigin" type="xs:string" minOccurs="0" />
+                <xs:element name="CountryOfFinalDestination" type="xs:string" minOccurs="0" />
+                <xs:element name="ShowSetDetails" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="ICApprovedBy" type="xs:string" minOccurs="0" />
+                <xs:element name="ICApprovedByDesignation" type="xs:string" minOccurs="0" />
+                <xs:element name="itemdesc" type="xs:string" minOccurs="0" />
+                <xs:element name="CartonRunningNo" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="POItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="ShippedQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Price" type="xs:decimal" minOccurs="0" />
+                <xs:element name="NetValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="UnitDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="POID" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <POtype>26</POtype>
+    <pRowID>DEL0001390</pRowID>
+    <InvNo>Crys01</InvNo>
+    <InvDt>2009-07-04T00:00:00+05:30</InvDt>
+    <Currency>¥</Currency>
+    <PaymentTerms>DA 120</PaymentTerms>
+    <PriceTerm />
+    <ShipModeDescr>Sea</ShipModeDescr>
+    <PreCarrigeBy>Truck</PreCarrigeBy>
+    <PlaceReceipt>Delhi</PlaceReceipt>
+    <FinalDestinaton>Mumbai</FinalDestinaton>
+    <PortofLoading>DEL0001874</PortofLoading>
+    <PortLoading>CHICAGO</PortLoading>
+    <PortofDischarge>DEL0001834</PortofDischarge>
+    <PortDischarge>Hong Kong</PortDischarge>
+    <TotaNetWt>29.0000</TotaNetWt>
+    <TotalGrossWt>31.2500</TotalGrossWt>
+    <TotalCBM>0.4220</TotalCBM>
+    <TotalNoCarton>6</TotalNoCarton>
+    <CartonSeries />
+    <VesselDescr>CrysVessel</VesselDescr>
+    <AwbDate>2009-08-26T00:00:00+05:30</AwbDate>
+    <ConsignerName>FSL Technologies</ConsignerName>
+    <Company_CIN></Company_CIN>
+    <ConsignerAddress>B-22, Sector IV
+Noida - 201301
+Uttar Predesh - India
+Phone: 0120 - 4250811 / 0120 - 4250812 / 0120 - 4250222
+Fax: 0120 - 4250811 / 0120 - 4250812 / 0120 - 42502220120 - 4250818</ConsignerAddress>
+    <BuyerPONo>LocalSales03, LocalSales04</BuyerPONo>
+    <CountryOfOrigin>India</CountryOfOrigin>
+    <CountryOfFinalDestination />
+    <ShowSetDetails>0</ShowSetDetails>
+    <ICApprovedBy>Ashish</ICApprovedBy>
+    <ICApprovedByDesignation>Senior Developer</ICApprovedByDesignation>
+    <itemdesc>Aprons, Candles, Dress, Hangings, New Product, B 
+ Aprons, Candles, Dress, Hangings, New Product, B</itemdesc>
+    <CartonRunningNo>Crys/1/09 To Crys/6/09</CartonRunningNo>
+  </Table0>
+  <Table1>
+    <pRowID>DEL0003424</pRowID>
+    <POItemHdrID>DEL0022765</POItemHdrID>
+    <ShippedQty>96.0000</ShippedQty>
+    <Price>10.1000</Price>
+    <NetValue>969.6000</NetValue>
+    <UnitDescr>Pc</UnitDescr>
+    <BuyerPONo>LocalSales03</BuyerPONo>
+    <POID>DEL0005723</POID>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0003415</pRowID>
+    <POItemHdrID>DEL0022766</POItemHdrID>
+    <ShippedQty>98.0000</ShippedQty>
+    <Price>2.5000</Price>
+    <NetValue>245.0000</NetValue>
+    <UnitDescr>Pc</UnitDescr>
+    <BuyerPONo>LocalSales03</BuyerPONo>
+    <POID>DEL0005723</POID>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0003416</pRowID>
+    <POItemHdrID>DEL0022767</POItemHdrID>
+    <ShippedQty>156.0000</ShippedQty>
+    <Price>12.2300</Price>
+    <NetValue>1907.8800</NetValue>
+    <UnitDescr>Gms</UnitDescr>
+    <BuyerPONo>LocalSales04</BuyerPONo>
+    <POID>DEL0005724</POID>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0003417</pRowID>
+    <POItemHdrID>DEL0022768</POItemHdrID>
+    <ShippedQty>90.0000</ShippedQty>
+    <Price>90.0000</Price>
+    <NetValue>8100.0000</NetValue>
+    <UnitDescr>Mt</UnitDescr>
+    <BuyerPONo>LocalSales04</BuyerPONo>
+    <POID>DEL0005724</POID>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0003418</pRowID>
+    <POItemHdrID>DEL0022769</POItemHdrID>
+    <ShippedQty>190.0000</ShippedQty>
+    <Price>12.2300</Price>
+    <NetValue>2323.7000</NetValue>
+    <UnitDescr>Gms</UnitDescr>
+    <BuyerPONo>LocalSales04</BuyerPONo>
+    <POID>DEL0005724</POID>
+  </Table1>
+  <Table1>
+    <pRowID>DEL0003419</pRowID>
+    <POItemHdrID>DEL0022770</POItemHdrID>
+    <ShippedQty>702.0000</ShippedQty>
+    <Price>1.0000</Price>
+    <NetValue>702.0000</NetValue>
+    <UnitDescr>Pc</UnitDescr>
+    <BuyerPONo>LocalSales04</BuyerPONo>
+    <POID>DEL0005724</POID>
+  </Table1>
+</NewDataSet>

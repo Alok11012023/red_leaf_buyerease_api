@@ -1,0 +1,1285 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="InsNo" type="xs:string" minOccurs="0" />
+                <xs:element name="InspectionDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="CustomerID" type="xs:string" minOccurs="0" />
+                <xs:element name="Customer" type="xs:string" minOccurs="0" />
+                <xs:element name="InspAbbrv" type="xs:string" minOccurs="0" />
+                <xs:element name="QualityLevel" type="xs:string" minOccurs="0" />
+                <xs:element name="QualityLevel1" type="xs:string" minOccurs="0" />
+                <xs:element name="InspectorID" type="xs:string" minOccurs="0" />
+                <xs:element name="Inspector" type="xs:string" minOccurs="0" />
+                <xs:element name="QRID" type="xs:string" minOccurs="0" />
+                <xs:element name="QR" type="xs:string" minOccurs="0" />
+                <xs:element name="Activity" type="xs:string" minOccurs="0" />
+                <xs:element name="ActivityId" type="xs:string" minOccurs="0" />
+                <xs:element name="RptType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="DefectListType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="Status" type="xs:string" minOccurs="0" />
+                <xs:element name="StatusDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="RptFormat" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="RptDefectFormat" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="Suppressreport" type="xs:int" minOccurs="0" />
+                <xs:element name="TypeofInspectionID" type="xs:string" minOccurs="0" />
+                <xs:element name="TypeofInspection" type="xs:string" minOccurs="0" />
+                <xs:element name="InspectionPlanID" type="xs:string" minOccurs="0" />
+                <xs:element name="InspectionPlan" type="xs:string" minOccurs="0" />
+                <xs:element name="SamplingPlanID" type="xs:string" minOccurs="0" />
+                <xs:element name="SamplingPlan" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorID" type="xs:string" minOccurs="0" />
+                <xs:element name="Vendor" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorContact" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorName" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCity" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorZip" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorState" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorFax" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="FinalVendorAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAbbrv" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCity" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyZip" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyState" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyFax" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyImage" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="FinalCompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryName" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryCity" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryZip" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryState" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryCountryID" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryFax" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="FactoryWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="FinalFactoryAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="QPA" type="xs:string" minOccurs="0" />
+                <xs:element name="QPAEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="QPAPhone" type="xs:string" minOccurs="0" />
+                <xs:element name="MR" type="xs:string" minOccurs="0" />
+                <xs:element name="NextActivityPlanDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="NextActivity" type="xs:string" minOccurs="0" />
+                <xs:element name="IsVendorAcceptance" type="xs:int" minOccurs="0" />
+                <xs:element name="VendorAcceptanceOn" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="ArrivalTime" type="xs:string" minOccurs="0" />
+                <xs:element name="InspStartTime" type="xs:string" minOccurs="0" />
+                <xs:element name="CompleteTime" type="xs:string" minOccurs="0" />
+                <xs:element name="IsShowActivityTime" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table01">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="InspectionMode" type="xs:short" minOccurs="0" />
+                <xs:element name="DefectListType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="CustomerItemRef" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ProductDescription" type="xs:string" minOccurs="0" />
+                <xs:element name="POID" type="xs:string" minOccurs="0" />
+                <xs:element name="PONo" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="POStatus" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorDescrDtl" type="xs:string" minOccurs="0" />
+                <xs:element name="Product" type="xs:string" minOccurs="0" />
+                <xs:element name="ProdSubCatg" type="xs:string" minOccurs="0" />
+                <xs:element name="ProdCatg" type="xs:string" minOccurs="0" />
+                <xs:element name="ProductSize" type="xs:string" minOccurs="0" />
+                <xs:element name="Theme" type="xs:string" minOccurs="0" />
+                <xs:element name="StyleName" type="xs:string" minOccurs="0" />
+                <xs:element name="OrderQty" type="xs:string" minOccurs="0" />
+                <xs:element name="AcceptedQty" type="xs:string" minOccurs="0" />
+                <xs:element name="AvailableQty" type="xs:string" minOccurs="0" />
+                <xs:element name="CriticalDefectsAllowed" type="xs:int" minOccurs="0" />
+                <xs:element name="MajorDefectsAllowed" type="xs:int" minOccurs="0" />
+                <xs:element name="MinorDefectsAllowed" type="xs:int" minOccurs="0" />
+                <xs:element name="CriticalDefect" type="xs:int" minOccurs="0" />
+                <xs:element name="MajorDefect" type="xs:int" minOccurs="0" />
+                <xs:element name="MinorDefect" type="xs:int" minOccurs="0" />
+                <xs:element name="TotalDefect" type="xs:int" minOccurs="0" />
+                <xs:element name="CartonsPacked" type="xs:int" minOccurs="0" />
+                <xs:element name="AllowedCartonInspection" type="xs:int" minOccurs="0" />
+                <xs:element name="CartonsInspected" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table02">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="WorkmanShip_QRInspectionLevelID" type="xs:string" minOccurs="0" />
+                <xs:element name="WorkmanShip_QRInspectionLevel" type="xs:string" minOccurs="0" />
+                <xs:element name="WorkmanShip_QRInspectionLevelAbbrv" type="xs:string" minOccurs="0" />
+                <xs:element name="WorkmanShip_QLMajorID" type="xs:string" minOccurs="0" />
+                <xs:element name="WorkmanShip_QLMajor" type="xs:string" minOccurs="0" />
+                <xs:element name="WorkmanShip_QLMinorID" type="xs:string" minOccurs="0" />
+                <xs:element name="WorkmanShip_QLMinor" type="xs:string" minOccurs="0" />
+                <xs:element name="WorkmanShip_SampleSizeID" type="xs:string" minOccurs="0" />
+                <xs:element name="WorkmanShip_SampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="WorkmanShip_InspectionResultID" type="xs:string" minOccurs="0" />
+                <xs:element name="WorkmanShip_InspectionResult" type="xs:string" minOccurs="0" />
+                <xs:element name="WorkmanShip_Remark" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="Comments" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="EnclosuresName" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table3">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="UDP1" type="xs:string" minOccurs="0" />
+                <xs:element name="UDPValue1" type="xs:string" minOccurs="0" />
+                <xs:element name="UDP2" type="xs:string" minOccurs="0" />
+                <xs:element name="UDPValue2" type="xs:string" minOccurs="0" />
+                <xs:element name="QRhdrID" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table4">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="SamplePurposeID" type="xs:string" minOccurs="0" />
+                <xs:element name="SamplePurposeDs" type="xs:string" minOccurs="0" />
+                <xs:element name="SampleNumber" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table5">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="ImgTitle" type="xs:string" minOccurs="0" />
+                <xs:element name="ImageName" type="xs:string" minOccurs="0" />
+                <xs:element name="ImageExtn" type="xs:string" minOccurs="0" />
+                <xs:element name="DigitalImage" type="xs:base64Binary" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table6">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="DefectID" type="xs:string" minOccurs="0" />
+                <xs:element name="DefectCode" type="xs:string" minOccurs="0" />
+                <xs:element name="DefectName" type="xs:string" minOccurs="0" />
+                <xs:element name="DCLTypeID" type="xs:string" minOccurs="0" />
+                <xs:element name="DCLTypeDs" type="xs:string" minOccurs="0" />
+                <xs:element name="DCLTypeSeq" type="xs:decimal" minOccurs="0" />
+                <xs:element name="DefectComments" type="xs:string" minOccurs="0" />
+                <xs:element name="CriticalDefect" type="xs:int" minOccurs="0" />
+                <xs:element name="MajorDefect" type="xs:int" minOccurs="0" />
+                <xs:element name="MinorDefect" type="xs:int" minOccurs="0" />
+                <xs:element name="TotalDefects" type="xs:int" minOccurs="0" />
+                <xs:element name="chkCritical" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="chkMajor" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="chkMinor" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="CriticalType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="MajorType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="MinorType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="SampleRqstCriticalRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="POItemHdrCriticalRowID" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table7">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="QRHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemMeasurementDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Finding" type="xs:string" minOccurs="0" />
+                <xs:element name="SampleSizeDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="InspectionResultDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table71">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRPOItemHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemId" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRParamID" type="xs:string" minOccurs="0" />
+                <xs:element name="Name" type="xs:string" minOccurs="0" />
+                <xs:element name="Caption" type="xs:string" minOccurs="0" />
+                <xs:element name="IsApplicable" type="xs:short" minOccurs="0" />
+                <xs:element name="OptionValue" type="xs:string" minOccurs="0" />
+                <xs:element name="OptionSelected" type="xs:short" minOccurs="0" />
+                <xs:element name="OptionSelectedValue" type="xs:string" minOccurs="0" />
+                <xs:element name="PromptType" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Position" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Remarks" type="xs:string" minOccurs="0" />
+                <xs:element name="recDirty" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table72">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="QrHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="QRParamID" type="xs:string" minOccurs="0" />
+                <xs:element name="Name" type="xs:string" minOccurs="0" />
+                <xs:element name="Caption" type="xs:string" minOccurs="0" />
+                <xs:element name="IsApplicable" type="xs:short" minOccurs="0" />
+                <xs:element name="OptionValue" type="xs:string" minOccurs="0" />
+                <xs:element name="OptionSelected" type="xs:short" minOccurs="0" />
+                <xs:element name="OptionSelectedValue" type="xs:string" minOccurs="0" />
+                <xs:element name="PromptType" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Position" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Remarks" type="xs:string" minOccurs="0" />
+                <xs:element name="recDirty" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <pRowID>BNG0000042</pRowID>
+    <InsNo>BNG42</InsNo>
+    <InspectionDt>2013-11-18T00:00:00+05:30</InspectionDt>
+    <CustomerID>SYS0100001</CustomerID>
+    <Customer>ORCHESTRA KAZIBAO SA</Customer>
+    <InspAbbrv>G-II</InspAbbrv>
+    <QualityLevel>AQL 2.5</QualityLevel>
+    <QualityLevel1>AQL 4.0</QualityLevel1>
+    <InspectorID>BNG0000036</InspectorID>
+    <Inspector>Rajesh Kanan</Inspector>
+    <QRID>SHA0000003</QRID>
+    <QR>Lalan Pandey</QR>
+    <Activity>IN-LINE</Activity>
+    <ActivityId>SYS0000001</ActivityId>
+    <RptType>0</RptType>
+    <DefectListType>4</DefectListType>
+    <Status>10</Status>
+    <StatusDescr>Plan Ready</StatusDescr>
+    <RptFormat>0</RptFormat>
+    <RptDefectFormat>0</RptDefectFormat>
+    <Suppressreport>0</Suppressreport>
+    <TypeofInspectionID xml:space="preserve">          </TypeofInspectionID>
+    <TypeofInspection />
+    <InspectionPlanID xml:space="preserve">          </InspectionPlanID>
+    <InspectionPlan />
+    <SamplingPlanID xml:space="preserve">          </SamplingPlanID>
+    <SamplingPlan />
+    <VendorID>BNG0000073</VendorID>
+    <Vendor>DZIRE TRENDS</Vendor>
+    <VendorContact>Vendor Rep</VendorContact>
+    <VendorName>DZIRE TRENDS</VendorName>
+    <VendorAddress>Noida, Phase - II
+Gautam Budh Nagar</VendorAddress>
+    <VendorCity />
+    <VendorZip />
+    <VendorState />
+    <VendorCountryID>DEL0001056</VendorCountryID>
+    <VendorCountryDescr>India</VendorCountryDescr>
+    <VendorCountryCode>+91</VendorCountryCode>
+    <VendorCityCode />
+    <VendorPhoneNo1 />
+    <VendorPhoneNo2 />
+    <VendorPhoneNo3 />
+    <VendorFax />
+    <VendorEmail />
+    <VendorWebURL />
+    <FinalVendorAddress>Noida, Phase - II
+Gautam Budh Nagar, India
+Phone: +91</FinalVendorAddress>
+    <CompanyName>ORCHESTRA KAZIBAO SA</CompanyName>
+    <CompanyAbbrv>BNG</CompanyAbbrv>
+    <CompanyAddress />
+    <CompanyCity />
+    <CompanyZip />
+    <CompanyState />
+    <CompanyCountryID xml:space="preserve">          </CompanyCountryID>
+    <CompanyCountryDescr />
+    <CompanyCountryCode />
+    <CompanyCityCode />
+    <CompanyPhoneNo1 />
+    <CompanyPhoneNo2 />
+    <CompanyPhoneNo3 />
+    <CompanyFax />
+    <CompanyEmail />
+    <CompanyWebURL />
+    <CompanyImage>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</CompanyImage>
+    <FinalCompanyAddress />
+    <FactoryName>DZIRE TRENDS</FactoryName>
+    <FactoryAddress>Noida, Phase - II
+Gautam Budh Nagar</FactoryAddress>
+    <FactoryCity />
+    <FactoryZip />
+    <FactoryState />
+    <FactoryCountryID>DEL0001056</FactoryCountryID>
+    <FactoryCountryDescr>India</FactoryCountryDescr>
+    <FactoryCountryCode>+91</FactoryCountryCode>
+    <FactoryCityCode />
+    <FactoryPhoneNo1 />
+    <FactoryPhoneNo2 />
+    <FactoryPhoneNo3 />
+    <FactoryFax />
+    <FactoryEmail />
+    <FactoryWebURL />
+    <FinalFactoryAddress>Noida, Phase - II
+Gautam Budh Nagar, India
+Phone: +91</FinalFactoryAddress>
+    <BuyerPONo />
+    <QPA>Gurudath V</QPA>
+    <QPAEmail>gurudathv@orchestra-premaman.com</QPAEmail>
+    <QPAPhone />
+    <MR>AYISHA</MR>
+    <NextActivityPlanDate>1900-01-01T00:00:00+05:30</NextActivityPlanDate>
+    <NextActivity />
+    <IsVendorAcceptance>0</IsVendorAcceptance>
+    <ArrivalTime>11:00</ArrivalTime>
+    <InspStartTime>11:15</InspStartTime>
+    <CompleteTime>16:30</CompleteTime>
+    <IsShowActivityTime>1</IsShowActivityTime>
+  </Table0>
+  <Table01>
+    <pRowID>BNG0000044</pRowID>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <InspectionMode>3</InspectionMode>
+    <DefectListType>4</DefectListType>
+    <CustomerItemRef>0PTU02\4, 0PTU02\3, 0PTU02\2</CustomerItemRef>
+    <ItemID>BNG0002987</ItemID>
+    <ItemNo>TU00000023</ItemNo>
+    <ProductDescription>TURBULETTE MANCHES AMOVIBLES</ProductDescription>
+    <POID>BNG0003421, BNG0003415, BNG0003416, BNG0003417, BNG0003418</POID>
+    <PONo>99999, 112474, 112475, 112478, 112479</PONo>
+    <BuyerPONo />
+    <POStatus />
+    <ColorDescrDtl />
+    <Product>Turbulette</Product>
+    <ProdSubCatg>Linge</ProdSubCatg>
+    <ProdCatg>Linge</ProdCatg>
+    <ProductSize />
+    <Theme>P-LES TURBULETTES</Theme>
+    <StyleName>FREINAIEBIS</StyleName>
+    <OrderQty>5000, 660, 3000, 660, 3000</OrderQty>
+    <AcceptedQty>5000, 660, 3000, 660, 3000</AcceptedQty>
+    <AvailableQty>5000, 660, 3000, 660, 3000</AvailableQty>
+    <CriticalDefectsAllowed>0</CriticalDefectsAllowed>
+    <MajorDefectsAllowed>14</MajorDefectsAllowed>
+    <MinorDefectsAllowed>21</MinorDefectsAllowed>
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>2</MajorDefect>
+    <MinorDefect>1</MinorDefect>
+    <TotalDefect>22</TotalDefect>
+    <CartonsPacked>0</CartonsPacked>
+    <AllowedCartonInspection>0</AllowedCartonInspection>
+    <CartonsInspected>0</CartonsInspected>
+  </Table01>
+  <Table02>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <QRPOItemHdrID>BNG0000044</QRPOItemHdrID>
+    <ItemID>BNG0002987</ItemID>
+    <WorkmanShip_QRInspectionLevelID>DEL0000006</WorkmanShip_QRInspectionLevelID>
+    <WorkmanShip_QRInspectionLevel>General Inspection Levels G-II</WorkmanShip_QRInspectionLevel>
+    <WorkmanShip_QRInspectionLevelAbbrv>G-II</WorkmanShip_QRInspectionLevelAbbrv>
+    <WorkmanShip_QLMajorID>DEL0000009</WorkmanShip_QLMajorID>
+    <WorkmanShip_QLMajor>AQL 2.5</WorkmanShip_QLMajor>
+    <WorkmanShip_QLMinorID>DEL0000010</WorkmanShip_QLMinorID>
+    <WorkmanShip_QLMinor>AQL 4.0</WorkmanShip_QLMinor>
+    <WorkmanShip_SampleSizeID xml:space="preserve">          </WorkmanShip_SampleSizeID>
+    <WorkmanShip_InspectionResultID>BNG0000348</WorkmanShip_InspectionResultID>
+    <WorkmanShip_InspectionResult>PASS</WorkmanShip_InspectionResult>
+    <WorkmanShip_Remark>This is defect remark
+This is defect remarkThis is defect remarkThis is defect remarkThis is defect remark</WorkmanShip_Remark>
+  </Table02>
+  <Table1>
+    <pRowID>BNG0000066</pRowID>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <Comments>COMMENT 1</Comments>
+  </Table1>
+  <Table1>
+    <pRowID>BNG0000067</pRowID>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <Comments>COMMENT NO 2 COMMENT NO 2</Comments>
+  </Table1>
+  <Table1>
+    <pRowID>BNG0000068</pRowID>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <Comments>COMMENT NO 2COMMENT NO 2COMMENT NO 2COMMENT NO 2COMMENT NO 2
+COMMENT NO 2COMMENT NO 2
+COMMENT NO 2COMMENT NO 2COMMENT NO 2</Comments>
+  </Table1>
+  <Table1>
+    <pRowID>BNG0000069</pRowID>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <Comments>COMMENT NO 2COMMENT NO 2COMMENT NO 2COMMENT NO 2COMMENT NO 
+COMMENT NO 2COMMENT NO 2
+COMMENT NO 2COMMENT NO 2COMMENT NO 2
+COMMENT NO 2COMMENT NO 2COMMENT NO 2COMMENT NO 2</Comments>
+  </Table1>
+  <Table5>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <QRPOItemHdrID>BNG0000044</QRPOItemHdrID>
+    <pRowID>BNG0000117</pRowID>
+    <ItemID>BNG0002987</ItemID>
+    <ImgTitle>1ST VIEW</ImgTitle>
+    <ImageName>BNG0000117.jpg</ImageName>
+    <ImageExtn>jpg</ImageExtn>
+    <DigitalImage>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</DigitalImage>
+  </Table5>
+  <Table5>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <QRPOItemHdrID>BNG0000044</QRPOItemHdrID>
+    <pRowID>BNG0000118</pRowID>
+    <ItemID>BNG0002987</ItemID>
+    <ImgTitle>2ND VIEW</ImgTitle>
+    <ImageName>BNG0000118.jpg</ImageName>
+    <ImageExtn>jpg</ImageExtn>
+    <DigitalImage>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</DigitalImage>
+  </Table5>
+  <Table5>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <QRPOItemHdrID>BNG0000044</QRPOItemHdrID>
+    <pRowID>DEL0000001</pRowID>
+    <ItemID>BNG0002987</ItemID>
+    <ImgTitle>download</ImgTitle>
+    <ImageName>DEL0000001.jpg</ImageName>
+    <ImageExtn>jpg</ImageExtn>
+    <DigitalImage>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</DigitalImage>
+  </Table5>
+  <Table6>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <QRPOItemHdrID>BNG0000044</QRPOItemHdrID>
+    <pRowID>BNG0000999</pRowID>
+    <ItemID>BNG0002987</ItemID>
+    <ColorID xml:space="preserve">          </ColorID>
+    <DefectID>BNG0000004</DefectID>
+    <DefectCode>PR001</DefectCode>
+    <DefectName>a) FABRIC STATUS</DefectName>
+    <DCLTypeID>BNG0000245</DCLTypeID>
+    <DCLTypeDs>Production</DCLTypeDs>
+    <DCLTypeSeq>5.0000</DCLTypeSeq>
+    <DefectComments>100%</DefectComments>
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <TotalDefects>0</TotalDefects>
+    <chkCritical>0</chkCritical>
+    <chkMajor>0</chkMajor>
+    <chkMinor>0</chkMinor>
+    <CriticalType>0</CriticalType>
+    <MajorType>0</MajorType>
+    <MinorType>0</MinorType>
+    <SampleRqstCriticalRowID xml:space="preserve">          </SampleRqstCriticalRowID>
+    <POItemHdrCriticalRowID />
+  </Table6>
+  <Table6>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <QRPOItemHdrID>BNG0000044</QRPOItemHdrID>
+    <pRowID>BNG0001000</pRowID>
+    <ItemID>BNG0002987</ItemID>
+    <ColorID xml:space="preserve">          </ColorID>
+    <DefectID>BNG0000005</DefectID>
+    <DefectCode>PR002</DefectCode>
+    <DefectName>b) CUT</DefectName>
+    <DCLTypeID>BNG0000245</DCLTypeID>
+    <DCLTypeDs>Production</DCLTypeDs>
+    <DCLTypeSeq>5.0000</DCLTypeSeq>
+    <DefectComments>75 %</DefectComments>
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <TotalDefects>0</TotalDefects>
+    <chkCritical>0</chkCritical>
+    <chkMajor>0</chkMajor>
+    <chkMinor>0</chkMinor>
+    <CriticalType>0</CriticalType>
+    <MajorType>0</MajorType>
+    <MinorType>0</MinorType>
+    <SampleRqstCriticalRowID xml:space="preserve">          </SampleRqstCriticalRowID>
+    <POItemHdrCriticalRowID />
+  </Table6>
+  <Table6>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <QRPOItemHdrID>BNG0000044</QRPOItemHdrID>
+    <pRowID>BNG0001001</pRowID>
+    <ItemID>BNG0002987</ItemID>
+    <ColorID xml:space="preserve">          </ColorID>
+    <DefectID>BNG0000006</DefectID>
+    <DefectCode>PR003</DefectCode>
+    <DefectName>c) STITCH</DefectName>
+    <DCLTypeID>BNG0000245</DCLTypeID>
+    <DCLTypeDs>Production</DCLTypeDs>
+    <DCLTypeSeq>5.0000</DCLTypeSeq>
+    <DefectComments />
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <TotalDefects>0</TotalDefects>
+    <chkCritical>0</chkCritical>
+    <chkMajor>0</chkMajor>
+    <chkMinor>0</chkMinor>
+    <CriticalType>0</CriticalType>
+    <MajorType>0</MajorType>
+    <MinorType>0</MinorType>
+    <SampleRqstCriticalRowID xml:space="preserve">          </SampleRqstCriticalRowID>
+    <POItemHdrCriticalRowID />
+  </Table6>
+  <Table6>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <QRPOItemHdrID>BNG0000044</QRPOItemHdrID>
+    <pRowID>BNG0001002</pRowID>
+    <ItemID>BNG0002987</ItemID>
+    <ColorID xml:space="preserve">          </ColorID>
+    <DefectID>BNG0000007</DefectID>
+    <DefectCode>PR004</DefectCode>
+    <DefectName>d) FINISHED</DefectName>
+    <DCLTypeID>BNG0000245</DCLTypeID>
+    <DCLTypeDs>Production</DCLTypeDs>
+    <DCLTypeSeq>5.0000</DCLTypeSeq>
+    <DefectComments />
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <TotalDefects>0</TotalDefects>
+    <chkCritical>0</chkCritical>
+    <chkMajor>0</chkMajor>
+    <chkMinor>0</chkMinor>
+    <CriticalType>0</CriticalType>
+    <MajorType>0</MajorType>
+    <MinorType>0</MinorType>
+    <SampleRqstCriticalRowID xml:space="preserve">          </SampleRqstCriticalRowID>
+    <POItemHdrCriticalRowID />
+  </Table6>
+  <Table6>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <QRPOItemHdrID>BNG0000044</QRPOItemHdrID>
+    <pRowID>BNG0001003</pRowID>
+    <ItemID>BNG0002987</ItemID>
+    <ColorID xml:space="preserve">          </ColorID>
+    <DefectID>BNG0000008</DefectID>
+    <DefectCode>PR005</DefectCode>
+    <DefectName>e) PACKED</DefectName>
+    <DCLTypeID>BNG0000245</DCLTypeID>
+    <DCLTypeDs>Production</DCLTypeDs>
+    <DCLTypeSeq>5.0000</DCLTypeSeq>
+    <DefectComments />
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <TotalDefects>0</TotalDefects>
+    <chkCritical>0</chkCritical>
+    <chkMajor>0</chkMajor>
+    <chkMinor>0</chkMinor>
+    <CriticalType>0</CriticalType>
+    <MajorType>0</MajorType>
+    <MinorType>0</MinorType>
+    <SampleRqstCriticalRowID xml:space="preserve">          </SampleRqstCriticalRowID>
+    <POItemHdrCriticalRowID />
+  </Table6>
+  <Table6>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <QRPOItemHdrID>BNG0000044</QRPOItemHdrID>
+    <pRowID>BNG0001004</pRowID>
+    <ItemID>BNG0002987</ItemID>
+    <ColorID xml:space="preserve">          </ColorID>
+    <DefectID>BNG0000009</DefectID>
+    <DefectCode>PR006</DefectCode>
+    <DefectName>f) REMARK</DefectName>
+    <DCLTypeID>BNG0000245</DCLTypeID>
+    <DCLTypeDs>Production</DCLTypeDs>
+    <DCLTypeSeq>5.0000</DCLTypeSeq>
+    <DefectComments />
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <TotalDefects>0</TotalDefects>
+    <chkCritical>0</chkCritical>
+    <chkMajor>0</chkMajor>
+    <chkMinor>0</chkMinor>
+    <CriticalType>0</CriticalType>
+    <MajorType>0</MajorType>
+    <MinorType>0</MinorType>
+    <SampleRqstCriticalRowID xml:space="preserve">          </SampleRqstCriticalRowID>
+    <POItemHdrCriticalRowID />
+  </Table6>
+  <Table6>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <QRPOItemHdrID>BNG0000044</QRPOItemHdrID>
+    <pRowID>BNG0001005</pRowID>
+    <ItemID>BNG0002987</ItemID>
+    <ColorID xml:space="preserve">          </ColorID>
+    <DefectID>BNG0000011</DefectID>
+    <DefectCode>LB002</DefectCode>
+    <DefectName>Care</DefectName>
+    <DCLTypeID>BNG0000246</DCLTypeID>
+    <DCLTypeDs>LABEL</DCLTypeDs>
+    <DCLTypeSeq>10.0000</DCLTypeSeq>
+    <DefectComments>OK</DefectComments>
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <TotalDefects>0</TotalDefects>
+    <chkCritical>0</chkCritical>
+    <chkMajor>0</chkMajor>
+    <chkMinor>0</chkMinor>
+    <CriticalType>0</CriticalType>
+    <MajorType>0</MajorType>
+    <MinorType>0</MinorType>
+    <SampleRqstCriticalRowID xml:space="preserve">          </SampleRqstCriticalRowID>
+    <POItemHdrCriticalRowID />
+  </Table6>
+  <Table6>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <QRPOItemHdrID>BNG0000044</QRPOItemHdrID>
+    <pRowID>BNG0001006</pRowID>
+    <ItemID>BNG0002987</ItemID>
+    <ColorID xml:space="preserve">          </ColorID>
+    <DefectID>BNG0000012</DefectID>
+    <DefectCode>LB003</DefectCode>
+    <DefectName>Department Label</DefectName>
+    <DCLTypeID>BNG0000246</DCLTypeID>
+    <DCLTypeDs>LABEL</DCLTypeDs>
+    <DCLTypeSeq>10.0000</DCLTypeSeq>
+    <DefectComments />
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <TotalDefects>0</TotalDefects>
+    <chkCritical>0</chkCritical>
+    <chkMajor>0</chkMajor>
+    <chkMinor>0</chkMinor>
+    <CriticalType>0</CriticalType>
+    <MajorType>0</MajorType>
+    <MinorType>0</MinorType>
+    <SampleRqstCriticalRowID xml:space="preserve">          </SampleRqstCriticalRowID>
+    <POItemHdrCriticalRowID />
+  </Table6>
+  <Table6>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <QRPOItemHdrID>BNG0000044</QRPOItemHdrID>
+    <pRowID>BNG0001007</pRowID>
+    <ItemID>BNG0002987</ItemID>
+    <ColorID xml:space="preserve">          </ColorID>
+    <DefectID>BNG0000020</DefectID>
+    <DefectCode>LB004</DefectCode>
+    <DefectName>Import Label</DefectName>
+    <DCLTypeID>BNG0000246</DCLTypeID>
+    <DCLTypeDs>LABEL</DCLTypeDs>
+    <DCLTypeSeq>10.0000</DCLTypeSeq>
+    <DefectComments>OK</DefectComments>
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <TotalDefects>0</TotalDefects>
+    <chkCritical>0</chkCritical>
+    <chkMajor>0</chkMajor>
+    <chkMinor>0</chkMinor>
+    <CriticalType>0</CriticalType>
+    <MajorType>0</MajorType>
+    <MinorType>0</MinorType>
+    <SampleRqstCriticalRowID xml:space="preserve">          </SampleRqstCriticalRowID>
+    <POItemHdrCriticalRowID />
+  </Table6>
+  <Table6>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <QRPOItemHdrID>BNG0000044</QRPOItemHdrID>
+    <pRowID>BNG0001008</pRowID>
+    <ItemID>BNG0002987</ItemID>
+    <ColorID xml:space="preserve">          </ColorID>
+    <DefectID>BNG0000010</DefectID>
+    <DefectCode>LB001</DefectCode>
+    <DefectName>Main</DefectName>
+    <DCLTypeID>BNG0000246</DCLTypeID>
+    <DCLTypeDs>LABEL</DCLTypeDs>
+    <DCLTypeSeq>10.0000</DCLTypeSeq>
+    <DefectComments />
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <TotalDefects>0</TotalDefects>
+    <chkCritical>0</chkCritical>
+    <chkMajor>0</chkMajor>
+    <chkMinor>0</chkMinor>
+    <CriticalType>0</CriticalType>
+    <MajorType>0</MajorType>
+    <MinorType>0</MinorType>
+    <SampleRqstCriticalRowID xml:space="preserve">          </SampleRqstCriticalRowID>
+    <POItemHdrCriticalRowID />
+  </Table6>
+  <Table6>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <QRPOItemHdrID>BNG0000044</QRPOItemHdrID>
+    <pRowID>BNG0001009</pRowID>
+    <ItemID>BNG0002987</ItemID>
+    <ColorID xml:space="preserve">          </ColorID>
+    <DefectID>BNG0000021</DefectID>
+    <DefectCode>LB005</DefectCode>
+    <DefectName>Size</DefectName>
+    <DCLTypeID>BNG0000246</DCLTypeID>
+    <DCLTypeDs>LABEL</DCLTypeDs>
+    <DCLTypeSeq>10.0000</DCLTypeSeq>
+    <DefectComments>OK</DefectComments>
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <TotalDefects>0</TotalDefects>
+    <chkCritical>0</chkCritical>
+    <chkMajor>0</chkMajor>
+    <chkMinor>0</chkMinor>
+    <CriticalType>0</CriticalType>
+    <MajorType>0</MajorType>
+    <MinorType>0</MinorType>
+    <SampleRqstCriticalRowID xml:space="preserve">          </SampleRqstCriticalRowID>
+    <POItemHdrCriticalRowID />
+  </Table6>
+  <Table6>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <QRPOItemHdrID>BNG0000044</QRPOItemHdrID>
+    <pRowID>BNG0001010</pRowID>
+    <ItemID>BNG0002987</ItemID>
+    <ColorID xml:space="preserve">          </ColorID>
+    <DefectID>BNG0000022</DefectID>
+    <DefectCode>LB006</DefectCode>
+    <DefectName>Special Label / Disney Label</DefectName>
+    <DCLTypeID>BNG0000246</DCLTypeID>
+    <DCLTypeDs>LABEL</DCLTypeDs>
+    <DCLTypeSeq>10.0000</DCLTypeSeq>
+    <DefectComments />
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <TotalDefects>0</TotalDefects>
+    <chkCritical>0</chkCritical>
+    <chkMajor>0</chkMajor>
+    <chkMinor>0</chkMinor>
+    <CriticalType>0</CriticalType>
+    <MajorType>0</MajorType>
+    <MinorType>0</MinorType>
+    <SampleRqstCriticalRowID xml:space="preserve">          </SampleRqstCriticalRowID>
+    <POItemHdrCriticalRowID />
+  </Table6>
+  <Table6>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <QRPOItemHdrID>BNG0000044</QRPOItemHdrID>
+    <pRowID>BNG0001011</pRowID>
+    <ItemID>BNG0002987</ItemID>
+    <ColorID xml:space="preserve">          </ColorID>
+    <DefectID>BNG0000024</DefectID>
+    <DefectCode>TR004</DefectCode>
+    <DefectName>Buckle</DefectName>
+    <DCLTypeID>BNG0000247</DCLTypeID>
+    <DCLTypeDs>TRIMS</DCLTypeDs>
+    <DCLTypeSeq>20.0000</DCLTypeSeq>
+    <DefectComments />
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <TotalDefects>0</TotalDefects>
+    <chkCritical>0</chkCritical>
+    <chkMajor>0</chkMajor>
+    <chkMinor>0</chkMinor>
+    <CriticalType>0</CriticalType>
+    <MajorType>0</MajorType>
+    <MinorType>0</MinorType>
+    <SampleRqstCriticalRowID xml:space="preserve">          </SampleRqstCriticalRowID>
+    <POItemHdrCriticalRowID />
+  </Table6>
+  <Table6>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <QRPOItemHdrID>BNG0000044</QRPOItemHdrID>
+    <pRowID>BNG0001012</pRowID>
+    <ItemID>BNG0002987</ItemID>
+    <ColorID xml:space="preserve">          </ColorID>
+    <DefectID>BNG0000014</DefectID>
+    <DefectCode>TR002</DefectCode>
+    <DefectName>Buttons/Snaps/Hook &amp; Eye</DefectName>
+    <DCLTypeID>BNG0000247</DCLTypeID>
+    <DCLTypeDs>TRIMS</DCLTypeDs>
+    <DCLTypeSeq>20.0000</DCLTypeSeq>
+    <DefectComments />
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <TotalDefects>0</TotalDefects>
+    <chkCritical>0</chkCritical>
+    <chkMajor>0</chkMajor>
+    <chkMinor>0</chkMinor>
+    <CriticalType>0</CriticalType>
+    <MajorType>0</MajorType>
+    <MinorType>0</MinorType>
+    <SampleRqstCriticalRowID xml:space="preserve">          </SampleRqstCriticalRowID>
+    <POItemHdrCriticalRowID />
+  </Table6>
+  <Table6>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <QRPOItemHdrID>BNG0000044</QRPOItemHdrID>
+    <pRowID>BNG0001013</pRowID>
+    <ItemID>BNG0002987</ItemID>
+    <ColorID xml:space="preserve">          </ColorID>
+    <DefectID>BNG0000026</DefectID>
+    <DefectCode>TR006</DefectCode>
+    <DefectName>Elastic</DefectName>
+    <DCLTypeID>BNG0000247</DCLTypeID>
+    <DCLTypeDs>TRIMS</DCLTypeDs>
+    <DCLTypeSeq>20.0000</DCLTypeSeq>
+    <DefectComments />
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <TotalDefects>0</TotalDefects>
+    <chkCritical>0</chkCritical>
+    <chkMajor>0</chkMajor>
+    <chkMinor>0</chkMinor>
+    <CriticalType>0</CriticalType>
+    <MajorType>0</MajorType>
+    <MinorType>0</MinorType>
+    <SampleRqstCriticalRowID xml:space="preserve">          </SampleRqstCriticalRowID>
+    <POItemHdrCriticalRowID />
+  </Table6>
+  <Table6>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <QRPOItemHdrID>BNG0000044</QRPOItemHdrID>
+    <pRowID>BNG0001014</pRowID>
+    <ItemID>BNG0002987</ItemID>
+    <ColorID xml:space="preserve">          </ColorID>
+    <DefectID>BNG0000025</DefectID>
+    <DefectCode>Tr005</DefectCode>
+    <DefectName>Lining/Interlinin/Fusing</DefectName>
+    <DCLTypeID>BNG0000247</DCLTypeID>
+    <DCLTypeDs>TRIMS</DCLTypeDs>
+    <DCLTypeSeq>20.0000</DCLTypeSeq>
+    <DefectComments />
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <TotalDefects>0</TotalDefects>
+    <chkCritical>0</chkCritical>
+    <chkMajor>0</chkMajor>
+    <chkMinor>0</chkMinor>
+    <CriticalType>0</CriticalType>
+    <MajorType>0</MajorType>
+    <MinorType>0</MinorType>
+    <SampleRqstCriticalRowID xml:space="preserve">          </SampleRqstCriticalRowID>
+    <POItemHdrCriticalRowID />
+  </Table6>
+  <Table6>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <QRPOItemHdrID>BNG0000044</QRPOItemHdrID>
+    <pRowID>BNG0001015</pRowID>
+    <ItemID>BNG0002987</ItemID>
+    <ColorID xml:space="preserve">          </ColorID>
+    <DefectID>BNG0000013</DefectID>
+    <DefectCode>TR001</DefectCode>
+    <DefectName>Loose Thread</DefectName>
+    <DCLTypeID>BNG0000247</DCLTypeID>
+    <DCLTypeDs>TRIMS</DCLTypeDs>
+    <DCLTypeSeq>20.0000</DCLTypeSeq>
+    <DefectComments />
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <TotalDefects>0</TotalDefects>
+    <chkCritical>0</chkCritical>
+    <chkMajor>0</chkMajor>
+    <chkMinor>0</chkMinor>
+    <CriticalType>0</CriticalType>
+    <MajorType>0</MajorType>
+    <MinorType>0</MinorType>
+    <SampleRqstCriticalRowID xml:space="preserve">          </SampleRqstCriticalRowID>
+    <POItemHdrCriticalRowID />
+  </Table6>
+  <Table6>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <QRPOItemHdrID>BNG0000044</QRPOItemHdrID>
+    <pRowID>BNG0001016</pRowID>
+    <ItemID>BNG0002987</ItemID>
+    <ColorID xml:space="preserve">          </ColorID>
+    <DefectID>BNG0000023</DefectID>
+    <DefectCode>TR003</DefectCode>
+    <DefectName>Zipper</DefectName>
+    <DCLTypeID>BNG0000247</DCLTypeID>
+    <DCLTypeDs>TRIMS</DCLTypeDs>
+    <DCLTypeSeq>20.0000</DCLTypeSeq>
+    <DefectComments>OK</DefectComments>
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <TotalDefects>0</TotalDefects>
+    <chkCritical>0</chkCritical>
+    <chkMajor>0</chkMajor>
+    <chkMinor>0</chkMinor>
+    <CriticalType>0</CriticalType>
+    <MajorType>0</MajorType>
+    <MinorType>0</MinorType>
+    <SampleRqstCriticalRowID xml:space="preserve">          </SampleRqstCriticalRowID>
+    <POItemHdrCriticalRowID />
+  </Table6>
+  <Table6>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <QRPOItemHdrID>BNG0000044</QRPOItemHdrID>
+    <pRowID>BNG0001017</pRowID>
+    <ItemID>BNG0002987</ItemID>
+    <ColorID xml:space="preserve">          </ColorID>
+    <DefectID>BNG0000030</DefectID>
+    <DefectCode>PK006</DefectCode>
+    <DefectName>Barcode</DefectName>
+    <DCLTypeID>BNG0000248</DCLTypeID>
+    <DCLTypeDs>PACKING</DCLTypeDs>
+    <DCLTypeSeq>25.0000</DCLTypeSeq>
+    <DefectComments />
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <TotalDefects>0</TotalDefects>
+    <chkCritical>0</chkCritical>
+    <chkMajor>0</chkMajor>
+    <chkMinor>0</chkMinor>
+    <CriticalType>0</CriticalType>
+    <MajorType>0</MajorType>
+    <MinorType>0</MinorType>
+    <SampleRqstCriticalRowID xml:space="preserve">          </SampleRqstCriticalRowID>
+    <POItemHdrCriticalRowID />
+  </Table6>
+  <Table6>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <QRPOItemHdrID>BNG0000044</QRPOItemHdrID>
+    <pRowID>BNG0001018</pRowID>
+    <ItemID>BNG0002987</ItemID>
+    <ColorID xml:space="preserve">          </ColorID>
+    <DefectID>BNG0000029</DefectID>
+    <DefectCode>PK005</DefectCode>
+    <DefectName>Carton Sticker</DefectName>
+    <DCLTypeID>BNG0000248</DCLTypeID>
+    <DCLTypeDs>PACKING</DCLTypeDs>
+    <DCLTypeSeq>25.0000</DCLTypeSeq>
+    <DefectComments>OK</DefectComments>
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <TotalDefects>0</TotalDefects>
+    <chkCritical>0</chkCritical>
+    <chkMajor>0</chkMajor>
+    <chkMinor>0</chkMinor>
+    <CriticalType>0</CriticalType>
+    <MajorType>0</MajorType>
+    <MinorType>0</MinorType>
+    <SampleRqstCriticalRowID xml:space="preserve">          </SampleRqstCriticalRowID>
+    <POItemHdrCriticalRowID />
+  </Table6>
+  <Table6>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <QRPOItemHdrID>BNG0000044</QRPOItemHdrID>
+    <pRowID>BNG0001019</pRowID>
+    <ItemID>BNG0002987</ItemID>
+    <ColorID xml:space="preserve">          </ColorID>
+    <DefectID>BNG0000016</DefectID>
+    <DefectCode>PK002</DefectCode>
+    <DefectName>GMT Folding / Packing</DefectName>
+    <DCLTypeID>BNG0000248</DCLTypeID>
+    <DCLTypeDs>PACKING</DCLTypeDs>
+    <DCLTypeSeq>25.0000</DCLTypeSeq>
+    <DefectComments />
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <TotalDefects>0</TotalDefects>
+    <chkCritical>0</chkCritical>
+    <chkMajor>0</chkMajor>
+    <chkMinor>0</chkMinor>
+    <CriticalType>0</CriticalType>
+    <MajorType>0</MajorType>
+    <MinorType>0</MinorType>
+    <SampleRqstCriticalRowID xml:space="preserve">          </SampleRqstCriticalRowID>
+    <POItemHdrCriticalRowID />
+  </Table6>
+  <Table6>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <QRPOItemHdrID>BNG0000044</QRPOItemHdrID>
+    <pRowID>BNG0001020</pRowID>
+    <ItemID>BNG0002987</ItemID>
+    <ColorID xml:space="preserve">          </ColorID>
+    <DefectID>BNG0000015</DefectID>
+    <DefectCode>PK001</DefectCode>
+    <DefectName>Polybag</DefectName>
+    <DCLTypeID>BNG0000248</DCLTypeID>
+    <DCLTypeDs>PACKING</DCLTypeDs>
+    <DCLTypeSeq>25.0000</DCLTypeSeq>
+    <DefectComments>OK</DefectComments>
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <TotalDefects>0</TotalDefects>
+    <chkCritical>0</chkCritical>
+    <chkMajor>0</chkMajor>
+    <chkMinor>0</chkMinor>
+    <CriticalType>0</CriticalType>
+    <MajorType>0</MajorType>
+    <MinorType>0</MinorType>
+    <SampleRqstCriticalRowID xml:space="preserve">          </SampleRqstCriticalRowID>
+    <POItemHdrCriticalRowID />
+  </Table6>
+  <Table6>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <QRPOItemHdrID>BNG0000044</QRPOItemHdrID>
+    <pRowID>BNG0001021</pRowID>
+    <ItemID>BNG0002987</ItemID>
+    <ColorID xml:space="preserve">          </ColorID>
+    <DefectID>BNG0000027</DefectID>
+    <DefectCode>PK003</DefectCode>
+    <DefectName>Polybag sticker</DefectName>
+    <DCLTypeID>BNG0000248</DCLTypeID>
+    <DCLTypeDs>PACKING</DCLTypeDs>
+    <DCLTypeSeq>25.0000</DCLTypeSeq>
+    <DefectComments />
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <TotalDefects>0</TotalDefects>
+    <chkCritical>0</chkCritical>
+    <chkMajor>0</chkMajor>
+    <chkMinor>0</chkMinor>
+    <CriticalType>0</CriticalType>
+    <MajorType>0</MajorType>
+    <MinorType>0</MinorType>
+    <SampleRqstCriticalRowID xml:space="preserve">          </SampleRqstCriticalRowID>
+    <POItemHdrCriticalRowID />
+  </Table6>
+  <Table6>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <QRPOItemHdrID>BNG0000044</QRPOItemHdrID>
+    <pRowID>BNG0001022</pRowID>
+    <ItemID>BNG0002987</ItemID>
+    <ColorID xml:space="preserve">          </ColorID>
+    <DefectID>BNG0000028</DefectID>
+    <DefectCode>PK004</DefectCode>
+    <DefectName>Shipping Marks</DefectName>
+    <DCLTypeID>BNG0000248</DCLTypeID>
+    <DCLTypeDs>PACKING</DCLTypeDs>
+    <DCLTypeSeq>25.0000</DCLTypeSeq>
+    <DefectComments />
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>0</MajorDefect>
+    <MinorDefect>0</MinorDefect>
+    <TotalDefects>0</TotalDefects>
+    <chkCritical>0</chkCritical>
+    <chkMajor>0</chkMajor>
+    <chkMinor>0</chkMinor>
+    <CriticalType>0</CriticalType>
+    <MajorType>0</MajorType>
+    <MinorType>0</MinorType>
+    <SampleRqstCriticalRowID xml:space="preserve">          </SampleRqstCriticalRowID>
+    <POItemHdrCriticalRowID />
+  </Table6>
+  <Table6>
+    <QRHdrID>BNG0000042</QRHdrID>
+    <QRPOItemHdrID>BNG0000044</QRPOItemHdrID>
+    <pRowID>BNG0001023</pRowID>
+    <ItemID>BNG0002987</ItemID>
+    <ColorID xml:space="preserve">          </ColorID>
+    <DefectID xml:space="preserve">          </DefectID>
+    <DefectCode>SAMPLE</DefectCode>
+    <DefectName>Sampling Callout for this Item Initial &amp; MID inspection</DefectName>
+    <DCLTypeID xml:space="preserve">          </DCLTypeID>
+    <DCLTypeDs>[General]</DCLTypeDs>
+    <DCLTypeSeq>0.0000</DCLTypeSeq>
+    <DefectComments />
+    <CriticalDefect>0</CriticalDefect>
+    <MajorDefect>2</MajorDefect>
+    <MinorDefect>1</MinorDefect>
+    <TotalDefects>3</TotalDefects>
+    <CriticalType>0</CriticalType>
+    <MajorType>1</MajorType>
+    <MinorType>1</MinorType>
+    <SampleRqstCriticalRowID xml:space="preserve">          </SampleRqstCriticalRowID>
+    <POItemHdrCriticalRowID />
+  </Table6>
+  <Table72>
+    <pRowID>BNG0000310</pRowID>
+    <QrHdrID>BNG0000042</QrHdrID>
+    <QRParamID>BNG0000353</QRParamID>
+    <Name>FPT NO:</Name>
+    <Caption>FPT</Caption>
+    <IsApplicable>1</IsApplicable>
+    <OptionValue>)S(</OptionValue>
+    <OptionSelected>0</OptionSelected>
+    <OptionSelectedValue />
+    <PromptType>0.0000</PromptType>
+    <Position>1.0000</Position>
+    <Remarks>DAFSDASDFAS</Remarks>
+    <recDirty>0</recDirty>
+  </Table72>
+  <Table72>
+    <pRowID>BNG0000311</pRowID>
+    <QrHdrID>BNG0000042</QrHdrID>
+    <QRParamID>BNG0000354</QRParamID>
+    <Name>GPT NO: </Name>
+    <Caption>GPT</Caption>
+    <IsApplicable>0</IsApplicable>
+    <OptionValue>)S(</OptionValue>
+    <OptionSelected>0</OptionSelected>
+    <OptionSelectedValue />
+    <PromptType>0.0000</PromptType>
+    <Position>1.0000</Position>
+    <Remarks>FASFSADFASFSAFASFASDF</Remarks>
+    <recDirty>0</recDirty>
+  </Table72>
+  <Table72>
+    <pRowID>BNG0000312</pRowID>
+    <QrHdrID>BNG0000042</QrHdrID>
+    <QRParamID>BNG0000355</QRParamID>
+    <Name>AGE GROUP / CATEGORY</Name>
+    <Caption>AGE</Caption>
+    <IsApplicable>1</IsApplicable>
+    <OptionValue>)S(</OptionValue>
+    <OptionSelected>0</OptionSelected>
+    <OptionSelectedValue />
+    <PromptType>0.0000</PromptType>
+    <Position>1.0000</Position>
+    <Remarks>2 -14 Years</Remarks>
+    <recDirty>0</recDirty>
+  </Table72>
+  <Table72>
+    <pRowID>BNG0000313</pRowID>
+    <QrHdrID>BNG0000042</QrHdrID>
+    <QRParamID>BNG0000356</QRParamID>
+    <Name>FACTORY MERCHANDISER</Name>
+    <Caption>MERCH</Caption>
+    <IsApplicable>1</IsApplicable>
+    <OptionValue>)S(</OptionValue>
+    <OptionSelected>0</OptionSelected>
+    <OptionSelectedValue />
+    <PromptType>0.0000</PromptType>
+    <Position>1.0000</Position>
+    <Remarks>RAJA</Remarks>
+    <recDirty>0</recDirty>
+  </Table72>
+  <Table72>
+    <pRowID>BNG0000314</pRowID>
+    <QrHdrID>BNG0000042</QrHdrID>
+    <QRParamID>BNG0000357</QRParamID>
+    <Name>SHIPPING QUANTITY</Name>
+    <Caption>SHPQTY</Caption>
+    <IsApplicable>0</IsApplicable>
+    <OptionValue>)S(</OptionValue>
+    <OptionSelected>0</OptionSelected>
+    <OptionSelectedValue />
+    <PromptType>0.0000</PromptType>
+    <Position>1.0000</Position>
+    <Remarks />
+    <recDirty>0</recDirty>
+  </Table72>
+  <Table72>
+    <pRowID>BNG0000315</pRowID>
+    <QrHdrID>BNG0000042</QrHdrID>
+    <QRParamID>BNG0000345</QRParamID>
+    <Name>EVIDENCE ON BREACH OF CODE OF CONDUST CAN BE OBSERVED  </Name>
+    <Caption>EVIDANCE</Caption>
+    <IsApplicable>1</IsApplicable>
+    <OptionValue>)S(</OptionValue>
+    <OptionSelected>0</OptionSelected>
+    <OptionSelectedValue />
+    <PromptType>1.0000</PromptType>
+    <Position>0.0000</Position>
+    <Remarks />
+    <recDirty>0</recDirty>
+  </Table72>
+  <Table72>
+    <pRowID>BNG0000316</pRowID>
+    <QrHdrID>BNG0000042</QrHdrID>
+    <QRParamID>BNG0000346</QRParamID>
+    <Name>COMPLY WITH NEEDLE POLICY  </Name>
+    <Caption>NEEDLE</Caption>
+    <IsApplicable>0</IsApplicable>
+    <OptionValue>)S(</OptionValue>
+    <OptionSelected>0</OptionSelected>
+    <OptionSelectedValue />
+    <PromptType>1.0000</PromptType>
+    <Position>0.0000</Position>
+    <Remarks>NOT VERIFIED</Remarks>
+    <recDirty>0</recDirty>
+  </Table72>
+  <Table72>
+    <pRowID>BNG0000317</pRowID>
+    <QrHdrID>BNG0000042</QrHdrID>
+    <QRParamID>BNG0000347</QRParamID>
+    <Name>ALL GARMENTS PASSED METAL DETECTION  </Name>
+    <Caption>METAL DET</Caption>
+    <IsApplicable>0</IsApplicable>
+    <OptionValue>)S(</OptionValue>
+    <OptionSelected>0</OptionSelected>
+    <OptionSelectedValue />
+    <PromptType>1.0000</PromptType>
+    <Position>0.0000</Position>
+    <Remarks />
+    <recDirty>0</recDirty>
+  </Table72>
+</NewDataSet>

@@ -1,0 +1,181 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="AssoID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoType" type="xs:string" minOccurs="0" />
+                <xs:element name="Name" type="xs:string" minOccurs="0" />
+                <xs:element name="DisplayName" type="xs:string" minOccurs="0" />
+                <xs:element name="Abbrv" type="xs:string" minOccurs="0" />
+                <xs:element name="AddressRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="ZoneID" type="xs:string" minOccurs="0" />
+                <xs:element name="ZoneName" type="xs:string" minOccurs="0" />
+                <xs:element name="EstYear" type="xs:int" minOccurs="0" />
+                <xs:element name="TurnoverYear" type="xs:int" minOccurs="0" />
+                <xs:element name="DollarTurnover" type="xs:string" minOccurs="0" />
+                <xs:element name="ProductString" type="xs:string" minOccurs="0" />
+                <xs:element name="ContactPersonName" type="xs:string" minOccurs="0" />
+                <xs:element name="ContactPersonDisplayName" type="xs:string" minOccurs="0" />
+                <xs:element name="ContactPersonResidentialAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="ContactPersonCity" type="xs:string" minOccurs="0" />
+                <xs:element name="ContactPersonZip" type="xs:string" minOccurs="0" />
+                <xs:element name="ContactPersonState" type="xs:string" minOccurs="0" />
+                <xs:element name="ContactPersonCountry" type="xs:string" minOccurs="0" />
+                <xs:element name="flag" type="xs:int" minOccurs="0" />
+                <xs:element name="recdt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Remarks" type="xs:string" minOccurs="0" />
+                <xs:element name="flagc" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="ProductRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="ProductID" type="xs:string" minOccurs="0" />
+                <xs:element name="ProductDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="AssoID" type="xs:string" minOccurs="0" />
+                <xs:element name="AssoType" type="xs:string" minOccurs="0" />
+                <xs:element name="ClientRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="ClientName" type="xs:string" minOccurs="0" />
+                <xs:element name="USTurnover" type="xs:string" minOccurs="0" />
+                <xs:element name="TurnoverYear" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table3">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyImage" type="xs:base64Binary" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table4">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="CompanyDisplayName" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCity" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyZip" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyState" type="xs:string" minOccurs="0" />
+                <xs:element name="Companyphone1" type="xs:string" minOccurs="0" />
+                <xs:element name="Companyphone2" type="xs:string" minOccurs="0" />
+                <xs:element name="Companyphone3" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyFax" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyCountry" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table5">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="pGenRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="UDPType" type="xs:string" minOccurs="0" />
+                <xs:element name="Type" type="xs:string" minOccurs="0" />
+                <xs:element name="UDPDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="UDPValue" type="xs:string" minOccurs="0" />
+                <xs:element name="UDPID" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <AssoID>DEL0000039</AssoID>
+    <AssoType>02</AssoType>
+    <Name>Aarkay Forge (P) Ltd.</Name>
+    <DisplayName>Aarkay Forge (P) Ltd.</DisplayName>
+    <Abbrv />
+    <AddressRowID>DEL0000038</AddressRowID>
+    <ZoneID>DEL0001910</ZoneID>
+    <ZoneName>North India</ZoneName>
+    <EstYear>2007</EstYear>
+    <TurnoverYear>0</TurnoverYear>
+    <DollarTurnover>50000</DollarTurnover>
+    <ProductString>Tools</ProductString>
+    <ContactPersonName>Rakesh Gupta</ContactPersonName>
+    <ContactPersonDisplayName>Rakesh Gupta</ContactPersonDisplayName>
+    <ContactPersonResidentialAddress>B22 sector-4</ContactPersonResidentialAddress>
+    <ContactPersonCity>noida</ContactPersonCity>
+    <ContactPersonZip>110096</ContactPersonZip>
+    <ContactPersonState>Delhi</ContactPersonState>
+    <ContactPersonCountry>Bangladesh</ContactPersonCountry>
+    <flag>1</flag>
+    <recdt>2007-11-03T15:08:32.217+05:30</recdt>
+    <Remarks> xdvg dg ytr rty rt yrt rt yrt ytryrtyrtyrt yrty rty
+rt yrty rt rt rtyttttttttttt ytry try ytr yrt yrt yrt rty
+ yrt yrtyrtyrtyrt</Remarks>
+    <flagc>1</flagc>
+  </Table0>
+  <Table1>
+    <ProductRowID>DEL0000171</ProductRowID>
+    <ProductID>DEL0002003</ProductID>
+    <ProductDescr>Tools</ProductDescr>
+  </Table1>
+  <Table2>
+    <AssoID>DEL0000039</AssoID>
+    <AssoType>02</AssoType>
+    <ClientRowID>DEL0000016</ClientRowID>
+    <ClientName>Amit Shukla</ClientName>
+    <USTurnover>1000</USTurnover>
+    <TurnoverYear>0</TurnoverYear>
+  </Table2>
+  <Table2>
+    <AssoID>DEL0000039</AssoID>
+    <AssoType>02</AssoType>
+    <ClientRowID>DEL0000017</ClientRowID>
+    <ClientName>Rahul Mehta</ClientName>
+    <USTurnover>12000</USTurnover>
+    <TurnoverYear>0</TurnoverYear>
+  </Table2>
+  <Table3>
+    <CompanyName>J &amp; J Buying Services Pvt. Ltd.</CompanyName>
+    <CompanyImage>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</CompanyImage>
+  </Table3>
+  <Table4>
+    <CompanyDisplayName>J &amp; J Buying Services Pvt. Ltd.</CompanyDisplayName>
+    <CompanyAddress>B-8, Infocity-I, 
+Sector-34</CompanyAddress>
+    <CompanyCity>Gurgaon</CompanyCity>
+    <CompanyZip>122001</CompanyZip>
+    <CompanyState>Haryana</CompanyState>
+    <Companyphone1>91.124.4632222</Companyphone1>
+    <Companyphone2>91.124.4300707</Companyphone2>
+    <Companyphone3 />
+    <CompanyFax>91.124.4300705/06</CompanyFax>
+    <CompanyCountry>India</CompanyCountry>
+  </Table4>
+  <Table5>
+    <pRowID>DEL0000012</pRowID>
+    <pGenRowID>DEL0002183</pGenRowID>
+    <UDPType>02        </UDPType>
+    <Type>Vendor</Type>
+    <UDPDescr>testing</UDPDescr>
+    <UDPValue />
+    <UDPID>DEL0002183</UDPID>
+  </Table5>
+  <Table5>
+    <pRowID>DEL0000013</pRowID>
+    <pGenRowID>DEL0002184</pGenRowID>
+    <UDPType>02        </UDPType>
+    <Type>Vendor</Type>
+    <UDPDescr>testing1</UDPDescr>
+    <UDPValue />
+    <UDPID>DEL0002184</UDPID>
+  </Table5>
+</NewDataSet>

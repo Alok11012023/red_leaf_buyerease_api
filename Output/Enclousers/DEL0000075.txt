@@ -1,0 +1,46 @@
+ Select POOfHdr.pRowID, POOfHdr.Offer_No, POOfHdr.OfferDt, POOfHdr.OfferValidDt,  POOfHdr.CustomerID, ISNULL(POOfHdr.DeptID,'') As DeptID, 
+ ISNULL(POOfHdr.BuyerID,'') as BuyerID,  
+ ISNULL(Cust.DisplayName,'') as Customer, ISNULL(Dept.MainDescr,'') as Department,  POOfHdr.VendorID, 
+ ISNULL(Ven.DisplayName,'') as Vendor, ISNULL(POOfHdr.MerchID,'') as MerchID,  ISNULL(POOfHdr.CompanyID,'') As CompanyID,   
+ POOfHdr.TeamID, ISNULL(Team.TeamDescr,'') as Team, ISNULL(COUM.UserName,'') As TeamCoOrdinator,  POOfHdr.MRTeam, 
+ ISNULL(umMR.UserName,'') as MR,  
+ ISNULL(POOfHdr.CurrencyID,'') as CurrencyID,  
+ ISNULL(POOfHdr.PriceTermID,'') as PriceTermID,  ISNULL(POOfHdr.PaymentID, '') as PaymentID, 
+ ISNULL(POOfHdr.SeasonID,'') as SeasonID, 
+ --CustomerCode, POOfHdr.PORemarks,  
+ DateAdd(ss,2,POOfHdr.recAddDt) recAddDt,  DateAdd(ss,2,POOfHdr.recDt) recDt,  ISNULL(um.UserName,'') As recUserName, 
+ISNULL(Addum.UserName,'') As recAddUserName, 1 As TeamMode,  1 As IsTnAOwner, 
+(Select Count(*) from Enclosures e1 
+Where e1.ContextType = '51' And e1.ContextID = POOfHdr.pRowID And e1.IsMandatory = 1) As MandatoryEnclCount,  
+(Select Count(*) from Enclosures e2 Where e2.ContextType = '51' And e2.ContextID = POOfHdr.pRowID And e2.IsMandatory = 0) As EnclCount,   
+ISNULL((Select Count(*) From POItemHdr            
+Inner Join POItemDtl on POItemDtl.POItemHdrID = POItemHdr.pRowID            
+Inner Join POTnA on POTnA.POItemDtlRowID = POItemDtl.pRowID And POTnA.ActualDt is null            
+Where POItemHdr.POID = POOfHdr.pRowID And POItemHdr.Status < 50),0) As TnAIncompleteCount,   
+POOfHdr.ColorID, (Select Count(*) from AssoColor where AssoID='' And AssoType='21' ) as Count    
+From Product_OfferHdr POOfHdr  Left Join AssoHeader Cust On Cust.pRowID = POOfHdr.CustomerID  
+Left Join AssoHeader Ven On Ven.pRowID = POOfHdr.VendorID  Left Join TeamHdr Team On Team.pRowID = POOfHdr.TeamID  
+Left Join UserMaster COUM On COUM.pUserID= Team.CoUserID  Left Join SubTeamHeader umMR on umMR.pRowID = POOfHdr.MRTeam  
+Left Join AssoDepartment BuyDept On BuyDept.AssoMainID = Cust.AssociateTypeID And BuyDept.AssoID = Cust.pRowID And BuyDept.pRowID = POOfHdr.DeptID  
+Left Join GenMst Dept On Dept.pGenRowID = BuyDept.DeptID  Left Join UserMaster um On um.pUserID = POOfHdr.recUser  
+Left Join UserMaster Addum On Addum.pUserID = POOfHdr.recAddUser  
+Where POOfHdr.pRowID = 'DEL0000050' And 1 > 0              
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Select Hdr.pRowID, Hdr.POID, ISNULL(Hdr.ItemID, '') as ItemID,  Hdr.CustomerItemRef, Hdr.CustomerItemRef2, Hdr.CustomerItemDescr, Hdr.ItemSet, Hdr.Qty, Hdr.OverPage, Hdr.Price, Hdr.PurPrice,  ISNULL(Hdr.AvgPrice,0) As AvgPrice, (Hdr.Qty * ISNULL(Hdr.AvgPrice,Hdr.Price)) As ItemAmount,  Hdr.LDP, ISNULL(gdUnitID.MainDescr, '') as Unit, Hdr.VendorItemRef,  Hdr.UnitID, Hdr.DeliveryDt, Hdr.ConfirmDelDt, Hdr.ShipTargetDt,  Hdr.ExFactory, Hdr.ExtendedDt, Hdr.InStoreDate, Hdr.InDCDate,  ISNULL(Hdr.ExtendedDt, Hdr.ConfirmDelDt) As LatestDeliveryDt,  ISNULL(Hdr.ETD, ISNULL(Hdr.ExtendedDt, Hdr.ConfirmDelDt)) As ETD, (Select Count(*) From POItemHdrDeliveryExtension DlyExtn Where DlyExtn.POItemHdrID = Hdr.pRowID) As NoOfExtension,  Hdr.ShipModeID, Hdr.Status, ISNULL(gd.MainDescr, '') ShipVia, ISNULL(shp.MainDescr,'') As ShipmentTerm,  ISNULL(gdLoading.MainDescr, '') as PortofLoading, ISNULL(gdDischarge.MainDescr, '') as PortofDischarge, Hdr.Destination,  Hdr.UPCNo, Hdr.HotStatus, 0 as recDirty, 0 as RemoveFlag, Hdr.QCQty as SetQCQty,  ISNULL(Itm.ItemNo, '') As SetItemNo,  ISNULL(Itm.FabType, '') as FabType, ISNULL(Itm.ProdID, '') as ProdID,  ISNULL(Itm.TnAID, '') as SetTnaID, ISNULL(Dtl.pRowID,'') as DtlRowID,  ISNULL(Dtl.ItemID,'') as SubItemID, ISNULL(Dtl.QtySet,0) as QtySet,  ISNULL(DtlItm.ItemNo,'') As ItemNo, ISNULL(Itm.ProdID, '') as ProdID,  ISNULL(DtlItm.TnAID, '') as TnAID,  ISNULL(Dtl.QCQty, 0) as QCQty, Dtl.StartDt, Dtl.EndDt,  ISNULL(DtlItm.ItemDescr,'') As Particulars,  ISNULL(DtlItm.ImageName,'') As ItemImageName,  ISNULL(Hdr.ColorID,''), ISNULL(GenMst.MainDescr,'') As ColorDescr,  ISNULL(Dtl.ColorID,''), ISNULL(genClr.MainDescr,'') As ColorDescrDtl,  ISNULL(Hdr.POItemCancelReasonID, '') as POItemCancelReasonID,  ISNULL(gdCancelReason.MainDescr, Hdr.POItemCancelReasonDescr) as POItemCancelReasonDescr,   ItemRepeat = (Case When Hdr.ItemRepeat is not null Then Hdr.ItemRepeat Else dbo.IsSKURepeat(Hdr.pRowID) End),  ISNULL(Hdr.ShippedQty,0) As ShippedQty,   ISNULL((Select Count(*) From POItemDtl                Inner Join POTnA on POTnA.POItemDtlRowID = POItemDtl.pRowID And POTnA.ActualDt is null                Where POItemDtl.POItemHdrID = Hdr.pRowID),0) As TnAIncompleteCount,   (Select Count(*) from Enclosures e1 Where e1.ContextType = '52' And e1.ContextID = Hdr.pRowID) As EnclCount,  Hdr.CBM, Hdr.Weight, Hdr.WeightUnit As WeightUnit,  ISNULL(DtlItm.BaseMatID,'') As BaseMatID, ISNULL(mm.Level1,'') As BaseMatDescr   From POItemHdr Hdr  Inner Join POOfHdr On POOfHdr.pRowID = Hdr.POID  Left Join ItemMst Itm On Itm.pRowID = Hdr.ItemID  Left Join POItemDtl Dtl  On Dtl.POItemHdrID = Hdr.pRowID  Left Join ItemMst DtlItm On DtlItm.pRowID = Dtl.ItemID   Left outer join MaterialMst mm On mm.pRowID = DtlItm.BaseMatID  Left join gdProduct gdProduct On gdProduct.pGenRowID = Itm.ProdID  Left join GenMst gd On gd.pGenRowID = Hdr.ShipModeID  Left join GenMst gdUnitID On gdUnitID.pGenRowID = Hdr.UnitID  Left join GenMst On GenMst.pGenRowID = Hdr.ColorID And GenMst.GenID = '010'  Left join GenMst genClr On genClr.pGenRowID = Dtl.ColorID And genClr.GenID = '010'  Left Join GenMst shp On shp.pGenRowID = POOfHdr.ShipmentTerms  Left Join GenMst gdLoading On gdLoading.pGenRowID = Hdr.PortofLoadingID  Left Join GenMst gdDischarge On gdDischarge.pGenRowID = Hdr.PortofDischargeID  Left Join GenMst gdCancelReason On gdCancelReason.GenID = '345' And gdCancelReason.pGenRowID = Hdr.POItemCancelReasonID  Where Hdr.POID = 'DEL0000050'             
+
+Select Max(DeliveryDt) AS DeliveryDt, Max(ConfirmDelDt) As ConfirmDelDt, Max(ShipTargetDt) As ShipTargetDt, Min(ConfirmDelDt) As MinConfirmDelDt,  MAX(ETD) AS ETD, Max(ExFactory) As ExFactory, Max(ExtendedDt) As ExtendedDt,  Max(InStoreDate) As InStoreDate, Max(InDCDate) As InDCDate  From POItemHdr   Where POID = 'DEL0000050'            
+
+Select sys.SubID As MainID, ISNULL(ur.SubDescr,sys.SubDescr) As MainDescr,  ISNULL(ur.numVal1,sys.numVal1) As IsApplicable  From SysData22 sys  Left Join userData22 ur on ur.GenID = sys.GenID And ur.MainID = sys.MainID  And ur.SubID = sys.SubID  Where sys.GenID='35' And sys.MainID='00' And sys.Priviledge = 1 And sys.SubID > 1        /*And ISNULL(ur.numVal1,sys.numVal1)=1 And ISNULL(ur.numVal2,sys.numVal2)=1 */  Order by sys.AddOnInfo, sys.SubID 

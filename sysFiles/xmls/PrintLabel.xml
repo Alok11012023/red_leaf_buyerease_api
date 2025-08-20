@@ -1,0 +1,131 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="SampleID" type="xs:string" minOccurs="0" />
+                <xs:element name="Customer" type="xs:string" minOccurs="0" />
+                <xs:element name="Buyer" type="xs:string" minOccurs="0" />
+                <xs:element name="Vendor" type="xs:string" minOccurs="0" />
+                <xs:element name="Season" type="xs:string" minOccurs="0" />
+                <xs:element name="RequestedDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="CustRefNo" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorTargetDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="TeamCoOrdinator" type="xs:string" minOccurs="0" />
+                <xs:element name="PaddingDays" type="xs:int" minOccurs="0" />
+                <xs:element name="QR" type="xs:string" minOccurs="0" />
+                <xs:element name="LR" type="xs:string" minOccurs="0" />
+                <xs:element name="QPA" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="TnAEndDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="RequiredBy" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Designer" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeGroupDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="PBaseMaterialDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="SBaseMaterialDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Currency" type="xs:string" minOccurs="0" />
+                <xs:element name="PriceTerm" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorApplicable" type="xs:decimal" minOccurs="0" />
+                <xs:element name="SizeApplicable" type="xs:decimal" minOccurs="0" />
+                <xs:element name="SampleQty" type="xs:int" minOccurs="0" />
+                <xs:element name="SampleCBM" type="xs:decimal" minOccurs="0" />
+                <xs:element name="SampleWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="IDimension" type="xs:string" minOccurs="0" />
+                <xs:element name="IPDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="IPCBM" type="xs:decimal" minOccurs="0" />
+                <xs:element name="IPQty" type="xs:int" minOccurs="0" />
+                <xs:element name="IPWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="OPDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="OPUnit" type="xs:string" minOccurs="0" />
+                <xs:element name="OPL" type="xs:string" minOccurs="0" />
+                <xs:element name="UPC" type="xs:string" minOccurs="0" />
+                <xs:element name="UPCValue" type="xs:string" minOccurs="0" />
+                <xs:element name="OPW" type="xs:string" minOccurs="0" />
+                <xs:element name="OPH" type="xs:string" minOccurs="0" />
+                <xs:element name="OPCBM" type="xs:decimal" minOccurs="0" />
+                <xs:element name="OPQty" type="xs:int" minOccurs="0" />
+                <xs:element name="OPWt" type="xs:decimal" minOccurs="0" />
+                <xs:element name="DispatchedQty" type="xs:int" minOccurs="0" />
+                <xs:element name="RequestQty" type="xs:int" minOccurs="0" />
+                <xs:element name="AvailableQty" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyImage" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="imageName" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <SampleID>DEL0003940</SampleID>
+    <Customer>00044 - Manohar Kumar</Customer>
+    <Buyer>Mac Bart</Buyer>
+    <Vendor>00022730 - HUASHENG (CN)</Vendor>
+    <Season />
+    <RequestedDate>2015-05-01T00:00:00+05:30</RequestedDate>
+    <CustRefNo>121</CustRefNo>
+    <VendorTargetDt>2015-06-23T00:00:00+05:30</VendorTargetDt>
+    <TeamCoOrdinator>Amit Kumar Sharma</TeamCoOrdinator>
+    <PaddingDays>7</PaddingDays>
+    <QR>Vivek Saxena</QR>
+    <LR />
+    <QPA />
+    <ItemDescr>Vinay Test 2 wehjgfdhgqwdhqwgdggasgdhghj deygwgdhgqwdhgasgdhgashg
+Vinay Test 2 wehjgfdhgqwdhqwgdggasgdhghj deygwgdhgqwdhgasgdhgashg
+Vinay Test 2 wehjgfdhgqwdhqwgdggasgdhghj deygwgdhgqwdhgasgdhgashg
+Vinay Test 2 wehjgfdhgqwdhqwgdggasgdhghj deygwgdhgqwdhgasgdhgashgVinay Test 2 wehjgfdhgqwdhqwgdggasgdhghj deygwgdhgqwdhgasgdhgashg
+Vinay Test 2 wehjgfdhgqwdhqwgdggasgdhghj deygwgdhgqwdhgasgdhgashgVinay Test 2 wehjgfdhgqwdhqwgdggasgdhghj deygwgdhgqwdhgasgdhgashg
+Vinay Test 2 wehjgfdhgqwdhqwgdggasgdhghj deygwgdhgqwdhgasgdhgashg</ItemDescr>
+    <TnAEndDt>2015-06-23T00:00:00+05:30</TnAEndDt>
+    <RequiredBy>2015-06-30T00:00:00+05:30</RequiredBy>
+    <Designer />
+    <ItemNo>AP00000011</ItemNo>
+    <ColorDescr />
+    <SizeGroupDescr />
+    <PBaseMaterialDescr>Cotton</PBaseMaterialDescr>
+    <SBaseMaterialDescr>SDAAS</SBaseMaterialDescr>
+    <Currency />
+    <PriceTerm />
+    <ColorApplicable>0.0000</ColorApplicable>
+    <SizeApplicable>0.0000</SizeApplicable>
+    <SampleQty>0</SampleQty>
+    <SampleCBM>0.0000</SampleCBM>
+    <SampleWt>0.0000</SampleWt>
+    <IDimension />
+    <IPDescr />
+    <IPCBM>0.0000</IPCBM>
+    <IPQty>0</IPQty>
+    <IPWt>0.0000</IPWt>
+    <OPDescr />
+    <OPUnit xml:space="preserve">          </OPUnit>
+    <OPL xml:space="preserve">          </OPL>
+    <UPC>UPC</UPC>
+    <UPCValue>3223</UPCValue>
+    <OPW xml:space="preserve">          </OPW>
+    <OPH xml:space="preserve">          </OPH>
+    <OPCBM>0.0000</OPCBM>
+    <OPQty>0</OPQty>
+    <OPWt>0.0000</OPWt>
+    <DispatchedQty>0</DispatchedQty>
+    <RequestQty>1</RequestQty>
+    <AvailableQty>1</AvailableQty>
+  </Table0>
+  <Table1>
+    <CompanyName>Source One</CompanyName>
+    <imageName />
+  </Table1>
+</NewDataSet>

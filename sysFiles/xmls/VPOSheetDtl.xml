@@ -1,0 +1,255 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table0">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="LocID" type="xs:string" minOccurs="0" />
+                <xs:element name="VPOTypeID" type="xs:string" minOccurs="0" />
+                <xs:element name="IIVPoNo" type="xs:string" minOccurs="0" />
+                <xs:element name="VPOSrNo" type="xs:int" minOccurs="0" />
+                <xs:element name="VPODate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="CompanyID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorID" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorContact" type="xs:string" minOccurs="0" />
+                <xs:element name="CurrencyID" type="xs:string" minOccurs="0" />
+                <xs:element name="DelvDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+                <xs:element name="DelvPlace" type="xs:string" minOccurs="0" />
+                <xs:element name="DPlace" type="xs:string" minOccurs="0" />
+                <xs:element name="PActivity" type="xs:string" minOccurs="0" />
+                <xs:element name="Status" type="xs:string" minOccurs="0" />
+                <xs:element name="VPORemark" type="xs:string" minOccurs="0" />
+                <xs:element name="recAddUserName" type="xs:string" minOccurs="0" />
+                <xs:element name="recDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recAddDt" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="recUserName" type="xs:string" minOccurs="0" />
+                <xs:element name="CancelID" type="xs:string" minOccurs="0" />
+                <xs:element name="CancelReason" type="xs:string" minOccurs="0" />
+                <xs:element name="Company_CIN" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyImage" type="xs:base64Binary" minOccurs="0" />
+                <xs:element name="PayTerm" type="xs:string" minOccurs="0" />
+                <xs:element name="TotalTaxAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TotalAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="AdvanceAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="PurchaseType" type="xs:string" minOccurs="0" />
+                <xs:element name="Activity" type="xs:string" minOccurs="0" />
+                <xs:element name="ReportName" type="xs:string" minOccurs="0" />
+                <xs:element name="CompanyAddress1" type="xs:string" minOccurs="0" />
+                <xs:element name="TransType" type="xs:string" minOccurs="0" />
+                <xs:element name="Vendor" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorAddress" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCity" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorZip" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorState" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCountryCode" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorPhoneNo1" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorPhoneNo2" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorPhoneNo3" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorFax" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorEmail" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCityCode" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorWebURL" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorCountryDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="VendorAddressFull" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="SNo" type="xs:long" minOccurs="0" />
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="VPOHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemID" type="xs:string" minOccurs="0" />
+                <xs:element name="Unit" type="xs:string" minOccurs="0" />
+                <xs:element name="PurUnit" type="xs:string" minOccurs="0" />
+                <xs:element name="QtySet" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ItemPrice" type="xs:decimal" minOccurs="0" />
+                <xs:element name="OrderQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Status" type="xs:string" minOccurs="0" />
+                <xs:element name="recEnable" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="DelvDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="TAmount" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="addon" type="xs:string" minOccurs="0" />
+                <xs:element name="numVal1" type="xs:decimal" minOccurs="0" />
+                <xs:element name="numVal2" type="xs:decimal" minOccurs="0" />
+                <xs:element name="bmDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="bmIssueQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="bmIssueDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="IssueFrom" type="xs:string" minOccurs="0" />
+                <xs:element name="IssueDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="IssuePlace" type="xs:string" minOccurs="0" />
+                <xs:element name="DPlace" type="xs:string" minOccurs="0" />
+                <xs:element name="DelvPlace" type="xs:string" minOccurs="0" />
+                <xs:element name="DeliveryDate" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="IssueQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="CUnit" type="xs:string" minOccurs="0" />
+                <xs:element name="PUnit" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorID" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeID" type="xs:string" minOccurs="0" />
+                <xs:element name="ColorName" type="xs:string" minOccurs="0" />
+                <xs:element name="SizeName" type="xs:string" minOccurs="0" />
+                <xs:element name="SuppProMerger" type="xs:string" minOccurs="0" />
+                <xs:element name="PurUnitDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="IssueBMMerger" type="xs:string" minOccurs="0" />
+                <xs:element name="JobMerger" type="xs:string" minOccurs="0" />
+                <xs:element name="ProcessRate" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TotalValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ProcessDescr" type="xs:string" minOccurs="0" />
+                <xs:element name="Wastage" type="xs:decimal" minOccurs="0" />
+                <xs:element name="RQty" type="xs:double" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table2">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Sr" type="xs:string" minOccurs="0" />
+                <xs:element name="TermsConditions" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table3">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="BuyerPONo" type="xs:string" minOccurs="0" />
+                <xs:element name="MR" type="xs:string" minOccurs="0" />
+                <xs:element name="Customer" type="xs:string" minOccurs="0" />
+                <xs:element name="CustomerRefNo" type="xs:string" minOccurs="0" />
+                <xs:element name="TotalConsumptionQty" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Rate" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ComponentValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="ItemNo" type="xs:string" minOccurs="0" />
+                <xs:element name="ItemDescr" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Table4">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="pRowID" type="xs:string" minOccurs="0" />
+                <xs:element name="VpoHdrID" type="xs:string" minOccurs="0" />
+                <xs:element name="TaxHeadID" type="xs:string" minOccurs="0" />
+                <xs:element name="TaxHeadName" type="xs:string" minOccurs="0" />
+                <xs:element name="SeqNo" type="xs:int" minOccurs="0" />
+                <xs:element name="TaxFormulaType" type="xs:unsignedByte" minOccurs="0" />
+                <xs:element name="TaxFormulaValue" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TaxCalculateValue" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table0>
+    <pRowID>PAN0000012</pRowID>
+    <LocID>PAN</LocID>
+    <VPOTypeID>01</VPOTypeID>
+    <IIVPoNo>2446.                                             </IIVPoNo>
+    <VPOSrNo>0</VPOSrNo>
+    <VPODate>2016-10-15T00:00:00+05:30</VPODate>
+    <CompanyID>PAN0000001</CompanyID>
+    <VendorID>PAN0000036</VendorID>
+    <VendorContact xml:space="preserve">          </VendorContact>
+    <CurrencyID xml:space="preserve">          </CurrencyID>
+    <DelvDate>2016-10-28T00:00:00+05:30</DelvDate>
+    <CompanyName>DEVGIRI EXPORTS</CompanyName>
+    <DelvPlace>PAN0000174</DelvPlace>
+    <DPlace>DEVGIRI EXPORTS</DPlace>
+    <PActivity xml:space="preserve">          </PActivity>
+    <Status>65</Status>
+    <VPORemark />
+    <recAddUserName>Sumit Mathur</recAddUserName>
+    <recDt>2017-07-20T16:11:00.167+05:30</recDt>
+    <recAddDt>2016-10-15T11:59:02.313+05:30</recAddDt>
+    <recUserName>Buyerease Devgiri Exports</recUserName>
+    <CancelID xml:space="preserve">          </CancelID>
+    <CancelReason />
+    <Company_CIN />
+    <CompanyAddress>6 K.M.STONE,G.T.ROAD                                      
+BABARPUR 
+                            
+</CompanyAddress>
+    <CompanyImage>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</CompanyImage>
+    <PayTerm />
+    <TotalTaxAmount>0.0000</TotalTaxAmount>
+    <TotalAmount>1144.1000</TotalAmount>
+    <AdvanceAmount>0.0000</AdvanceAmount>
+    <PurchaseType>Against MRP</PurchaseType>
+    <ReportName> Supplier Purchase Order </ReportName>
+    <CompanyAddress1 />
+    <TransType>01</TransType>
+    <Vendor>PAN0000036 - Avery Denison India P. Ltd.</Vendor>
+    <VendorAddress />
+    <VendorCity />
+    <VendorZip />
+    <VendorState />
+    <VendorCountryCode />
+    <VendorPhoneNo1 />
+    <VendorPhoneNo2 />
+    <VendorPhoneNo3 />
+    <VendorFax />
+    <VendorEmail />
+    <VendorCityCode />
+    <VendorWebURL />
+    <VendorCountryDescr />
+    <VendorAddressFull />
+  </Table0>
+  <Table1>
+    <SNo>1</SNo>
+    <pRowID>PAN0000015</pRowID>
+    <VPOHdrID>PAN0000012</VPOHdrID>
+    <ItemID>PAN0000046</ItemID>
+    <Unit>DEL0001900</Unit>
+    <PurUnit>DEL0001900</PurUnit>
+    <QtySet>1.0000</QtySet>
+    <ItemPrice>1.7000</ItemPrice>
+    <OrderQty>673.0000</OrderQty>
+    <Status>00</Status>
+    <recEnable>1</recEnable>
+    <TAmount>1144.1000</TAmount>
+    <ItemNo>BA00000009</ItemNo>
+    <ItemDescr>Wash Care Label</ItemDescr>
+    <addon>Threshold Label</addon>
+    <numVal1>0.0000</numVal1>
+    <numVal2>0.0000</numVal2>
+    <IssueFrom xml:space="preserve">          </IssueFrom>
+    <IssuePlace />
+    <DPlace>DEVGIRI EXPORTS</DPlace>
+    <DelvPlace>PAN0000174</DelvPlace>
+    <DeliveryDate>2016-10-28T00:00:00+05:30</DeliveryDate>
+    <IssueQty>0.0000</IssueQty>
+    <CUnit>pcs</CUnit>
+    <PUnit>pcs</PUnit>
+    <ColorID>PAN0000150</ColorID>
+    <SizeID xml:space="preserve">            </SizeID>
+    <ColorName>WHITE</ColorName>
+    <SizeName />
+    <SuppProMerger>673.00 pcs</SuppProMerger>
+    <PurUnitDescr>pcs</PurUnitDescr>
+    <JobMerger>673.00 pcs</JobMerger>
+    <RQty>650</RQty>
+  </Table1>
+  <Table3>
+    <pRowID>PAN0000056</pRowID>
+    <BuyerPONo>0064-5019329-3891</BuyerPONo>
+    <MR>Sumit Mathur</MR>
+    <Customer>TARGET</Customer>
+    <CustomerRefNo>064-09-0229</CustomerRefNo>
+    <TotalConsumptionQty>673.0000</TotalConsumptionQty>
+    <Rate>1.7000</Rate>
+    <ComponentValue>1144.4400</ComponentValue>
+    <ItemNo>BA00000009</ItemNo>
+    <ItemDescr>Wash Care Label</ItemDescr>
+  </Table3>
+</NewDataSet>

@@ -1,0 +1,1308 @@
+<!DOCTYPE html>
+<!-- saved from url=(0108)http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh202876(v=vs.92).aspx#BKMK_CreatingtheDatabase -->
+<html dir="ltr" xmlns="http://www.w3.org/1999/xhtml" xmlns:fb="http://ogp.me/ns/fb#"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="canonical" href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh202876(v=vs.92).aspx">
+        <title>How to: Create a Basic Local Database Application</title>
+
+
+
+<meta name="DCS.dcsuri" content="/en-us/library/windowsphone/develop/hh202876(d=default,l=en-us,v=vs.92).aspx">
+
+<meta name="NormalizedUrl" content="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh202876(d=default,l=en-us,v=vs.92).aspx">
+
+<meta name="DCSext.ProductFamily" content="LIB_DG">
+
+<meta name="DCSext.Product" content="MED UA">
+
+<meta name="DCSext.Title" content="How to: Create a Basic Local Database Application for Windows Phone">
+
+<meta name="VotingContextUrl" content="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh202876(d=default,l=en-us,v=vs.92).aspx">
+
+<meta name="MN" content="1C75349C-10:40:24 PM">
+
+<meta name="Search.ShortId" content="hh202876">
+
+<meta name="Ms.Locale" content="en-us">
+
+
+
+
+
+
+
+        
+        
+    <script type="text/javascript" async="" src="./How to  Create a Basic Local Database Application_files/ms2.js"></script><script id="twitter-wjs" src="./How to  Create a Basic Local Database Application_files/widgets.js"></script><script id="facebook-jssdk" src="./How to  Create a Basic Local Database Application_files/all.js"></script><script type="text/javascript" src="./How to  Create a Basic Local Database Application_files/jquery-1.7.1.min.js" data-do-not-move="true"></script>
+
+    <link rel="stylesheet" type="text/css" href="./How to  Create a Basic Local Database Application_files/Combined.css" xmlns="http://www.w3.org/1999/xhtml"><script src="./How to  Create a Basic Local Database Application_files/broker.js"></script><script src="./How to  Create a Basic Local Database Application_files/SearchBox.jss" id="mscom.srch.searchBox" defer=""></script><link rel="stylesheet" type="text/css" href="./How to  Create a Basic Local Database Application_files/mainPage.css"><link type="text/css" rel="stylesheet" href="./How to  Create a Basic Local Database Application_files/PrintView.css" media="print"><style type="text/css">.fb_hidden{position:absolute;top:-10000px;z-index:10001}
+.fb_invisible{display:none}
+.fb_reset{background:none;border-spacing:0;border:0;color:#000;cursor:auto;direction:ltr;font-family:"lucida grande", tahoma, verdana, arial, sans-serif;font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;letter-spacing:normal;line-height:1;margin:0;overflow:visible;padding:0;text-align:left;text-decoration:none;text-indent:0;text-shadow:none;text-transform:none;visibility:visible;white-space:normal;word-spacing:normal}
+.fb_link img{border:none}
+.fb_dialog{background:rgba(82, 82, 82, .7);position:absolute;top:-10000px;z-index:10001}
+.fb_dialog_advanced{padding:10px;-moz-border-radius:8px;-webkit-border-radius:8px}
+.fb_dialog_content{background:#fff;color:#333}
+.fb_dialog_close_icon{background:url(http://static.ak.fbcdn.net/rsrc.php/v2/yA/x/IE9JII6Z1Ys.png) no-repeat scroll 0 0 transparent;_background-image:url(http://static.ak.fbcdn.net/rsrc.php/v2/y6/x/s816eWC-2sl.gif);cursor:pointer;display:block;height:15px;position:absolute;right:18px;top:17px;width:15px;top:8px\9;right:7px\9}
+.fb_dialog_mobile .fb_dialog_close_icon{top:5px;left:5px;right:auto}
+.fb_dialog_padding{background-color:transparent;position:absolute;width:1px;z-index:-1}
+.fb_dialog_close_icon:hover{background:url(http://static.ak.fbcdn.net/rsrc.php/v2/yA/x/IE9JII6Z1Ys.png) no-repeat scroll 0 -15px transparent;_background-image:url(http://static.ak.fbcdn.net/rsrc.php/v2/y6/x/s816eWC-2sl.gif)}
+.fb_dialog_close_icon:active{background:url(http://static.ak.fbcdn.net/rsrc.php/v2/yA/x/IE9JII6Z1Ys.png) no-repeat scroll 0 -30px transparent;_background-image:url(http://static.ak.fbcdn.net/rsrc.php/v2/y6/x/s816eWC-2sl.gif)}
+.fb_dialog_loader{background-color:#f2f2f2;border:1px solid #606060;font-size:24px;padding:20px}
+.fb_dialog_top_left,
+.fb_dialog_top_right,
+.fb_dialog_bottom_left,
+.fb_dialog_bottom_right{height:10px;width:10px;overflow:hidden;position:absolute}
+.fb_dialog_top_left{background:url(http://static.ak.fbcdn.net/rsrc.php/v2/yR/x/8YeTNIlTZjm.png) no-repeat 0 0;left:-10px;top:-10px}
+.fb_dialog_top_right{background:url(http://static.ak.fbcdn.net/rsrc.php/v2/yR/x/8YeTNIlTZjm.png) no-repeat 0 -10px;right:-10px;top:-10px}
+.fb_dialog_bottom_left{background:url(http://static.ak.fbcdn.net/rsrc.php/v2/yR/x/8YeTNIlTZjm.png) no-repeat 0 -20px;bottom:-10px;left:-10px}
+.fb_dialog_bottom_right{background:url(http://static.ak.fbcdn.net/rsrc.php/v2/yR/x/8YeTNIlTZjm.png) no-repeat 0 -30px;right:-10px;bottom:-10px}
+.fb_dialog_vert_left,
+.fb_dialog_vert_right,
+.fb_dialog_horiz_top,
+.fb_dialog_horiz_bottom{position:absolute;background:#525252;filter:alpha(opacity=70);opacity:.7}
+.fb_dialog_vert_left,
+.fb_dialog_vert_right{width:10px;height:100%}
+.fb_dialog_vert_left{margin-left:-10px}
+.fb_dialog_vert_right{right:0;margin-right:-10px}
+.fb_dialog_horiz_top,
+.fb_dialog_horiz_bottom{width:100%;height:10px}
+.fb_dialog_horiz_top{margin-top:-10px}
+.fb_dialog_horiz_bottom{bottom:0;margin-bottom:-10px}
+.fb_dialog_iframe{line-height:0}
+.fb_dialog_content .dialog_title{background:#6d84b4;border:1px solid #3b5998;color:#fff;font-size:14px;font-weight:bold;margin:0}
+.fb_dialog_content .dialog_title > span{background:url(http://static.ak.fbcdn.net/rsrc.php/v2/yD/x/Cou7n-nqK52.gif)
+no-repeat 5px 50%;float:left;padding:5px 0 7px 26px}
+body.fb_hidden{-webkit-transform:none;height:100%;margin:0;left:-10000px;overflow:visible;position:absolute;top:-10000px;width:100%
+}
+.fb_dialog.fb_dialog_mobile.loading{background:url(http://static.ak.fbcdn.net/rsrc.php/v2/yc/x/3rhSv5V8j3o.gif)
+white no-repeat 50% 50%;min-height:100%;min-width:100%;overflow:hidden;position:absolute;top:0;z-index:10001}
+.fb_dialog.fb_dialog_mobile.loading.centered{max-height:590px;min-height:590px;max-width:500px;min-width:500px}
+#fb-root #fb_dialog_ipad_overlay{background:rgba(0, 0, 0, .45);position:absolute;left:0;top:0;width:100%;min-height:100%;z-index:10000}
+#fb-root #fb_dialog_ipad_overlay.hidden{display:none}
+.fb_dialog.fb_dialog_mobile.loading iframe{visibility:hidden}
+.fb_dialog_content .dialog_header{-webkit-box-shadow:white 0 1px 1px -1px inset;background:-webkit-gradient(linear, 0 0, 0 100%, from(#738ABA), to(#2C4987));border-bottom:1px solid;border-color:#1d4088;color:#fff;font:14px Helvetica, sans-serif;font-weight:bold;text-overflow:ellipsis;text-shadow:rgba(0, 30, 84, .296875) 0 -1px 0;vertical-align:middle;white-space:nowrap}
+.fb_dialog_content .dialog_header table{-webkit-font-smoothing:subpixel-antialiased;height:43px;width:100%
+}
+.fb_dialog_content .dialog_header td.header_left{font-size:12px;padding-left:5px;vertical-align:middle;width:60px
+}
+.fb_dialog_content .dialog_header td.header_right{font-size:12px;padding-right:5px;vertical-align:middle;width:60px
+}
+.fb_dialog_content .touchable_button{background:-webkit-gradient(linear, 0 0, 0 100%, from(#4966A6),
+color-stop(0.5, #355492), to(#2A4887));border:1px solid #29447e;-webkit-background-clip:padding-box;-webkit-border-radius:3px;-webkit-box-shadow:rgba(0, 0, 0, .117188) 0 1px 1px inset,
+rgba(255, 255, 255, .167969) 0 1px 0;display:inline-block;margin-top:3px;max-width:85px;line-height:18px;padding:4px 12px;position:relative}
+.fb_dialog_content .dialog_header .touchable_button input{border:none;background:none;color:#fff;font:12px Helvetica, sans-serif;font-weight:bold;margin:2px -12px;padding:2px 6px 3px 6px;text-shadow:rgba(0, 30, 84, .296875) 0 -1px 0}
+.fb_dialog_content .dialog_header .header_center{color:#fff;font-size:16px;font-weight:bold;line-height:18px;text-align:center;vertical-align:middle}
+.fb_dialog_content .dialog_content{background:url(http://static.ak.fbcdn.net/rsrc.php/v2/yJ/x/jKEcVPZFk-2.gif) no-repeat 50% 50%;border:1px solid #555;border-bottom:0;border-top:0;height:150px}
+.fb_dialog_content .dialog_footer{background:#f2f2f2;border:1px solid #555;border-top-color:#ccc;height:40px}
+#fb_dialog_loader_close{float:left}
+.fb_dialog.fb_dialog_mobile .fb_dialog_close_button{text-shadow:rgba(0, 30, 84, .296875) 0 -1px 0}
+.fb_dialog.fb_dialog_mobile .fb_dialog_close_icon{visibility:hidden}
+.fb_iframe_widget{position:relative;display:-moz-inline-block;display:inline-block}
+.fb_iframe_widget iframe{position:absolute}
+.fb_iframe_widget_lift{z-index:1}
+.fb_iframe_widget span{position:relative;display:inline-block;vertical-align:text-bottom;text-align:justify}
+.fb_hide_iframes iframe{position:relative;left:-10000px}
+.fb_iframe_widget_loader{position:relative;display:inline-block}
+.fb_iframe_widget_fluid{display:inline}
+.fb_iframe_widget_loader iframe{min-height:32px;z-index:2;zoom:1}
+.fb_iframe_widget_loader .FB_Loader{background:url(http://static.ak.fbcdn.net/rsrc.php/v2/yJ/x/jKEcVPZFk-2.gif) no-repeat;height:32px;width:32px;margin-left:-16px;position:absolute;left:50%;z-index:4}
+.fb_button_simple,
+.fb_button_simple_rtl{background-image:url(http://static.ak.fbcdn.net/rsrc.php/v2/yH/x/eIpbnVKI9lR.png);background-repeat:no-repeat;cursor:pointer;outline:none;text-decoration:none}
+.fb_button_simple_rtl{background-position:right 0}
+.fb_button_simple .fb_button_text{margin:0 0 0 20px;padding-bottom:1px}
+.fb_button_simple_rtl .fb_button_text{margin:0 10px 0 0}
+a.fb_button_simple:hover .fb_button_text,
+a.fb_button_simple_rtl:hover .fb_button_text,
+.fb_button_simple:hover .fb_button_text,
+.fb_button_simple_rtl:hover .fb_button_text{text-decoration:underline}
+.fb_button,
+.fb_button_rtl{background:#29447e url(http://static.ak.fbcdn.net/rsrc.php/v2/yl/x/FGFbc80dUKj.png);background-repeat:no-repeat;cursor:pointer;display:inline-block;padding:0 0 0 1px;text-decoration:none;outline:none}
+.fb_button .fb_button_text,
+.fb_button_rtl .fb_button_text{background:#5f78ab url(http://static.ak.fbcdn.net/rsrc.php/v2/yl/x/FGFbc80dUKj.png);border-top:solid 1px #879ac0;border-bottom:solid 1px #1a356e;color:#fff;display:block;font-family:"lucida grande",tahoma,verdana,arial,sans-serif;font-weight:bold;padding:2px 6px 3px 6px;margin:1px 1px 0 21px;text-shadow:none}
+a.fb_button,
+a.fb_button_rtl,
+.fb_button,
+.fb_button_rtl{text-decoration:none}
+a.fb_button:active .fb_button_text,
+a.fb_button_rtl:active .fb_button_text,
+.fb_button:active .fb_button_text,
+.fb_button_rtl:active .fb_button_text{border-bottom:solid 1px #29447e;border-top:solid 1px #45619d;background:#4f6aa3;text-shadow:none}
+.fb_button_xlarge,
+.fb_button_xlarge_rtl{background-position:left -60px;font-size:24px;line-height:30px}
+.fb_button_xlarge .fb_button_text{padding:3px 8px 3px 12px;margin-left:38px}
+a.fb_button_xlarge:active{background-position:left -99px}
+.fb_button_xlarge_rtl{background-position:right -268px}
+.fb_button_xlarge_rtl .fb_button_text{padding:3px 8px 3px 12px;margin-right:39px}
+a.fb_button_xlarge_rtl:active{background-position:right -307px}
+.fb_button_large,
+.fb_button_large_rtl{background-position:left -138px;font-size:13px;line-height:16px}
+.fb_button_large .fb_button_text{margin-left:24px;padding:2px 6px 4px 6px}
+a.fb_button_large:active{background-position:left -163px}
+.fb_button_large_rtl{background-position:right -346px}
+.fb_button_large_rtl .fb_button_text{margin-right:25px}
+a.fb_button_large_rtl:active{background-position:right -371px}
+.fb_button_medium,
+.fb_button_medium_rtl{background-position:left -188px;font-size:11px;line-height:14px}
+a.fb_button_medium:active{background-position:left -210px}
+.fb_button_medium_rtl{background-position:right -396px}
+.fb_button_text_rtl,
+.fb_button_medium_rtl .fb_button_text{padding:2px 6px 3px 6px;margin-right:22px}
+a.fb_button_medium_rtl:active{background-position:right -418px}
+.fb_button_small,
+.fb_button_small_rtl{background-position:left -232px;font-size:10px;line-height:10px}
+.fb_button_small .fb_button_text{padding:2px 6px 3px;margin-left:17px}
+a.fb_button_small:active,
+.fb_button_small:active{background-position:left -250px}
+.fb_button_small_rtl{background-position:right -440px}
+.fb_button_small_rtl .fb_button_text{padding:2px 6px;margin-right:18px}
+a.fb_button_small_rtl:active{background-position:right -458px}
+.fb_share_count_wrapper{position:relative;float:left}
+.fb_share_count{background:#b0b9ec none repeat scroll 0 0;color:#333;font-family:"lucida grande", tahoma, verdana, arial, sans-serif;text-align:center}
+.fb_share_count_inner{background:#e8ebf2;display:block}
+.fb_share_count_right{margin-left:-1px;display:inline-block}
+.fb_share_count_right .fb_share_count_inner{border-top:solid 1px #e8ebf2;border-bottom:solid 1px #b0b9ec;margin:1px 1px 0 1px;font-size:10px;line-height:10px;padding:2px 6px 3px;font-weight:bold}
+.fb_share_count_top{display:block;letter-spacing:-1px;line-height:34px;margin-bottom:7px;font-size:22px;border:solid 1px #b0b9ec}
+.fb_share_count_nub_top{border:none;display:block;position:absolute;left:7px;top:35px;margin:0;padding:0;width:6px;height:7px;background-repeat:no-repeat;background-image:url(http://static.ak.fbcdn.net/rsrc.php/v2/yP/x/bSOHtKbCGYI.png)}
+.fb_share_count_nub_right{border:none;display:inline-block;padding:0;width:5px;height:10px;background-repeat:no-repeat;background-image:url(http://static.ak.fbcdn.net/rsrc.php/v2/yL/x/i_oIVTKMYsL.png);vertical-align:top;background-position:right 5px;z-index:10;left:2px;margin:0 2px 0 0;position:relative}
+.fb_share_no_count{display:none}
+.fb_share_size_Small .fb_share_count_right .fb_share_count_inner{font-size:10px}
+.fb_share_size_Medium .fb_share_count_right .fb_share_count_inner{font-size:11px;padding:2px 6px 3px;letter-spacing:-1px;line-height:14px}
+.fb_share_size_Large .fb_share_count_right .fb_share_count_inner{font-size:13px;line-height:16px;padding:2px 6px 4px;font-weight:normal;letter-spacing:-1px}
+.fb_share_count_hidden .fb_share_count_nub_top,
+.fb_share_count_hidden .fb_share_count_top,
+.fb_share_count_hidden .fb_share_count_nub_right,
+.fb_share_count_hidden .fb_share_count_right{visibility:hidden}
+.fb_connect_bar_container div,
+.fb_connect_bar_container span,
+.fb_connect_bar_container a,
+.fb_connect_bar_container img,
+.fb_connect_bar_container strong{background:none;border-spacing:0;border:0;direction:ltr;font-style:normal;font-variant:normal;letter-spacing:normal;line-height:1;margin:0;overflow:visible;padding:0;text-align:left;text-decoration:none;text-indent:0;text-shadow:none;text-transform:none;visibility:visible;white-space:normal;word-spacing:normal;vertical-align:baseline}
+.fb_connect_bar_container{position:fixed;left:0 !important;right:0 !important;height:42px !important;padding:0 25px !important;margin:0 !important;vertical-align:middle !important;border-bottom:1px solid #333 !important;background:#3b5998 !important;z-index:99999999 !important;overflow:hidden !important}
+.fb_connect_bar_container_ie6{position:absolute;top:expression(document.compatMode=="CSS1Compat"? document.documentElement.scrollTop+"px":body.scrollTop+"px")}
+.fb_connect_bar{position:relative;margin:auto;height:100%;width:100%;padding:6px 0 0 0 !important;background:none;color:#fff !important;font-family:"lucida grande", tahoma, verdana, arial, sans-serif !important;font-size:13px !important;font-style:normal !important;font-variant:normal !important;font-weight:normal !important;letter-spacing:normal !important;line-height:1 !important;text-decoration:none !important;text-indent:0 !important;text-shadow:none !important;text-transform:none !important;white-space:normal !important;word-spacing:normal !important}
+.fb_connect_bar a:hover{color:#fff}
+.fb_connect_bar .fb_profile img{height:30px;width:30px;vertical-align:middle;margin:0 6px 5px 0}
+.fb_connect_bar div a,
+.fb_connect_bar span,
+.fb_connect_bar span a{color:#bac6da;font-size:11px;text-decoration:none}
+.fb_connect_bar .fb_buttons{float:right;margin-top:7px}
+.fb_edge_widget_with_comment{position:relative;*z-index:1000}
+.fb_edge_widget_with_comment span.fb_edge_comment_widget{position:absolute}
+.fb_edge_widget_with_comment span.fb_send_button_form_widget{z-index:1}
+.fb_edge_widget_with_comment span.fb_send_button_form_widget .FB_Loader{left:0;top:1px;margin-top:6px;margin-left:0;background-position:50% 50%;background-color:#fff;height:150px;width:394px;border:1px #666 solid;border-bottom:2px solid #283e6c;z-index:1}
+.fb_edge_widget_with_comment span.fb_send_button_form_widget.dark .FB_Loader{background-color:#000;border-bottom:2px solid #ccc}
+.fb_edge_widget_with_comment span.fb_send_button_form_widget.siderender
+.FB_Loader{margin-top:0}
+.fbpluginrecommendationsbarleft,
+.fbpluginrecommendationsbarright{position:fixed !important;bottom:0;z-index:999}
+/* @noflip */
+.fbpluginrecommendationsbarleft{left:10px}
+/* @noflip */
+.fbpluginrecommendationsbarright{right:10px}
+</style></head>
+    <body class="library" data-twttr-rendered="true">
+  
+        
+    
+    <div id="ux-header">
+        <div id="ux-header-top">
+            <a id="ux-site-logo" class="logoWindowsPhone-logo" href="http://dev.windowsphone.com/en-us/" title="Windows Phone">
+            </a>
+            <div id="ux-search">
+                <script type="text/javascript">
+    //<![CDATA[
+    function SearchClick() {
+        window.location = "http://social.msdn.microsoft.com/search/en-us/windowsphone" + document.getElementById("HeaderSearchTextBox").value();
+    }
+
+    function SearchClientClick() {
+        if (document.getElementById("HeaderSearchTextBox").value == document.getElementById("HeaderSearchTextBox").title) return false;
+        document.HeaderSearchForm.submit(); return true;
+    }
+//]]>
+</script>
+    <form name="HeaderSearchForm" method="get" action="http://social.msdn.microsoft.com/search/en-us/windowsphone">
+        <input id="HeaderSearchTextBox" name="query" class="TextBoxSearch" type="text" title="Search Dev Center with Bing" autocomplete="off" style="color: rgb(170, 170, 170); font-style: italic; ">
+        <input id="RefinementId" name="RefinementId" type="hidden" title="184">
+        <button id="HeaderSearchButton" onclick="if (document.getElementById(&#39;HeaderSearchTextBox&#39;).value != document.getElementById(&#39;HeaderSearchTextBox&#39;).title) {window.location = &#39;http://social.msdn.microsoft.com/search/en-us/windowsphone&#39; + document.getElementById(&#39;HeaderSearchTextBox&#39;).value; return true;} else return false;" class="SearchButton" type="button" alt="Search Dev Center" title="Search Dev Center with Bing"></button>
+        <script type="text/javascript">
+            //<![CDATA[
+            $(document).ready(function () {
+                var scriptElem = document.createElement('script');
+                scriptElem.src = 'http://i1.services.social.microsoft.com/search/Widgets/SearchBox.jss?boxid=HeaderSearchTextBox&btnid=HeaderSearchButton&brand=MSDN&loc=en-us&Refinement=184&watermark=Dev%20Center&focusOnInit=false&iroot=windowsphone';
+                scriptElem.id = "mscom.srch.searchBox";
+                scriptElem.defer = "defer";
+                document.getElementsByTagName('head')[0].appendChild(scriptElem);
+            });
+            //]]>
+        </script>
+    <div id="SearchFlyoutContainer" style="display: none; text-align: left; border: 1px solid buttonshadow; position: absolute; z-index: 1000; padding: 2px; background-color: rgb(255, 255, 255); color: rgb(0, 0, 255); font-family: arial; "><div id="SuggestionContainer"><ul style="list-style: none; padding: 4px 2px 0px 1px; cursor: pointer; font-size: 8pt; margin: 1px; "></ul></div><div id="FooterContainer" style="width: 100%; margin: 0px; text-align: right; font-size: 8pt; "><a href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh202876(v=vs.92).aspx#">Close</a></div></div></form>
+                           
+            </div>
+        </div>
+        <div id="ux-nav">
+                <ul id="ux-nav-primary">
+                        <li>
+<a href="http://dev.windowsphone.com/en-us/dashboard" title="Dashboard">Dashboard</a>                        </li>
+                        <li>
+<a class="highlighted" href="http://msdn.microsoft.com/library/windowsphone/develop" title="Develop">Develop</a>                        </li>
+                        <li>
+<a href="http://dev.windowsphone.com/community" title="Community">Community</a>                        </li>
+                        <li>
+<a href="http://msdn.microsoft.com/library/windowsphone/help" title="Help">Help</a>                        </li>
+                </ul>
+                <ul id="ux-nav-user">
+                    <li class="last">
+                        <a id="idPPScarab" class="scarabLink" href="https://login.live.com/login.srf?wa=wsignin1.0&rpsnv=11&ct=1346823625&rver=6.0.5276.0&wp=MCLBI&wlcxt=msdn%24msdn%24msdn&wreply=http%3a%2f%2fmsdn.microsoft.com%2fen-us%2flibrary%2fwindowsphone%2fdevelop%2fhh202876%2528v%3dvs.92%2529.aspx&lc=1033&id=254354&mkt=en-US"><span id="idPPScarabSIT">Sign in</span></a>
+                    </li>
+                </ul>
+        </div>
+    </div>
+
+
+        
+        <div id="body">
+            
+
+
+
+
+
+
+
+
+
+
+
+<div id="leftNav" class="leftNav">
+        <div class="ux-actionbox small">
+        <ul>
+                <li><a href="https://dev.windowsphone.com/en-us/AppSubmission/Hub"><span class="icon ux-actionbox-program-icon" style="width:24px;height:24px;background-color:black;"></span><span>Submit App</span></a></li>
+                <li><a href="http://dev.windowsphone.com/en-us/downloadsdk"><span class="icon ux-actionbox-toolkit-icon" style="width:24px;height:24px;background-color:black;"></span><span>Get SDK</span></a></li>
+                <li><a href="http://code.msdn.microsoft.com/wpapps"><span class="icon ux-actionbox-codesamples-icon" style="width:24px;height:24px;background-color:black;"></span><span>View Samples</span></a></li>
+        </ul>
+    </div>
+
+
+
+
+
+<div id="tocnav">
+            <div class="toclevel0" data-toclevel="0" style="padding-left: 0px; ">
+                <a class="toc_collapsed" href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh202876(v=vs.92).aspx#"></a><a data-tochassubtree="true" href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/ff402535(v=vs.92)" id="gg723708_VS.92_en-us" title="Windows Phone Development">Windows Phone Development</a>
+            </div>
+            <div class="toclevel0" data-toclevel="0" style="padding-left: 0px; ">
+                <a class="toc_collapsed" href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh202876(v=vs.92).aspx#"></a><a data-tochassubtree="true" href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/ff967549(v=vs.92)" id="ff967568_VS.92_en-us" title="Fundamental Concepts">Fundamental Concepts</a>
+            </div>
+            <div class="toclevel0" data-toclevel="0" style="padding-left: 0px; ">
+                <a class="toc_collapsed" href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh202876(v=vs.92).aspx#"></a><a data-tochassubtree="true" href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/ff626522(v=vs.92)" id="ff967573_VS.92_en-us" title="Local Data Storage for Windows Phone">Local Data Storage for Windows Phone</a>
+            </div>
+            <div class="toclevel1" data-toclevel="1" style="padding-left: 17px; " data-childrenloaded="true">
+                <a class="toc_expanded" href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh202876(v=vs.92).aspx#"></a><a data-tochassubtree="true" href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh202865(v=vs.92)" id="hh394084_VS.92_en-us" title="Local Database for Windows Phone">Local Database for Windows Phone</a>
+            </div>
+            <div class="toclevel2" data-toclevel="2" style="padding-left: 34px; ">
+                <span class="toc_empty"></span><a href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh202860(v=vs.92)" title="Local Database Overview for Windows Phone">Local Database Overview for Windows Phone</a>
+            </div>
+            <div class="toclevel2" data-toclevel="2" style="padding-left: 34px; ">
+                <span class="toc_empty"></span><a href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh286406(v=vs.92)" title="Local Database Best Practices for Windows Phone">Local Database Best Practices for Windows Phone</a>
+            </div>
+            <div class="toclevel2 current" data-toclevel="2" style="padding-left: 34px; ">
+                <span class="toc_empty"></span><a href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh202876(v=vs.92)" title="How to: Create a Basic Local Database Application for Windows Phone">How to: Create a Basic Local Database Application for Windows Phone</a>
+            </div>
+            <div class="toclevel2" data-toclevel="2" style="padding-left: 34px; ">
+                <span class="toc_empty"></span><a href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh286405(v=vs.92)" title="How to: Create a Local Database Application with MVVM for Windows Phone">How to: Create a Local Database Application with MVVM for Windows Phone</a>
+            </div>
+            <div class="toclevel2" data-toclevel="2" style="padding-left: 34px; ">
+                <span class="toc_empty"></span><a href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh286411(v=vs.92)" title="How to: Deploy a Reference Database with a Windows Phone Application">How to: Deploy a Reference Database with a Windows Phone Application</a>
+            </div>
+            <div class="toclevel2" data-toclevel="2" style="padding-left: 34px; ">
+                <span class="toc_empty"></span><a href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh394022(v=vs.92)" title="Walkthrough: Updating a Local Database Application for Windows Phone">Walkthrough: Updating a Local Database Application for Windows Phone</a>
+            </div>
+            <div class="toclevel2" data-toclevel="2" style="padding-left: 34px; ">
+                <span class="toc_empty"></span><a href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh394018(v=vs.92)" title="Local Database Migration Overview for Windows Phone">Local Database Migration Overview for Windows Phone</a>
+            </div>
+            <div class="toclevel2" data-toclevel="2" style="padding-left: 34px; ">
+                <span class="toc_empty"></span><a href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh202861(v=vs.92)" title="Local Database Connection Strings for Windows Phone">Local Database Connection Strings for Windows Phone</a>
+            </div>
+            <div class="toclevel2" data-toclevel="2" style="padding-left: 34px; ">
+                <span class="toc_empty"></span><a href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh202872(v=vs.92)" title="LINQ to SQL Support for Windows Phone">LINQ to SQL Support for Windows Phone</a>
+            </div>
+</div></div>
+<div id="content">
+
+    
+
+    
+    
+
+    
+
+    
+
+        
+
+<div class="topic" xmlns="http://www.w3.org/1999/xhtml">
+  <h1 class="title">How to: Create a Basic Local Database Application for Windows Phone</h1>
+  
+  <div class="lw_vs">
+    <div id="curversion">
+      <strong>
+            Windows Phone 
+        </strong>
+    </div>
+  <div id="ratingCounterSeperator" class="cl_lw_vs_seperator" style="display: block; "></div><div id="ratingCounter" style="margin: 0px 0px 0px 13px; display: block; ">
+        <span id="rcA" class="ratingText">
+            28 out of 43 rated this helpful <span id="rateThisPrefix">- </span><a id="rateThisTopic" href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh202876(v=vs.92).aspx#feedback" title="Rate this topic">Rate this topic</a>
+            
+        </span>
+    </div></div>
+  <div style="clear:both;"></div>
+  
+  <div id="mainSection">
+      <div id="mainBody">
+        
+        
+        <p></p> <p>August 06, 2012</p><div class="introduction"><p>With Windows&nbsp;Phone OS&nbsp;7.1, you can store relational data in a <span class="parameter">local database</span> that resides in your application’s isolated storage container. This topic walks you through creating a basic single-page to-do list application that uses a local database for storing data. For more information about using a local database in your Windows&nbsp;Phone application, see <span><a href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh202860(v=vs.92).aspx">Local Database Overview for Windows Phone</a></span>.</p><div class="alert"><table><tbody><tr><th><img id="alert_note" alt="Tip" src="./How to  Create a Basic Local Database Application_files/IC101471.gif" title="Tip" xmlns=""><strong>Tip:</strong></th></tr><tr><td><p>To implement this application with an additional database table and application page, the Pivot control, and the Silverlight for Windows Phone Toolkit, while using the Model-View-ViewModel (MVVM) pattern, see <span><a href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh286405(v=vs.92).aspx">How to: Create a Local Database Application with MVVM for Windows Phone</a></span>.</p></td></tr></tbody></table></div><p>This topic covers the following major steps:</p><ol><li><p><span><a href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh202876(v=vs.92).aspx#BKMK_CreatingtheApplicationUI">Creating the Application UI</a></span></p></li><li><p><span><a href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh202876(v=vs.92).aspx#BKMK_BuildingtheDataContext">Building the Data Context</a></span></p></li><li><p><span><a href="./How to  Create a Basic Local Database Application_files/How to  Create a Basic Local Database Application.htm">Creating the Database</a></span></p></li><li><p><span><a href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh202876(v=vs.92).aspx#BKMK_CompletingtheApplication">Completing the Application</a></span></p></li></ol><p>The following image shows an example of what the application may look like for an aspiring developer.</p><img id="AP_Con_IStorage_DB2" alt="AP_Con_IStorage_DB2" src="./How to  Create a Basic Local Database Application_files/IC505458.png" title="AP_Con_IStorage_DB2" xmlns=""><p>Entering text in the text box and touching <span class="label">add</span> adds “to-do” items to the list in the application. Touching the delete icon removes items from the list. Because the to-do items are saved in a local database, the values in the list will persist between application launches.</p><div class="alert"><table><tbody><tr><th><img id="alert_note" alt="Note" src="./How to  Create a Basic Local Database Application_files/IC101471.gif" title="Note" xmlns=""><strong>Note:</strong></th></tr><tr><td><p>
+    The steps in the following procedure are for Visual Studio&nbsp;2010 Express for
+    Windows Phone. You may see some minor variations in menu commands or window layouts when you are using the add-in
+    for Visual Studio&nbsp;2010 Professional or Visual Studio&nbsp;2010 Ultimate.
+  </p></td></tr></tbody></table></div></div><a id="BKMK_CreatingtheApplicationUI"></a><div xmlns=""><script type="text/javascript">if (!MTPS) var MTPS = {};if (!MTPS.LocalizedStrings) MTPS.LocalizedStrings = {}; MTPS.LocalizedStrings.ExpandButtonTooltip = 'Expand'; MTPS.LocalizedStrings.CollapseButtonTooltip = 'Collapse';</script><div class="LW_CollapsibleArea_TitleDiv"><div><a href="javascript:void(0)" class="LW_CollapsibleArea_TitleAhref" title="Collapse"><span class="cl_CollapsibleArea_expanding LW_CollapsibleArea_Img"></span><span class="LW_CollapsibleArea_Title">Creating the Application UI</span></a><div class="LW_CollapsibleArea_HrDiv"><hr class="LW_CollapsibleArea_Hr"></div></div></div><div class="sectionblock"><a id="sectionToggle0" xmlns="http://www.w3.org/1999/xhtml">
+  
+</a>
+<p xmlns="http://www.w3.org/1999/xhtml">In this section, you create the application project and prepare the user interface.</p>
+<h3 class="procedureSubHeading" xmlns="http://www.w3.org/1999/xhtml">To create the application UI</h3>
+<div class="subSection" xmlns="http://www.w3.org/1999/xhtml">
+  <ol>
+    <li>
+      <p>In Visual Studio&nbsp;2010 Express for Windows&nbsp;Phone, create a new project by selecting the <span class="label">File | New Project</span> menu command.</p>
+    </li>
+    <li>
+      <p>The <span class="label">New Project</span> window is displayed. Expand the <span class="label">Visual C#</span> templates, and then select the <span class="label">Silverlight for Windows Phone</span> templates.</p>
+    </li>
+    <li>
+      <p>Select the <span class="label">Windows Phone Application</span> template. Fill in the <span class="label">Name</span> box with a name of your choice.</p>
+    </li>
+    <li>
+      <p>Click <span class="label">OK</span>. The <span class="label">New Windows Phone Application</span> window is displayed.</p>
+    </li>
+    <li>
+      <p>In the <span class="label">Target Windows Phone Version</span> menu, ensure that Windows&nbsp;Phone&nbsp;7.1 is selected.</p>
+    </li>
+    <li>
+      <p>Click <span class="label">OK</span>. A new project is created, and <span class="label">MainPage.xaml</span> is opened in the Visual Studio designer window.</p>
+    </li>
+    <li>
+      <p>From the <span class="label">Project</span> menu, select <span class="label">Add Existing Item</span>. This opens the <span class="label">Add Existing Item</span> menu, from which we can select an icon for deleting to-do items.</p>
+    </li>
+    <li>
+      <p>In the <span class="label">Add Existing Item</span> window, navigate to one of the following paths and select the icon named <span class="label">appbar.delete.rest.png</span>. This icon is designed for a dark background and is colored white; the icon may appear to be blank on the white background of the <span class="label">Add Existing Item</span> window.</p>
+      <ul>
+        <li>
+          <p>
+            <span class="label">64-bit Operating Systems</span>: <span class="code">C:\Program Files (x86)\Microsoft SDKs\Windows Phone\v7.1\Icons\dark</span></p>
+        </li>
+        <li>
+          <p>
+            <span class="label">32-bit Operating Systems</span>: <span class="code">C:\Program Files\Microsoft SDKs\Windows Phone\v7.1\Icons\dark</span></p>
+        </li>
+      </ul>
+      <div class="alert">
+        <table>
+          <tbody><tr>
+            <th>
+              
+              <img id="alert_note" alt="Note" src="./How to  Create a Basic Local Database Application_files/IC101471.gif" title="Note" xmlns="">
+              <strong>Note:</strong>
+            </th>
+          </tr>
+          <tr>
+            <td>
+              <p>This step assumes a default installation of Visual Studio. If you installed it in a different location, find the icon in the corresponding location.</p>
+            </td>
+          </tr>
+        </tbody></table>
+      </div>
+    </li>
+    <li>
+      <p>Click <span class="label">Add</span>. This adds the icon to the list in <span><span class="input">Solution Explorer</span></span>.</p>
+    </li>
+    <li>
+      <p>In <span class="label">Solution Explorer</span>, right-click the icon and set the file properties so that it is built as <span class="label">Content</span> and always copied to the output directory (<span class="label">Copy always</span>).</p>
+    </li>
+    <li>
+      <p>On <span><span class="input">MainPage.xaml</span></span>, remove the XAML code for the <span><span class="input">Grid</span></span> named <span class="code">LayoutRoot</span> and replace it with the following code.</p>
+<div class="codeSnippetContainer" xmlns="">
+    <div class="codeSnippetContainerTabs">
+        
+    </div>
+    <div class="codeSnippetContainerCodeContainer">
+        <div class="codeSnippetToolBar">
+            <div class="codeSnippetToolBarText">
+                <a name="CodeSnippetCopyLink" style="display: none;" title="Copy to clipboard." href="javascript:CodeSnippet_CopyCode('CodeSnippetContainerCode_6880064d-68a0-4443-9937-665c66690331');">Copy</a>
+            </div>
+        </div>
+        <div id="CodeSnippetContainerCode_6880064d-68a0-4443-9937-665c66690331" class="codeSnippetContainerCode" dir="ltr">
+            <div style="color:Black;"><pre>&lt;!--LayoutRoot is the root grid where all page content is placed.--&gt;
+    &lt;Grid x:Name="LayoutRoot" Background="Transparent"&gt;
+        &lt;Grid.RowDefinitions&gt;
+            &lt;RowDefinition Height="Auto"/&gt;
+            &lt;RowDefinition Height="*"/&gt;
+        &lt;/Grid.RowDefinitions&gt;
+
+        &lt;!--TitlePanel contains the name of the application and page title.--&gt;
+        &lt;StackPanel x:Name="TitlePanel" Grid.Row="0" Margin="12,17,0,28"&gt;
+            &lt;TextBlock x:Name="ApplicationTitle" Text="LOCAL DATABASE EXAMPLE" Style="{StaticResource PhoneTextNormalStyle}"/&gt;
+            &lt;TextBlock x:Name="PageTitle" Text="to-do list" Margin="9,-7,0,0" Style="{StaticResource PhoneTextTitle1Style}"/&gt;
+        &lt;/StackPanel&gt;
+
+        &lt;!--ContentPanel - place additional content here.--&gt;
+        &lt;Grid x:Name="ContentPanel" Grid.Row="1" Margin="12,0,12,0"&gt;
+            &lt;Grid.RowDefinitions&gt;
+                &lt;RowDefinition Height="Auto" /&gt;
+                &lt;RowDefinition Height="Auto" /&gt;
+            &lt;/Grid.RowDefinitions&gt;
+            
+            &lt;!-- Bind the list box to the observable collection. --&gt;
+            &lt;ListBox x:Name="toDoItemsListBox" ItemsSource="{Binding ToDoItems}" 
+                     Grid.Row="0" Margin="12, 0, 12, 0" Width="440"&gt;
+                &lt;ListBox.ItemTemplate&gt;
+                    &lt;DataTemplate&gt;
+                        &lt;Grid HorizontalAlignment="Stretch" Width="440"&gt;
+                            &lt;Grid.ColumnDefinitions&gt;
+                                &lt;ColumnDefinition Width="50" /&gt;
+                                &lt;ColumnDefinition Width="*" /&gt;                               
+                                &lt;ColumnDefinition Width="100" /&gt;                                
+                            &lt;/Grid.ColumnDefinitions&gt;
+                            &lt;CheckBox
+                                IsChecked="{Binding IsComplete, Mode=TwoWay}"
+                                Grid.Column="0"
+                                VerticalAlignment="Center"/&gt;
+                            &lt;TextBlock
+                                Text="{Binding ItemName}"
+                                FontSize="{StaticResource PhoneFontSizeLarge}"
+                                Grid.Column="1"
+                                VerticalAlignment="Center"/&gt;
+                            &lt;Button
+                                Grid.Column="2"
+                                x:Name="deleteTaskButton"
+                                BorderThickness="0"                                
+                                Margin="0"
+                                Click="deleteTaskButton_Click"&gt;
+                                &lt;Image Source="appbar.delete.rest.png"/&gt;                                
+                            &lt;/Button&gt;
+                        &lt;/Grid&gt;
+                    &lt;/DataTemplate&gt;
+                &lt;/ListBox.ItemTemplate&gt;
+            &lt;/ListBox&gt;      
+            
+            &lt;Grid Grid.Row="1"&gt;                
+                &lt;Grid.ColumnDefinitions&gt;
+                    &lt;ColumnDefinition Width="*" /&gt;
+                    &lt;ColumnDefinition Width="Auto" /&gt;
+                &lt;/Grid.ColumnDefinitions&gt;
+                &lt;TextBox
+                    x:Name="newToDoTextBox"                    
+                    Grid.Column="0"
+                    Text="add new task"
+                    FontFamily="{StaticResource PhoneFontFamilyLight}"                    
+                    GotFocus="newToDoTextBox_GotFocus"/&gt;
+                &lt;Button 
+                    Content="add"
+                    Grid.Column="1"
+                    x:Name="newToDoAddButton"
+                    Click="newToDoAddButton_Click"/&gt;                
+            &lt;/Grid&gt;
+        &lt;/Grid&gt;
+    &lt;/Grid&gt;
+
+</pre></div>
+            
+        </div>
+    </div>
+</div>
+<p>The XAML code adds two <span><span class="input">Grid</span></span> elements to the application. One grid contains the <span class="code">toDoItemsListBox</span> that displays to-do items. As more to-do items are bound to the list, the <span><span class="input">ListBox</span></span> increases in size, pushing the second grid further down the screen. The other <span><span class="input">Grid</span></span> element contains the <span class="code">newToDoTextBox</span> and a <span><span class="input">Button</span></span> for entering new to-do items.</p></li>
+  </ol>
+</div></div></div><a id="BKMK_BuildingtheDataContext"></a><div xmlns=""><div class="LW_CollapsibleArea_TitleDiv"><div><a href="javascript:void(0)" class="LW_CollapsibleArea_TitleAhref" title="Collapse"><span class="cl_CollapsibleArea_expanding LW_CollapsibleArea_Img"></span><span class="LW_CollapsibleArea_Title">Building the Data Context</span></a><div class="LW_CollapsibleArea_HrDiv"><hr class="LW_CollapsibleArea_Hr"></div></div></div><div class="sectionblock"><a id="sectionToggle1" xmlns="http://www.w3.org/1999/xhtml">
+  
+</a>
+<p xmlns="http://www.w3.org/1999/xhtml">In this section, you specify an object model that determines the database schema and you create the data context.</p>
+<h3 class="procedureSubHeading" xmlns="http://www.w3.org/1999/xhtml">To build the data context</h3>
+<div class="subSection" xmlns="http://www.w3.org/1999/xhtml">
+  <ol>
+    <li>
+      <p>Open the code-behind file for the main page, named <span><span class="input">MainPage.xaml.cs</span></span>. This is the page that will contain most of the application logic. This application was deliberately kept to a single page for simplicity. A real-world application will often use the Model-View-ViewModel (MVVM) programming pattern. For more information, see <span><a href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/gg521153(v=vs.92).aspx">Implementing the Model-View-ViewModel Pattern in a Windows Phone Application</a></span>.</p>
+    </li>
+    <li>
+      <p>This application requires references to the LINQ to SQL assembly for Windows&nbsp;Phone. From the <span class="label">Project</span> menu, click <span class="label">Add Reference</span>, select <span class="label">System.Data.Linq</span> from the <span class="label">.NET</span> tab, and then click <span class="label">OK</span>. </p>
+    </li>
+    <li>
+      <p>At the top of the page, add the following directives.</p>
+<div class="codeSnippetContainer" xmlns="">
+    <div class="codeSnippetContainerTabs">
+        
+    </div>
+    <div class="codeSnippetContainerCodeContainer">
+        <div class="codeSnippetToolBar">
+            <div class="codeSnippetToolBarText">
+                <a name="CodeSnippetCopyLink" style="display: none;" title="Copy to clipboard." href="javascript:CodeSnippet_CopyCode('CodeSnippetContainerCode_e37e26a2-db82-4b03-9978-6718e8beef52');">Copy</a>
+            </div>
+        </div>
+        <div id="CodeSnippetContainerCode_e37e26a2-db82-4b03-9978-6718e8beef52" class="codeSnippetContainerCode" dir="ltr">
+            <div style="color:Black;"><pre>using System.Data.Linq;
+using System.Data.Linq.Mapping;
+using System.ComponentModel;
+using System.Collections.ObjectModel;
+
+</pre></div>
+            
+        </div>
+    </div>
+</div>
+</li>
+    <li>
+      <p>Below the <span class="code">MainPage</span> class, add the following code. This is an entity class named <span class="code">ToDoItem</span> that represents the database table of the application in the local database. The class implements <span class="code">INotifyPropertyChanged</span> for change tracking. Implementing <span class="code">INotifyPropertyChanging</span> helps limit memory consumption related to change tracking. The table attribute, <span class="code">[Table]</span>, indicates to the LINQ to SQL runtime to map the class to a local database table.</p>
+<div class="codeSnippetContainer" xmlns="">
+    <div class="codeSnippetContainerTabs">
+        <div class="codeSnippetContainerTabSingle" dir="ltr"><a>C#</a></div>
+    </div>
+    <div class="codeSnippetContainerCodeContainer">
+        <div class="codeSnippetToolBar">
+            <div class="codeSnippetToolBarText">
+                <a name="CodeSnippetCopyLink" style="display: none;" title="Copy to clipboard." href="javascript:CodeSnippet_CopyCode('CodeSnippetContainerCode_fbc403bf-c3d4-47b3-8fe5-84ebe240f907');">Copy</a>
+            </div>
+        </div>
+        <div id="CodeSnippetContainerCode_fbc403bf-c3d4-47b3-8fe5-84ebe240f907" class="codeSnippetContainerCode" dir="ltr">
+            <div style="color:Black;"><pre>[Table]
+<span style="color:Blue;">public</span> <span style="color:Blue;">class</span> ToDoItem : INotifyPropertyChanged, INotifyPropertyChanging
+{
+<span style="color:Green;">// Define ID: private field, public property and database column.</span>
+<span style="color:Blue;">private</span> <span style="color:Blue;">int</span> _toDoItemId;
+
+[Column(IsPrimaryKey = <span style="color:Blue;">true</span>, IsDbGenerated = <span style="color:Blue;">true</span>, DbType = <span style="color:#A31515;">"INT NOT NULL Identity"</span>, CanBeNull = <span style="color:Blue;">false</span>, AutoSync = AutoSync.OnInsert)]
+<span style="color:Blue;">public</span> <span style="color:Blue;">int</span> ToDoItemId
+{
+    <span style="color:Blue;">get</span>
+    {
+        <span style="color:Blue;">return</span> _toDoItemId;
+    }
+    <span style="color:Blue;">set</span>
+    {
+        <span style="color:Blue;">if</span> (_toDoItemId != value)
+        {
+            NotifyPropertyChanging(<span style="color:#A31515;">"ToDoItemId"</span>);
+            _toDoItemId = value;
+            NotifyPropertyChanged(<span style="color:#A31515;">"ToDoItemId"</span>);
+        }
+    }
+}
+
+<span style="color:Green;">// Define item name: private field, public property and database column.</span>
+<span style="color:Blue;">private</span> <span style="color:Blue;">string</span> _itemName;
+
+[Column]
+<span style="color:Blue;">public</span> <span style="color:Blue;">string</span> ItemName
+{
+    <span style="color:Blue;">get</span>
+    {
+        <span style="color:Blue;">return</span> _itemName;
+    }
+    <span style="color:Blue;">set</span>
+    {
+        <span style="color:Blue;">if</span> (_itemName != value)
+        {
+            NotifyPropertyChanging(<span style="color:#A31515;">"ItemName"</span>);
+            _itemName = value;
+            NotifyPropertyChanged(<span style="color:#A31515;">"ItemName"</span>);
+        }
+    }
+}
+
+<span style="color:Green;">// Define completion value: private field, public property and database column.</span>
+<span style="color:Blue;">private</span> <span style="color:Blue;">bool</span> _isComplete;
+
+[Column]
+<span style="color:Blue;">public</span> <span style="color:Blue;">bool</span> IsComplete
+{
+    <span style="color:Blue;">get</span>
+    {
+        <span style="color:Blue;">return</span> _isComplete;
+    }
+    <span style="color:Blue;">set</span>
+    {
+        <span style="color:Blue;">if</span> (_isComplete != value)
+        {
+            NotifyPropertyChanging(<span style="color:#A31515;">"IsComplete"</span>);
+            _isComplete = value;
+            NotifyPropertyChanged(<span style="color:#A31515;">"IsComplete"</span>);
+        }
+    }
+}
+<span style="color:Green;">// Version column aids update performance.</span>
+[Column(IsVersion = <span style="color:Blue;">true</span>)]
+<span style="color:Blue;">private</span> Binary _version;
+
+<span style="color:Blue;">#region</span> INotifyPropertyChanged Members
+
+<span style="color:Blue;">public</span> <span style="color:Blue;">event</span> PropertyChangedEventHandler PropertyChanged;
+
+<span style="color:Green;">// Used to notify the page that a data context property changed</span>
+<span style="color:Blue;">private</span> <span style="color:Blue;">void</span> NotifyPropertyChanged(<span style="color:Blue;">string</span> propertyName)
+{
+    <span style="color:Blue;">if</span> (PropertyChanged != <span style="color:Blue;">null</span>)
+    {
+        PropertyChanged(<span style="color:Blue;">this</span>, <span style="color:Blue;">new</span> PropertyChangedEventArgs(propertyName));
+    }
+}
+
+<span style="color:Blue;">#endregion</span>
+
+<span style="color:Blue;">#region</span> INotifyPropertyChanging Members
+
+<span style="color:Blue;">public</span> <span style="color:Blue;">event</span> PropertyChangingEventHandler PropertyChanging;
+
+<span style="color:Green;">// Used to notify the data context that a data context property is about to change</span>
+<span style="color:Blue;">private</span> <span style="color:Blue;">void</span> NotifyPropertyChanging(<span style="color:Blue;">string</span> propertyName)
+{
+    <span style="color:Blue;">if</span> (PropertyChanging != <span style="color:Blue;">null</span>)
+    {
+        PropertyChanging(<span style="color:Blue;">this</span>, <span style="color:Blue;">new</span> PropertyChangingEventArgs(propertyName));
+    }
+}
+
+<span style="color:Blue;">#endregion</span>
+}
+
+</pre></div>
+            
+        </div>
+    </div>
+</div>
+<p>The <span class="code">ToDoItem</span> class has three public properties that correspond to three database columns:</p><ul><li><p><span class="code">ToDoItemId</span>: an identifier column that is automatically populated by the database. This column is also the primary key, for which a database index is automatically created. These settings and more are specified with the LINQ to SQL <span class="code">Column</span> mapping attribute written above the property syntax.</p></li><li><p><span class="code">ItemName</span>: a column to store the text of the to-do item.</p></li><li><p><span class="code">IsComplete</span>: a column to store the completion state of the to-do item.</p></li></ul><div class="alert"><table><tbody><tr><th><img id="alert_caution" alt="Important note" src="./How to  Create a Basic Local Database Application_files/IC46226.gif" title="Important note" xmlns=""><strong>Important Note:</strong></th></tr><tr><td><p>To limit memory consumption required for change tracking, always implement the <span class="code">INotifyPropertyChanging</span> interface on the objects in your data context.</p></td></tr></tbody></table></div></li>
+    <li>
+      <p>Below the <span class="code">MainPage</span> class, add the following code. This is a class named <span class="code">ToDoDataContext</span>. This class inherits from <span class="code">DataContext</span> and is referred to as the data context. Most importantly, this code calls the base constructor and declares the database table named <span class="code">ToDoItems</span>.</p>
+<div class="codeSnippetContainer" xmlns="">
+    <div class="codeSnippetContainerTabs">
+        <div class="codeSnippetContainerTabSingle" dir="ltr"><a>C#</a></div>
+    </div>
+    <div class="codeSnippetContainerCodeContainer">
+        <div class="codeSnippetToolBar">
+            <div class="codeSnippetToolBarText">
+                <a name="CodeSnippetCopyLink" style="display: none;" title="Copy to clipboard." href="javascript:CodeSnippet_CopyCode('CodeSnippetContainerCode_529422db-c0d4-43a1-aca4-54090cf038da');">Copy</a>
+            </div>
+        </div>
+        <div id="CodeSnippetContainerCode_529422db-c0d4-43a1-aca4-54090cf038da" class="codeSnippetContainerCode" dir="ltr">
+            <div style="color:Black;"><pre><span style="color:Blue;">public</span> <span style="color:Blue;">class</span> ToDoDataContext : DataContext
+{
+    <span style="color:Green;">// Specify the connection string as a static, used in main page and app.xaml.</span>
+    <span style="color:Blue;">public</span> <span style="color:Blue;">static</span> <span style="color:Blue;">string</span> DBConnectionString = <span style="color:#A31515;">"Data Source=isostore:/ToDo.sdf"</span>;
+
+    <span style="color:Green;">// Pass the connection string to the base class.</span>
+    <span style="color:Blue;">public</span> ToDoDataContext(<span style="color:Blue;">string</span> connectionString)
+        : <span style="color:Blue;">base</span>(connectionString)
+    { }
+
+    <span style="color:Green;">// Specify a single table for the to-do items.</span>
+    <span style="color:Blue;">public</span> Table&lt;ToDoItem&gt; ToDoItems;
+}
+
+</pre></div>
+            
+        </div>
+    </div>
+</div>
+<div class="alert"><table><tbody><tr><th><img id="alert_note" alt="Note" src="./How to  Create a Basic Local Database Application_files/IC101471.gif" title="Note" xmlns=""><strong>Note:</strong></th></tr><tr><td><p>The database connection string is not required to be a static field; it is just for convenience in this particular example. For more information about connection strings, see <span><a href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh202861(v=vs.92).aspx">Local Database Connection Strings for Windows Phone</a></span>.</p></td></tr></tbody></table></div></li>
+  </ol>
+</div></div></div><a id="BKMK_CreatingtheDatabase"></a><div xmlns=""><div class="LW_CollapsibleArea_TitleDiv"><div><a href="javascript:void(0)" class="LW_CollapsibleArea_TitleAhref" title="Collapse"><span class="cl_CollapsibleArea_expanding LW_CollapsibleArea_Img"></span><span class="LW_CollapsibleArea_Title">Creating the Database</span></a><div class="LW_CollapsibleArea_HrDiv"><hr class="LW_CollapsibleArea_Hr"></div></div></div><div class="sectionblock"><a id="sectionToggle2" xmlns="http://www.w3.org/1999/xhtml">
+  
+</a>
+<p xmlns="http://www.w3.org/1999/xhtml">In this section, you add the code that creates the database if it does not exist.</p>
+<h3 class="procedureSubHeading" xmlns="http://www.w3.org/1999/xhtml">To create the database</h3>
+<div class="subSection" xmlns="http://www.w3.org/1999/xhtml">
+  <ol>
+    <li>
+      <p>Open the code-behind file for the application, named <span><span class="input">App.xaml.cs</span></span>. This contains code for the application object.</p>
+    </li>
+    <li>
+      <p>In the constructor of the application object, named <span class="code">App()</span>, add the following code at the end of the method. This database-creation code will be added here so that the database will be present before code from the main page runs.</p>
+<div class="codeSnippetContainer" xmlns="">
+    <div class="codeSnippetContainerTabs">
+        <div class="codeSnippetContainerTabSingle" dir="ltr"><a>C#</a></div>
+    </div>
+    <div class="codeSnippetContainerCodeContainer">
+        <div class="codeSnippetToolBar">
+            <div class="codeSnippetToolBarText">
+                <a name="CodeSnippetCopyLink" style="display: none;" title="Copy to clipboard." href="javascript:CodeSnippet_CopyCode('CodeSnippetContainerCode_d400a571-e56e-4f48-906f-80d0ec9d568f');">Copy</a>
+            </div>
+        </div>
+        <div id="CodeSnippetContainerCode_d400a571-e56e-4f48-906f-80d0ec9d568f" class="codeSnippetContainerCode" dir="ltr">
+            <div style="color:Black;"><pre><span style="color:Green;">// Create the database if it does not exist.</span>
+<span style="color:Blue;">using</span> (ToDoDataContext db = <span style="color:Blue;">new</span> ToDoDataContext(ToDoDataContext.DBConnectionString))
+{
+    <span style="color:Blue;">if</span> (db.DatabaseExists() == <span style="color:Blue;">false</span>)
+    {
+        <span style="color:Green;">//Create the database</span>
+        db.CreateDatabase();
+    }
+}
+
+</pre></div>
+            
+        </div>
+    </div>
+</div>
+<p>In the constructor of the <span class="code">ToDoDataContext</span> class, the static field for the connection string is used for convenience. This is equivalent to passing the value <span class="code">"Data Source=isostore:/ToDo.sdf"</span> to the constructor.</p></li>
+  </ol>
+</div></div></div><a id="BKMK_CompletingtheApplication"></a><div xmlns=""><div class="LW_CollapsibleArea_TitleDiv"><div><a href="javascript:void(0)" class="LW_CollapsibleArea_TitleAhref" title="Collapse"><span class="cl_CollapsibleArea_expanding LW_CollapsibleArea_Img"></span><span class="LW_CollapsibleArea_Title">Completing the Application</span></a><div class="LW_CollapsibleArea_HrDiv"><hr class="LW_CollapsibleArea_Hr"></div></div></div><div class="sectionblock"><a id="sectionToggle3" xmlns="http://www.w3.org/1999/xhtml">
+  
+</a>
+<p xmlns="http://www.w3.org/1999/xhtml">In this section, you complete the remaining portions of the application code.</p>
+<h3 class="procedureSubHeading" xmlns="http://www.w3.org/1999/xhtml">To complete the application</h3>
+<div class="subSection" xmlns="http://www.w3.org/1999/xhtml">
+  <ol>
+    <li>
+      <p>Open the code-behind file for the main page, named <span><span class="input">MainPage.xaml.cs</span></span>. This file will contain the remainder of the application code.</p>
+    </li>
+    <li>
+      <p>Replace the <span class="code">MainPage</span> class with the following code. To support data-binding, this code adds the <span class="code">INotifyPropertyChanged</span> interface to the signature of the <span class="code">MainPage</span> class and the corresponding <span class="code">INotifyPropertyChanged</span> members.</p>
+<div class="codeSnippetContainer" xmlns="">
+    <div class="codeSnippetContainerTabs">
+        <div class="codeSnippetContainerTabSingle" dir="ltr"><a>C#</a></div>
+    </div>
+    <div class="codeSnippetContainerCodeContainer">
+        <div class="codeSnippetToolBar">
+            <div class="codeSnippetToolBarText">
+                <a name="CodeSnippetCopyLink" style="display: none;" title="Copy to clipboard." href="javascript:CodeSnippet_CopyCode('CodeSnippetContainerCode_e826afd5-0ea6-4023-83ea-6fea30a7b975');">Copy</a>
+            </div>
+        </div>
+        <div id="CodeSnippetContainerCode_e826afd5-0ea6-4023-83ea-6fea30a7b975" class="codeSnippetContainerCode" dir="ltr">
+            <div style="color:Black;"><pre><span style="color:Blue;">public</span> <span style="color:Blue;">partial</span> <span style="color:Blue;">class</span> MainPage : PhoneApplicationPage, INotifyPropertyChanged
+{
+
+    <span style="color:Green;">// Constructor</span>
+    <span style="color:Blue;">public</span> MainPage()
+    {
+        InitializeComponent();
+    }
+
+
+    <span style="color:Blue;">#region</span> INotifyPropertyChanged Members
+
+    <span style="color:Blue;">public</span> <span style="color:Blue;">event</span> PropertyChangedEventHandler PropertyChanged;
+
+    <span style="color:Green;">// Used to notify Silverlight that a property has changed.</span>
+    <span style="color:Blue;">private</span> <span style="color:Blue;">void</span> NotifyPropertyChanged(<span style="color:Blue;">string</span> propertyName)
+    {
+        <span style="color:Blue;">if</span> (PropertyChanged != <span style="color:Blue;">null</span>)
+        {
+            PropertyChanged(<span style="color:Blue;">this</span>, <span style="color:Blue;">new</span> PropertyChangedEventArgs(propertyName));
+        }
+    }
+    <span style="color:Blue;">#endregion</span>
+}
+
+</pre></div>
+            
+        </div>
+    </div>
+</div>
+</li>
+    <li>
+      <p>In the <span class="code">MainPage</span> class, above the class constructor, add the following code. This code declares a private data context named <span class="code">toDoDB</span> and public property, an <span><span class="input">ObservableCollection</span></span>, named <span class="code">ToDoItems</span>. <span class="code">ToDoItems</span> will be used to for binding data to the UI.</p>
+<div class="codeSnippetContainer" xmlns="">
+    <div class="codeSnippetContainerTabs">
+        <div class="codeSnippetContainerTabSingle" dir="ltr"><a>C#</a></div>
+    </div>
+    <div class="codeSnippetContainerCodeContainer">
+        <div class="codeSnippetToolBar">
+            <div class="codeSnippetToolBarText">
+                <a name="CodeSnippetCopyLink" style="display: none;" title="Copy to clipboard." href="javascript:CodeSnippet_CopyCode('CodeSnippetContainerCode_e9df90ab-dedc-49a3-ae9d-76997f0b4531');">Copy</a>
+            </div>
+        </div>
+        <div id="CodeSnippetContainerCode_e9df90ab-dedc-49a3-ae9d-76997f0b4531" class="codeSnippetContainerCode" dir="ltr">
+            <div style="color:Black;"><pre><span style="color:Green;">// Data context for the local database</span>
+<span style="color:Blue;">private</span> ToDoDataContext toDoDB;
+
+<span style="color:Green;">// Define an observable collection property that controls can bind to.</span>
+<span style="color:Blue;">private</span> ObservableCollection&lt;ToDoItem&gt; _toDoItems;
+<span style="color:Blue;">public</span> ObservableCollection&lt;ToDoItem&gt; ToDoItems
+{
+    <span style="color:Blue;">get</span>
+    {
+        <span style="color:Blue;">return</span> _toDoItems;
+    }
+    <span style="color:Blue;">set</span>
+    {
+        <span style="color:Blue;">if</span> (_toDoItems != value)
+        {
+            _toDoItems = value;
+            NotifyPropertyChanged(<span style="color:#A31515;">"ToDoItems"</span>);
+        }
+    }
+}
+
+</pre></div>
+            
+        </div>
+    </div>
+</div>
+</li>
+    <li>
+      <p>Inside the <span class="code">MainPage</span> class constructor, add the following code below the call to <span class="code">InitializeComponent</span>. This code instantiates the (local database) data context, again using the static connection string <span class="code">DBConnectionString</span>, and sets the main page as the root of the (page) data context.</p>
+<div class="codeSnippetContainer" xmlns="">
+    <div class="codeSnippetContainerTabs">
+        <div class="codeSnippetContainerTabSingle" dir="ltr"><a>C#</a></div>
+    </div>
+    <div class="codeSnippetContainerCodeContainer">
+        <div class="codeSnippetToolBar">
+            <div class="codeSnippetToolBarText">
+                <a name="CodeSnippetCopyLink" style="display: none;" title="Copy to clipboard." href="javascript:CodeSnippet_CopyCode('CodeSnippetContainerCode_2e688e24-ece8-4f49-ad52-a2a77131a7af');">Copy</a>
+            </div>
+        </div>
+        <div id="CodeSnippetContainerCode_2e688e24-ece8-4f49-ad52-a2a77131a7af" class="codeSnippetContainerCode" dir="ltr">
+            <div style="color:Black;"><pre><span style="color:Green;">// Connect to the database and instantiate data context.</span>
+toDoDB = <span style="color:Blue;">new</span> ToDoDataContext(ToDoDataContext.DBConnectionString);
+            
+<span style="color:Green;">// Data context and observable collection are children of the main page.</span>
+<span style="color:Blue;">this</span>.DataContext = <span style="color:Blue;">this</span>;
+
+</pre></div>
+            
+        </div>
+    </div>
+</div>
+</li>
+    <li>
+      <p>In the <span class="code">MainPage</span> class, below the class constructor, add the following code. When the page is navigated to, this code queries the local database and populates the <span class="code">ToDoItems</span> collection with the results. Because of data binding configured in the XAML, the <span class="code">toDoItemsListBox</span> control will automatically be populated with the corresponding to-do items.</p>
+<div class="codeSnippetContainer" xmlns="">
+    <div class="codeSnippetContainerTabs">
+        <div class="codeSnippetContainerTabSingle" dir="ltr"><a>C#</a></div>
+    </div>
+    <div class="codeSnippetContainerCodeContainer">
+        <div class="codeSnippetToolBar">
+            <div class="codeSnippetToolBarText">
+                <a name="CodeSnippetCopyLink" style="display: none;" title="Copy to clipboard." href="javascript:CodeSnippet_CopyCode('CodeSnippetContainerCode_0f45ec52-9262-4646-82ad-e305a62d2788');">Copy</a>
+            </div>
+        </div>
+        <div id="CodeSnippetContainerCode_0f45ec52-9262-4646-82ad-e305a62d2788" class="codeSnippetContainerCode" dir="ltr">
+            <div style="color:Black;"><pre><span style="color:Blue;">protected</span> <span style="color:Blue;">override</span> <span style="color:Blue;">void</span> OnNavigatedTo(System.Windows.Navigation.NavigationEventArgs e)
+{
+<span style="color:Green;">// Define the query to gather all of the to-do items.</span>
+<span style="color:Blue;">var</span> toDoItemsInDB = <span style="color:Blue;">from</span> ToDoItem todo <span style="color:Blue;">in</span> toDoDB.ToDoItems
+                    <span style="color:Blue;">select</span> todo;
+
+<span style="color:Green;">// Execute the query and place the results into a collection.</span>
+ToDoItems = <span style="color:Blue;">new</span> ObservableCollection&lt;ToDoItem&gt;(toDoItemsInDB);
+            
+    <span style="color:Green;">// Call the base method.</span>
+    <span style="color:Blue;">base</span>.OnNavigatedTo(e);
+}
+
+</pre></div>
+            
+        </div>
+    </div>
+</div>
+</li>
+    <li>
+      <p>In the <span class="code">MainPage</span> class, below the class constructor, add the following code. This code is used for adding to-do items to the database. <span class="code">newToDoTextBox_GotFocus</span> clears the text box before the user enters the text for a new to-do item. <span class="code">newToDoAddButton_Click</span> creates a new <span class="code">ToDoItem</span> object and adds it to the <span class="code">ToDoItems</span> collection and the <span class="code">toDoDB</span> data context. It is not until the page is navigated away from and the <span class="code">SubmitChanges</span> method is called that new to-do items are actually added to the local database.</p>
+<div class="codeSnippetContainer" xmlns="">
+    <div class="codeSnippetContainerTabs">
+        <div class="codeSnippetContainerTabSingle" dir="ltr"><a>C#</a></div>
+    </div>
+    <div class="codeSnippetContainerCodeContainer">
+        <div class="codeSnippetToolBar">
+            <div class="codeSnippetToolBarText">
+                <a name="CodeSnippetCopyLink" style="display: none;" title="Copy to clipboard." href="javascript:CodeSnippet_CopyCode('CodeSnippetContainerCode_d0391b48-e87f-40d1-ab8a-c9bd97cd642d');">Copy</a>
+            </div>
+        </div>
+        <div id="CodeSnippetContainerCode_d0391b48-e87f-40d1-ab8a-c9bd97cd642d" class="codeSnippetContainerCode" dir="ltr">
+            <div style="color:Black;"><pre><span style="color:Blue;">private</span> <span style="color:Blue;">void</span> newToDoTextBox_GotFocus(<span style="color:Blue;">object</span> sender, RoutedEventArgs e)
+{
+    <span style="color:Green;">// Clear the text box when it gets focus.</span>
+    newToDoTextBox.Text = String.Empty;
+}
+
+<span style="color:Blue;">private</span> <span style="color:Blue;">void</span> newToDoAddButton_Click(<span style="color:Blue;">object</span> sender, RoutedEventArgs e)
+{
+    <span style="color:Green;">// Create a new to-do item based on the text box.</span>
+    ToDoItem newToDo = <span style="color:Blue;">new</span> ToDoItem { ItemName = newToDoTextBox.Text };
+
+    <span style="color:Green;">// Add a to-do item to the observable collection.</span>
+    ToDoItems.Add(newToDo);
+            
+    <span style="color:Green;">// Add a to-do item to the local database.</span>
+    toDoDB.ToDoItems.InsertOnSubmit(newToDo);          
+}
+
+<span style="color:Blue;">protected</span> <span style="color:Blue;">override</span> <span style="color:Blue;">void</span> OnNavigatedFrom(System.Windows.Navigation.NavigationEventArgs e)
+{
+    <span style="color:Green;">// Call the base method.</span>
+    <span style="color:Blue;">base</span>.OnNavigatedFrom(e);
+
+    <span style="color:Green;">// Save changes to the database.</span>
+    toDoDB.SubmitChanges();
+}
+
+</pre></div>
+            
+        </div>
+    </div>
+</div>
+<div class="alert"><table><tbody><tr><th><img id="alert_caution" alt="Important note" src="./How to  Create a Basic Local Database Application_files/IC46226.gif" title="Important note" xmlns=""><strong>Important Note:</strong></th></tr><tr><td><p>New items that have been added to the data context are not saved to the database until the <span class="code">SubmitChanges</span> method is called.</p></td></tr></tbody></table></div></li>
+    <li>
+      <p>In the <span class="code">MainPage</span> class, below the class constructor, add the following code. This code is called when the user presses the delete icon. It removes the corresponding to-do item from the <span class="code">ToDoItems</span> collection and the <span class="code">toDoDB</span> data context. It is not until the <span class="code">SubmitChanges</span> method is called that deleted to-do items are actually removed from the local database.</p>
+<div class="codeSnippetContainer" xmlns="">
+    <div class="codeSnippetContainerTabs">
+        <div class="codeSnippetContainerTabSingle" dir="ltr"><a>C#</a></div>
+    </div>
+    <div class="codeSnippetContainerCodeContainer">
+        <div class="codeSnippetToolBar">
+            <div class="codeSnippetToolBarText">
+                <a name="CodeSnippetCopyLink" style="display: none;" title="Copy to clipboard." href="javascript:CodeSnippet_CopyCode('CodeSnippetContainerCode_7e9060e6-68c8-46c9-9491-d17e4dbab4b6');">Copy</a>
+            </div>
+        </div>
+        <div id="CodeSnippetContainerCode_7e9060e6-68c8-46c9-9491-d17e4dbab4b6" class="codeSnippetContainerCode" dir="ltr">
+            <div style="color:Black;"><pre><span style="color:Blue;">private</span> <span style="color:Blue;">void</span> deleteTaskButton_Click(<span style="color:Blue;">object</span> sender, RoutedEventArgs e)
+{
+    <span style="color:Green;">// Cast parameter as a button.</span>
+    <span style="color:Blue;">var</span> button = sender <span style="color:Blue;">as</span> Button;
+
+    <span style="color:Blue;">if</span> (button != <span style="color:Blue;">null</span>)
+    {
+        <span style="color:Green;">// Get a handle for the to-do item bound to the button.</span>
+        ToDoItem toDoForDelete = button.DataContext <span style="color:Blue;">as</span> ToDoItem;
+
+        <span style="color:Green;">// Remove the to-do item from the observable collection.</span>
+        ToDoItems.Remove(toDoForDelete);
+
+        <span style="color:Green;">// Remove the to-do item from the local database.</span>
+        toDoDB.ToDoItems.DeleteOnSubmit(toDoForDelete);
+
+        <span style="color:Green;">// Save changes to the database.</span>
+        toDoDB.SubmitChanges();
+
+        <span style="color:Green;">// Put the focus back to the main page.</span>
+        <span style="color:Blue;">this</span>.Focus();
+    }
+}
+
+</pre></div>
+            
+        </div>
+    </div>
+</div>
+<div class="alert"><table><tbody><tr><th><img id="alert_caution" alt="Important note" src="./How to  Create a Basic Local Database Application_files/IC46226.gif" title="Important note" xmlns=""><strong>Important Note:</strong></th></tr><tr><td><p>Items removed from the data context are not removed from the database until the <span class="code">SubmitChanges</span> method is called.</p></td></tr></tbody></table></div></li>
+    <li>
+      <p>You have now completed the application. Press F5 to start debugging and test the application.</p>
+    </li>
+  </ol>
+</div></div></div><div xmlns=""><div class="LW_CollapsibleArea_TitleDiv"><div><a href="javascript:void(0)" class="LW_CollapsibleArea_TitleAhref" title="Collapse"><span class="cl_CollapsibleArea_expanding LW_CollapsibleArea_Img"></span><span class="LW_CollapsibleArea_Title">See Also</span></a><div class="LW_CollapsibleArea_HrDiv"><hr class="LW_CollapsibleArea_Hr"></div></div></div><div class="sectionblock"><a id="seeAlsoToggle" xmlns="http://www.w3.org/1999/xhtml">
+  
+</a>
+<h4 class="subHeading" xmlns="http://www.w3.org/1999/xhtml">Other Resources</h4>
+<div class="seeAlsoStyle" xmlns="http://www.w3.org/1999/xhtml">
+  <span>
+    <a href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh202860(v=vs.92).aspx">Local Database Overview for Windows Phone</a>
+  </span>
+</div>
+<div class="seeAlsoStyle" xmlns="http://www.w3.org/1999/xhtml">
+  <span>
+    <a href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh286405(v=vs.92).aspx">How to: Create a Local Database Application with MVVM for Windows Phone</a>
+  </span>
+</div>
+<div class="seeAlsoStyle" xmlns="http://www.w3.org/1999/xhtml">
+  <span>
+    <a href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh286406(v=vs.92).aspx">Local Database Best Practices for Windows Phone</a>
+  </span>
+</div>
+<div class="seeAlsoStyle" xmlns="http://www.w3.org/1999/xhtml">
+  <span>
+    <a href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh202861(v=vs.92).aspx">Local Database Connection Strings for Windows Phone</a>
+  </span>
+</div>
+<div class="seeAlsoStyle" xmlns="http://www.w3.org/1999/xhtml">
+  <span>
+    <a href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh202872(v=vs.92).aspx">LINQ to SQL Support for Windows Phone</a>
+  </span>
+</div>
+<div class="seeAlsoStyle" xmlns="http://www.w3.org/1999/xhtml">
+  <a href="http://go.microsoft.com/fwlink/?LinkId=218023">Local Database Sample</a>
+</div>
+<div class="seeAlsoStyle" xmlns="http://www.w3.org/1999/xhtml">
+  <a href="http://go.microsoft.com/fwlink/?LinkId=217645">Windows Phone Training Kit</a>
+</div>
+<div class="seeAlsoStyle" xmlns="http://www.w3.org/1999/xhtml">
+  <span>
+    <a href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/ff626522(v=vs.92).aspx">Local Data Storage for Windows Phone</a>
+  </span>
+</div>
+<div class="seeAlsoStyle" xmlns="http://www.w3.org/1999/xhtml">
+  <span>
+    <a href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/ff402541(v=vs.92).aspx">Isolated Storage Overview for Windows Phone</a>
+  </span>
+</div>
+<div class="seeAlsoStyle" xmlns="http://www.w3.org/1999/xhtml">
+  <a href="http://go.microsoft.com/fwlink/?LinkId=217642">Introduction to LINQ</a>
+</div>
+<div class="seeAlsoStyle" xmlns="http://www.w3.org/1999/xhtml">
+  <a href="http://go.microsoft.com/fwlink/?LinkId=217634">LINQ to SQL Documentation</a>
+</div>
+<div class="seeAlsoStyle" xmlns="http://www.w3.org/1999/xhtml">
+  <a href="http://go.microsoft.com/fwlink/?LinkId=217644">Query Examples (LINQ to SQL)</a>
+</div>
+<div class="seeAlsoStyle" xmlns="http://www.w3.org/1999/xhtml">
+  <span>
+    <a href="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh286408(v=vs.92).aspx">How to: Use the Isolated Storage Explorer Tool</a>
+  </span>
+</div></div></div></div>
+      
+      <p></p>
+    </div>
+</div>
+    
+
+
+
+
+<div id="contentFeedback">
+    <form method="post" action="http://msdn.microsoft.com/en-us/library/feedback/add/hh202876(v=vs.92).aspx">
+        <input name="__RequestVerificationToken" type="hidden" value="3x9jXDr28Pg9ANL2Aux8lUh9/IQTaeV3um64sVyqCwAhObKNhgPJxFfcCqT1xfbDOCSTt1ocILzukPcUj7Hot/ToOR6pEW+d9O/y+gCS28cX/HamhTZxPECTS/hx4KwwDC4nDQ==">
+    <div id="contentFeedbackContainer">
+        <div class="FeedbackTitleContainer">
+            <a name="feedback"></a>
+        Did you find this helpful?
+            <input id="rdIsUsefulYes" name="rdIsUseful" type="radio" value="1" onclick="toggleContentFeedback(&#39;Yes&#39;);"><label for="rdIsUsefulYes">Yes</label>
+            <input id="rdIsUsefulNo" name="rdIsUseful" type="radio" value="0" onclick="toggleContentFeedback(&#39;No&#39;);"><label for="rdIsUsefulNo">No</label>
+        
+        </div>
+        
+            <div id="contentFeedbackQAContainer">
+                
+                    <div id="feedbackListNoContainer" class="FeedbackListContainer">
+                        
+                            <div>
+                                <input id="chkbxNo201" name="chkbxNo" type="checkbox" value="201">
+                                <label for="chkbxNo201">Not accurate</label>
+                            </div>
+                        
+                            <div>
+                                <input id="chkbxNo202" name="chkbxNo" type="checkbox" value="202">
+                                <label for="chkbxNo202">Not enough depth</label>
+                            </div>
+                        
+                            <div>
+                                <input id="chkbxNo203" name="chkbxNo" type="checkbox" value="203">
+                                <label for="chkbxNo203">Need more code examples</label>
+                            </div>
+                        
+                    </div>
+                
+                <div class="FeedbackTellUsMoreContainer">
+                    <textarea id="feedbackText" name="feedbackText" class="TellUsMoreTextBoxSearchLoaded" onfocus="WatermarkFocus(this, &#39;Tell us more...&#39;, &#39;TellUsMoreTextBoxSearch&#39;)" onblur="WatermarkBlur(this, &#39;Tell us more...&#39;, &#39;TellUsMoreTextBoxSearchLoaded&#39;)" onmouseover="TextBoxCharactersCounter(this, document.getElementById(&#39;feedbackTextCounter&#39;), 1500)" onkeydown="TextBoxCharactersCounter(this, document.getElementById(&#39;feedbackTextCounter&#39;), 1500)" onkeyup="TextBoxCharactersCounter(this, document.getElementById(&#39;feedbackTextCounter&#39;), 1500)">Tell us more...</textarea>
+                </div>
+                <span class="counter">(<span id="feedbackTextCounter">1500</span> characters remaining)</span>
+                <input type="hidden" id="returnUrl" name="returnUrl" value="http://msdn.microsoft.com/en-us/library/windowsphone/develop/hh202876(v=vs.92).aspx">
+                <input type="submit" id="submit" value="Submit" title="Click to Submit Feedback" onclick="WatermarkOnSubmit(document.getElementById(&#39;feedbackText&#39;), &#39;Tell us more...&#39;, &#39;TellUsMoreTextBoxSearch&#39;)">
+                <div style="clear: both;"></div>
+            </div>  
+        
+    </div>
+    </form>
+</div>
+
+    
+
+</div>
+
+
+
+        </div>
+        
+        
+    <div style="clear: both;"></div>
+    
+<script type="text/javascript">
+    //<![CDATA[
+    var FeedbackSettings = {
+        feedbackBaseUrl: "http://feedback.windowsphone.com/FeedbackService.svc/",
+        feedbackCdn: "http://feedback.windowsphone.com/feedback/",
+        feedbackClientId: "2000",
+        feedbackExitSurveyId: "1",
+        feedbackMarket: "en-us",
+        feedbackuserloggedIn: "0"
+    };
+//]]>
+</script>
+
+<script>
+    //<![CDATA[
+    /* 
+    Fix for 403847. Windowsphone devs may change this in the future, so not future proof. 
+    Contact bburket, mpalos if this breaks suddenly 
+    */
+    $(document).ready(function() {
+        $('#ux-footer-feedbackLink').click(function () {
+            showFeedbackPopUp(
+                FeedbackSettings.feedbackBaseUrl,
+                FeedbackSettings.feedbackClientId,
+                FeedbackSettings.feedbackuserloggedIn,
+                FeedbackSettings.feedbackMarket);
+        });
+    });
+    //]]>
+</script>
+<div id="fb-root" class=" fb_reset"><div style="position: absolute; top: -10000px; height: 0px; width: 0px; "><div><iframe id="fb_xdm_frame_http" name="fb_xdm_frame_http" src="./How to  Create a Basic Local Database Application_files/xd_arbiter.htm"></iframe><iframe id="fb_xdm_frame_https" name="fb_xdm_frame_https" src="./How to  Create a Basic Local Database Application_files/xd_arbiter(1).htm"></iframe></div><div><iframe id="f2040b0c24" name="f4780f9c" scrolling="no" style="border: none; overflow: hidden; height: 240px; width: 575px; " class="FB_UI_Hidden" src="./How to  Create a Basic Local Database Application_files/oauth.htm"></iframe></div><div></div></div></div>
+<script type="text/javascript">
+    //<![CDATA[
+    /* Facebook integration */
+    $(function () {
+        (function (d, s, id) {
+            var html = d.getElementsByTagName("html")[0];
+            html.setAttribute('xmlns:fb', 'http://ogp.me/ns/fb#');
+
+            var js, fjs = d.getElementsByTagName(s)[0];
+            if (d.getElementById(id)) return;
+            js = d.createElement(s);
+            js.id = id;
+            js.src = "//connect.facebook.net/en_US/all.js#xfbml=1&appId=39963827922";
+            fjs.parentNode.insertBefore(js, fjs);
+        } (document, 'script', 'facebook-jssdk'));
+
+        /* Twitter integration */
+        !function (d, s, id) {
+            var js, fjs = d.getElementsByTagName(s)[0];
+            if (!d.getElementById(id)) {
+                js = d.createElement(s);
+                js.id = id;
+                js.src = "//platform.twitter.com/widgets.js";
+                fjs.parentNode.insertBefore(js, fjs);
+            }
+        } (document, "script", "twitter-wjs");
+    });
+//]]>
+</script>
+
+    <div id="ux-footer">
+        <div id="ux-footer-bottom">
+            
+            <div class="socialContainer">
+                <div class="fb-like fb_edge_widget_with_comment fb_iframe_widget" data-href="https://www.facebook.com/wpdev" data-send="false" data-layout="button_count" data-show-faces="true" data-font="segoe ui"><span style="height: 21px; width: 90px; "><iframe id="f21adcca34" name="f3bd7fa8ec" scrolling="no" style="border: none; overflow: hidden; height: 21px; width: 90px; " title="Like this content on Facebook." class="fb_ltr" src="./How to  Create a Basic Local Database Application_files/like.htm"></iframe></span></div>
+                <iframe allowtransparency="true" frameborder="0" scrolling="no" src="./How to  Create a Basic Local Database Application_files/follow_button.1346314371.htm" class="twitter-follow-button" style="width: 160px; height: 20px; " title="Twitter Follow Button" data-twttr-rendered="true"></iframe>
+            </div>
+            
+            <div id="ux-footer-row1">
+                <ul class="footer-row">
+                            <li><a href="http://go.microsoft.com/fwlink/p/?linkid=248150&clcid=0x409">Windows Phone</a></li>
+        <li><a href="http://msdn.microsoft.com/windows/apps">Windows Dev Center</a></li>
+        <li><a href="http://go.microsoft.com/fwlink/p/?linkid=248156&clcid=0x409">Support</a></li>
+        <li><a id="ux-footer-feedbackLink" href="javascript:void(0)">Feedback</a></li>
+        <li id="ux-footer-locOpen">
+                
+            English
+                
+        </li>
+  
+                </ul>
+            </div>
+            <div id="ux-footer-row2">
+                <ul class="footer-row">
+                            <li><a href="http://go.microsoft.com/fwlink/?LinkId=248681">Privacy and Cookies</a></li>
+        <li><a href="http://go.microsoft.com/fwlink/?LinkId=248155">Terms of Use</a></li>
+        <li><a href="http://go.microsoft.com/fwlink/p/?linkid=246847&clcid=0x409">App Provider Agreement</a></li>
+        <li><a href="http://go.microsoft.com/fwlink/p/?linkid=248154&clcid=0x409">Trademarks</a></li>
+  
+                </ul>
+            </div>
+            <div id="ux-footer-loc" style="display: none">
+                <ul>
+                        <li><a href="http://msdn.microsoft.com/en-us/library/preferences/locale/save/?returnurl=%2fen-us%2flibrary%2fwindowsphone%2fdevelop%2fhh202876(v%3dvs.92).aspx">English</a></li>
+                        <li><a href="http://msdn.microsoft.com/zh-cn/library/preferences/locale/save/?returnurl=%2fen-us%2flibrary%2fwindowsphone%2fdevelop%2fhh202876(v%3dvs.92).aspx">简体中文</a></li>
+                        <li><a href="http://msdn.microsoft.com/ja-jp/library/preferences/locale/save/?returnurl=%2fen-us%2flibrary%2fwindowsphone%2fdevelop%2fhh202876(v%3dvs.92).aspx">日本語</a></li>
+                        <li><a href="http://msdn.microsoft.com/ko-kr/library/preferences/locale/save/?returnurl=%2fen-us%2flibrary%2fwindowsphone%2fdevelop%2fhh202876(v%3dvs.92).aspx">한국어</a></li>
+                </ul>
+            </div>
+
+
+            <div class="logoContainer">
+                <a href="http://www.microsoft.com/" title="© 2012 Microsoft"></a>
+            </div>
+            <div class="networkTagLineArea NetworkLogo">
+                <a href="http://go.microsoft.com/fwlink/p/?linkid=253573&clcid=0x409" title="Microsoft Developer Network"></a>
+            </div>
+            <div class="FooterCopyright">
+                © 2012 Microsoft
+            </div>
+        </div>
+    </div>
+
+
+
+        
+    
+    <input id="tocPaddingPerLevel" type="hidden" value="17">
+
+
+        
+        <input id="MtpsDevice" type="hidden" value="Default">
+
+
+<!--[CDATA[ Third party scripts and code linked to or referenced from this website are licensed to you by the parties that own such code, not by Microsoft.  See ASP.NET Ajax CDN Terms of Use – http://www.asp.net/ajaxlibrary/CDN.ashx. ]]-->        
+            
+        
+        
+        
+
+        
+        
+        
+        
+    
+        
+
+
+
+<script type="text/javascript">
+//<![CDATA[
+  var literalNormalizedUrl = '/en-us/library/windowsphone/develop/hh202876(d=default,l=en-us,v=vs.92).aspx';
+  var wt_nvr_ru = 'WT_NVR_RU';
+  var wt_fpcdom = '.microsoft.com';
+  var wt_domlist = 'msdn.microsoft.com';
+  var wt_pathlist = '';
+  var wt_paramlist = 'DCSext.mtps_devcenter';
+  var wt_siteid = 'MSDN';
+  var gDomain = 'm.webtrends.com';
+  var gDcsId = 'dcsmgru7m99k7mqmgrhudo0k8_8c6m';
+  var gFpc = 'WT_FPC';
+  if (document.cookie.indexOf(gFpc + "=") == -1) {
+    var wtidJs = document.createElement("script");
+    wtidJs.src = "//" + gDomain + "/" + gDcsId + "/wtid.js";
+    document.getElementsByTagName("head")[0].appendChild(wtidJs);
+  }
+  var detectedLocale = 'en-us';
+  var wtsp = '_msdn_';
+  var gTrackEvents = '0';
+/*]]>*/
+</script>
+<noscript>&lt;div&gt;&lt;img alt="DCSIMG" id="Img1" width="1" height="1" src="http://m.webtrends.com/dcsmgru7m99k7mqmgrhudo0k8_8c6m/njs.gif?dcsuri=/nojavascript&amp;amp;WT.js=No" /&gt;&lt;/div&gt;</noscript>
+
+
+
+
+
+<script type="text/javascript">
+  var omni_guid = 'edb5dcf4-3f28-4034-aab3-27114a7d54c0'; 
+</script>
+
+
+
+<noscript>
+    &lt;a href="http://www.omniture.com" title="Web Analytics"&gt;
+        &lt;img src="//msstonojsmsdn.112.2o7.net/b/ss/msstonojsmsdn/1/H.20.2--NS/0" height="1" width="1" border="0" alt="" /&gt;&lt;/a&gt;
+</noscript>
+
+<script type="text/javascript">
+    //<![CDATA[
+    var brokerJs = document.createElement("script");
+    brokerJs.src = "//js.microsoft.com/library/svy/sto/broker.js";
+    document.getElementsByTagName("head")[0].appendChild(brokerJs);
+/*]]>*/
+</script>    <script type="text/javascript" src="./How to  Create a Basic Local Database Application_files/mainPage.js" xml:space="preserve" xmlns="http://www.w3.org/1999/xhtml"></script><script type="text/javascript" src="./How to  Create a Basic Local Database Application_files/Combined.js" xmlns="http://www.w3.org/1999/xhtml"></script>
+<div id="feedbackPopUp" style="display: none; "><div id="feedbackContentDiv" class="window"></div><div id="mask" style="display: none; "></div></div><script src="./How to  Create a Basic Local Database Application_files/broker-config.js"></script><div style="display: none; " id="_WEDCSInsertedData"><iframe id="_msnFrame" src="./How to  Create a Basic Local Database Application_files/c.gif" style="z-index:-1;height:1px;width:1px;display:none;visibility:hidden;" onload="javascript:MscomBeacon();"></iframe></div></body></html>

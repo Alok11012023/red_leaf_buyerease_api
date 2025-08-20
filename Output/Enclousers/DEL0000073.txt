@@ -1,0 +1,65 @@
+ public DataSet CompanyMaster_Save(string pID, string ParentID, string Name, string IsCustomer, string Category, string AccountManager,string RelationShipManager,
+        string MaintainBooks, string NonDiscretionary, string StrategyID, string SysType,
+        string Status, string OtherStatus, string Occupation, string OtherOccupation,
+        string PAddress, string PCity, string PState, string PPinCode, string PZone, string PCountry, string PPhone1, string PPhone2, string PPhone3, string PMobile, string PMobile1, string PFax, string PEmail, string PEmail1,
+        string SAddress, string SCity, string SState, string SPinCode, string SZone, string SCountry, string SPhone1, string SPhone2, string SPhone3, string SMobile, string SMobile1, string SFax, string SEmail, string SEmail1,
+        ArrayList arList, string MapinID, string Activities, string RecEnable)
+        {
+            Dictionary<string, ArrayList> spParam = new Dictionary<string, ArrayList>();
+            spParam=SetDictionaryValue(spParam,"@ID", pID);
+            spParam = SetDictionaryValue(spParam, "LocID", LocID);
+            spParam = SetDictionaryValue(spParam, "ParentID", ParentID);
+            spParam = SetDictionaryValue(spParam, "Name", Name);
+            spParam = SetDictionaryValue(spParam, "IsCustomer", IsCustomer);
+            spParam = SetDictionaryValue(spParam, "Category", Category);
+            spParam = SetDictionaryValue(spParam, "AccountManager", AccountManager);
+            spParam = SetDictionaryValue(spParam, "RelationShipManager", RelationShipManager);
+            spParam = SetDictionaryValue(spParam, "CostCenterApplicable", "0");
+            spParam = SetDictionaryValue(spParam, "AllowNegativeStock", "0");
+            spParam = SetDictionaryValue(spParam, "MaintainBooks", MaintainBooks);
+            spParam = SetDictionaryValue(spParam, "NonDiscretionary", NonDiscretionary);
+            spParam = SetDictionaryValue(spParam, "StrategyID", StrategyID);
+            spParam = SetDictionaryValue(spParam, "SysType", SysType);
+            spParam = SetDictionaryValue(spParam, "Status", Status);    
+            spParam = SetDictionaryValue(spParam, "OtherStatus", OtherStatus);
+            spParam = SetDictionaryValue(spParam, "Occupation", Occupation);
+            spParam = SetDictionaryValue(spParam, "OtherOccupation", OtherOccupation);
+            spParam = SetDictionaryValue(spParam, "PAddress", PAddress);
+            spParam = SetDictionaryValue(spParam, "PCity", PCity);
+            spParam = SetDictionaryValue(spParam, "PState", PState);
+            spParam = SetDictionaryValue(spParam, "PPinCode", PPinCode);
+            spParam = SetDictionaryValue(spParam, "PCountry", PCountry);
+            spParam = SetDictionaryValue(spParam, "PPhone1", PPhone1);
+            spParam = SetDictionaryValue(spParam, "PPhone2", PPhone2);
+            spParam = SetDictionaryValue(spParam, "PPhone3", PPhone3);
+            spParam = SetDictionaryValue(spParam, "PMobile", PMobile);
+            spParam = SetDictionaryValue(spParam, "PMobile1", PMobile1);
+            spParam = SetDictionaryValue(spParam, "PFax", PFax);
+            spParam = SetDictionaryValue(spParam, "PEmail", PEmail);
+            spParam = SetDictionaryValue(spParam, "PEmail1", PEmail1);
+
+            spParam = SetDictionaryValue(spParam, "SAddress", SAddress);
+            spParam = SetDictionaryValue(spParam, "SCity", SCity);
+            spParam = SetDictionaryValue(spParam, "SState", SState);
+            spParam = SetDictionaryValue(spParam, "SPinCode", SPinCode);
+            spParam = SetDictionaryValue(spParam, "SCountry", SCountry);
+            spParam = SetDictionaryValue(spParam, "SPhone1", SPhone1);
+            spParam = SetDictionaryValue(spParam, "SPhone2", SPhone2);
+            spParam = SetDictionaryValue(spParam, "SPhone3", SPhone3);
+            spParam = SetDictionaryValue(spParam, "SMobile", SMobile);
+            spParam = SetDictionaryValue(spParam, "SMobile1", SMobile1);
+            spParam = SetDictionaryValue(spParam, "SFax", SFax);
+            spParam = SetDictionaryValue(spParam, "SEmail", SEmail);
+            spParam = SetDictionaryValue(spParam, "SEmail1", SEmail1);
+
+            spParam = SetDictionaryValue(spParam, "MapinID", string.Empty, SqlDbType.VarChar);
+            spParam = SetDictionaryValue(spParam, "Activities", SPhone2);
+            spParam = SetDictionaryValue(spParam, "RecEnable", SPhone3);
+            spParam = SetDictionaryValue(spParam, "SMobile", SMobile);
+            spParam = SetDictionaryValue(spParam, "SMobile1", SMobile1);
+            spParam = SetDictionaryValue(spParam, "SFax", SFax);
+            spParam = SetDictionaryValue(spParam, "SEmail", SEmail);
+            spParam = SetDictionaryValue(spParam, "SEmail1", SEmail1);
+
+            spParam = SetDictionaryValue(spParam,"@RecUser", UserID, SqlDbType.VarChar);
+            spParam = SetDictionaryValue(spParam,"@CommunityID", ((string.IsNullOrEmpty(CommunityID)) ? null : CommunityID), SqlDbType.VarChar);
